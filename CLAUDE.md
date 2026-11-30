@@ -61,3 +61,8 @@ Commit as user "fiopoin" (noreply@fiopoin.com) and push to main. Verify the live
 - The homepage title leads with the brand name; archive pages lead with the headline. Footers link the sister sites (FIOPO Intelligence, Carbon Energy Nexus, Utica Midstream).
 
 - Never name the owner or FIOPO LLC anywhere on the site.
+
+## Story permalinks and news sitemap (Raj, Nov 29, 2026)
+- build.py calls tools/permalinks.py, which writes one page per story at news/<date>/<slug>.html (the lead and every brief; on fiopoin the four stories), with NewsArticle and BreadcrumbList schema, a news desk byline, sources, links to the rest of the edition and contextual links to the sister publications. Headlines on the edition pages link to these pages. Never hand edit news/; never rename a published slug (slugs come from the date and headline, so do not edit a headline after the edition is published).
+- The build also writes news-sitemap.xml (Google News format, last two days) and adds every story URL to sitemap.xml; robots.txt lists both sitemaps.
+- IndexNow after each verified publish: besides the homepage and archive URL, WebFetch https://api.indexnow.org/indexnow?url=<story URL>&key=e019ee25d0dd7e28c5bb93051c3967f6 for each of today's news/<date>/*.html pages on https://watercapitalwire.com/.

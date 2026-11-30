@@ -68,3 +68,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://watercapitalwire.com/sitemap.xml
+Sitemap: https://watercapitalwire.com/news-sitemap.xml

@@ -4,11 +4,11 @@
 
 ## Today's edition
 - [Folsom Dam's flood upgrade near Sacramento could stop in January without new federal money](https://watercapitalwire.com/): November 29, 2026. Work on a nearly $500 million flood upgrade at Folsom Dam could stop in January because new federal money has not come through, state flood officials say. The dam protects more than 500,000 people in the Sacramento region.
-- [Capital: ADB approves a $50 million policy loan to reform water and sewerage in the Kathmandu Valley](https://watercapitalwire.com/#money)
-- [Security: England needs 120% of average rain for five months to leave drought by spring, regulator says](https://watercapitalwire.com/#world)
-- [Regulation: Westlands Water District sues the State Water Board over its new Bay-Delta plan](https://watercapitalwire.com/#westlands)
-- [Technology: Most of AI's water footprint is at the power plant, not the data center, Enverus finds](https://watercapitalwire.com/#ai-water)
-- [Regulation: India's green tribunal orders ministries to answer on PFAS in drinking water](https://watercapitalwire.com/#india-pfas)
+- [Capital: ADB approves a $50 million policy loan to reform water and sewerage in the Kathmandu Valley](https://watercapitalwire.com/news/2026-11-29/adb-approves-a-50-million-policy-loan-to-reform-water-and-sewerage-in.html)
+- [Security: England needs 120% of average rain for five months to leave drought by spring, regulator says](https://watercapitalwire.com/news/2026-11-29/england-needs-120-percent-of-average-rain-for-five-months-to-leave.html)
+- [Regulation: Westlands Water District sues the State Water Board over its new Bay-Delta plan](https://watercapitalwire.com/news/2026-11-29/westlands-water-district-sues-the-state-water-board-over-its-new-bay.html)
+- [Technology: Most of AI's water footprint is at the power plant, not the data center, Enverus finds](https://watercapitalwire.com/news/2026-11-29/most-of-ai-s-water-footprint-is-at-the-power-plant-not-the-data-center.html)
+- [Regulation: India's green tribunal orders ministries to answer on PFAS in drinking water](https://watercapitalwire.com/news/2026-11-29/india-s-green-tribunal-orders-ministries-to-answer-on-pfas-in-drinking.html)
 
 ## About
 - [How we work](https://watercapitalwire.com/method.html)

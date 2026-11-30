@@ -52,6 +52,7 @@
   <p class="dek">{{ d.lead.dek }}</p>
   {% for p in d.lead.body %}<p>{{ p }}</p>{% endfor %}
   <p class="src">Sources: {% for s in d.lead.sources %}<a href="{{ s.url }}" rel="noopener">{{ s.name }}</a>{% if not loop.last %}; {% endif %}{% endfor %}</p>
+  {% if d.lead.permalink %}<p class="pl-line"><a class="pl" href="{{ root }}{{ d.lead.permalink }}">Read and share this story</a></p>{% endif %}
  </article>
  <aside class="cycle" aria-label="Down the pipe">
   <h2>Down the pipe</h2>
@@ -73,7 +74,7 @@
   {% for b in d.briefs %}
   <article class="brief" id="{{ b.id }}">
    <p class="bt"><span class="sec">{{ b.sector }}</span><span>{{ b.region }}</span></p>
-   <h3>{{ b.headline }}</h3>
+   <h3>{% if b.permalink %}<a class="pl" href="{{ root }}{{ b.permalink }}">{{ b.headline }}</a>{% else %}{{ b.headline }}{% endif %}</h3>
    <p>{{ b.text }}</p>
    <p class="why"><b>Why it matters.</b> {{ b.why }}</p>
    <p class="src">Sources: {% for s in b.sources %}<a href="{{ s.url }}" rel="noopener">{{ s.name }}</a>{% if not loop.last %}; {% endif %}{% endfor %}</p>
