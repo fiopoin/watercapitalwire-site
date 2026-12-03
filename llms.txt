@@ -3,12 +3,12 @@
 > A free daily read on the business of water for managers, investors and operators: capital, companies, technology, infrastructure and water security, with every fact sourced and dated. Each edition has a lead story traced through the water cycle (source, treatment, use, reuse, discharge), briefs across the water economy, weekly spotlights on a company, a leader, a supplier, an innovation and an investor, a capital desk of deals and firms, a water atlas on stress, demand, infrastructure, emerging sectors and security, a watchlist of water equities, a project calculator and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Congress sends a Clean Water Act permitting rewrite to the president after a 249 to 176 House vote](https://watercapitalwire.com/): December 2, 2026. Congress has sent the president a permitting bill that puts state Clean Water Act reviews on deadlines, stretches discharge permits from 5 to 10 years and narrows EPA's wetland permit veto. The House vote was 249 to 176.
-- [Capital: Veolia agrees to buy 90% of Chinese membrane maker N-Tech, valuing it at about €200 million](https://watercapitalwire.com/news/2026-12-02/veolia-agrees-to-buy-90-percent-of-chinese-membrane-maker-n-tech.html)
-- [Mining: Thailand and Myanmar agree to monitor border rivers as arsenic from mines reaches Thai taps](https://watercapitalwire.com/news/2026-12-02/thailand-and-myanmar-agree-to-monitor-border-rivers-as-arsenic-from.html)
-- [Utilities: Watermark Utilities closes its purchase of Nexus Water's Nevada and Oregon systems](https://watercapitalwire.com/news/2026-12-02/watermark-utilities-closes-its-purchase-of-nexus-water-s-nevada-and.html)
-- [Energy: New Mexico's next governor inherits the fight over reusing oilfield produced water](https://watercapitalwire.com/news/2026-12-02/new-mexico-s-next-governor-inherits-the-fight-over-reusing-oilfield.html)
-- [Technology: Schneider Electric and Veolia team up to manage coolant fluids in liquid cooled data centers](https://watercapitalwire.com/news/2026-12-02/schneider-electric-and-veolia-team-up-to-manage-coolant-fluids-in.html)
+- [Indiana report warns data centers could use up to eight times the water state planners assume](https://watercapitalwire.com/): December 3, 2026. An Indiana state report says data centers using evaporative cooling could consume up to eight times the water state planners assume, and asks lawmakers to require them to disclose how they cool.
+- [Capital: Thames Water's debt passes £20 billion as Ofwat weighs a revised £10 billion creditor rescue](https://watercapitalwire.com/news/2026-12-03/thames-water-s-debt-passes-20-billion-as-ofwat-weighs-a-revised-10.html)
+- [Development finance: ADB lends $150 million for rural water and sanitation in 10 of Sindh's poorest districts](https://watercapitalwire.com/news/2026-12-03/adb-lends-150-million-for-rural-water-and-sanitation-in-10-of-sindh-s.html)
+- [Technology: Utility records show data centers used half a percent of Las Vegas area water last year](https://watercapitalwire.com/news/2026-12-03/utility-records-show-data-centers-used-half-a-percent-of-las-vegas-area.html)
+- [Energy: Texas Tech grows lettuce on treated oilfield produced water to test it for irrigation](https://watercapitalwire.com/news/2026-12-03/texas-tech-grows-lettuce-on-treated-oilfield-produced-water-to-test-it.html)
+- [Utilities: Pennsylvania American Water takes over Rock Spring Water by eminent domain after receivership](https://watercapitalwire.com/news/2026-12-03/pennsylvania-american-water-takes-over-rock-spring-water-by-eminent.html)
 
 ## About
 - [How we work](https://watercapitalwire.com/method.html)
@@ -17,6 +17,7 @@
 - [Sitemap](https://watercapitalwire.com/sitemap.xml)
 
 ## Recent editions
+- [December 3, 2026: Indiana report warns data centers could use up to eight times the water state planners assume](https://watercapitalwire.com/archive/2026-12-03.html)
 - [December 2, 2026: Congress sends a Clean Water Act permitting rewrite to the president after a 249 to 176 House vote](https://watercapitalwire.com/archive/2026-12-02.html)
 - [December 1, 2026: House takes up a permitting bill that would rewrite Clean Water Act reviews for pipelines and discharges](https://watercapitalwire.com/archive/2026-12-01.html)
 - [November 30, 2026: Thames Water creditors vote December 17 on a debt delay the company says stands between it and administration](https://watercapitalwire.com/archive/2026-11-30.html)
