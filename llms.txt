@@ -3,12 +3,13 @@
 > A free daily read on the business of water for managers, investors and operators: capital, companies, technology, infrastructure and water security, with every fact sourced and dated. Each edition has a lead story traced through the water cycle (source, treatment, use, reuse, discharge), briefs across the water economy, weekly spotlights on a company, a leader, a supplier, an innovation and an investor, a capital desk of deals and firms, a water atlas on stress, demand, infrastructure, emerging sectors and security, a watchlist of water equities, a project calculator and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Indiana report warns data centers could use up to eight times the water state planners assume](https://watercapitalwire.com/): December 3, 2026. An Indiana state report says data centers using evaporative cooling could consume up to eight times the water state planners assume, and asks lawmakers to require them to disclose how they cool.
-- [Capital: Thames Water's debt passes £20 billion as Ofwat weighs a revised £10 billion creditor rescue](https://watercapitalwire.com/news/2026-12-03/thames-water-s-debt-passes-20-billion-as-ofwat-weighs-a-revised-10.html)
-- [Development finance: ADB lends $150 million for rural water and sanitation in 10 of Sindh's poorest districts](https://watercapitalwire.com/news/2026-12-03/adb-lends-150-million-for-rural-water-and-sanitation-in-10-of-sindh-s.html)
-- [Technology: Utility records show data centers used half a percent of Las Vegas area water last year](https://watercapitalwire.com/news/2026-12-03/utility-records-show-data-centers-used-half-a-percent-of-las-vegas-area.html)
-- [Energy: Texas Tech grows lettuce on treated oilfield produced water to test it for irrigation](https://watercapitalwire.com/news/2026-12-03/texas-tech-grows-lettuce-on-treated-oilfield-produced-water-to-test-it.html)
-- [Utilities: Pennsylvania American Water takes over Rock Spring Water by eminent domain after receivership](https://watercapitalwire.com/news/2026-12-03/pennsylvania-american-water-takes-over-rock-spring-water-by-eminent.html)
+- [EPA issues voluntary PFAS guidance for sewage sludge on farms instead of limits](https://watercapitalwire.com/): December 4, 2026. EPA released voluntary guidance on December 1 for cutting PFOA and PFOS exposure from sewage sludge spread on farms. It sets setbacks and testing advice but no numeric limits, and a proposed rule has no date yet.
+- [Capital: Audax-backed SJE buys North Carolina controls maker Piedmont Automation for water and wastewater](https://watercapitalwire.com/news/2026-12-04/audax-backed-sje-buys-north-carolina-controls-maker-piedmont-automation.html)
+- [Technology: Malaysia's data centres use 28.68 million litres of water a day as connection charges rise tenfold](https://watercapitalwire.com/news/2026-12-04/malaysia-s-data-centres-use-28-68-million-litres-of-water-a-day-as.html)
+- [Technology: Only six of more than 400 Texas data center projects agree to publish their water and power use](https://watercapitalwire.com/news/2026-12-04/only-six-of-more-than-400-texas-data-center-projects-agree-to-publish.html)
+- [Regulation: Lower Basin states send a draft Colorado River deal to Washington, but California's share is unsettled](https://watercapitalwire.com/news/2026-12-04/lower-basin-states-send-a-draft-colorado-river-deal-to-washington-but.html)
+- [Utilities: Rain lifts Durham's water supply to 107 days as North Carolina's extreme drought shrinks to 5% of the state](https://watercapitalwire.com/news/2026-12-04/rain-lifts-durham-s-water-supply-to-107-days-as-north-carolina-s.html)
+- [Utilities: Medford Water approves two years of rate increases as partner cities question its 6.15% return](https://watercapitalwire.com/news/2026-12-04/medford-water-approves-two-years-of-rate-increases-as-partner-cities.html)
 
 ## About
 - [How we work](https://watercapitalwire.com/method.html)
@@ -17,6 +18,7 @@
 - [Sitemap](https://watercapitalwire.com/sitemap.xml)
 
 ## Recent editions
+- [December 4, 2026: EPA issues voluntary PFAS guidance for sewage sludge on farms instead of limits](https://watercapitalwire.com/archive/2026-12-04.html)
 - [December 3, 2026: Indiana report warns data centers could use up to eight times the water state planners assume](https://watercapitalwire.com/archive/2026-12-03.html)
 - [December 2, 2026: Congress sends a Clean Water Act permitting rewrite to the president after a 249 to 176 House vote](https://watercapitalwire.com/archive/2026-12-02.html)
 - [December 1, 2026: House takes up a permitting bill that would rewrite Clean Water Act reviews for pipelines and discharges](https://watercapitalwire.com/archive/2026-12-01.html)
