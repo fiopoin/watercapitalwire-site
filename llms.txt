@@ -3,13 +3,12 @@
 > A free daily read on the business of water for managers, investors and operators: capital, companies, technology, infrastructure and water security, with every fact sourced and dated. Each edition has a lead story traced through the water cycle (source, treatment, use, reuse, discharge), briefs across the water economy, weekly spotlights on a company, a leader, a supplier, an innovation and an investor, a capital desk of deals and firms, a water atlas on stress, demand, infrastructure, emerging sectors and security, a watchlist of water equities, a project calculator and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [EPA issues voluntary PFAS guidance for sewage sludge on farms instead of limits](https://watercapitalwire.com/): December 4, 2026. EPA released voluntary guidance on December 1 for cutting PFOA and PFOS exposure from sewage sludge spread on farms. It sets setbacks and testing advice but no numeric limits, and a proposed rule has no date yet.
-- [Capital: Audax-backed SJE buys North Carolina controls maker Piedmont Automation for water and wastewater](https://watercapitalwire.com/news/2026-12-04/audax-backed-sje-buys-north-carolina-controls-maker-piedmont-automation.html)
-- [Technology: Malaysia's data centres use 28.68 million litres of water a day as connection charges rise tenfold](https://watercapitalwire.com/news/2026-12-04/malaysia-s-data-centres-use-28-68-million-litres-of-water-a-day-as.html)
-- [Technology: Only six of more than 400 Texas data center projects agree to publish their water and power use](https://watercapitalwire.com/news/2026-12-04/only-six-of-more-than-400-texas-data-center-projects-agree-to-publish.html)
-- [Regulation: Lower Basin states send a draft Colorado River deal to Washington, but California's share is unsettled](https://watercapitalwire.com/news/2026-12-04/lower-basin-states-send-a-draft-colorado-river-deal-to-washington-but.html)
-- [Utilities: Rain lifts Durham's water supply to 107 days as North Carolina's extreme drought shrinks to 5% of the state](https://watercapitalwire.com/news/2026-12-04/rain-lifts-durham-s-water-supply-to-107-days-as-north-carolina-s.html)
-- [Utilities: Medford Water approves two years of rate increases as partner cities question its 6.15% return](https://watercapitalwire.com/news/2026-12-04/medford-water-approves-two-years-of-rate-increases-as-partner-cities.html)
+- [EPA narrows state and tribal Clean Water Act reviews of pipelines, dams and other federal permits](https://watercapitalwire.com/): December 5, 2026. EPA finalized a rule limiting state and tribal Clean Water Act Section 401 reviews of federally permitted projects to point source discharges, with a firm one year clock. It takes effect February 2, 2027.
+- [Capital: Texas Water Development Board awards $579.9 million in state grants to 18 large water systems](https://watercapitalwire.com/news/2026-12-05/texas-water-development-board-awards-579-9-million-in-state-grants-to.html)
+- [Technology: Lagos courts data centres while its water utility serves fewer than one in 10 residents](https://watercapitalwire.com/news/2026-12-05/lagos-courts-data-centres-while-its-water-utility-serves-fewer-than-one.html)
+- [Utilities: California opens 2027 State Water Project deliveries at 15% even with reservoirs above average](https://watercapitalwire.com/news/2026-12-05/california-opens-2027-state-water-project-deliveries-at-15-percent-even.html)
+- [Utilities: Missouri American Water seeks its second rate increase in about two years](https://watercapitalwire.com/news/2026-12-05/missouri-american-water-seeks-its-second-rate-increase-in-about-two.html)
+- [Technology: Oklahoma's governor's water conference takes up data centers for the first time in over 40 years](https://watercapitalwire.com/news/2026-12-05/oklahoma-s-governor-s-water-conference-takes-up-data-centers-for-the.html)
 
 ## About
 - [How we work](https://watercapitalwire.com/method.html)
@@ -18,6 +17,7 @@
 - [Sitemap](https://watercapitalwire.com/sitemap.xml)
 
 ## Recent editions
+- [December 5, 2026: EPA narrows state and tribal Clean Water Act reviews of pipelines, dams and other federal permits](https://watercapitalwire.com/archive/2026-12-05.html)
 - [December 4, 2026: EPA issues voluntary PFAS guidance for sewage sludge on farms instead of limits](https://watercapitalwire.com/archive/2026-12-04.html)
 - [December 3, 2026: Indiana report warns data centers could use up to eight times the water state planners assume](https://watercapitalwire.com/archive/2026-12-03.html)
 - [December 2, 2026: Congress sends a Clean Water Act permitting rewrite to the president after a 249 to 176 House vote](https://watercapitalwire.com/archive/2026-12-02.html)

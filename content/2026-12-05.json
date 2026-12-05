@@ -1,0 +1,920 @@
+{
+  "date": "2026-12-05",
+  "date_long": "December 5, 2026",
+  "edition": 16,
+  "lead": {
+    "kicker": "Permitting and water quality",
+    "stages": [
+      "source",
+      "use",
+      "discharge"
+    ],
+    "headline": "EPA narrows state and tribal Clean Water Act reviews of pipelines, dams and other federal permits",
+    "dek": "A final Section 401 rule, published December 4, limits state reviews to point source discharges and holds them to a firm one year clock. It takes effect February 2, 2027, and a legal fight with Democratic-led states is expected.",
+    "body": [
+      "The EPA finalized a rule on Wednesday, December 2, rewriting how states, territories and authorized tribes certify federally permitted projects under Section 401 of the Clean Water Act. Under that section, a federal agency cannot issue a license or permit for an activity that may discharge into US waters until the state or tribe certifies it or waives review. The rule was published in the Federal Register on December 4 and takes effect February 2, 2027. It replaces a 2023 rule that read state authority more broadly, and follows a proposal from January 2026.",
+      "Reviews are now limited to whether a point source discharge from the permitted activity will meet water quality requirements, rather than the project's wider effects on water. Every request uses one federal checklist, and the one year clock starts once a request is complete under the federal definition. States can no longer have applicants withdraw and resubmit to restart the clock, and a certification can be changed only with the applicant's agreement. Section 401 no longer applies to general permits that have no applicant, such as the Army Corps' Nationwide Permits and EPA's Construction General Permit.",
+      "Administrator Lee Zeldin said some states had \"weaponized the process\" to block or delay projects for reasons unrelated to water quality. States have used the section to stop projects before: Washington denied certification for a coal export terminal at Longview in 2017, and New York denied a gas pipeline from Pennsylvania in 2020. The New York Times reported the rule sets up a likely legal dispute with Democratic state officials, and American Rivers criticized it. It came a day after the House passed a broad permitting bill that also amends the Clean Water Act."
+    ],
+    "pipe": {
+      "source": "Reservoirs, intakes and hydropower needing federal permits face a narrower, capped state review.",
+      "treat": "State conditions must tie to water quality at the discharge, not to wider project effects.",
+      "use": "Pipelines, industrial sites and other permitted projects get a firm one year clock from a complete request.",
+      "reuse": "Reuse projects needing federal permits follow the same federal checklist and timeline.",
+      "discharge": "The test is now whether the point source discharge meets water quality requirements."
+    },
+    "use": [
+      {
+        "who": "Project developers",
+        "text": "Build the federal checklist into filings; the clock starts on a complete request."
+      },
+      {
+        "who": "State water agencies",
+        "text": "Review certification staffing and procedures before February 2, 2027."
+      },
+      {
+        "who": "Water utilities",
+        "text": "Expect quicker federal permits for intakes and reservoirs, and watch the lawsuits."
+      },
+      {
+        "who": "Investors",
+        "text": "Allow for litigation risk in pipeline and hydropower relicensing timelines."
+      }
+    ],
+    "sources": [
+      {
+        "name": "New York Times via SEJ, Dec 2, 2026",
+        "url": "https://www.sej.org/headlines/epa-limits-states-ability-block-pipelines"
+      },
+      {
+        "name": "GSM News, EPA release, Dec 2, 2026",
+        "url": "https://gsmglobalnews.com/article/d20261202-mail-epa401rule1.html"
+      },
+      {
+        "name": "Federal Register, Dec 4, 2026",
+        "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24610/updating-the-water-quality-certification-regulations"
+      },
+      {
+        "name": "Ecoticias, Dec 4, 2026",
+        "url": "https://www.ecoticias.com/en/epa-clean-water-act-section-401-water-quality-certification-final-rule/54821/"
+      },
+      {
+        "name": "Nature World News, Dec 3, 2026",
+        "url": "https://www.natureworldnews.com/articles/74235/20261203/epa-finalizes-rule-limiting-how-states-tribes-use-clean-water-act-review-pipelines.htm"
+      },
+      {
+        "name": "Inside Climate News, Jan 14, 2026",
+        "url": "https://insideclimatenews.org/news/14012026/epa-proposal-streamlines-oil-gas-infrastructure-approval/"
+      }
+    ]
+  },
+  "briefs": [
+    {
+      "id": "money",
+      "sector": "Capital",
+      "region": "Texas",
+      "headline": "Texas Water Development Board awards $579.9 million in state grants to 18 large water systems",
+      "text": "The board approved the one time grants on December 3 from the $1.038 billion that House Bill 500 appropriated in 2025. Four suppliers received $55 million each: the Edwards Aquifer Authority, Fort Worth, the North Texas Municipal Water District and the Tarrant Regional Water District. Houston gets about $50.4 million for water line replacement. The program drew 695 applications seeking more than $7 billion; medium and smaller systems will be considered at a later meeting. Grants must close by May 1, 2027.",
+      "why": "Outright grants, not loans, cut what big Texas utilities must borrow or recover through rates for supply and pipe work.",
+      "sources": [
+        {
+          "name": "Texas Water Development Board, Dec 3, 2026",
+          "url": "https://www.einpresswire.com/article/960548724/texas-water-development-board-approves-579-911-984-in-water-supply-and-infrastructure-grants"
+        },
+        {
+          "name": "KSST Radio, Dec 2026",
+          "url": "https://www.ksstradio.com/2026/12/580-million-in-water-grants-to-be-distributed/"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "sector": "Technology",
+      "region": "Nigeria",
+      "headline": "Lagos courts data centres while its water utility serves fewer than one in 10 residents",
+      "text": "Lagos holds nearly three quarters of Nigeria's commercial data centre capacity, and the state wants more than 250 MW by 2030, about triple today's level. Lagos Water Corporation put the number it serves at 1.65 million in October, out of roughly 20 million residents. Heavy pumping has drawn saltwater into aquifers under the Lekki Peninsula, where fresh water can require wells 250 to 400 metres deep. The state water regulator licenses groundwater withdrawals but has no data centre rules and no record of their water use.",
+      "why": "Emerging market data centre hubs are growing on stressed aquifers with little disclosure, a siting and reputational risk for operators and their investors.",
+      "sources": [
+        {
+          "name": "Mongabay, Dec 4, 2026",
+          "url": "https://news.mongabay.com/2026/12/lagos-data-centers-tap-strained-aquifers-as-millions-struggle-for-clean-water"
+        }
+      ]
+    },
+    {
+      "id": "swp",
+      "sector": "Utilities",
+      "region": "California",
+      "headline": "California opens 2027 State Water Project deliveries at 15% even with reservoirs above average",
+      "text": "The Department of Water Resources set the first allocation of the water year at 15% of requested supplies for the 29 public agencies that serve 27 million people and 750,000 acres of farmland. Storage stands at 105% of average, but the forecast assumes a dry winter and operators must keep room for El Niño storms. Last year began at 10% and ended at 45%. Separately, the State Water Contractors and the Metropolitan Water District of Southern California sued in Sacramento County Superior Court over the Bay-Delta plan, approved October 29, that limits Delta pumping.",
+      "why": "Urban and farm buyers must plan around a low number that is updated monthly, while the lawsuit puts long term Delta exports in question.",
+      "sources": [
+        {
+          "name": "Local News Matters, Dec 2, 2026",
+          "url": "https://localnewsmatters.org/2026/12/02/california-water-managers-hedge-their-bets-on-wet-winter-with-modest-initial-allocation/"
+        },
+        {
+          "name": "Water Education Foundation",
+          "url": "https://www.watereducation.org/aquafornia-news/california-sets-initial-15-state-water-project-allocation"
+        },
+        {
+          "name": "Maven's Notebook, Dec 4, 2026",
+          "url": "https://mavensnotebook.com/2026/12/04/weekly-water-news-digest-for-nov-29-dec-4-water-agencies-file-suit-against-bay-delta-plan-dwr-announces-initial-swp-allocation-of-15-ca-suspends-enviro-laws-to-fast-track-el-nino-flood-prep-what/"
+        }
+      ]
+    },
+    {
+      "id": "missouri",
+      "sector": "Utilities",
+      "region": "Missouri",
+      "headline": "Missouri American Water seeks its second rate increase in about two years",
+      "text": "The American Water subsidiary says the request, case WR-2026-0304, would fund $1.6 billion of investment through May 2028, including main replacement across its St. Louis County system of more than 4,600 miles of pipe. A St. Louis County customer using about 5,900 gallons a month would see roughly a $23 increase as filed. The Office of the Public Counsel is working to reduce the request and argues some pipes are being replaced well before the end of their useful life. Virtual public hearings are set for December 17, with a decision expected next year and new rates as early as mid 2027.",
+      "why": "The case is a test of how far regulators will let pipe replacement spending, the core of utility rate base growth, flow into bills.",
+      "sources": [
+        {
+          "name": "KMOV First Alert 4, Dec 4, 2026",
+          "url": "https://www.firstalert4.com/2026/12/04/missouri-american-water-seeks-second-rate-increase-two-years/"
+        }
+      ]
+    },
+    {
+      "id": "oklahoma",
+      "sector": "Technology",
+      "region": "Oklahoma",
+      "headline": "Oklahoma's governor's water conference takes up data centers for the first time in over 40 years",
+      "text": "About 500 people registered for the 46th annual conference in Norman, which followed a summer legislative interim study on data centers and water. A Data Center Coalition member presented 2025 national estimates: 39 billion gallons a year for data centers, against 59 billion for semiconductors, 533 billion for food and beverage and about 2,500 billion lost to utility leaks. Abilene, Texas, told attendees its data center campus is not among its 10 largest water customers; a soda bottler is first.",
+      "why": "Utilities fielding data center requests are being asked to weigh them against industrial users and their own leakage, not in isolation.",
+      "sources": [
+        {
+          "name": "KOKH Fox 25, Dec 3, 2026",
+          "url": "https://okcfox.com/news/local/oklahoma-water-leaders-weigh-data-center-demand-at-governors-water-conference"
+        }
+      ]
+    }
+  ],
+  "spotlight": {
+    "company": {
+      "week_of": "Week of November 30",
+      "name": "Watermark Utilities",
+      "headline": "California Water Service Group trades as Watermark Utilities from today, and heads for Nevada and Oregon",
+      "figs": [
+        {
+          "v": "2.2M+",
+          "l": "People served in five states"
+        },
+        {
+          "v": "$424.8M",
+          "l": "Capital investment, first nine months, +16.5%"
+        }
+      ],
+      "body": "The holding company formerly called California Water Service Group takes the name Watermark Utilities on November 30 and keeps its NYSE ticker, CWT. It serves more than 2.2 million people in California, Hawaii, New Mexico, Texas and Washington with more than 1,300 employees, and its operating subsidiaries keep their names. Third quarter revenue rose 6.7% to $332.2 million and diluted earnings were $1.05 a share. Regulators in Nevada and Oregon have approved its purchase of Nexus Water Group systems, which it expects to close before December 31. It plans $228 million for PFAS treatment and well replacement and expects a 2026 dividend of $1.34 a share, up 8.1%. Martin Kropelnicki is chairman and CEO.",
+      "sources": [
+        {
+          "name": "Company release (SEC exhibit), Nov 18, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001035201/000110465926129720/tm2630097d1_ex99-1.htm"
+        },
+        {
+          "name": "Q3 2026 results (SEC exhibit), Oct 28, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001035201/000110465926119776/tm2628507d1_ex99-1.htm"
+        }
+      ]
+    },
+    "leader": {
+      "week_of": "Week of November 30",
+      "name": "John Griffith",
+      "role": "President and chief executive, American Water Works",
+      "figs": [
+        {
+          "v": "$20B+",
+          "l": "Five year capital plan, 2026 to 2030"
+        },
+        {
+          "v": "Q1 2027",
+          "l": "Expected close of Essential Utilities merger"
+        }
+      ],
+      "body": "Griffith is steering American Water through its all stock merger with Essential Utilities while lifting spending. On the October 29 earnings call he raised the five year capital plan to more than $20 billion and put the ten year plan above $48 billion, guided 2027 standalone adjusted earnings to $6.53 to $6.63 a share, and affirmed 7% to 9% long term growth. Kentucky, Ohio and Virginia have approved the merger, settlements are in place in Pennsylvania, Texas and North Carolina, and closing is expected by the end of the first quarter of 2027. The company added about 81,000 connections through acquisitions in the first nine months. At the NARUC annual meeting in November he said the focus remains on affordable service.",
+      "sources": [
+        {
+          "name": "Investing.com, Oct 29, 2026",
+          "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-american-water-works-q3-2026-misses-estimates-93CH-4984310"
+        },
+        {
+          "name": "American Water via Middletown Life, Nov 9, 2026",
+          "url": "https://lifestyle.middletownlifemagazine.com/story/818308/american-water-executives-share-industry-expertise-at-2026-naruc-annual-meeting/"
+        }
+      ]
+    },
+    "supplier": {
+      "week_of": "Week of November 30",
+      "name": "Energy Recovery",
+      "kicker": "Pressure exchangers for desalination",
+      "headline": "Energy Recovery waits out a Gulf desalination pause with its backlog more than doubled",
+      "figs": [
+        {
+          "v": "$60M+",
+          "l": "Megaproject backlog, end of Q3"
+        },
+        {
+          "v": "$525M",
+          "l": "Record megaproject pipeline"
+        }
+      ],
+      "body": [
+        "Energy Recovery, based in San Leandro, California, makes the PX pressure exchanger, a ceramic device that recovers energy from the high pressure brine leaving a reverse osmosis membrane and cuts the power a desalination plant needs. More than 40,000 PX units are installed worldwide. After closing its CO2 refrigeration business it now sells only to desalination and wastewater, run by interim chief executive Alex Buehler.",
+        "The third quarter was hard. Revenue fell 65% to $11.2 million as megaproject sales dropped to under $1 million from $18.4 million, which management tied to paused construction at Persian Gulf plants. Gross margin fell to 37.5% from 64.2%, the net loss was $6.3 million, and guidance, withdrawn earlier in the year, stays suspended because shipment timing is uncertain.",
+        "The order book points the other way. Megaproject backlog passed $60 million, from $27 million at the end of the second quarter, and management sees at least $50 million of megaproject revenue in 2027 and a floor of $17 million in the fourth quarter. It says it has won every megaproject above 100,000 cubic meters a day this year, and its new PX Q650 has its first contract at the 600,000 cubic meter a day Jubail plant. Cash and investments were $85.6 million with no debt."
+      ],
+      "why": "Nearly every large seawater plant buys pressure exchangers, so Energy Recovery's shipments are a read on when Gulf desalination spending restarts. Watch fourth quarter deliveries against the $17 million floor.",
+      "sources": [
+        {
+          "name": "Webull, Q3 2026 earnings call, Nov 5, 2026",
+          "url": "https://www.webull.com/news/15872673822776320"
+        },
+        {
+          "name": "Finviz, Nov 4, 2026",
+          "url": "https://finviz.com/news/416409/energy-recovery-misses-badly-as-megaproject-revenue-nearly-vanishes-but-a-doubled-backlog-shifts-the-debate-to-2027"
+        },
+        {
+          "name": "Panabee, Nov 4, 2026",
+          "url": "https://www.panabee.com/news/energy-recovery-earnings-q3-2026-ended-2026-09-30"
+        }
+      ]
+    },
+    "innovation": {
+      "week_of": "Week of November 30",
+      "name": "Arizona State University",
+      "headline": "An ASU membrane destroys forever chemicals instead of only filtering them",
+      "figs": [
+        {
+          "v": ">90%",
+          "l": "Removal of each of six PFAS"
+        },
+        {
+          "v": "58 days",
+          "l": "Continuous lab run"
+        }
+      ],
+      "body": "Most PFAS treatment captures the chemicals on carbon, resin or membranes and leaves a concentrated waste to deal with. A team led by Bruce Rittmann of ASU's Biodesign Swette Center for Environmental Biotechnology coated membrane fibers with palladium nanoparticles and fed hydrogen through them; the palladium activates the hydrogen, which breaks carbon and fluorine bonds. In a 58 day continuous test reported in PNAS, it removed more than 90% of each of six regulated PFAS and released about 83% of their fluorine, a sign the molecules were broken down. Collaborators included Rice, Tongji, the National University of Singapore and Nanjing University. It is a laboratory result: palladium costs roughly $50,000 a kilogram, cutting the amount needed is the top priority, and an early use could be destroying the concentrate from conventional PFAS removal.",
+      "sources": [
+        {
+          "name": "ASU News, Oct 19, 2026",
+          "url": "https://news.asu.edu/20261019-science-and-technology-new-way-fight-forever-chemicals"
+        },
+        {
+          "name": "Technology Networks, Oct 21, 2026",
+          "url": "https://www.technologynetworks.com/applied-sciences/news/catalytic-membrane-can-destroy-pfas-not-just-filter-them-out-417586"
+        }
+      ]
+    },
+    "investor": {
+      "week_of": "Week of November 30",
+      "name": "PureTerra Ventures",
+      "headline": "An Amsterdam venture firm built only for water, now raising a €150 million second fund",
+      "figs": [
+        {
+          "v": "€150M",
+          "l": "Fund II target"
+        },
+        {
+          "v": "€73M",
+          "l": "Fund I, 14 companies backed"
+        }
+      ],
+      "body": "PureTerra Ventures was founded in Amsterdam in 2017 by Job van Schelven, Gijsbert De Bruin, Alexander Crowell and Nic Pannekeet, and calls itself the only Dutch fund focused entirely on water. Its first fund closed at €73 million and backed 14 companies in treatment, monitoring, recycling and efficiency. Fund II, launched in January with a €10 million cornerstone commitment from Invest-NL, targets €150 million for advanced treatment, reuse and resource recovery, including lithium and phosphorus, at industrial sites from factories to chip plants. In October the European Investment Fund committed €30 million under InvestEU. Beyond capital it connects startups with utilities, corporates and regulators, including channels into China's water sector.",
+      "sources": [
+        {
+          "name": "Tech Funding News, Jan 16, 2026",
+          "url": "https://techfundingnews.com/amsterdams-pureterra-ventures-launches-150m-watertech-fund-ii-invest-nl/"
+        },
+        {
+          "name": "Invest-NL, Jan 15, 2026",
+          "url": "https://invest-nl.nl/en/news/10-million-for-pureterra-ventures-to-scale-water-innovations"
+        },
+        {
+          "name": "ESG Today, Oct 28, 2026",
+          "url": "https://www.esgtoday.com/pureterra-scores-e30-million-commitment-for-new-water-sustainability-venture-fund-from-eif/"
+        }
+      ]
+    }
+  },
+  "capital": {
+    "intro": "Private equity has executed 435 water deals across 25 countries since 2015 and more than doubled its holdings since 2019, according to Bluefield Research. Most of those assets are under three years old, which points to an exit wave.",
+    "intro_source": {
+      "name": "Bluefield Research",
+      "url": "https://www.bluefieldresearch.com/?p=39315"
+    },
+    "deals": [
+      {
+        "date": "Dec 3, 2026",
+        "deal": "State grants for water supply and infrastructure to 18 large systems",
+        "who": "Texas Water Development Board",
+        "value": "$579.9M",
+        "source": {
+          "name": "Texas Water Development Board, Dec 3, 2026",
+          "url": "https://www.einpresswire.com/article/960548724/texas-water-development-board-approves-579-911-984-in-water-supply-and-infrastructure-grants"
+        }
+      },
+      {
+        "date": "Dec 2, 2026",
+        "deal": "Concessional loan for rural water and sanitation in 10 Sindh districts",
+        "who": "Asian Development Bank, with the World Bank as lead lender",
+        "value": "$150M",
+        "source": {
+          "name": "Asian Development Bank",
+          "url": "https://www.adb.org/news/adb-approves-150-million-loan-rural-water-and-hygiene-services-sindh-pakistan"
+        }
+      },
+      {
+        "date": "Dec 2, 2026",
+        "deal": "Senior loan for the Aqaba-Amman desalination and conveyance project",
+        "who": "FMO, National Carrier Project Company (Meridiam, Suez)",
+        "value": "$120M of a $6.7B project",
+        "source": {
+          "name": "fundsforNGOs News",
+          "url": "https://news.fundsforngos.org/2026/12/02/fmo-120-million-jordan-aqaba-amman-water-desalination-conveyance"
+        }
+      },
+      {
+        "date": "Dec 1, 2026",
+        "deal": "90% stake in RO and nanofiltration membrane maker N-Tech agreed",
+        "who": "Veolia",
+        "value": "About €200M enterprise value",
+        "source": {
+          "name": "WaterTech Online",
+          "url": "https://watertechonline.com/news-reports/news/55422266/veolia-acquires-chinese-membrane-manufacturer"
+        }
+      },
+      {
+        "date": "Dec 1, 2026",
+        "deal": "Nexus Water Group's Nevada and Oregon systems acquired",
+        "who": "Watermark Utilities",
+        "value": "About $112M rate base",
+        "source": {
+          "name": "SEC filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001035201/000110465926133362/tm2630938d1_ex99-1.htm"
+        }
+      },
+      {
+        "date": "Dec 1, 2026",
+        "deal": "Grants for PFAS destruction research, applications due Jan 20",
+        "who": "US EPA",
+        "value": "About $6.5M, five grants",
+        "source": {
+          "name": "ASDWA",
+          "url": "https://www.asdwa.org/2026/12/01/epa-pfas-in-biosolids-guidance-and-destruction-research-grant-funding/"
+        }
+      },
+      {
+        "date": "Nov 30, 2026",
+        "deal": "Water revenue bonds for reservoir rehabilitation and a new well",
+        "who": "City of Santa Monica",
+        "value": "Up to $60M",
+        "source": {
+          "name": "Santa Monica Daily Press",
+          "url": "https://www.smdp.com/santa-monica-oks-up-to-60m-in-water-bonds-for-reservoir-repairs-new-well/"
+        }
+      },
+      {
+        "date": "Nov 30, 2026",
+        "deal": "Piedmont Automation and Industrial Control Panels acquired",
+        "who": "SJE (Audax Private Equity)",
+        "value": "Not disclosed",
+        "source": {
+          "name": "Business News Today",
+          "url": "https://business-news-today.com/audax-backed-sje-acquires-piedmont-automation-as-us-water-infrastructure-modernisation-creates-new-growth-opportunities/"
+        }
+      }
+    ],
+    "firm": {
+      "name": "Audax Private Equity",
+      "type": "Middle market private equity, buy and build",
+      "base": "Boston",
+      "headline": "Audax builds a water controls platform one regional shop at a time through SJE",
+      "figs": [
+        {
+          "v": "$19.5B",
+          "l": "Assets under management, Jan 2026"
+        },
+        {
+          "v": "180+",
+          "l": "Platforms since 1999"
+        }
+      ],
+      "body": "Audax, founded in 1999 with offices in Boston, San Francisco, New York, London and Hong Kong, calls itself a first generation buy and build firm and passed its 1,500th add-on acquisition this year. Its water bet is SJE, a maker of liquid level and pump controls sold as CSI Controls, PRIMEX and SJE Rhombus to municipalities, industry and homeowners, in which Audax took a majority stake in June 2021. Since then SJE has added regional panel and automation shops: Wilson Controls of New Hampshire in September and, on November 30, Piedmont Automation and Industrial Control Panels of Winston-Salem, North Carolina. Terms of these deals were not disclosed.",
+      "sources": [
+        {
+          "name": "Audax Private Equity, May 2026",
+          "url": "https://audaxprivateequity.com/news/audax-private-equity-completes-1500th-add-on-acquisition"
+        },
+        {
+          "name": "Audax Private Equity, Jun 2021",
+          "url": "https://audaxprivateequity.com/news/audax-private-equity-acquires-sj-electro-systems"
+        },
+        {
+          "name": "Business News Today, Dec 4, 2026",
+          "url": "https://business-news-today.com/audax-backed-sje-acquires-piedmont-automation-as-us-water-infrastructure-modernisation-creates-new-growth-opportunities/"
+        }
+      ]
+    }
+  },
+  "watchlist": [
+    {
+      "ticker": "XYL",
+      "name": "Xylem",
+      "seg": "Pumps, treatment, metering",
+      "note": "Reshaping into three segments in 2027"
+    },
+    {
+      "ticker": "ECL",
+      "name": "Ecolab",
+      "seg": "Treatment chemistry",
+      "note": "High-Tech water for fabs and data centers"
+    },
+    {
+      "ticker": "VIE (Paris)",
+      "name": "Veolia",
+      "seg": "Utilities and water technology",
+      "note": "Buying 90% of Chinese membrane maker N-Tech"
+    },
+    {
+      "ticker": "VLTO",
+      "name": "Veralto",
+      "seg": "Water quality and testing",
+      "note": "Cleanwater1 purchase expected to close in Q4"
+    },
+    {
+      "ticker": "AWK",
+      "name": "American Water Works",
+      "seg": "Regulated utility",
+      "note": "Missouri unit seeks new rate rise for $1.6B plan"
+    },
+    {
+      "ticker": "WTRG",
+      "name": "Essential Utilities",
+      "seg": "Regulated utility",
+      "note": "Being acquired by American Water"
+    },
+    {
+      "ticker": "HTO",
+      "name": "H2O America",
+      "seg": "Regulated utility",
+      "note": "Texas expansion through Quadvest"
+    },
+    {
+      "ticker": "CWT",
+      "name": "Watermark Utilities",
+      "seg": "Regulated utility",
+      "note": "Closed Nexus Nevada and Oregon systems Dec 1"
+    },
+    {
+      "ticker": "PNR",
+      "name": "Pentair",
+      "seg": "Residential and commercial",
+      "note": "Pool and water treatment"
+    },
+    {
+      "ticker": "WTS",
+      "name": "Watts Water",
+      "seg": "Building water systems",
+      "note": "Flow control inside buildings"
+    },
+    {
+      "ticker": "BMI",
+      "name": "Badger Meter",
+      "seg": "Smart metering",
+      "note": "Utility metering and software"
+    },
+    {
+      "ticker": "MWA",
+      "name": "Mueller Water Products",
+      "seg": "Valves, hydrants, pipe",
+      "note": "Aging network replacement"
+    },
+    {
+      "ticker": "ERII",
+      "name": "Energy Recovery",
+      "seg": "Desalination energy recovery",
+      "note": "Backlog over $60M; guidance still suspended"
+    },
+    {
+      "ticker": "6370 (Tokyo)",
+      "name": "Kurita Water",
+      "seg": "Chemistry and services",
+      "note": "Ultrapure water; new India joint venture"
+    },
+    {
+      "ticker": "PHO, CGW, FIW",
+      "name": "Water ETFs",
+      "seg": "Funds",
+      "note": "Invesco and First Trust water baskets"
+    }
+  ],
+  "atlas": {
+    "stress": {
+      "title": "A quarter of humanity lives in extremely water stressed countries",
+      "intro": "Twenty five countries, home to one quarter of the world's population, use more than 80% of their renewable water supply every year. Even a short drought puts them at risk of running out.",
+      "regions": [
+        {
+          "name": "Middle East and North Africa",
+          "pct": 83,
+          "note": "Rises to 100% by 2050"
+        },
+        {
+          "name": "South Asia",
+          "pct": 74,
+          "note": "India carries most of the exposure"
+        }
+      ],
+      "regions_label": "Share of population exposed to extremely high water stress",
+      "facts": [
+        {
+          "v": "4 billion",
+          "l": "People facing high water stress at least one month a year"
+        },
+        {
+          "v": "$70T",
+          "l": "GDP exposed to high water stress by 2050, 31% of the world total"
+        },
+        {
+          "v": "60%",
+          "l": "Irrigated agriculture facing extremely high water stress"
+        }
+      ],
+      "hotspots": "Most stressed: Bahrain, Cyprus, Kuwait, Lebanon, Oman and Qatar. India, Mexico, Egypt and Turkey hold over half of the GDP exposed by 2050.",
+      "sources": [
+        {
+          "name": "WRI Aqueduct",
+          "url": "https://www.wri.org/insights/highest-water-stressed-countries"
+        },
+        {
+          "name": "WRI",
+          "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+        },
+        {
+          "name": "Smart Water Magazine",
+          "url": "https://smartwatermagazine.com/news/world-resources-institute-wri/25-countries-housing-one-quarter-population-face-extremely-high"
+        }
+      ]
+    },
+    "demand": {
+      "title": "Demand keeps climbing as the world adds two billion people",
+      "intro": "Global water demand has more than doubled since 1960 and has grown by just under 1% a year since the 1980s. The UN expects the population to rise from 8.2 billion in 2024 to a peak of about 10.3 billion in the mid 2080s.",
+      "pop": [
+        {
+          "y": "2024",
+          "v": 8.2
+        },
+        {
+          "y": "Mid 2080s peak",
+          "v": 10.3
+        },
+        {
+          "y": "2100",
+          "v": 10.2
+        }
+      ],
+      "facts": [
+        {
+          "v": "+20 to 25%",
+          "l": "Global water demand growth by 2050"
+        },
+        {
+          "v": "+163%",
+          "l": "Sub-Saharan Africa demand growth by 2050"
+        },
+        {
+          "v": "40%",
+          "l": "Shortfall of freshwater supply against demand by 2030 under current trends"
+        }
+      ],
+      "sources": [
+        {
+          "name": "UN World Population Prospects 2024",
+          "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+        },
+        {
+          "name": "WRI",
+          "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+        },
+        {
+          "name": "World Economic Forum",
+          "url": "https://www.weforum.org/stories/2023/08/countries-extremely-high-water-stress/"
+        },
+        {
+          "name": "UN concept paper citing UN WWDR 2024",
+          "url": "https://sdgs.un.org/sites/default/files/2026-09/26-01371%20ATT%20Concept%20Paper%20UNWC_IDB.pdf"
+        },
+        {
+          "name": "Global Commission on the Economics of Water via WEF",
+          "url": "https://www.weforum.org/stories/2023/03/global-freshwater-demand-will-exceed-supply-40-by-2030-experts-warn/"
+        }
+      ]
+    },
+    "infra": {
+      "title": "The pipes are the biggest bill",
+      "items": [
+        {
+          "v": "$625B",
+          "l": "US drinking water needs over 20 years, EPA survey",
+          "s": {
+            "name": "Pew, on EPA's 7th DWINSA",
+            "url": "https://www.pew.org/en/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+          }
+        },
+        {
+          "v": "$630.1B",
+          "l": "US wastewater and stormwater needs over 20 years, EPA survey",
+          "s": {
+            "name": "Pew, on EPA's Clean Watersheds Needs Survey",
+            "url": "https://www.pew.org/pl/research-and-analysis/articles/2024/09/05/water-system-upgrades-could-require-more-than-$1-trillion-over-next-20-years"
+          }
+        },
+        {
+          "v": "9.2M",
+          "l": "Lead service lines still in US systems",
+          "s": {
+            "name": "Pew",
+            "url": "https://www.pew.org/ru/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+          }
+        },
+        {
+          "v": "324B m³",
+          "l": "Freshwater the world loses every year, enough for 280 million people",
+          "s": {
+            "name": "World Bank",
+            "url": "https://www.worldbank.org/en/news/press-release/2025/11/04/world-annual-fresh-water-losses-could-supply-280-million-people"
+          }
+        }
+      ],
+      "note": "Distribution and transmission pipe is the largest single piece of the US drinking water need."
+    },
+    "sectors": [
+      {
+        "name": "Data centers",
+        "fig": "Up to 12%",
+        "l": "Share of US electricity data centers could use by 2028",
+        "line": "Direct cooling water was about 17 billion gallons in 2023; the water behind their power is about 12 times larger.",
+        "s": {
+          "name": "Lawrence Berkeley National Laboratory via Latitude Media",
+          "url": "https://www.latitudemedia.com/news/data-centers-hidden-water-footprint-is-linked-to-the-grid/"
+        }
+      },
+      {
+        "name": "Semiconductors",
+        "fig": "+63%",
+        "l": "Ecolab High-Tech organic growth, Q3",
+        "line": "Ultrapure water and water circularity are now strategic inputs for every new fab.",
+        "s": {
+          "name": "Quartr",
+          "url": "https://quartr.com/events/ecolab-ecl-q3-2026_3eHQ1294"
+        }
+      },
+      {
+        "name": "PFAS destruction",
+        "fig": "$2.65B",
+        "l": "Projected PFAS treatment market by 2030",
+        "line": "The market moves from capturing PFAS to destroying them, led by UV, plasma and supercritical oxidation.",
+        "s": {
+          "name": "Cleantech Group",
+          "url": "https://cleantech.com/release/pfas-destruction-technologies-see-surge-in-innovation-and-investment/"
+        }
+      },
+      {
+        "name": "Desalination and reuse",
+        "fig": "+40%",
+        "l": "Growth in global desalination capacity, 2020 to 2025",
+        "line": "Seawater and reuse now supply cities from the Gulf to Baja California.",
+        "s": {
+          "name": "Aquatech, citing IDRA",
+          "url": "https://www.aquatechtrade.com/news/desalination/energy-efficient-desalination-continues-to-drive-water-security-strategies"
+        }
+      }
+    ],
+    "security": [
+      {
+        "headline": "The UN says the world has entered water bankruptcy",
+        "text": "A UN University report in January argued that groundwater depletion, overallocation and pollution have pushed many basins past the point of recovery, and that \"crisis\" no longer describes it.",
+        "s": {
+          "name": "UN University",
+          "url": "https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy"
+        }
+      },
+      {
+        "headline": "The US and Mexico set Colorado River rules for 2027 and 2028",
+        "text": "The two countries signed a formal agreement in September on new operating guidelines for the river that supplies seven US states and northern Mexico.",
+        "s": {
+          "name": "Water Online",
+          "url": "https://www.wateronline.com/hub/bucket/HomeLatestHeadlines?page=10"
+        }
+      },
+      {
+        "headline": "The Gulf runs on desalination",
+        "text": "The Middle East and North Africa host over 40% of global desalination capacity, and the Gulf Cooperation Council countries alone hold 33%.",
+        "s": {
+          "name": "IEA",
+          "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination"
+        }
+      }
+    ]
+  },
+  "events": [
+    {
+      "when": "Dec 8 to 10",
+      "year": "2026",
+      "name": "UN Water Conference",
+      "where": "Abu Dhabi National Exhibition Centre, UAE",
+      "url": "https://sdgs.un.org/conferences/water2026",
+      "start": "2026-12-08"
+    },
+    {
+      "when": "Feb 8 to 11",
+      "year": "2027",
+      "name": "Produced Water Society 37th Annual Conference",
+      "where": "Houston Marriott Sugar Land, Texas",
+      "url": "https://producedwatersociety.com/annual-events/",
+      "pws": true
+    },
+    {
+      "when": "Mar 9 to 12",
+      "year": "2027",
+      "name": "Aquatech Amsterdam",
+      "where": "RAI Amsterdam, Netherlands",
+      "url": "https://www.aquatechtrade.com/amsterdam"
+    },
+    {
+      "when": "Mar 22",
+      "year": "2027",
+      "name": "World Water Day",
+      "where": "Worldwide",
+      "url": "https://www.unwater.org/"
+    },
+    {
+      "when": "Apr 6 to 8",
+      "year": "2027",
+      "name": "IWA Global Utilities Summit",
+      "where": "Hong Kong",
+      "url": "https://www.iwa-network.org/events/iwa-global-utilities-summit"
+    },
+    {
+      "when": "Apr 11 to 15",
+      "year": "2027",
+      "name": "Produced Water Society, Middle East Edition",
+      "where": "Ad'darah, Dammam, Saudi Arabia",
+      "url": "https://producedwatersociety.com/calendar/",
+      "pws": true
+    },
+    {
+      "when": "Apr 19 to 21",
+      "year": "2027",
+      "name": "Produced Water Society 4th Annual African Conference",
+      "where": "Eko Hotel, Lagos, Nigeria",
+      "url": "https://producedwatersociety.com/4th-annual-african-conference/",
+      "pws": true
+    },
+    {
+      "when": "May 24 to 26",
+      "year": "2027",
+      "name": "Global Water Summit",
+      "where": "Prague Hilton Atrium, Czech Republic",
+      "url": "https://www.watermeetsmoney.com/venue"
+    },
+    {
+      "when": "Jun 1 to 2",
+      "year": "2027",
+      "name": "Produced Water Society, UK Edition",
+      "where": "Ardoe House Hotel and Spa, Aberdeen, Scotland",
+      "url": "https://producedwatersociety.com/calendar/",
+      "pws": true
+    },
+    {
+      "when": "Jun 13 to 16",
+      "year": "2027",
+      "name": "AWWA ACE27",
+      "where": "San Diego Convention Center, California",
+      "url": "https://ace.awwa.org/"
+    },
+    {
+      "when": "Aug 3 to 5",
+      "year": "2027",
+      "name": "Produced Water Society, Permian Basin",
+      "where": "Bush Convention Center, Midland, Texas",
+      "url": "https://producedwatersociety.com/calendar/",
+      "pws": true
+    },
+    {
+      "when": "Late August",
+      "year": "2027",
+      "name": "World Water Week",
+      "where": "Stockholm; theme: water for human and planetary health",
+      "url": "https://siwi.org/news/world-water-week-2026-what-five-days-in-stockholm-told-us-about-the-future-of-water"
+    },
+    {
+      "when": "Sep 16 to 17",
+      "year": "2027",
+      "name": "Produced Water Society, Argentina Edition",
+      "where": "Neuquén and Buenos Aires, Argentina",
+      "url": "https://producedwatersociety.com/calendar/",
+      "pws": true
+    },
+    {
+      "when": "Sep 25 to 29",
+      "year": "2027",
+      "name": "WEFTEC, WEF centennial",
+      "where": "McCormick Place, Chicago",
+      "url": "https://www.weftec.org"
+    },
+    {
+      "when": "Oct 4 to 8",
+      "year": "2027",
+      "name": "IWRA XX World Water Congress",
+      "where": "Istanbul, Türkiye",
+      "url": "https://www.iwra.org/iwra-xx-world-water-congress-2027"
+    },
+    {
+      "when": "November",
+      "year": "2027",
+      "name": "Produced Water Society, Asia Edition",
+      "where": "Host country and venue to be announced",
+      "url": "https://producedwatersociety.com/calendar/",
+      "pws": true
+    },
+    {
+      "when": "Late Nov or Dec",
+      "year": "2027",
+      "name": "Produced Water Society, UAE Edition",
+      "where": "City, venue and dates to be announced",
+      "url": "https://producedwatersociety.com/calendar/",
+      "pws": true
+    }
+  ],
+  "social": {
+    "kicker": "Morning: the wire",
+    "headline": "EPA narrows state Clean Water Act permit reviews",
+    "points": [
+      "Point source discharges only",
+      "Firm one year review clock",
+      "Takes effect February 2, 2027"
+    ],
+    "watch": "Whether Democratic-led states sue before the rule takes effect.",
+    "caption": "EPA finalized a rule limiting state and tribal Clean Water Act Section 401 reviews of federally permitted projects to point source discharges, with a firm one year clock. It takes effect February 2, 2027.\n\nFull edition: watercapitalwire.com\n\n#Water #CleanWaterAct #Permitting #EPA #Infrastructure"
+  },
+  "social_slots": {
+    "afternoon": {
+      "kicker": "Afternoon: the capital",
+      "headline": "Texas awards $579.9M in water grants",
+      "points": [
+        "18 large systems funded",
+        "Four get $55M each",
+        "695 applications sought $7B+"
+      ],
+      "watch": "Awards for medium and smaller systems at a later meeting.",
+      "caption": "The Texas Water Development Board approved $579.9 million in one time state grants to 18 large water systems on December 3, from $1.038 billion set aside in 2025. The program drew 695 applications seeking more than $7 billion.\n\nMore: watercapitalwire.com\n\n#Water #Texas #WaterInfrastructure #PublicFinance #Utilities"
+    },
+    "evening": {
+      "kicker": "Evening: the world",
+      "headline": "Lagos data centres tap stressed aquifers",
+      "points": [
+        "Utility serves under 1 in 10",
+        "State aims for 250+ MW by 2030",
+        "Saltwater in Lekki aquifers"
+      ],
+      "watch": "Whether Lagos adds data centre water reporting rules.",
+      "caption": "Lagos holds nearly three quarters of Nigeria's data centre capacity and wants more than 250 MW by 2030, while its water utility serves fewer than one in 10 residents and coastal aquifers are turning salty.\n\nMore: watercapitalwire.com\n\n#Water #Nigeria #DataCenters #Groundwater #WaterSecurity"
+    }
+  },
+  "place": {
+    "week_of": "Week of November 30",
+    "name": "Thames Barrier",
+    "location": "Woolwich, London, United Kingdom",
+    "art": "thames-barrier.svg",
+    "art_alt": "Illustration of the Thames Barrier: a row of silver hooded piers with gates between them across a river at dusk",
+    "headline": "Ten steel gates that close the Thames when the sea surges upriver",
+    "body": [
+      "The Thames Barrier spans 520 meters of the river near Woolwich and has protected central London from tidal surges since it became operational in 1982. Its 10 steel gates sit between piers capped by the barrier's distinctive silver hoods; the main gates stand as high as a five storey building, are as wide as the opening of Tower Bridge and weigh 3,300 tonnes each.",
+      "The Environment Agency runs it, and it protects 125 square kilometers of central London. It had closed 221 times for flood defence as of November 17, 2025: 119 times for tidal surges alone and 102 for tides combined with high river flows. The agency's Thames Estuary 2100 plan sets out how London's tidal defences will be managed to the end of the century."
+    ],
+    "facts": [
+      {
+        "v": "520 m",
+        "l": "Span across the Thames"
+      },
+      {
+        "v": "10",
+        "l": "Steel gates"
+      },
+      {
+        "v": "221",
+        "l": "Flood defence closures to Nov 2025"
+      }
+    ],
+    "visit": "The Thames Barrier Information Centre in Woolwich opens on Saturdays from April to October; there is no access onto the barrier itself. Check dates and tickets before you go.",
+    "why": "As Thames Water's finances head to a creditor vote, the barrier is a reminder that London's other big water asset is public flood defence, planned decades ahead.",
+    "sources": [
+      {
+        "name": "Environment Agency (GOV.UK), updated Mar 30, 2026",
+        "url": "https://www.gov.uk/guidance/the-thames-barrier"
+      }
+    ]
+  }
+}
