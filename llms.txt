@@ -3,12 +3,13 @@
 > A free daily read on the business of water for managers, investors and operators: capital, companies, technology, infrastructure and water security, with every fact sourced and dated. Each edition has a lead story traced through the water cycle (source, treatment, use, reuse, discharge), briefs across the water economy, weekly spotlights on a company, a leader, a supplier, an innovation and an investor, a capital desk of deals and firms, a water atlas on stress, demand, infrastructure, emerging sectors and security, a watchlist of water equities, a project calculator and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [EPA narrows state and tribal Clean Water Act reviews of pipelines, dams and other federal permits](https://watercapitalwire.com/): December 5, 2026. EPA finalized a rule limiting state and tribal Clean Water Act Section 401 reviews of federally permitted projects to point source discharges, with a firm one year clock. It takes effect February 2, 2027.
-- [Capital: Texas Water Development Board awards $579.9 million in state grants to 18 large water systems](https://watercapitalwire.com/news/2026-12-05/texas-water-development-board-awards-579-9-million-in-state-grants-to.html)
-- [Technology: Lagos courts data centres while its water utility serves fewer than one in 10 residents](https://watercapitalwire.com/news/2026-12-05/lagos-courts-data-centres-while-its-water-utility-serves-fewer-than-one.html)
-- [Utilities: California opens 2027 State Water Project deliveries at 15% even with reservoirs above average](https://watercapitalwire.com/news/2026-12-05/california-opens-2027-state-water-project-deliveries-at-15-percent-even.html)
-- [Utilities: Missouri American Water seeks its second rate increase in about two years](https://watercapitalwire.com/news/2026-12-05/missouri-american-water-seeks-its-second-rate-increase-in-about-two.html)
-- [Technology: Oklahoma's governor's water conference takes up data centers for the first time in over 40 years](https://watercapitalwire.com/news/2026-12-05/oklahoma-s-governor-s-water-conference-takes-up-data-centers-for-the.html)
+- [UN Water Conference opens Tuesday in Abu Dhabi with finance on the agenda and no negotiated deal](https://watercapitalwire.com/): December 6, 2026. The 2026 UN Water Conference opens December 8 in Abu Dhabi, co-hosted by the UAE and Senegal. Six dialogues cover access, prosperity, climate, cooperation and investment, but there will be no negotiated outcome, only a summary.
+- [Capital: UK infrastructure pipeline grows to £791 billion, with water and wastewater 7% of planned investment](https://watercapitalwire.com/news/2026-12-06/uk-infrastructure-pipeline-grows-to-791-billion-with-water-and.html)
+- [Security: Western Australia puts Perth's water supply at 'severe pressure' after runoff falls 75%](https://watercapitalwire.com/news/2026-12-06/western-australia-puts-perth-s-water-supply-at-severe-pressure-after.html)
+- [Desalination: Israel tenders expansions at five desalination plants to add about 100 million cubic meters a year](https://watercapitalwire.com/news/2026-12-06/israel-tenders-expansions-at-five-desalination-plants-to-add-about-100.html)
+- [Regulation: Prairie Island Indian Community sues 3M, BASF, DuPont and Tyco over PFAS in its water](https://watercapitalwire.com/news/2026-12-06/prairie-island-indian-community-sues-3m-basf-dupont-and-tyco-over-pfas.html)
+- [Innovation: NC State study finds PFAS could stay in wells near Chemours' Fayetteville plant for decades](https://watercapitalwire.com/news/2026-12-06/nc-state-study-finds-pfas-could-stay-in-wells-near-chemours.html)
+- [Agriculture: Pacific storms ease Western drought as California snowpack opens December at 164% of median](https://watercapitalwire.com/news/2026-12-06/pacific-storms-ease-western-drought-as-california-snowpack-opens.html)
 
 ## About
 - [How we work](https://watercapitalwire.com/method.html)
@@ -17,6 +18,7 @@
 - [Sitemap](https://watercapitalwire.com/sitemap.xml)
 
 ## Recent editions
+- [December 6, 2026: UN Water Conference opens Tuesday in Abu Dhabi with finance on the agenda and no negotiated deal](https://watercapitalwire.com/archive/2026-12-06.html)
 - [December 5, 2026: EPA narrows state and tribal Clean Water Act reviews of pipelines, dams and other federal permits](https://watercapitalwire.com/archive/2026-12-05.html)
 - [December 4, 2026: EPA issues voluntary PFAS guidance for sewage sludge on farms instead of limits](https://watercapitalwire.com/archive/2026-12-04.html)
 - [December 3, 2026: Indiana report warns data centers could use up to eight times the water state planners assume](https://watercapitalwire.com/archive/2026-12-03.html)
