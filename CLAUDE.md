@@ -67,6 +67,24 @@ Commit as user "fiopoin" (noreply@fiopoin.com) and push to main. Verify the live
 - The build also writes news-sitemap.xml (Google News format, last two days) and adds every story URL to sitemap.xml; robots.txt lists both sitemaps.
 - IndexNow after each verified publish: besides the homepage and archive URL, WebFetch https://api.indexnow.org/indexnow?url=<story URL>&key=e019ee25d0dd7e28c5bb93051c3967f6 for each of today's news/<date>/*.html pages on https://watercapitalwire.com/.
 
+## Social formats and reach (Raj, Dec 7, 2026: "they look copy paste each day; try new ways and be creative")
+Ported from uticamidstream-site on Dec 8, 2026. What the numbers said on Dec 7 across the brand pages: LinkedIn averaged about 40 impressions a post and zero comments ever. Posts led by a named company or a deal drew 3 to 4 times the impressions of the rest. Every card used the same skeleton (kicker, headline, three bullets, watch), so the feed looked like one post repeated.
+- Formats (tools/formats.py, shared engine copied from uticamidstream-site): the card's shape changes with the story. Set "format" on social and on each social_slots entry (afternoon is this site's middle slot), and fill that format's data from facts already sourced in the edition:
+  - "number": one figure fills the card. Uses stat{value,label}; label is one plain sentence saying what the number is.
+  - "versus": two values head to head. "versus": {"title", "a": {"label","value","n"}, "b": {"label","value","n"}, "note"}; value is the text shown, n the plain number for the tank level; note is one or two sentences of context.
+  - "timeline": three or four dated steps. "timeline": [{"when","what"}], when short ("Dec 9", "Q1 2027", "2029"), what under 60 characters.
+  - "question": a real question to the reader with two answers, built to get comments. "question": {"ask" (under 80 characters), "a", "b" (each under 45 characters, both fair, neither a strawman), "fact" (one sourced line)}. Never on deaths, injuries or attacks; politically neutral; no investment calls. Use it at least three times a week.
+  - "quote": one short attributed line. "quote": {"text" (under 120 characters, exact words from the cited source), "who", "role"}. At most one per day.
+  - "classic": the older layouts. Use it only when nothing else fits.
+- The three slots of a day must use three different formats, and a slot should not repeat yesterday's format. If "format" is missing, the builder rotates among the formats whose data exists. Editions before 2026-12-08 keep their classic cards (date gate FORMATS_FROM in build.py).
+- Lead the social slots with companies, deals, prices and decisions people can act on. Use conflict news as the reason something moved, not as the hook.
+- Captions, first line: the first 125 characters carry the number or the stake and who it hits; attribution goes in the second sentence.
+- When the slot's format is "question", the caption ends with the same question and "A or B?" so the comment prompt matches the card.
+- Check the card with Read after every build: nothing clipped, numbers right, the format looks like itself.
+
+## Card design system (Raj approved Dec 7, 2026)
+Water Capital Wire uses "The Waterline" (tools/cards/wcw.py, shared helpers in tools/cards/common.py, both copied from uticamidstream-site): water fills every card under the navy masthead; dawn sky and blue water in the morning, daylight and green water in the afternoon, night sky and purple water with orange accents in the evening. The big number is half submerged, versus is two tanks filled to their true levels, the timeline climbs a river gauge staff, the question is two drops A and B. Never borrow another site's system. build.py tries the brand card first (number, versus, timeline, question) and falls back to tools/formats.py, then the classic layouts, only when the text does not fit. Keep question asks under 80 characters and answers under 45 so the brand card fits. Run build.py from any directory; it changes to the repo root, which the card module's font paths need.
+
 ## IndexNow and visit counting (Raj, Dec 7, 2026)
 - IndexNow now runs from GitHub Actions (.github/workflows/indexnow.yml): after every push to main it waits for the Pages deploy, then POSTs every new or changed .html page to api.indexnow.org with this site's key (site.json indexnow_key). WebFetch calls to api.indexnow.org fail from the agent (client error), so they never reached the engines; do not rely on them. Check the run under the repo's Actions tab if needed. A manual run (workflow_dispatch) submits the whole sitemap.
 - Google ignores IndexNow. Google learns pages from sitemap.xml, news-sitemap.xml and links, and indexing requests in Search Console (about 10 a day per account), which the daily traffic report task makes.

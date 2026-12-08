@@ -1,0 +1,1070 @@
+{
+ "date": "2026-12-08",
+ "date_long": "December 8, 2026",
+ "edition": 19,
+ "lead": {
+  "kicker": "Global water finance",
+  "stages": [
+   "source",
+   "treat",
+   "use",
+   "reuse",
+   "discharge"
+  ],
+  "headline": "UN Water Conference opens with $43.2 billion secured by the UAE and a $10 billion push for household water",
+  "dek": "The first UN water meeting since 2023 runs in Abu Dhabi to December 10 with no negotiated declaration. Money is the test: global water aid was $9.6 billion in 2024.",
+  "body": [
+   "The 2026 UN Water Conference opened on Tuesday at the Abu Dhabi National Exhibition Centre, co-hosted by the UAE and Senegal, with Abu Dhabi Crown Prince Sheikh Khaled bin Mohamed bin Zayed and Senegal's President Bassirou Diomaye Faye presiding. Abdulla Balalaa, the UAE's assistant minister of foreign affairs for energy and sustainability, told delegates that $43.2 billion in water financing had been secured from the country's financial, development and philanthropic institutions. No breakdown by source, project or timetable was published. A UN resolution now makes the conference regular: Dushanbe hosts in 2028, then every three years from 2031.",
+   "The day's other money announcement came from Water.org and the World Bank Group. Their coalition, Blue Access, aims to unlock $10 billion of new investment and reach 100 million people with safe water and sanitation over five years, through low interest loans that let families build wells and connections and through institutional money for larger projects. Water.org says its loans have reached nearly 100 million people in 27 countries with repayment above 90%. Members include the Children's Investment Fund Foundation, Mohammed bin Rashid Al Maktoum Global Initiatives, First Abu Dhabi Bank, the Osprey Foundation and the Conrad N. Hilton Foundation, which is targeting 5 million people in Ethiopia, Uganda and Ghana. World Bank President Ajay Banga said people spend about $100 billion a year buying water, while a home connection costs $300 to $400.",
+   "The gap is large. In 2024, 2.1 billion people lacked safely managed drinking water and 3.4 billion lacked safely managed sanitation, and 85% of countries report too little revenue to carry out their water plans. Official development assistance to water was $9.6 billion in 2024, up from $8.9 billion. There will be no negotiated text: the two presidents will write a summary of proceedings. The dialogue on investments for water, co-chaired by France and South Africa, meets on Wednesday morning, and the conference closes on December 10."
+  ],
+  "pipe": {
+   "source": "The UAE gets 46% of its water from desalination and has eight plants in development or planned.",
+   "treat": "Only 56% of household wastewater worldwide is safely treated, little changed since 2020.",
+   "use": "2.1 billion people lack safely managed drinking water; a home connection costs $300 to $400.",
+   "reuse": "The UAE reuses more than 70% of its treated wastewater, the UN Assembly president said.",
+   "discharge": "3.4 billion people lack safely managed sanitation; Blue Access loans cover toilets too."
+  },
+  "use": [
+   {
+    "who": "Development lenders",
+    "text": "Blue Access pools a bank, foundations and the World Bank; expect requests to co-lend."
+   },
+   {
+    "who": "Contractors and suppliers",
+    "text": "Announced money becomes work only when it is tied to named projects and tenders."
+   },
+   {
+    "who": "Investors",
+    "text": "The $43.2 billion has no published breakdown yet; watch for project level detail."
+   },
+   {
+    "who": "Policy teams",
+    "text": "Commitments made this week will be reviewed in Dushanbe in 2028."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Khaleej Times, Dec 8, 2026",
+    "url": "https://www.khaleejtimes.com/uae/environment/432-billion-financing-secured-un-water-conference"
+   },
+   {
+    "name": "The National, Dec 8, 2026",
+    "url": "https://www.thenationalnews.com/news/uae/2026/12/08/uae-chose-to-deliver-to-tackle-water-scarcity-emirati-official-says/"
+   },
+   {
+    "name": "AP via WDBO, Dec 8, 2026",
+    "url": "https://www.wdbo.com/news/business/waterorg-unveil-blue/GX7G45YVYE72RMSQHLV4OMD6MU/"
+   },
+   {
+    "name": "Gulf News, Dec 8, 2026",
+    "url": "https://gulfnews.com/entertainment/matt-damon-brings-global-clean-water-push-to-abu-dhabi-targets-100-million-people-in-five-years-1.500775062"
+   },
+   {
+    "name": "Smart Water Magazine, Dec 1, 2026",
+    "url": "https://smartwatermagazine.com/news/smart-water-magazine/un-water-conference-meets-in-abu-dhabi-with-2-1-billion-people-lacking-safely-managed-drinking-water"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "The UN went 46 years between its first and second water conferences. The second, in New York in March 2023, produced a Water Action Agenda of more than 800 voluntary commitments, and the UN itself describes their delivery as uneven. The General Assembly set this meeting's format in resolution 78/327: opening and closing segments, seven plenaries and six dialogues. In May 2026 it moved the dates from December 2 to 4 to December 8 to 10, and costs are covered from outside the regular UN budget.",
+      "The host came in with its own numbers. On December 7 the UAE energy minister said the country will raise strategic water reserves from 5.6 billion to 12 billion gallons by 2028, with eight desalination plants being developed or planned."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "The UAE's $43.2 billion is about four and a half times the $9.6 billion of official development assistance that went to water in 2024, though the two are not like for like: the UAE figure has no published split between grants, loans, equity or domestic spending. Blue Access works out to $2 billion a year over five years, about one fiftieth of the $100 billion a year that the World Bank says households spend buying water.",
+      "The World Bank frames its own Water Forward initiative around nearly 4 billion people facing water insecurity and more than 1.7 billion jobs in water dependent sectors such as agriculture, tourism, mining and manufacturing. Progress is real but slow: safely managed drinking water coverage rose from 68% in 2015 to 74% in 2024, and sanitation from 48% to 58%."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "Least developed countries are two to three times more likely than the global average to lack basic water services, and conflict affected countries trail stable ones by 33 to 38 percentage points. They are the target of household lending models such as Blue Access.",
+      "On the supply side, Gulf desalination demand is the swing factor for equipment makers. Energy Recovery, whose pressure exchangers sit in most large seawater plants, saw third quarter megaproject sales fall below $1 million from $18.4 million a year earlier, which management tied to paused construction at Persian Gulf plants. New UAE plant awards would show up in orders like these."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "The investments dialogue meets on December 9, and summaries of all six dialogues go to the closing plenary on December 10. The outcome is a summary by the UAE and Senegal presidents rather than a negotiated declaration. Dushanbe, Tajikistan, hosts in 2028 and will run the final review of the UN water decade that ends that year; the conference then meets every three years from 2031."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Smart Water Magazine, Dec 1, 2026",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/un-water-conference-meets-in-abu-dhabi-with-2-1-billion-people-lacking-safely-managed-drinking-water"
+    },
+    {
+     "name": "World Bank Group at the 2026 UN Water Conference",
+     "url": "https://www.worldbank.org/en/events/2026/12/08/world-bank-group-at-2026-un-water-conference"
+    },
+    {
+     "name": "The National, Dec 7, 2026",
+     "url": "https://thenationalnews.com/news/uae/2026/12/07/uae-to-more-than-double-strategic-water-reserves-by-2028"
+    },
+    {
+     "name": "Finviz, Nov 4, 2026",
+     "url": "https://finviz.com/news/416409/energy-recovery-misses-badly-as-megaproject-revenue-nearly-vanishes-but-a-doubled-backlog-shifts-the-debate-to-2027"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "sector": "Capital",
+   "region": "Arizona, US",
+   "headline": "Phoenix moves a $250 million water bond vote up a year as Colorado River cuts arrive in January",
+   "text": "The City Council voted 9 to 0 on December 1 to put up to $250 million of water infrastructure bonds to voters in November 2027, a year earlier than planned, alongside a proposed $575 million general obligation bond in November 2028. The money would renew aging pipes and mains and prepare for cuts to supply from the Central Arizona Project canal, which delivers about 40% of the city's water. Phoenix expects to lose up to 30% of its Colorado River water from January. City staff said the property tax rate would not rise over time if both measures pass.",
+   "why": "Phoenix serves about 1.7 million people, and its bond plan is an early test of how Colorado River cities pay to adapt to less water.",
+   "sources": [
+    {
+     "name": "Wisevoter, Dec 4, 2026",
+     "url": "https://wisevoter.com/world/us/az/phoenix/2026/12/04/phoenix-council-advances-water-bond-colorado-river-cuts"
+    },
+    {
+     "name": "GSM Global News, Dec 7, 2026",
+     "url": "https://gsmglobalnews.com/article/d20261207-phoenixwater1.html"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Phoenix voters approved a $500 million bond in 2023. In 2026 a five member Fiscal Capacity Committee recommended a $575 million general obligation bond for November 2028, 15% larger than the last one. On October 13 the council voted 8 to 1 to ask staff for the cost of alternatives, including a separate water bond in 2027, and on December 1 it backed both elections unanimously.",
+       "The 2023 package was not free to run: its projects were first estimated to add $27 million a year in operating costs. Phoenix's secondary property tax rate is about 77 cents per $100 of net assessed value, the figure staff say both new measures would hold steady."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The cut follows a decision in August on Colorado River shortages. KJZZ reported in November that under the pending deal Arizona's take falls about 27%, the Central Arizona Project's about 50% and Phoenix's about 30%. Phoenix enters Stage 2 of its drought plan in January, with a surcharge on homes using more than 14,960 gallons. The city expects the surcharge to apply to 35% of residential use from 16% of households, and to raise about $40 million.",
+       "The drought plan also asks residents to cut use 5% voluntarily and city departments 10%, doubles residential water checkups to 1,400 and lifts the grass removal incentive from $2 to $4 a square foot. Phoenix serves about 1.7 million people and has among the lowest average water rates in the country, which experts told KJZZ will likely rise to pay for new infrastructure."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Heavy residential, commercial and industrial users pay the surcharges first. Property taxpayers carry the bonds; staff say the rate holds steady, but the next general obligation election moves from 2033 to 2034. The city will lean more on Salt and Verde River water and on backup supply from the Arizona Water Banking Authority."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Stage 2 starts in January. Committees will now choose projects for the 2027 measure, with major leaks among the priorities, followed by public review and a final council vote. The elections are set for November 2027 and November 2028."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "KJZZ, Nov 12, 2026",
+      "url": "https://www.kjzz.org/science/2026-11-12/phoenix-will-likely-move-to-stage-2-drought-conditions-what-does-that-mean-for-your-water"
+     },
+     {
+      "name": "Ahwatukee Foothills News, Oct 28, 2026",
+      "url": "https://www.ahwatukee.com/news/phoenix-ponders-bond-vote-for-water-projects/article_526c4cc5-4502-41c4-b359-42361826a41b.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "sector": "Utilities",
+   "region": "Brazil",
+   "headline": "Brazil's Sabesp gets a 6.2% tariff increase for January as a state fund covers about half the cost gap",
+   "text": "Regulator ARSESP authorised an average 6.2% nominal increase in Sabesp's water and sewerage tariffs from January 1, 2027, combining 4.63% inflation with a 1.5% real rise. The concession's equilibrium tariff for 2027 implied an 18.2% nominal increase. ARSESP put the 2027 funding gap at about R$3.7 billion, and the state's FAUSP sanitation fund, built with 30% of the privatisation proceeds, will move R$1.9 billion into a ring fenced account. The first ordinary tariff review is due in 2029.",
+   "why": "What customers pay and what the contract allows are drifting apart in Brazil's flagship water privatisation, and a public fund is covering the difference.",
+   "sources": [
+    {
+     "name": "Smart Water Magazine, Dec 2, 2026",
+     "url": "https://smartwatermagazine.com/news/newsroom/sao-paulo-regulator-clears-sabesp-to-raise-water-tariffs-by-6-2-from-january-as-a-state-fund-helps-cover-the-gap"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "São Paulo sold control of Sabesp in July 2024. Equatorial Energia, the only bidder for the reference stake, paid 6.9 billion reais for 15% at 67 reais a share, and a 17% public offering raised 7.9 billion reais, cutting the state's holding from 50.3% to 18.3%. The state said Sabesp would invest 260 billion reais through 2060 and moved the universal coverage target from 2033 to 2029. In 2026 consumer tariffs rose 6.5% against a 10.6% rise in the equilibrium tariff."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Investment is running ahead of the bills. Sabesp spent 4.53 billion reais on capital projects in the third quarter of 2026, up 13.8%, and 11.99 billion reais in the first nine months, up 14.9%. Its average total rate was 6.07 reais per cubic meter, up 6.8%, while the 2027 equilibrium tariff is 7.9987 reais at October 2026 prices. Adjusted EBITDA rose 13.8% to 3.65 billion reais in the quarter.",
+       "ARSESP's equilibrium figure was 18.20% nominal and 13.11% real; Sabesp calculated 21.59% once the mix of customer categories is applied. Reported third quarter net income fell 35.7% to 1.39 billion reais and adjusted net income fell 13.8% to 1.11 billion reais."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Customers pay the 6.2%. Shareholders, led by Equatorial, depend on the gap being covered under clause 34 of the concession contract, which requires any surplus to be used before the fund is drawn. The state carries the cost through FAUSP and keeps an 18.3% stake."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The new tariffs and Brazil's tax reform both start on January 1, 2027, when the CBS and IBS taxes replace PIS/Pasep and Cofins. Sabesp reported 118% of its 2024 to 2026 target for new water connections and 103% for sewage by September. The first ordinary tariff review and the universal coverage deadline both fall in 2029.",
+       "To keep published tariffs neutral through the tax change, ARSESP removed 7.23% from the tariff tables, leaving them 1.48% below current values before the new taxes apply. By September, 89% of the targeted units had been connected to sewage treatment."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "BNamericas, July 2024",
+      "url": "https://bnamericas.com/en/analysis/a-new-era-for-sabesp-as-sao-paulo-hands-control-to-private-sector"
+     },
+     {
+      "name": "Sabesp 3Q26 results (SEC 6-K), Nov 5, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1170858/000129281426005156/sbspr3q26_6k.htm"
+     }
+    ]
+   }
+  },
+  {
+   "id": "milwaukee",
+   "sector": "Utilities",
+   "region": "Wisconsin, US",
+   "headline": "Milwaukee Water Works asks Wisconsin regulators for a 29.2% rate increase, with hearings today",
+   "text": "The city owned utility has asked the Public Service Commission of Wisconsin for a 29.20% increase in water use rates in 2027, its first since 2023, citing operating and infrastructure costs that it says are up 34% since then. A typical home using 1,500 cubic feet a quarter would pay about $25 more per quarter. The utility also serves parts of Ozaukee and Waukesha counties. Public hearings are on Tuesday, December 8, at the Zeidler Municipal Building, and a decision is expected in early 2027.",
+   "why": "After Glendale's 45% and Bradenton's 30%, Milwaukee shows cost driven resets are not limited to dry or storm hit cities.",
+   "sources": [
+    {
+     "name": "FOX6 News, Dec 4, 2026",
+     "url": "https://www.fox6now.com/news/milwaukee-water-works-30-rate-increase-proposed"
+    }
+   ]
+  },
+  {
+   "id": "pfmoaa",
+   "sector": "Regulation",
+   "region": "North Carolina, US",
+   "headline": "EPA has not released its finished assessment of PFMOAA, found above 10 ppt in 4,100 North Carolina wells",
+   "text": "EPA told North Carolina in August 2025 that its assessment of PFMOAA, an ultra short chain PFAS formed when Chemours makes GenX at its Fayetteville Works plant, was complete, but it has not been released, WUNC reports. In March the administration said it would eliminate the Office of Research and Development, and an April memo stopped use of its IRIS program for chemical assessments. About 250,000 people in 10 counties are exposed through wells or public systems, and at least 4,100 wells in the Lower Cape Fear Basin exceed the state's 10 parts per trillion threshold for alternative water. EPA plans to monitor PFMOAA in most public systems in 2028 to 2030.",
+   "why": "Without a federal toxicity value, North Carolina and utilities such as Cape Fear, which spent $90 million on treatment, set their own targets.",
+   "sources": [
+    {
+     "name": "WUNC, Dec 7, 2026",
+     "url": "https://www.wunc.org/environment/2026-12-07/epa-pfas-north-carolina-pollution-drinking-water"
+    }
+   ]
+  },
+  {
+   "id": "euprices",
+   "sector": "Utilities",
+   "region": "European Union",
+   "headline": "EU household water prices are up 44.8% since 2015, ahead of 39.2% inflation, Eurostat data show",
+   "text": "October 2026 consumer price data put the EU water supply index at 144.8 against 139.2 for all items, leaving water about 4% dearer in real terms than in 2015. Water rose 4.7% in the year to October against 4.0% overall. Real prices fell after the 2022 inflation spike and only passed 2015 levels again in 2025. Italy is 16.8% above 2015 in real terms, Germany 2.1%, while France and Spain are below. EurEau puts the average EU household bill at €391 a year, 1.02% of income.",
+   "why": "The real increase in European water bills is recent and uneven, which shapes how far regulators let tariffs rise for new investment.",
+   "sources": [
+    {
+     "name": "Smart Water Magazine, Dec 3, 2026",
+     "url": "https://smartwatermagazine.com/news/newsroom/eu-water-prices-outpaced-inflation-since-2015-but-fell-in-real-terms-in-12-member-states"
+    }
+   ]
+  }
+ ],
+ "spotlight": {
+  "company": {
+   "week_of": "Week of December 7",
+   "name": "Veralto",
+   "headline": "Veralto buys its way deeper into water testing and treatment while lifting its 2026 outlook",
+   "figs": [
+    {
+     "v": "$1.51B",
+     "l": "Q3 sales, up 7.5%"
+    },
+    {
+     "v": "$1.1B",
+     "l": "Spent on four acquisitions in 2026"
+    }
+   ],
+   "body": "Veralto, a water quality and product quality group, reported third quarter sales of $1.509 billion, up 7.5%, with core sales up 5.1%. Its Water Quality segment grew total sales 9.8% and core sales 6.4%. Adjusted earnings rose 19.2% to $1.18 a share and free cash flow was $304 million. This year it has deployed $1.1 billion on four acquisitions, In-Situ, GlobalVision, Alfaa UV and Cleanwater1, the last closing on October 5, and bought back $550 million of stock. It raised full year adjusted earnings guidance to $4.49 to $4.52 a share and expects fourth quarter core growth of 5.5% to 6.5%. Jennifer Honeycutt is president and chief executive.",
+   "sources": [
+    {
+     "name": "Veralto Q3 2026 results (SEC exhibit), Oct 29, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001967680/000196768026000047/vlto-20261029xex991.htm"
+    }
+   ]
+  },
+  "leader": {
+   "week_of": "Week of November 30",
+   "name": "John Griffith",
+   "role": "President and chief executive, American Water Works",
+   "figs": [
+    {
+     "v": "$20B+",
+     "l": "Five year capital plan, 2026 to 2030"
+    },
+    {
+     "v": "Q1 2027",
+     "l": "Expected close of Essential Utilities merger"
+    }
+   ],
+   "body": "Griffith is steering American Water through its all stock merger with Essential Utilities while lifting spending. On the October 29 earnings call he raised the five year capital plan to more than $20 billion and put the ten year plan above $48 billion, guided 2027 standalone adjusted earnings to $6.53 to $6.63 a share, and affirmed 7% to 9% long term growth. Kentucky, Ohio and Virginia have approved the merger, settlements are in place in Pennsylvania, Texas and North Carolina, and closing is expected by the end of the first quarter of 2027. The company added about 81,000 connections through acquisitions in the first nine months. At the NARUC annual meeting in November he said the focus remains on affordable service.",
+   "sources": [
+    {
+     "name": "Investing.com, Oct 29, 2026",
+     "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-american-water-works-q3-2026-misses-estimates-93CH-4984310"
+    },
+    {
+     "name": "American Water via Middletown Life, Nov 9, 2026",
+     "url": "https://lifestyle.middletownlifemagazine.com/story/818308/american-water-executives-share-industry-expertise-at-2026-naruc-annual-meeting/"
+    }
+   ]
+  },
+  "supplier": {
+   "week_of": "Week of November 30",
+   "name": "Energy Recovery",
+   "kicker": "Pressure exchangers for desalination",
+   "headline": "Energy Recovery waits out a Gulf desalination pause with its backlog more than doubled",
+   "figs": [
+    {
+     "v": "$60M+",
+     "l": "Megaproject backlog, end of Q3"
+    },
+    {
+     "v": "$525M",
+     "l": "Record megaproject pipeline"
+    }
+   ],
+   "body": [
+    "Energy Recovery, based in San Leandro, California, makes the PX pressure exchanger, a ceramic device that recovers energy from the high pressure brine leaving a reverse osmosis membrane and cuts the power a desalination plant needs. More than 40,000 PX units are installed worldwide. After closing its CO2 refrigeration business it now sells only to desalination and wastewater, run by interim chief executive Alex Buehler.",
+    "The third quarter was hard. Revenue fell 65% to $11.2 million as megaproject sales dropped to under $1 million from $18.4 million, which management tied to paused construction at Persian Gulf plants. Gross margin fell to 37.5% from 64.2%, the net loss was $6.3 million, and guidance, withdrawn earlier in the year, stays suspended because shipment timing is uncertain.",
+    "The order book points the other way. Megaproject backlog passed $60 million, from $27 million at the end of the second quarter, and management sees at least $50 million of megaproject revenue in 2027 and a floor of $17 million in the fourth quarter. It says it has won every megaproject above 100,000 cubic meters a day this year, and its new PX Q650 has its first contract at the 600,000 cubic meter a day Jubail plant. Cash and investments were $85.6 million with no debt."
+   ],
+   "why": "Nearly every large seawater plant buys pressure exchangers, so Energy Recovery's shipments are a read on when Gulf desalination spending restarts. Watch fourth quarter deliveries against the $17 million floor.",
+   "sources": [
+    {
+     "name": "Webull, Q3 2026 earnings call, Nov 5, 2026",
+     "url": "https://www.webull.com/news/15872673822776320"
+    },
+    {
+     "name": "Finviz, Nov 4, 2026",
+     "url": "https://finviz.com/news/416409/energy-recovery-misses-badly-as-megaproject-revenue-nearly-vanishes-but-a-doubled-backlog-shifts-the-debate-to-2027"
+    },
+    {
+     "name": "Panabee, Nov 4, 2026",
+     "url": "https://www.panabee.com/news/energy-recovery-earnings-q3-2026-ended-2026-09-30"
+    }
+   ]
+  },
+  "innovation": {
+   "week_of": "Week of November 30",
+   "name": "Arizona State University",
+   "headline": "An ASU membrane destroys forever chemicals instead of only filtering them",
+   "figs": [
+    {
+     "v": ">90%",
+     "l": "Removal of each of six PFAS"
+    },
+    {
+     "v": "58 days",
+     "l": "Continuous lab run"
+    }
+   ],
+   "body": "Most PFAS treatment captures the chemicals on carbon, resin or membranes and leaves a concentrated waste to deal with. A team led by Bruce Rittmann of ASU's Biodesign Swette Center for Environmental Biotechnology coated membrane fibers with palladium nanoparticles and fed hydrogen through them; the palladium activates the hydrogen, which breaks carbon and fluorine bonds. In a 58 day continuous test reported in PNAS, it removed more than 90% of each of six regulated PFAS and released about 83% of their fluorine, a sign the molecules were broken down. Collaborators included Rice, Tongji, the National University of Singapore and Nanjing University. It is a laboratory result: palladium costs roughly $50,000 a kilogram, cutting the amount needed is the top priority, and an early use could be destroying the concentrate from conventional PFAS removal.",
+   "sources": [
+    {
+     "name": "ASU News, Oct 19, 2026",
+     "url": "https://news.asu.edu/20261019-science-and-technology-new-way-fight-forever-chemicals"
+    },
+    {
+     "name": "Technology Networks, Oct 21, 2026",
+     "url": "https://www.technologynetworks.com/applied-sciences/news/catalytic-membrane-can-destroy-pfas-not-just-filter-them-out-417586"
+    }
+   ]
+  },
+  "investor": {
+   "week_of": "Week of November 30",
+   "name": "PureTerra Ventures",
+   "headline": "An Amsterdam venture firm built only for water, now raising a €150 million second fund",
+   "figs": [
+    {
+     "v": "€150M",
+     "l": "Fund II target"
+    },
+    {
+     "v": "€73M",
+     "l": "Fund I, 14 companies backed"
+    }
+   ],
+   "body": "PureTerra Ventures was founded in Amsterdam in 2017 by Job van Schelven, Gijsbert De Bruin, Alexander Crowell and Nic Pannekeet, and calls itself the only Dutch fund focused entirely on water. Its first fund closed at €73 million and backed 14 companies in treatment, monitoring, recycling and efficiency. Fund II, launched in January with a €10 million cornerstone commitment from Invest-NL, targets €150 million for advanced treatment, reuse and resource recovery, including lithium and phosphorus, at industrial sites from factories to chip plants. In October the European Investment Fund committed €30 million under InvestEU. Beyond capital it connects startups with utilities, corporates and regulators, including channels into China's water sector.",
+   "sources": [
+    {
+     "name": "Tech Funding News, Jan 16, 2026",
+     "url": "https://techfundingnews.com/amsterdams-pureterra-ventures-launches-150m-watertech-fund-ii-invest-nl/"
+    },
+    {
+     "name": "Invest-NL, Jan 15, 2026",
+     "url": "https://invest-nl.nl/en/news/10-million-for-pureterra-ventures-to-scale-water-innovations"
+    },
+    {
+     "name": "ESG Today, Oct 28, 2026",
+     "url": "https://www.esgtoday.com/pureterra-scores-e30-million-commitment-for-new-water-sustainability-venture-fund-from-eif/"
+    }
+   ]
+  }
+ },
+ "capital": {
+  "intro": "Official development assistance to water reached $9.6 billion in 2024, up from $8.9 billion the year before, according to UN figures. This week's Abu Dhabi announcements are measured against that baseline.",
+  "intro_source": {
+   "name": "Smart Water Magazine",
+   "url": "https://smartwatermagazine.com/news/smart-water-magazine/un-water-conference-meets-in-abu-dhabi-with-2-1-billion-people-lacking-safely-managed-drinking-water"
+  },
+  "deals": [
+   {
+    "date": "Dec 8, 2026",
+    "deal": "Blue Access coalition for household water and sanitation loans",
+    "who": "Water.org, World Bank Group, First Abu Dhabi Bank and foundations",
+    "value": "$10B target over five years",
+    "source": {
+     "name": "AP via WDBO",
+     "url": "https://www.wdbo.com/news/business/waterorg-unveil-blue/GX7G45YVYE72RMSQHLV4OMD6MU/"
+    }
+   },
+   {
+    "date": "Dec 8, 2026",
+    "deal": "Water financing secured ahead of the UN Water Conference",
+    "who": "UAE financial, development and philanthropic institutions",
+    "value": "$43.2B",
+    "source": {
+     "name": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/uae/environment/432-billion-financing-secured-un-water-conference"
+    }
+   },
+   {
+    "date": "Dec 4, 2026",
+    "deal": "Preferential loans for water resilience under Agir pour l'eau",
+    "who": "European Investment Bank, Banque Populaire",
+    "value": "€100M",
+    "source": {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/eib-and-french-lender-banque-populaire-join-forces-on-e100-million-in-preferential-loans-for-water-resilience"
+    }
+   },
+   {
+    "date": "Dec 4, 2026",
+    "deal": "Willoughby submain sewer upgrade contract",
+    "who": "Sydney Water; Gamuda and McConnell Dowell joint venture",
+    "value": "A$140M",
+    "source": {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/sydney-water-awards-a140-million-willoughby-submain-upgrade-to-gamuda-and-mcconnell-dowell-joint-venture"
+    }
+   },
+   {
+    "date": "Dec 3, 2026",
+    "deal": "State grants for water supply and infrastructure to 18 large systems",
+    "who": "Texas Water Development Board",
+    "value": "$579.9M",
+    "source": {
+     "name": "Texas Water Development Board, Dec 3, 2026",
+     "url": "https://www.einpresswire.com/article/960548724/texas-water-development-board-approves-579-911-984-in-water-supply-and-infrastructure-grants"
+    }
+   },
+   {
+    "date": "Dec 2, 2026",
+    "deal": "Concession tender to expand five desalination plants",
+    "who": "Israel Finance Ministry, Accountant General",
+    "value": "About 100M m³ a year added",
+    "source": {
+     "name": "baba News, from TheMarker",
+     "url": "https://news.itsbaba.com/story/469442/israel-launches-tender-to-boost-desalination-capacity-amid-w-390149"
+    }
+   },
+   {
+    "date": "Dec 2, 2026",
+    "deal": "Concessional loan for rural water and sanitation in 10 Sindh districts",
+    "who": "Asian Development Bank, with the World Bank as lead lender",
+    "value": "$150M",
+    "source": {
+     "name": "Asian Development Bank",
+     "url": "https://www.adb.org/news/adb-approves-150-million-loan-rural-water-and-hygiene-services-sindh-pakistan"
+    }
+   },
+   {
+    "date": "Dec 2, 2026",
+    "deal": "Senior loan for the Aqaba-Amman desalination and conveyance project",
+    "who": "FMO, National Carrier Project Company (Meridiam, Suez)",
+    "value": "$120M of a $6.7B project",
+    "source": {
+     "name": "fundsforNGOs News",
+     "url": "https://news.fundsforngos.org/2026/12/02/fmo-120-million-jordan-aqaba-amman-water-desalination-conveyance"
+    }
+   }
+  ],
+  "firm": {
+   "name": "Audax Private Equity",
+   "type": "Middle market private equity, buy and build",
+   "base": "Boston",
+   "headline": "Audax builds a water controls platform one regional shop at a time through SJE",
+   "figs": [
+    {
+     "v": "$19.5B",
+     "l": "Assets under management, Jan 2026"
+    },
+    {
+     "v": "180+",
+     "l": "Platforms since 1999"
+    }
+   ],
+   "body": "Audax, founded in 1999 with offices in Boston, San Francisco, New York, London and Hong Kong, calls itself a first generation buy and build firm and passed its 1,500th add-on acquisition this year. Its water bet is SJE, a maker of liquid level and pump controls sold as CSI Controls, PRIMEX and SJE Rhombus to municipalities, industry and homeowners, in which Audax took a majority stake in June 2021. Since then SJE has added regional panel and automation shops: Wilson Controls of New Hampshire in September and, on November 30, Piedmont Automation and Industrial Control Panels of Winston-Salem, North Carolina. Terms of these deals were not disclosed.",
+   "sources": [
+    {
+     "name": "Audax Private Equity, May 2026",
+     "url": "https://audaxprivateequity.com/news/audax-private-equity-completes-1500th-add-on-acquisition"
+    },
+    {
+     "name": "Audax Private Equity, Jun 2021",
+     "url": "https://audaxprivateequity.com/news/audax-private-equity-acquires-sj-electro-systems"
+    },
+    {
+     "name": "Business News Today, Dec 4, 2026",
+     "url": "https://business-news-today.com/audax-backed-sje-acquires-piedmont-automation-as-us-water-infrastructure-modernisation-creates-new-growth-opportunities/"
+    }
+   ]
+  }
+ },
+ "watchlist": [
+  {
+   "ticker": "XYL",
+   "name": "Xylem",
+   "seg": "Pumps, treatment, metering",
+   "note": "Air Selangor adds its acoustic leak sensors"
+  },
+  {
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "seg": "Treatment chemistry",
+   "note": "High-Tech water for fabs and data centers"
+  },
+  {
+   "ticker": "VIE (Paris)",
+   "name": "Veolia",
+   "seg": "Utilities and water technology",
+   "note": "Buying 90% of Chinese membrane maker N-Tech"
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto",
+   "seg": "Water quality and testing",
+   "note": "$1.1B on four deals in 2026; guidance raised"
+  },
+  {
+   "ticker": "AWK",
+   "name": "American Water Works",
+   "seg": "Regulated utility",
+   "note": "Missouri unit seeks new rate rise for $1.6B plan"
+  },
+  {
+   "ticker": "WTRG",
+   "name": "Essential Utilities",
+   "seg": "Regulated utility",
+   "note": "Being acquired by American Water"
+  },
+  {
+   "ticker": "HTO",
+   "name": "H2O America",
+   "seg": "Regulated utility",
+   "note": "Texas expansion through Quadvest"
+  },
+  {
+   "ticker": "CWT",
+   "name": "Watermark Utilities",
+   "seg": "Regulated utility",
+   "note": "Closed Nexus Nevada and Oregon systems Dec 1"
+  },
+  {
+   "ticker": "PNR",
+   "name": "Pentair",
+   "seg": "Residential and commercial",
+   "note": "Pool and water treatment"
+  },
+  {
+   "ticker": "WTS",
+   "name": "Watts Water",
+   "seg": "Building water systems",
+   "note": "Flow control inside buildings"
+  },
+  {
+   "ticker": "BMI",
+   "name": "Badger Meter",
+   "seg": "Smart metering",
+   "note": "Utility metering and software"
+  },
+  {
+   "ticker": "MWA",
+   "name": "Mueller Water Products",
+   "seg": "Valves, hydrants, pipe",
+   "note": "Aging network replacement"
+  },
+  {
+   "ticker": "ERII",
+   "name": "Energy Recovery",
+   "seg": "Desalination energy recovery",
+   "note": "Backlog over $60M; guidance still suspended"
+  },
+  {
+   "ticker": "6370 (Tokyo)",
+   "name": "Kurita Water",
+   "seg": "Chemistry and services",
+   "note": "Ultrapure water; new India joint venture"
+  },
+  {
+   "ticker": "PHO, CGW, FIW",
+   "name": "Water ETFs",
+   "seg": "Funds",
+   "note": "Invesco and First Trust water baskets"
+  }
+ ],
+ "atlas": {
+  "stress": {
+   "title": "A quarter of humanity lives in extremely water stressed countries",
+   "intro": "Twenty five countries, home to one quarter of the world's population, use more than 80% of their renewable water supply every year. Even a short drought puts them at risk of running out.",
+   "regions": [
+    {
+     "name": "Middle East and North Africa",
+     "pct": 83,
+     "note": "Rises to 100% by 2050"
+    },
+    {
+     "name": "South Asia",
+     "pct": 74,
+     "note": "India carries most of the exposure"
+    }
+   ],
+   "regions_label": "Share of population exposed to extremely high water stress",
+   "facts": [
+    {
+     "v": "4 billion",
+     "l": "People facing high water stress at least one month a year"
+    },
+    {
+     "v": "$70T",
+     "l": "GDP exposed to high water stress by 2050, 31% of the world total"
+    },
+    {
+     "v": "60%",
+     "l": "Irrigated agriculture facing extremely high water stress"
+    }
+   ],
+   "hotspots": "Most stressed: Bahrain, Cyprus, Kuwait, Lebanon, Oman and Qatar. India, Mexico, Egypt and Turkey hold over half of the GDP exposed by 2050.",
+   "sources": [
+    {
+     "name": "WRI Aqueduct",
+     "url": "https://www.wri.org/insights/highest-water-stressed-countries"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/world-resources-institute-wri/25-countries-housing-one-quarter-population-face-extremely-high"
+    }
+   ]
+  },
+  "demand": {
+   "title": "Demand keeps climbing as the world adds two billion people",
+   "intro": "Global water demand has more than doubled since 1960 and has grown by just under 1% a year since the 1980s. The UN expects the population to rise from 8.2 billion in 2024 to a peak of about 10.3 billion in the mid 2080s.",
+   "pop": [
+    {
+     "y": "2024",
+     "v": 8.2
+    },
+    {
+     "y": "Mid 2080s peak",
+     "v": 10.3
+    },
+    {
+     "y": "2100",
+     "v": 10.2
+    }
+   ],
+   "facts": [
+    {
+     "v": "+20 to 25%",
+     "l": "Global water demand growth by 2050"
+    },
+    {
+     "v": "+163%",
+     "l": "Sub-Saharan Africa demand growth by 2050"
+    },
+    {
+     "v": "40%",
+     "l": "Shortfall of freshwater supply against demand by 2030 under current trends"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UN World Population Prospects 2024",
+     "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "World Economic Forum",
+     "url": "https://www.weforum.org/stories/2023/08/countries-extremely-high-water-stress/"
+    },
+    {
+     "name": "UN concept paper citing UN WWDR 2024",
+     "url": "https://sdgs.un.org/sites/default/files/2026-09/26-01371%20ATT%20Concept%20Paper%20UNWC_IDB.pdf"
+    },
+    {
+     "name": "Global Commission on the Economics of Water via WEF",
+     "url": "https://www.weforum.org/stories/2023/03/global-freshwater-demand-will-exceed-supply-40-by-2030-experts-warn/"
+    }
+   ]
+  },
+  "infra": {
+   "title": "The pipes are the biggest bill",
+   "items": [
+    {
+     "v": "$625B",
+     "l": "US drinking water needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's 7th DWINSA",
+      "url": "https://www.pew.org/en/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "$630.1B",
+     "l": "US wastewater and stormwater needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's Clean Watersheds Needs Survey",
+      "url": "https://www.pew.org/pl/research-and-analysis/articles/2024/09/05/water-system-upgrades-could-require-more-than-$1-trillion-over-next-20-years"
+     }
+    },
+    {
+     "v": "9.2M",
+     "l": "Lead service lines still in US systems",
+     "s": {
+      "name": "Pew",
+      "url": "https://www.pew.org/ru/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "324B m³",
+     "l": "Freshwater the world loses every year, enough for 280 million people",
+     "s": {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/11/04/world-annual-fresh-water-losses-could-supply-280-million-people"
+     }
+    }
+   ],
+   "note": "Distribution and transmission pipe is the largest single piece of the US drinking water need."
+  },
+  "sectors": [
+   {
+    "name": "Data centers",
+    "fig": "Up to 12%",
+    "l": "Share of US electricity data centers could use by 2028",
+    "line": "Direct cooling water was about 17 billion gallons in 2023; the water behind their power is about 12 times larger.",
+    "s": {
+     "name": "Lawrence Berkeley National Laboratory via Latitude Media",
+     "url": "https://www.latitudemedia.com/news/data-centers-hidden-water-footprint-is-linked-to-the-grid/"
+    }
+   },
+   {
+    "name": "Semiconductors",
+    "fig": "+63%",
+    "l": "Ecolab High-Tech organic growth, Q3",
+    "line": "Ultrapure water and water circularity are now strategic inputs for every new fab.",
+    "s": {
+     "name": "Quartr",
+     "url": "https://quartr.com/events/ecolab-ecl-q3-2026_3eHQ1294"
+    }
+   },
+   {
+    "name": "PFAS destruction",
+    "fig": "$2.65B",
+    "l": "Projected PFAS treatment market by 2030",
+    "line": "The market moves from capturing PFAS to destroying them, led by UV, plasma and supercritical oxidation.",
+    "s": {
+     "name": "Cleantech Group",
+     "url": "https://cleantech.com/release/pfas-destruction-technologies-see-surge-in-innovation-and-investment/"
+    }
+   },
+   {
+    "name": "Desalination and reuse",
+    "fig": "+40%",
+    "l": "Growth in global desalination capacity, 2020 to 2025",
+    "line": "Seawater and reuse now supply cities from the Gulf to Baja California.",
+    "s": {
+     "name": "Aquatech, citing IDRA",
+     "url": "https://www.aquatechtrade.com/news/desalination/energy-efficient-desalination-continues-to-drive-water-security-strategies"
+    }
+   }
+  ],
+  "security": [
+   {
+    "headline": "The UN says the world has entered water bankruptcy",
+    "text": "A UN University report in January argued that groundwater depletion, overallocation and pollution have pushed many basins past the point of recovery, and that \"crisis\" no longer describes it.",
+    "s": {
+     "name": "UN University",
+     "url": "https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy"
+    }
+   },
+   {
+    "headline": "The US and Mexico set Colorado River rules for 2027 and 2028",
+    "text": "The two countries signed a formal agreement in September on new operating guidelines for the river that supplies seven US states and northern Mexico.",
+    "s": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/hub/bucket/HomeLatestHeadlines?page=10"
+    }
+   },
+   {
+    "headline": "The Gulf runs on desalination",
+    "text": "The Middle East and North Africa host over 40% of global desalination capacity, and the Gulf Cooperation Council countries alone hold 33%.",
+    "s": {
+     "name": "IEA",
+     "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination"
+    }
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Dec 8 to 10",
+   "year": "2026",
+   "name": "UN Water Conference",
+   "where": "Abu Dhabi National Exhibition Centre, UAE",
+   "url": "https://sdgs.un.org/conferences/water2026",
+   "start": "2026-12-08"
+  },
+  {
+   "when": "Feb 8 to 11",
+   "year": "2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Houston Marriott Sugar Land, Texas",
+   "url": "https://producedwatersociety.com/annual-events/",
+   "pws": true
+  },
+  {
+   "when": "Mar 9 to 12",
+   "year": "2027",
+   "name": "Aquatech Amsterdam",
+   "where": "RAI Amsterdam, Netherlands",
+   "url": "https://www.aquatechtrade.com/amsterdam"
+  },
+  {
+   "when": "Mar 22",
+   "year": "2027",
+   "name": "World Water Day",
+   "where": "Worldwide",
+   "url": "https://www.unwater.org/"
+  },
+  {
+   "when": "Apr 6 to 8",
+   "year": "2027",
+   "name": "IWA Global Utilities Summit",
+   "where": "Hong Kong",
+   "url": "https://www.iwa-network.org/events/iwa-global-utilities-summit"
+  },
+  {
+   "when": "Apr 11 to 15",
+   "year": "2027",
+   "name": "Produced Water Society, Middle East Edition",
+   "where": "Ad'darah, Dammam, Saudi Arabia",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Apr 19 to 21",
+   "year": "2027",
+   "name": "Produced Water Society 4th Annual African Conference",
+   "where": "Eko Hotel, Lagos, Nigeria",
+   "url": "https://producedwatersociety.com/4th-annual-african-conference/",
+   "pws": true
+  },
+  {
+   "when": "May 24 to 26",
+   "year": "2027",
+   "name": "Global Water Summit",
+   "where": "Prague Hilton Atrium, Czech Republic",
+   "url": "https://www.watermeetsmoney.com/venue"
+  },
+  {
+   "when": "Jun 1 to 2",
+   "year": "2027",
+   "name": "Produced Water Society, UK Edition",
+   "where": "Ardoe House Hotel and Spa, Aberdeen, Scotland",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Jun 13 to 16",
+   "year": "2027",
+   "name": "AWWA ACE27",
+   "where": "San Diego Convention Center, California",
+   "url": "https://ace.awwa.org/"
+  },
+  {
+   "when": "Aug 3 to 5",
+   "year": "2027",
+   "name": "Produced Water Society, Permian Basin",
+   "where": "Bush Convention Center, Midland, Texas",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late August",
+   "year": "2027",
+   "name": "World Water Week",
+   "where": "Stockholm; theme: water for human and planetary health",
+   "url": "https://siwi.org/news/world-water-week-2026-what-five-days-in-stockholm-told-us-about-the-future-of-water"
+  },
+  {
+   "when": "Sep 16 to 17",
+   "year": "2027",
+   "name": "Produced Water Society, Argentina Edition",
+   "where": "Neuquén and Buenos Aires, Argentina",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Sep 25 to 29",
+   "year": "2027",
+   "name": "WEFTEC, WEF centennial",
+   "where": "McCormick Place, Chicago",
+   "url": "https://www.weftec.org"
+  },
+  {
+   "when": "Oct 4 to 8",
+   "year": "2027",
+   "name": "IWRA XX World Water Congress",
+   "where": "Istanbul, Türkiye",
+   "url": "https://www.iwra.org/iwra-xx-world-water-congress-2027"
+  },
+  {
+   "when": "November",
+   "year": "2027",
+   "name": "Produced Water Society, Asia Edition",
+   "where": "Host country and venue to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late Nov or Dec",
+   "year": "2027",
+   "name": "Produced Water Society, UAE Edition",
+   "where": "City, venue and dates to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the wire",
+  "headline": "Abu Dhabi opens the UN water talks",
+  "points": [
+   "$10B Blue Access coalition launched",
+   "2.1B lack safe drinking water",
+   "Water aid was $9.6B in 2024"
+  ],
+  "watch": "The investments dialogue on Wednesday morning.",
+  "caption": "$43.2 billion: water financing the UAE says it has secured as the UN Water Conference opened in Abu Dhabi, aimed at 2.1 billion people without safe drinking water. UAE minister Abdulla Balalaa announced it; Water.org and the World Bank also launched a $10 billion coalition.\n\nFull edition: watercapitalwire.com\n\n#Water #UNWaterConference #WaterFinance #WaterSecurity #AbuDhabi",
+  "format": "number",
+  "stat": {
+   "value": "$43.2B",
+   "label": "Water financing the UAE says it has secured as the UN Water Conference opened"
+  }
+ },
+ "social_slots": {
+  "afternoon": {
+   "format": "question",
+   "kicker": "Afternoon: the capital",
+   "headline": "Phoenix speeds up a $250M water bond",
+   "question": {
+    "ask": "Phoenix moves its $250M water bond vote up a year. Right call?",
+    "a": "Yes, river cuts will not wait",
+    "b": "No, keep one larger 2028 vote",
+    "fact": "Phoenix expects up to 30% less Colorado River water from January."
+   },
+   "points": [
+    "Council voted 9 to 0 on Dec 1",
+    "Up to 30% less river water",
+    "$575M GO bond eyed for 2028"
+   ],
+   "watch": "Which projects make the November 2027 ballot.",
+   "caption": "Up to 30% less Colorado River water from January has Phoenix asking voters for a $250 million water bond a year early, in November 2027. The City Council voted 9 to 0 on December 1, Wisevoter reported from city records.\n\nMore: watercapitalwire.com\n\n#Water #Phoenix #ColoradoRiver #MunicipalBonds #Infrastructure\n\nPhoenix moves its $250M water bond vote up a year. Right call? A or B?"
+  },
+  "evening": {
+   "format": "versus",
+   "kicker": "Evening: the world",
+   "headline": "São Paulo caps Sabesp's 2027 increase",
+   "versus": {
+    "title": "Sabesp 2027 tariff increase, nominal",
+    "a": {
+     "label": "Customers",
+     "value": "6.2%",
+     "n": 6.2
+    },
+    "b": {
+     "label": "Contract",
+     "value": "18.2%",
+     "n": 18.2
+    },
+    "note": "A state fund moves R$1.9 billion to cover part of the gap."
+   },
+   "points": [
+    "Customers pay 6.2% from January",
+    "Contract tariff implied 18.2%",
+    "State fund covers R$1.9B"
+   ],
+   "watch": "How long the state fund can cover the gap before 2029.",
+   "caption": "6.2% is what Sabesp customers in São Paulo will pay from January, against an 18.2% increase implied by the concession contract. Regulator ARSESP set it, with a state fund moving R$1.9 billion to cover part of the gap.\n\nMore: watercapitalwire.com\n\n#Water #Brazil #Sabesp #Privatization #WaterTariffs"
+  }
+ },
+ "place": {
+  "week_of": "Week of December 7",
+  "name": "Hoover Dam",
+  "location": "Black Canyon, Nevada and Arizona border, United States",
+  "art": "hoover-dam.svg",
+  "art_alt": "Illustration of Hoover Dam: a pale concrete arch wall between dark canyon walls, with intake towers on the blue lake behind it",
+  "headline": "The concrete arch that holds Lake Mead and lights the Southwest",
+  "body": [
+   "Hoover Dam rises 726.4 feet from foundation rock to its crest in Black Canyon on the Colorado River, about 30 miles southeast of Las Vegas. Concrete was first poured in June 1933 and last poured in May 1935, and President Franklin D. Roosevelt dedicated it on September 30, 1935. About 3.25 million cubic yards of concrete went into the dam itself.",
+   "The Bureau of Reclamation runs it. Lake Mead behind it holds about 28.9 million acre-feet at full pool, and 17 main turbines give a nameplate capacity of 2,074 megawatts. Power goes to Arizona, Nevada, Los Angeles, Southern California Edison and the Metropolitan Water District of Southern California, which takes the largest share, about 28.5%."
+  ],
+  "facts": [
+   {
+    "v": "726.4 ft",
+    "l": "Height, foundation to crest"
+   },
+   {
+    "v": "28.9M af",
+    "l": "Lake Mead capacity"
+   },
+   {
+    "v": "2,074 MW",
+    "l": "Nameplate power capacity"
+   }
+  ],
+  "visit": "The visitor center, with exhibits and a rooftop overlook, opens 9 a.m. to 5 p.m. Pacific daily except Thanksgiving and Christmas; guided tours have run since 1937. Check Reclamation's site for tickets.",
+  "why": "Glendale's rate vote traces back here: imported Colorado River water reaches Southern California through the Metropolitan Water District, Hoover's largest power customer.",
+  "sources": [
+   {
+    "name": "Bureau of Reclamation, Hoover Dam FAQ",
+    "url": "https://www.usbr.gov/lc/region/pao/faq.html"
+   },
+   {
+    "name": "Bureau of Reclamation, Lake Mead FAQ",
+    "url": "https://usbr.gov/lc/hooverdam/faqs/lakefaqs.html"
+   },
+   {
+    "name": "Recreation.gov, Hoover Dam",
+    "url": "https://www.recreation.gov/gateways/29"
+   }
+  ]
+ }
+}

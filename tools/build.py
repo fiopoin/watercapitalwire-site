@@ -194,30 +194,66 @@ def card(d, s, W, H, path, pad=0, lead=False):
         for line in wrap(dr, s["watch"], wf, W - 2 * M):
             dr.text((M, y), line, font=wf, fill=PAPER); y += 50
     end = y
+    footer(im, dr, d, W, H)
+    im.save(path, optimize=True)
+    return end
+
+def footer(im, dr, d, W, H, M=84):
     foot = H - M - 96
     dr.line((M, foot, W - M - 136, foot), fill=LINE, width=2)
     dr.text((M, H - M - 70), d["date_long"], font=F(SANS, 28), fill=MUTE)
     dr.text((M, H - M - 32), "watercapitalwire.com", font=F(SANSB, 36), fill=PAPER)
     ring = Image.open("brand/wcw-icon-512.png").convert("RGBA").resize((112, 112), Image.LANCZOS)
     im.paste(ring, (W - M - 112, H - M - 108), ring)
-    im.save(path, optimize=True)
-    return end
 
-def render_slot(d, s, base, lead=False):
+import formats as FX  # story formats (Raj, Dec 7, 2026): number, versus, timeline, question, quote, classic
+
+def theme(d, slot):
+    # Water Capital Wire colors on the navy card; accent follows the slot (blue morning, green afternoon, orange evening)
+    acc = {"morning": BLUE, "afternoon": GREEN, "evening": ORANGE}.get(slot, BLUE)
+    def logo(im, x, y, w):
+        lg = lock.resize((int(w), int(w * lock.height / lock.width)), Image.LANCZOS); im.paste(lg, (int(x), int(y)), lg); return lg.height
+    def foot(im, dr, dd, W, H): footer(im, dr, dd, W, H)
+    return dict(F=F, head=SERIF, quote=SERIF, label=SANSX, body=SANS, bodyM=SANSM, bodyB=SANSB, mono=SANSX, logo=logo, footer=foot,
+                bg=NAVY, fg=PAPER, mute=MUTE, acc=acc, acc2=BLUE if acc != BLUE else PURPLE, line=LINE)
+
+from cards import wcw as BRAND  # "The Waterline" card system (Raj approved Dec 7, 2026)
+from cards.common import BRAND_FORMATS, prepare
+
+def render_slot(d, s, base, slot="morning", fmt="classic", lead=False):
+    if fmt in BRAND_FORMATS:
+        bs = prepare(s, FX.stat_of)
+        feed = BRAND.card(fmt, d, bs, slot, 1080, 1350)
+        story = BRAND.card(fmt, d, bs, slot, 1080, 1920)
+        if feed and story:
+            feed.save(f"social/{base}.png", optimize=True); story.save(f"social/{base}-story.png", optimize=True)
+            return fmt
+    if fmt != "classic":
+        T = theme(d, slot)
+        if FX.render(fmt, d, s, T, 1080, 1350, f"social/{base}.png"):
+            end = FX.render(fmt, d, s, T, 1080, 1920, f"social/{base}-story.png")
+            free = (1920 - 84 - 300) - (end or 0)
+            if end and free > 80: FX.render(fmt, d, s, T, 1080, 1920, f"social/{base}-story.png", pad=free // 2)
+            if end: return fmt
     card(d, s, 1080, 1350, f"social/{base}.png", lead=lead)
     end = card(d, s, 1080, 1920, f"social/{base}-story.png", lead=lead)
     free = (1920 - 84 - 300) - end
     if free > 80:
         card(d, s, 1080, 1920, f"social/{base}-story.png", pad=free // 2, lead=lead)
+    return "classic"
 
+FORMATS_FROM = "2026-12-08"  # date gate: editions before this keep their classic cards
 for d in data:
     if "social" not in d: continue
     if d is latest or not os.path.exists(f"social/{d['date']}.png"):
-        render_slot(d, d["social"], d["date"], lead=True)
+        allslots = {"morning": d["social"], **d.get("social_slots", {})}
+        fm = FX.pick_formats(d, allslots) if d["date"] >= FORMATS_FROM else {k: "classic" for k in allslots}
+        got = {"morning": render_slot(d, d["social"], d["date"], "morning", fm["morning"], lead=True)}
         open(f"social/{d['date']}.txt", "w").write(d["social"]["caption"] + "\n")
         for slot, ss in d.get("social_slots", {}).items():
-            render_slot(d, ss, f"{d['date']}-{slot}")
+            got[slot] = render_slot(d, ss, f"{d['date']}-{slot}", slot, fm[slot])
             open(f"social/{d['date']}-{slot}.txt", "w").write(ss["caption"] + "\n")
+        if d is latest: print("formats", got)
 
 slots = {"morning": {"image": f"{SITE}social/{latest['date']}.png", "story": f"{SITE}social/{latest['date']}-story.png", "caption": latest["social"]["caption"]}}
 for slot, ss in latest.get("social_slots", {}).items():
