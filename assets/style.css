@@ -281,3 +281,5 @@ button.on,button.go{background:var(--blue);border-color:var(--blue);color:#fff}
 
 a.pl{color:inherit;text-decoration:none}a.pl:hover{text-decoration:underline}
 .pl-line{font-size:14px;font-weight:600;margin-top:10px}.pl-line a.pl{text-decoration:underline}
+
+.sp-deep{margin:22px 0 0}.sp-deep h2{color:var(--sp-accent)}
