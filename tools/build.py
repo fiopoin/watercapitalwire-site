@@ -132,7 +132,8 @@ open("sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset 
     + "\n".join(f"<url><loc>{u}</loc><lastmod>{m}</lastmod><changefreq>{c}</changefreq><priority>{p}</priority></url>" for u, m, c, p in urls) + "\n</urlset>\n")
 bots = ["Googlebot", "Bingbot", "Applebot", "DuckDuckBot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User",
         "anthropic-ai", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "meta-externalagent", "Meta-ExternalFetcher",
-        "FacebookBot", "CCBot", "Amazonbot", "cohere-ai"]
+        "FacebookBot", "CCBot", "Amazonbot", "cohere-ai",
+        "DuckAssistBot", "MistralAI-User", "YouBot", "YandexBot", "SeznamBot", "Yeti", "PetalBot", "Bytespider"]
 open("robots.txt", "w").write("# Water Capital Wire welcomes search engines and AI assistants.\n# Quote and link freely; please credit Water Capital Wire and link to watercapitalwire.com.\n\n"
     + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots) + f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\nSitemap: {SITE}news-sitemap.xml\n")
 L = [f"# {NAME}", "", f"> {DESC} Each edition has a lead story traced through the water cycle (source, treatment, use, reuse, discharge), briefs across the water economy, weekly spotlights on a company, a leader, a supplier, an innovation and an investor, a capital desk of deals and firms, a water atlas on stress, demand, infrastructure, emerging sectors and security, a watchlist of water equities, a project calculator and an events calendar. General information, not investment advice.", "",
