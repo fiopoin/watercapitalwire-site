@@ -6,7 +6,8 @@
  "same_as": [
   "https://www.instagram.com/watercapitalwire/",
   "https://www.linkedin.com/company/watercapitalwire/",
-  "https://www.facebook.com/1468106023047747"
+  "https://www.facebook.com/1468106023047747",
+  "https://x.com/watercapwire"
  ],
  "site_url": "https://watercapitalwire.com/",
  "contact_email": "water@fiopoin.com",
@@ -26,6 +27,11 @@
    "key": "facebook",
    "name": "Facebook",
    "url": "https://www.facebook.com/1468106023047747"
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "url": "https://x.com/watercapwire"
   }
  ],
  "indexnow_key": "e019ee25d0dd7e28c5bb93051c3967f6",
