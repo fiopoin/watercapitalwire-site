@@ -3,12 +3,11 @@
 > A free daily read on the business of water for managers, investors and operators: capital, companies, technology, infrastructure and water security, with every fact sourced and dated. Each edition has a lead story traced through the water cycle (source, treatment, use, reuse, discharge), briefs across the water economy, weekly spotlights on a company, a leader, a supplier, an innovation and an investor, a capital desk of deals and firms, a water atlas on stress, demand, infrastructure, emerging sectors and security, a watchlist of water equities, a project calculator and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [UN Water Conference opens with $43.2 billion secured by the UAE and a $10 billion push for household water](https://watercapitalwire.com/): December 8, 2026. $43.2 billion: water financing the UAE says it has secured as the UN Water Conference opened in Abu Dhabi, aimed at 2.1 billion people without safe drinking water. UAE minister Abdulla Balalaa announced it; Water.org and the World Bank also launched a $10 billion coalition.
-- [Capital: Phoenix moves a $250 million water bond vote up a year as Colorado River cuts arrive in January](https://watercapitalwire.com/news/2026-12-08/phoenix-moves-a-250-million-water-bond-vote-up-a-year-as-colorado-river.html)
-- [Utilities: Brazil's Sabesp gets a 6.2% tariff increase for January as a state fund covers about half the cost gap](https://watercapitalwire.com/news/2026-12-08/brazil-s-sabesp-gets-a-6-2-percent-tariff-increase-for-january-as-a.html)
-- [Utilities: Milwaukee Water Works asks Wisconsin regulators for a 29.2% rate increase, with hearings today](https://watercapitalwire.com/news/2026-12-08/milwaukee-water-works-asks-wisconsin-regulators-for-a-29-2-percent-rate.html)
-- [Regulation: EPA has not released its finished assessment of PFMOAA, found above 10 ppt in 4,100 North Carolina wells](https://watercapitalwire.com/news/2026-12-08/epa-has-not-released-its-finished-assessment-of-pfmoaa-found-above-10.html)
-- [Utilities: EU household water prices are up 44.8% since 2015, ahead of 39.2% inflation, Eurostat data show](https://watercapitalwire.com/news/2026-12-08/eu-household-water-prices-are-up-44-8-percent-since-2015-ahead-of-39-2.html)
+- [Permian water disposal limits could force oil output cuts within five years, a federal advisory study warns](https://watercapitalwire.com/): December 9, 2026. 22 million barrels of water a day could force Permian oil output cuts within five years, hitting producers and water handlers. The National Petroleum Council warned in a study for Energy Secretary Chris Wright.
+- [Capital: EtihadWE closes $400 million of bank financing for a 60 million gallon a day desalination plant in Fujairah](https://watercapitalwire.com/news/2026-12-09/etihadwe-closes-400-million-of-bank-financing-for-a-60-million-gallon-a.html)
+- [Mining: Chile reissues the desalination permit for Collahuasi's $3.5 billion copper expansion after a court annulled it](https://watercapitalwire.com/news/2026-12-09/chile-reissues-the-desalination-permit-for-collahuasi-s-3-5-billion.html)
+- [Utilities: Columbus approves an 18% water rate increase for 2027 on a 5 to 4 vote as its fourth treatment plant stalls](https://watercapitalwire.com/news/2026-12-09/columbus-approves-an-18-percent-water-rate-increase-for-2027-on-a-5-to.html)
+- [Technology: Phoenix area cities say they can supply TSMC and Intel, which use nearly 11 million gallons a day](https://watercapitalwire.com/news/2026-12-09/phoenix-area-cities-say-they-can-supply-tsmc-and-intel-which-use-nearly.html)
 
 ## About
 - [How we work](https://watercapitalwire.com/method.html)
@@ -17,6 +16,7 @@
 - [Sitemap](https://watercapitalwire.com/sitemap.xml)
 
 ## Recent editions
+- [December 9, 2026: Permian water disposal limits could force oil output cuts within five years, a federal advisory study warns](https://watercapitalwire.com/archive/2026-12-09.html)
 - [December 8, 2026: UN Water Conference opens with $43.2 billion secured by the UAE and a $10 billion push for household water](https://watercapitalwire.com/archive/2026-12-08.html)
 - [December 7, 2026: Glendale approves a 45% water revenue increase as US cities pass rising pipe and supply costs to customers](https://watercapitalwire.com/archive/2026-12-07.html)
 - [December 6, 2026: UN Water Conference opens Tuesday in Abu Dhabi with finance on the agenda and no negotiated deal](https://watercapitalwire.com/archive/2026-12-06.html)
