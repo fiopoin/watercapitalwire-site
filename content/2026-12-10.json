@@ -1047,32 +1047,28 @@
   "afternoon": {
    "format": "timeline",
    "kicker": "Afternoon: the capital",
-   "headline": "Kuwait's $3.66B water plant is funded",
+   "headline": "Aquafortus raises $17M to clean Permian brine",
    "timeline": [
     {
-     "when": "Jul 2022",
-     "what": "Kuwait opens the qualifying round"
-    },
-    {
-     "when": "Aug 2025",
-     "what": "Acwa and GIC sign the letter of agreement"
-    },
-    {
-     "when": "Feb 2026",
-     "what": "State signs to buy all output for 25 years"
-    },
-    {
      "when": "Dec 2026",
-     "what": "15 lenders close $3.66 billion of debt"
+     "what": "$17M Series B led by Icehouse and DCVC"
+    },
+    {
+     "when": "Jan 2027",
+     "what": "Final close could take the round to $25M"
+    },
+    {
+     "when": "2027",
+     "what": "20,000 barrel a day plant for an oil major"
     }
    ],
    "points": [
-    "$3.66B from 15 lenders",
-    "545,500 m³ of water a day",
-    "State buys all output for 25 years"
+    "$17M Series B, up to $25M by January",
+    "500 barrel a day mobile units",
+    "20,000 barrel a day plant due 2027"
    ],
-   "watch": "A firm start date; 2025 target was mid 2028.",
-   "caption": "$3.66 billion is now in place for Kuwait's largest independent power and desalination plant, which will sell all its water to the state. Saudi developer Acwa told the exchange today; J.P. Morgan, MUFG and ICBC are among 15 lenders.\n\nMore: watercapitalwire.com\n\n#Desalination #ProjectFinance #Kuwait #Acwa #Infrastructure"
+   "watch": "The January final close.",
+   "caption": "$17 million will put Aquafortus mobile units at Permian Basin sites to turn oilfield brine into usable water. Icehouse Ventures and DCVC led the Series B; a January final close could take it to $25 million. A 20,000 barrel a day plant for an oil major is planned for 2027.\n\nThe team behind it: CEO Hoshang Subawalla, Jim Newman, Michael Grossman, Matt Kilker and Richard Brunton.\n\nIn today's edition: watercapitalwire.com\n\n#ProducedWater #Permian #WaterTech #WaterInvestment #Aquafortus"
   },
   "evening": {
    "format": "number",
