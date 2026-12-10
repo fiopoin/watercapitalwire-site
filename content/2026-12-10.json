@@ -1,0 +1,1136 @@
+{
+ "date": "2026-12-10",
+ "date_long": "December 10, 2026",
+ "edition": 21,
+ "lead": {
+  "kicker": "Colorado River",
+  "stages": [
+   "source",
+   "use",
+   "reuse"
+  ],
+  "headline": "Southern California votes to halve its Colorado River use for two years, aiding a three state deal",
+  "dek": "The Metropolitan Water District will give up as much as 818,000 acre-feet in 2027 and 2028, about 93% of California's share of federal cuts, and says its customers will not lose water or pay more for it.",
+  "body": [
+   "The board of the Metropolitan Water District of Southern California, which supplies about 19 million people through 26 member agencies, voted this week to cut its Colorado River use by up to 409,000 acre-feet a year in 2027 and 2028. That is about half of what it normally takes. It covers nearly all of the 440,000 acre-feet a year that federal rules require from California; the Coachella Valley Water District will give up the other 31,000. Metropolitan holds less than a quarter of the state's river supply.",
+   "The vote settles California's share of the draft agreement among Arizona, California and Nevada. That plan cuts 2.5 million acre-feet over two years and stores another 700,000 in Lake Mead, for 3.2 million in total. Mexico has agreed to use 500,000 less. Arizona's water director, Tom Buschatzke, called it a key step but noted it lasts only two years. The Arizona Legislature still has to approve the deal.",
+   "The farm districts stayed out. Metropolitan offered to pay the Imperial and Palo Verde irrigation districts for water, but they could not agree on a price. Two board members, one of them a vice chair, objected to cities carrying so much of the load. Metropolitan says $1.8 billion invested in conservation, storage and local supply lets it cover two years without raising rates or cutting deliveries. Its river manager, Bill Hasencamp, said it is not a long term fix."
+  ],
+  "pipe": {
+   "source": "Metropolitan will leave up to 818,000 acre-feet in the Colorado River over two years.",
+   "treat": "The cut concerns supply; the reports on the vote describe no new treatment plants.",
+   "use": "About 19 million people keep their deliveries, drawn from reservoirs and groundwater storage.",
+   "reuse": "Metropolitan credits $1.8 billion spent on conservation, storage and local supplies.",
+   "discharge": "The three state plan would store an extra 700,000 acre-feet in Lake Mead by 2028."
+  },
+  "use": [
+   {
+    "who": "Southern California utilities",
+    "text": "Plan for stable deliveries through 2028, and ask what refills storage after that."
+   },
+   {
+    "who": "Arizona cities and industry",
+    "text": "Near term shortage eases if the Legislature ratifies; years three to ten stay exposed."
+   },
+   {
+    "who": "Water rights investors",
+    "text": "The failed price talks with Imperial show senior farm water is still not for sale on these terms."
+   },
+   {
+    "who": "Reuse and storage suppliers",
+    "text": "Two years of drawing down reserves strengthens the case for local supply projects."
+   }
+  ],
+  "sources": [
+   {
+    "name": "The Center Square via Wyoming News Now, Dec 9, 2026",
+    "url": "https://www.wyomingnewsnow.tv/news/national/colorado-river-lower-basin-agreement-takes-key-step/article_901d20a3-572a-530a-a89d-bd1edfebc225.html"
+   },
+   {
+    "name": "Wisevoter, with Los Angeles Times reporting, Dec 9, 2026",
+    "url": "https://wisevoter.com/world/us/ca/2026/12/09/metropolitan-water-district-colorado-river-cuts"
+   },
+   {
+    "name": "ByteWire News, Dec 10, 2026",
+    "url": "https://bytewire.news/metropolitan-water-district-board-votes-to-absorb-90-of-californias-colorado-river-cut/"
+   },
+   {
+    "name": "The Daily Scrum News, Dec 9, 2026",
+    "url": "https://www.thedailyscrumnews.com/metropolitan-water-district-votes-to-contribute-water-to-help-stabilize-the-colorado-river-system/"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "The operating rules that governed the river since 2007, and the drought plans added in 2019, expire at the end of this year. Reclamation published its replacement on July 31 and Interior Secretary Doug Burgum signed the decision in August. For 2027 and 2028 it adopts a cut the Lower Basin states proposed themselves: 760,000 acre-feet a year from Arizona, 440,000 from California and 50,000 from Nevada, 1.25 million in all.",
+      "California's piece was the hard part. In early December Arizona's negotiator said the Imperial Irrigation District, the river's largest user, was not part of the draft, which left most or all of the state's share to Metropolitan. Its board had not yet agreed to that. This week it did."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "The new cut is about four times the last one. In July Metropolitan agreed to leave up to 200,000 acre-feet in Lake Mead during 2026, and the federal government pays $325 an acre-foot for it, up to $65 million.",
+      "The cushion is large. A year ago Metropolitan said it expected to end 2025 with 3.8 million acre-feet in storage, matching its record, and that the Colorado River and the State Water Project together supply half the water used in Southern California. The reservoir it is helping is in worse shape. Lake Mead stood at 1,041.5 feet on December 8. Reclamation's November study put it near 1,022 feet in June 2028 in its most likely case and 994 feet in its low case."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "Arizona has the most at stake. The river supplies 36% of the state's water, and under strict priority its junior rights are cut first. The deal spares Phoenix and Tucson cities, tribes and industry from the full shortage for now. Governor Katie Hobbs said the state still faces potentially devastating cuts when the two years end.",
+      "Inside California, Metropolitan's 26 member agencies carry the risk that storage runs down before a longer deal is signed. General Manager Shivaji Deshmukh warned the district may not be able to make similar contributions in future droughts."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "The plan is due to take effect January 1, 2027. The federal deadline for the states to sign on is the end of the year, and Arizona's next regular session opens January 11, so meeting the date would take a special session. Buschatzke has said the details may be finished afterward if all sides agree in concept first. Metropolitan's contribution also depends on conditions it had yet to spell out in the reports we reviewed. After 2028, without a new agreement, the cuts go by seniority."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "DLA Piper, Aug 2026",
+     "url": "https://www.dlapiper.com/en/insights/publications/2026/08/new-federal-framework-charts-the-colorado-rivers-next-decade"
+    },
+    {
+     "name": "KJZZ via KSUT, Dec 4, 2026",
+     "url": "https://www.ksut.org/news/2026-12-04/arizona-moves-toward-finalizing-colorado-river-agreement-but-uncertainty-in-california-remains"
+    },
+    {
+     "name": "The Cool Down via Yahoo News, Jul 18, 2026",
+     "url": "https://uk.news.yahoo.com/feds-pay-65-million-keep-010200499.html"
+    },
+    {
+     "name": "Metropolitan Water District, Dec 1, 2025",
+     "url": "https://www.mwdh2o.com/press-releases/metropolitan-issues-statement-on-state-s-initial-state-water-project-allocation/"
+    },
+    {
+     "name": "Reservoir Bench, Reclamation November 2026 24 Month Study",
+     "url": "https://reservoirbench.com/projections/"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "sector": "Capital",
+   "region": "Kuwait",
+   "headline": "Acwa closes $3.66 billion of financing for Kuwait's largest independent power and desalination plant",
+   "text": "Saudi developer Acwa told the Saudi Exchange on December 10 that it has closed SAR 13.74 billion of debt for Az-Zour North phases 2 and 3, about 100 km south of Kuwait City. Fifteen lenders are in, including Saudi EXIM, National Bank of Kuwait, Kuwait Finance House, First Abu Dhabi Bank, J.P. Morgan, MUFG, Standard Chartered and ICBC, and the loan runs a little over 28 years. The plant will make 545,500 cubic metres of water a day by reverse osmosis and more than 2,700 megawatts of gas fired power. Kuwait's electricity and water ministry buys all of it for 25 years.",
+   "why": "It is the second Gulf desalination financing this week, after EtihadWE's $400 million in Fujairah, and it makes twice as much water.",
+   "sources": [
+    {
+     "name": "Maaal, Dec 10, 2026",
+     "url": "https://maaal.com/en/news/details/acwa-power-achieves-financial-close-for-kuwaits-az-zour/"
+    },
+    {
+     "name": "SaudiGulf Projects, Dec 2026",
+     "url": "https://www.saudigulfprojects.com/2026/12/az-zour-north-phase-2-3-iwpp-financial-close-3-66-billion-acwa-kuwait/"
+    },
+    {
+     "name": "Smart Water Magazine, Feb 4, 2026",
+     "url": "https://smartwatermagazine.com/news/acwa-power/acwa-power-consortium-secures-41bn-deal-kuwait-az-zour-north-iwpp-project"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "This plant took more than four years to reach its money. Kuwait's partnership authority, KAPP, asked for qualifications in July 2022, shortlisted five bidders in December 2023 and issued the request for proposals in March 2024. Acwa and Gulf Investment Corporation signed a letter of agreement in August 2025 and the full energy conversion and water purchase agreement in February 2026.",
+       "Acwa also bought its way in next door. On January 6 it completed the purchase of Engie's 18% indirect stake in Az-Zour North phase 1, part of a wider purchase of Engie's assets in Kuwait and Bahrain."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The first phase at the site is rated at 1.6 gigawatts and 486,000 cubic metres of water a day. The new phases add more of both: over 2.7 gigawatts and 545,500 cubic metres, or 120 million imperial gallons a day.",
+       "Debt of $3.66 billion sits against a project value that Acwa put above $4 billion in February, so lenders are carrying most of it. The EtihadWE plant financed on December 8 is water only: $400 million for 272,760 cubic metres a day. The two cannot be compared on price, because most of what Kuwait is buying is a power station."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "The state carries the most. KAPP holds 60% of the project, Acwa and Gulf Investment Corporation share 40%, and the ministry takes all the output. Half of the total shares are due to be offered to Kuwaiti citizens once the plant is running and listed on the local exchange.",
+       "Six of the fifteen lenders are Kuwaiti banks and three are Chinese. SEPCO-III leads construction, GE Vernova supplies and services the gas turbines, and Acwa Operations runs the plant for the full term. Kuwait is also one of the world's most water stressed countries on the World Resources Institute's ranking, so the buyer needs the water."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "KAPP said in August 2025 that commercial operation was targeted for mid 2028. Neither notice of the financing we reviewed repeats a start date, and the purchase agreement came six months after that target was set, so the schedule is the first thing to watch. The share offering follows full operation."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "MEES, Jan 9, 2026",
+      "url": "https://www.mees.com/2026/1/9/news-in-brief/acwa-power-completes-al-zour-power-purchase/d6d7e330-ed66-11f0-ac5c-e967626313c4"
+     },
+     {
+      "name": "AGBI, Aug 2025",
+      "url": "https://www.agbi.com/utilities/2025/08/kuwait-awards-3bn-contract-for-power-and-water-plant/"
+     },
+     {
+      "name": "World Resources Institute, Aqueduct",
+      "url": "https://www.wri.org/insights/highest-water-stressed-countries"
+     },
+     {
+      "name": "EtihadWE via Mid-East.info, Dec 8, 2026",
+      "url": "https://mid-east.info/etihadwe-achieves-financial-close-on-400-million-fujairah-desalination-project/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "sector": "Capital",
+   "region": "Emerging markets",
+   "headline": "World Bank's IFC backs two water companies with equity as 18 more countries sign water compacts",
+   "text": "The International Finance Corporation led a $125 million equity round in Dubai based Metito Utilities, joined by The Arab Energy Fund and Zamil, the World Bank Group said December 9 at the UN Water Conference. It also joined Norfund, WaterEquity and India's VA Tech WABAG in a platform putting more than $100 million of equity into Indian municipal water projects, aimed at up to 800 million litres a day of treatment. Eighteen countries, among them Egypt, Morocco, Nigeria and Kazakhstan, signed compacts setting water targets and reforms, taking the total to 37.",
+   "why": "Equity lets operators borrow more to build. The bank says these two deals alone could support more than $1 billion of water assets.",
+   "sources": [
+    {
+     "name": "World Bank Group, Dec 9, 2026",
+     "url": "https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs"
+    },
+    {
+     "name": "GazeWire, from WAM, Dec 10, 2026",
+     "url": "https://gazewire.com/economy/housing-and-infrastructure/ifc-leads-us-125m-equity-raise-for-metito-utilities-water-expansion"
+    },
+    {
+     "name": "Water and Wastewater Asia, Dec 10, 2026",
+     "url": "https://waterwastewaterasia.com/wabag-ifc-norfund-and-waterequity-launch-100m-water-investment-platform-in-india/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Metito Utilities changed hands in January 2025, when The Arab Energy Fund, Zamil Group and the Ghandour family bought 100% of it for an undisclosed price. It develops and runs water concessions, more than 40 of them by its own count, from Dubai's first wastewater partnership to bulk water for Kigali, Rwanda.",
+       "The Indian platform has been in the works since a non binding term sheet in March 2025. WABAG's board approved it on December 7 and the partners signed in Abu Dhabi two days later."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Ten development banks approved $24.6 billion for water in 2025, up 26% from 2024's $19.6 billion, according to their second joint report. The need is far larger: the UN Secretary General put the funding gap at $130 billion a year this week.",
+       "Against that, $225 million of equity is small, but it is meant to carry debt. The Indian platform expects $100 million of equity to support more than $700 million of projects. IFC's managing director, Makhtar Diop, argued at the conference that equity can mobilise far more money than lending directly."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "WABAG has the clearest upside and a stake of its own. It will invest up to $26.5 million for as much as 26% of the platform, and it is the exclusive builder and long term operator. Its returns then depend on Indian cities paying on time.",
+       "At Metito, Arab Energy Fund and Zamil put in more money alongside IFC, and the cash goes to new concessions, projects already committed to and plants under construction. For the 18 governments, the compacts name the policy and utility reforms that investors will look at first."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The Indian platform company has not been incorporated yet, and WABAG has not named its first projects. The target is 800 million litres a day within five years. The World Bank also presented 25 public private water projects to investors in Abu Dhabi. Its Water Forward program aims to reach more than 1 billion people with its partners by 2030. The conference ends today."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Metito, Jan 8, 2025",
+      "url": "https://www.metito.com/news-detail/the-arab-energy-fund-led-consortium-completes-the-acquisition-of-metito-utilities/"
+     },
+     {
+      "name": "Business Upturn, Dec 7, 2026",
+      "url": "https://businessupturn.com/finance/stock-market/va-tech-wabag-board-approves-municipal-water-platform-with-norfund-to-invest-up-to-26-52-million/"
+     },
+     {
+      "name": "European Investment Bank, Jul 1, 2025",
+      "url": "https://www.eib.org/press/news/development-banks-committed-usd19-6-billion-to-water-projects-in-2024"
+     },
+     {
+      "name": "The National, Dec 9, 2026",
+      "url": "https://www.thenationalnews.com/business/economy/2026/12/09/water-investment-must-deliver-financial-returns-business-leaders-tell-un-summit/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "dragos",
+   "sector": "Security",
+   "region": "United States",
+   "headline": "Summer hacks on more than 100 US water utilities needed no passwords, Dragos finds",
+   "text": "The security firm Dragos said December 9 that one group, which it calls Struvite, changed settings and locked operators out of more than 2,000 industrial controllers at over 100 utilities between July 26 and 31. A second, quieter wave used malware named Turntag, which can alter equipment reachable from the internet without stolen logins or software flaws. It reached water, oil and gas and electric sites in more than two dozen countries. Minnesota towns issued boil water notices or used backups; there is no evidence of dangerous water. Dragos does not tie the group to any country.",
+   "why": "The weakness is exposure. Taking controllers off the open internet costs little next to losing control of a plant.",
+   "sources": [
+    {
+     "name": "Reuters via WHTC, Dec 9, 2026",
+     "url": "https://whtc.com/2026/12/09/hackers-behind-summer-water-utility-intrusions-used-automated-low-sophistication-malware-cybersecurity-firm-says/"
+    },
+    {
+     "name": "NPR via WVXU, Dec 9, 2026",
+     "url": "https://www.wvxu.org/news-from-npr/2026-12-09/hacks-on-water-facilities-more-widespread-than-previously-thought-new-research-finds"
+    }
+   ]
+  },
+  {
+   "id": "aquafortus",
+   "sector": "Energy",
+   "region": "Texas, US",
+   "headline": "Aquafortus raises $17 million to turn Permian oilfield brine into usable water",
+   "text": "The Houston company's Series B, announced December 9, was led by New Zealand's Icehouse Ventures and deep tech firm DCVC, with HAL Labs and K1W1. A final close expected in January could take it to $25 million. Its process uses solvents instead of heat to pull fresh water from very salty brine. The money pays for mobile units of 500 barrels a day at Permian sites; a 20,000 barrel a day plant for an unnamed global oil major is planned for 2027.",
+   "why": "Two days after a federal study warned disposal limits could cut Permian output, this tests whether hypersaline water can be treated at scale.",
+   "sources": [
+    {
+     "name": "Aquafortus via PR Newswire, Dec 9, 2026",
+     "url": "https://www.prnewswire.com/news-releases/aquafortus-raises-17-million-series-b-to-turn-the-hardest-industrial-brines-into-new-water-starting-in-the-permian-302961432.html"
+    }
+   ]
+  },
+  {
+   "id": "cincinnati",
+   "sector": "Utilities",
+   "region": "Ohio, US",
+   "headline": "Cincinnati approves five years of 9.5% water rate increases to replace lead pipes and remove PFAS",
+   "text": "The City Council voted 5 to 2 on December 9 for annual increases of 9.5% from January 1, 2027 through 2031 at Greater Cincinnati Water Works, which serves 1.1 million customers. The average single family home pays about $45 more each year. The utility says the money is needed for federal mandates on lead lines and PFAS. The senior and disabled veteran discount rises from 25% to 35%, and a new 15% discount will cover households at or below half of area median income. One member had proposed a single increase of 2% to 3% instead.",
+   "why": "It is the second large Ohio system to raise rates this week, after Columbus, and it ties five years of increases directly to federal rules.",
+   "sources": [
+    {
+     "name": "Cincinnati Public Radio, WVXU, Dec 9, 2026",
+     "url": "https://www.wvxu.org/politics/2026-12-07/cincinnati-council-approves-water-rate-increase-expands-payment-assistance"
+    }
+   ]
+  },
+  {
+   "id": "aquifer",
+   "sector": "Regulation",
+   "region": "West Africa",
+   "headline": "Four West African states sign a pact to manage an aquifer that supplies more than 20 million people",
+   "text": "Senegal, The Gambia, Guinea-Bissau and Mauritania signed a cooperation agreement on December 9 in Abu Dhabi for the Senegalo-Mauritanian Aquifer Basin, which covers 331,450 square kilometres. It creates a joint basin organisation, shared data and common monitoring and planning. The World Bank says it is the first agreement of its kind in West Africa and the seventh worldwide devoted to groundwater that crosses borders. The four had signed a joint declaration of intent in September 2021.",
+   "why": "The capitals Dakar and Bissau both depend on this groundwater, so lenders to either city now have a counterpart for managing it.",
+   "sources": [
+    {
+     "name": "World Bank Group, Dec 9, 2026",
+     "url": "https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs"
+    },
+    {
+     "name": "Senego, Dec 9, 2026 (French)",
+     "url": "https://senego.com/eau-le-senegal-la-gambie-la-guinee-bissau-et-la-mauritanie-signent-un-accord-historique-a-abu-dhabi_2033291.html"
+    },
+    {
+     "name": "Down To Earth, 2021",
+     "url": "https://www.downtoearth.org.in/news/africa/in-a-first-4-west-african-countries-commit-to-cooperate-on-senegalo-mauritanian-aquifer-basin-79463"
+    }
+   ]
+  }
+ ],
+ "spotlight": {
+  "company": {
+   "week_of": "Week of December 7",
+   "name": "Veralto",
+   "headline": "Veralto buys its way deeper into water testing and treatment while lifting its 2026 outlook",
+   "figs": [
+    {
+     "v": "$1.51B",
+     "l": "Q3 sales, up 7.5%"
+    },
+    {
+     "v": "$1.1B",
+     "l": "Spent on four acquisitions in 2026"
+    }
+   ],
+   "body": "Veralto, a water quality and product quality group, reported third quarter sales of $1.509 billion, up 7.5%, with core sales up 5.1%. Its Water Quality segment grew total sales 9.8% and core sales 6.4%. Adjusted earnings rose 19.2% to $1.18 a share and free cash flow was $304 million. This year it has deployed $1.1 billion on four acquisitions, In-Situ, GlobalVision, Alfaa UV and Cleanwater1, the last closing on October 5, and bought back $550 million of stock. It raised full year adjusted earnings guidance to $4.49 to $4.52 a share and expects fourth quarter core growth of 5.5% to 6.5%. Jennifer Honeycutt is president and chief executive.",
+   "sources": [
+    {
+     "name": "Veralto Q3 2026 results (SEC exhibit), Oct 29, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001967680/000196768026000047/vlto-20261029xex991.htm"
+    }
+   ]
+  },
+  "leader": {
+   "week_of": "Week of December 7",
+   "name": "Matthew Pine",
+   "role": "President and chief executive, Xylem",
+   "figs": [
+    {
+     "v": "$2.3B",
+     "l": "Q3 orders, up 10% organic"
+    },
+    {
+     "v": "About 9%",
+     "l": "Revenue in two units Xylem plans to sell"
+    }
+   ],
+   "body": "Pine became chief executive of Xylem, the pumps, treatment and metering group, in January 2024, after four years as chief operating officer and earlier roles at United Technologies, Vestas, Lennox and Trane. In October he reshaped the company: Xylem plans to sell Applied Water International and Specialty Flow Control, about 9% of revenue but under 5% of EBITDA, and from January 1, 2027 will run three segments, Treatment and Services, Flow Solutions, and Measurement and Analytics, putting more money into data centers and microelectronics. Third quarter orders rose 10% organically to $2.3 billion and data center orders in Applied Water rose over 200%, but revenue was flat organically as utilities delayed projects and metering purchases. Xylem cut 2026 adjusted earnings guidance to $5.40 to $5.45 a share, and the stock fell about 19% after the report. Pine said the timing of large project conversion will set the growth pace into 2027.",
+   "sources": [
+    {
+     "name": "Xylem Q3 2026 results via Finviz, Oct 27, 2026",
+     "url": "https://finviz.com/news/408570/xylem-reports-third-quarter-2026-results-and-announces-strategic-actions-to-accelerate-growth"
+    },
+    {
+     "name": "StockStory, Oct 29, 2026",
+     "url": "https://stockstory.org/us/stocks/nyse/xyl/news/earnings-call/xyl-q3-deep-dive-portfolio-reshaping-and-delayed-utility-spending-drive-guidance-revision"
+    },
+    {
+     "name": "Xylem, executive leadership",
+     "url": "https://www.xylem.com/en-us/about/executive-leadership/matthew-pine/"
+    }
+   ]
+  },
+  "supplier": {
+   "week_of": "Week of December 7",
+   "name": "Kemira",
+   "kicker": "Water treatment chemicals and industrial water services",
+   "headline": "Kemira buys its way into US water services while raw material costs squeeze its margins",
+   "figs": [
+    {
+     "v": "€2.8B",
+     "l": "2025 revenue"
+    },
+    {
+     "v": "15.9%",
+     "l": "Q3 operative EBITDA margin, from 20.0%"
+    }
+   ],
+   "body": [
+    "Kemira, based in Helsinki with about 4,900 employees, makes the chemicals that municipal and industrial plants use to treat water, along with chemistry for pulp, packaging and paper. Its Water Solutions segment covers drinking water, wastewater and industrial water, and it has set out to double its water revenue.",
+    "The route is acquisitions, mostly in North America. It agreed to buy Nebraska based Water Engineering for about $150 million in 2025, moving from selling chemicals into running boiler, cooling tower and wastewater programs for food, manufacturing and healthcare plants. In 2026 it added ANMAC in California, Clear Water Technologies and Italy's REPUR, which reactivates activated carbon, and closed Germany's SIDRA Wasserchemie in October.",
+    "Margins are the problem. Third quarter revenue rose 3% to €708.9 million, mainly from acquisitions, but operative EBITDA fell 18% to €112.8 million as raw material and logistics costs rose after the Middle East conflict. Water Solutions' margin slipped to 19.7% from 23.1%. Kemira expects about €100 million of extra costs this year and to recover roughly half through price increases, and kept 2026 guidance of €2.6 to €3.0 billion of revenue."
+   ],
+   "why": "Kemira sells treatment chemicals to utilities and industry, so its pricing flows into their chemical budgets. Watch whether price increases catch up with costs in 2027.",
+   "sources": [
+    {
+     "name": "Kemira Q3 2026 interim report via Inderes, Oct 23, 2026",
+     "url": "https://www.inderes.fi/releases/kemira-oyjs-january-september-2026-interim-report-revenue-increased-mainly-driven-by-acquisitions-profitability-burdened-by-high-raw-material-costs"
+    },
+    {
+     "name": "Kemira, Jul 23, 2026",
+     "url": "https://www.kemira.com/news-and-stories/newsroom/releases/kemira-acquires-the-business-of-anmac-water-treatment-service-inc/"
+    },
+    {
+     "name": "WWD, Sep 16, 2025",
+     "url": "https://www.wwdmag.com/wastewater-treatment/news/55317008/kemira-kemira-enters-industrial-water-treatment-services-with-150m-water-engineering-acquisition"
+    },
+    {
+     "name": "Water Online, Jun 16, 2026",
+     "url": "https://www.wateronline.com/doc/kemira-acquires-the-business-of-clear-water-technologies-llc-0001"
+    }
+   ]
+  },
+  "innovation": {
+   "week_of": "Week of December 7",
+   "name": "University of Queensland",
+   "headline": "Queensland's reusable PFAS sorbents get a commercial partner in Onterris",
+   "figs": [
+    {
+     "v": ">95%",
+     "l": "Capture of some ultra short chain PFAS, in the lab"
+    },
+    {
+     "v": "2",
+     "l": "Sorbents licensed to Onterris"
+    }
+   ],
+   "body": "The smallest PFAS molecules slip past many filters, and biosolids are dirty enough to foul ordinary sorbents. Cheng Zhang, a polymer chemist at the University of Queensland's Australian Institute for Bioengineering and Nanotechnology, has developed a material for each problem: one for wastewater and industrial water, and a magnetic resin for complex waste such as biosolids. Both can be regenerated and reused. In studies they captured more than 95% of some ultra short chain PFAS. UniQuest, the university's commercial arm, has licensed both to Onterris, a New York listed environmental services company, which also names drug and semiconductor manufacturing as markets. So far the results come from laboratory tests and small columns; scale up and validation come next. The resin is also in a separate three year, A$7 million trial at Australian treatment plants, announced in 2025.",
+   "sources": [
+    {
+     "name": "University of Queensland via National Tribune, Dec 10, 2026",
+     "url": "https://nationaltribune.com.au/uq-technologies-target-stubborn-forever-chemicals-in-water-and-waste"
+    },
+    {
+     "name": "University of Queensland AIBN, Sep 22, 2025",
+     "url": "https://aibn.uq.edu.au/article/2025/09/uq-magnet-tech-offers-hope-pfas-removal-water-treatment"
+    }
+   ]
+  },
+  "investor": {
+   "week_of": "Week of November 30",
+   "name": "PureTerra Ventures",
+   "headline": "An Amsterdam venture firm built only for water, now raising a €150 million second fund",
+   "figs": [
+    {
+     "v": "€150M",
+     "l": "Fund II target"
+    },
+    {
+     "v": "€73M",
+     "l": "Fund I, 14 companies backed"
+    }
+   ],
+   "body": "PureTerra Ventures was founded in Amsterdam in 2017 by Job van Schelven, Gijsbert De Bruin, Alexander Crowell and Nic Pannekeet, and calls itself the only Dutch fund focused entirely on water. Its first fund closed at €73 million and backed 14 companies in treatment, monitoring, recycling and efficiency. Fund II, launched in January with a €10 million cornerstone commitment from Invest-NL, targets €150 million for advanced treatment, reuse and resource recovery, including lithium and phosphorus, at industrial sites from factories to chip plants. In October the European Investment Fund committed €30 million under InvestEU. Beyond capital it connects startups with utilities, corporates and regulators, including channels into China's water sector.",
+   "sources": [
+    {
+     "name": "Tech Funding News, Jan 16, 2026",
+     "url": "https://techfundingnews.com/amsterdams-pureterra-ventures-launches-150m-watertech-fund-ii-invest-nl/"
+    },
+    {
+     "name": "Invest-NL, Jan 15, 2026",
+     "url": "https://invest-nl.nl/en/news/10-million-for-pureterra-ventures-to-scale-water-innovations"
+    },
+    {
+     "name": "ESG Today, Oct 28, 2026",
+     "url": "https://www.esgtoday.com/pureterra-scores-e30-million-commitment-for-new-water-sustainability-venture-fund-from-eif/"
+    }
+   ]
+  }
+ },
+ "capital": {
+  "intro": "Acwa's $3.66 billion for Kuwait leads a week in which Gulf desalination and World Bank equity did most of the dealing. Fifteen lenders, six of them Kuwaiti, are funding a plant whose output the state buys for 25 years.",
+  "intro_source": {
+   "name": "Maaal, Dec 10, 2026",
+   "url": "https://maaal.com/en/news/details/acwa-power-achieves-financial-close-for-kuwaits-az-zour/"
+  },
+  "deals": [
+   {
+    "date": "Dec 10, 2026",
+    "deal": "Financial close on Az-Zour North phases 2 and 3, Kuwait, power and 545,500 m³ a day of desalination",
+    "who": "Acwa, Gulf Investment Corporation; 15 lenders",
+    "value": "$3.66B",
+    "source": {
+     "name": "Maaal",
+     "url": "https://maaal.com/en/news/details/acwa-power-achieves-financial-close-for-kuwaits-az-zour/"
+    }
+   },
+   {
+    "date": "Dec 9, 2026",
+    "deal": "Growth equity round in Metito Utilities",
+    "who": "IFC, The Arab Energy Fund, Zamil",
+    "value": "$125M",
+    "source": {
+     "name": "World Bank Group",
+     "url": "https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs"
+    }
+   },
+   {
+    "date": "Dec 9, 2026",
+    "deal": "Equity platform for Indian municipal water partnerships",
+    "who": "VA Tech WABAG, IFC, Norfund, WaterEquity",
+    "value": "$100M+",
+    "source": {
+     "name": "Water and Wastewater Asia",
+     "url": "https://waterwastewaterasia.com/wabag-ifc-norfund-and-waterequity-launch-100m-water-investment-platform-in-india/"
+    }
+   },
+   {
+    "date": "Dec 9, 2026",
+    "deal": "Series B for oilfield and industrial brine treatment",
+    "who": "Aquafortus; Icehouse Ventures, DCVC",
+    "value": "$17M",
+    "source": {
+     "name": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/aquafortus-raises-17-million-series-b-to-turn-the-hardest-industrial-brines-into-new-water-starting-in-the-permian-302961432.html"
+    }
+   },
+   {
+    "date": "Dec 8, 2026",
+    "deal": "Financial close on the Riwaa (Fujairah I) desalination plant, 60 million gallons a day",
+    "who": "EtihadWE; Standard Chartered, HSBC, National Bank of Fujairah, RAKBANK, Emirates Development Bank",
+    "value": "$400M",
+    "source": {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/fujairah/etihadwe-secures-400m-financing-for-fujairah-desalination-plant-1.500775862"
+    }
+   },
+   {
+    "date": "Dec 8, 2026",
+    "deal": "Water financing secured ahead of the UN Water Conference",
+    "who": "UAE financial, development and philanthropic institutions",
+    "value": "$43.2B",
+    "source": {
+     "name": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/uae/environment/432-billion-financing-secured-un-water-conference"
+    }
+   },
+   {
+    "date": "Dec 4, 2026",
+    "deal": "Willoughby submain sewer upgrade contract",
+    "who": "Sydney Water; Gamuda and McConnell Dowell joint venture",
+    "value": "A$140M",
+    "source": {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/sydney-water-awards-a140-million-willoughby-submain-upgrade-to-gamuda-and-mcconnell-dowell-joint-venture"
+    }
+   },
+   {
+    "date": "Dec 3, 2026",
+    "deal": "State grants for water supply and infrastructure to 18 large systems",
+    "who": "Texas Water Development Board",
+    "value": "$579.9M",
+    "source": {
+     "name": "Texas Water Development Board, Dec 3, 2026",
+     "url": "https://www.einpresswire.com/article/960548724/texas-water-development-board-approves-579-911-984-in-water-supply-and-infrastructure-grants"
+    }
+   }
+  ],
+  "firm": {
+   "name": "Audax Private Equity",
+   "type": "Middle market private equity, buy and build",
+   "base": "Boston",
+   "headline": "Audax builds a water controls platform one regional shop at a time through SJE",
+   "figs": [
+    {
+     "v": "$19.5B",
+     "l": "Assets under management, Jan 2026"
+    },
+    {
+     "v": "180+",
+     "l": "Platforms since 1999"
+    }
+   ],
+   "body": "Audax, founded in 1999 with offices in Boston, San Francisco, New York, London and Hong Kong, calls itself a first generation buy and build firm and passed its 1,500th add-on acquisition this year. Its water bet is SJE, a maker of liquid level and pump controls sold as CSI Controls, PRIMEX and SJE Rhombus to municipalities, industry and homeowners, in which Audax took a majority stake in June 2021. Since then SJE has added regional panel and automation shops: Wilson Controls of New Hampshire in September and, on November 30, Piedmont Automation and Industrial Control Panels of Winston-Salem, North Carolina. Terms of these deals were not disclosed.",
+   "sources": [
+    {
+     "name": "Audax Private Equity, May 2026",
+     "url": "https://audaxprivateequity.com/news/audax-private-equity-completes-1500th-add-on-acquisition"
+    },
+    {
+     "name": "Audax Private Equity, Jun 2021",
+     "url": "https://audaxprivateequity.com/news/audax-private-equity-acquires-sj-electro-systems"
+    },
+    {
+     "name": "Business News Today, Dec 4, 2026",
+     "url": "https://business-news-today.com/audax-backed-sje-acquires-piedmont-automation-as-us-water-infrastructure-modernisation-creates-new-growth-opportunities/"
+    }
+   ]
+  }
+ },
+ "watchlist": [
+  {
+   "ticker": "XYL",
+   "name": "Xylem",
+   "seg": "Pumps, treatment, metering",
+   "note": "Air Selangor adds its acoustic leak sensors"
+  },
+  {
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "seg": "Treatment chemistry",
+   "note": "High-Tech water for fabs and data centers"
+  },
+  {
+   "ticker": "VIE (Paris)",
+   "name": "Veolia",
+   "seg": "Utilities and water technology",
+   "note": "Buying 90% of Chinese membrane maker N-Tech"
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto",
+   "seg": "Water quality and testing",
+   "note": "$1.1B on four deals in 2026; guidance raised"
+  },
+  {
+   "ticker": "AWK",
+   "name": "American Water Works",
+   "seg": "Regulated utility",
+   "note": "Missouri unit seeks new rate rise for $1.6B plan"
+  },
+  {
+   "ticker": "WTRG",
+   "name": "Essential Utilities",
+   "seg": "Regulated utility",
+   "note": "Being acquired by American Water"
+  },
+  {
+   "ticker": "HTO",
+   "name": "H2O America",
+   "seg": "Regulated utility",
+   "note": "Texas expansion through Quadvest"
+  },
+  {
+   "ticker": "CWT",
+   "name": "Watermark Utilities",
+   "seg": "Regulated utility",
+   "note": "Closed Nexus Nevada and Oregon systems Dec 1"
+  },
+  {
+   "ticker": "PNR",
+   "name": "Pentair",
+   "seg": "Residential and commercial",
+   "note": "Pool and water treatment"
+  },
+  {
+   "ticker": "WTS",
+   "name": "Watts Water",
+   "seg": "Building water systems",
+   "note": "Flow control inside buildings"
+  },
+  {
+   "ticker": "BMI",
+   "name": "Badger Meter",
+   "seg": "Smart metering",
+   "note": "Utility metering and software"
+  },
+  {
+   "ticker": "MWA",
+   "name": "Mueller Water Products",
+   "seg": "Valves, hydrants, pipe",
+   "note": "Aging network replacement"
+  },
+  {
+   "ticker": "ERII",
+   "name": "Energy Recovery",
+   "seg": "Desalination energy recovery",
+   "note": "Backlog over $60M; guidance still suspended"
+  },
+  {
+   "ticker": "6370 (Tokyo)",
+   "name": "Kurita Water",
+   "seg": "Chemistry and services",
+   "note": "Ultrapure water; new India joint venture"
+  },
+  {
+   "ticker": "PHO, CGW, FIW",
+   "name": "Water ETFs",
+   "seg": "Funds",
+   "note": "Invesco and First Trust water baskets"
+  }
+ ],
+ "atlas": {
+  "stress": {
+   "title": "A quarter of humanity lives in extremely water stressed countries",
+   "intro": "Twenty five countries, home to one quarter of the world's population, use more than 80% of their renewable water supply every year. Even a short drought puts them at risk of running out.",
+   "regions": [
+    {
+     "name": "Middle East and North Africa",
+     "pct": 83,
+     "note": "Rises to 100% by 2050"
+    },
+    {
+     "name": "South Asia",
+     "pct": 74,
+     "note": "India carries most of the exposure"
+    }
+   ],
+   "regions_label": "Share of population exposed to extremely high water stress",
+   "facts": [
+    {
+     "v": "4 billion",
+     "l": "People facing high water stress at least one month a year"
+    },
+    {
+     "v": "$70T",
+     "l": "GDP exposed to high water stress by 2050, 31% of the world total"
+    },
+    {
+     "v": "60%",
+     "l": "Irrigated agriculture facing extremely high water stress"
+    }
+   ],
+   "hotspots": "Most stressed: Bahrain, Cyprus, Kuwait, Lebanon, Oman and Qatar. India, Mexico, Egypt and Turkey hold over half of the GDP exposed by 2050.",
+   "sources": [
+    {
+     "name": "WRI Aqueduct",
+     "url": "https://www.wri.org/insights/highest-water-stressed-countries"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/world-resources-institute-wri/25-countries-housing-one-quarter-population-face-extremely-high"
+    }
+   ]
+  },
+  "demand": {
+   "title": "Demand keeps climbing as the world adds two billion people",
+   "intro": "Global water demand has more than doubled since 1960 and has grown by just under 1% a year since the 1980s. The UN expects the population to rise from 8.2 billion in 2024 to a peak of about 10.3 billion in the mid 2080s.",
+   "pop": [
+    {
+     "y": "2024",
+     "v": 8.2
+    },
+    {
+     "y": "Mid 2080s peak",
+     "v": 10.3
+    },
+    {
+     "y": "2100",
+     "v": 10.2
+    }
+   ],
+   "facts": [
+    {
+     "v": "+20 to 25%",
+     "l": "Global water demand growth by 2050"
+    },
+    {
+     "v": "+163%",
+     "l": "Sub-Saharan Africa demand growth by 2050"
+    },
+    {
+     "v": "40%",
+     "l": "Shortfall of freshwater supply against demand by 2030 under current trends"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UN World Population Prospects 2024",
+     "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "World Economic Forum",
+     "url": "https://www.weforum.org/stories/2023/08/countries-extremely-high-water-stress/"
+    },
+    {
+     "name": "UN concept paper citing UN WWDR 2024",
+     "url": "https://sdgs.un.org/sites/default/files/2026-09/26-01371%20ATT%20Concept%20Paper%20UNWC_IDB.pdf"
+    },
+    {
+     "name": "Global Commission on the Economics of Water via WEF",
+     "url": "https://www.weforum.org/stories/2023/03/global-freshwater-demand-will-exceed-supply-40-by-2030-experts-warn/"
+    }
+   ]
+  },
+  "infra": {
+   "title": "The pipes are the biggest bill",
+   "items": [
+    {
+     "v": "$625B",
+     "l": "US drinking water needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's 7th DWINSA",
+      "url": "https://www.pew.org/en/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "$630.1B",
+     "l": "US wastewater and stormwater needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's Clean Watersheds Needs Survey",
+      "url": "https://www.pew.org/pl/research-and-analysis/articles/2024/09/05/water-system-upgrades-could-require-more-than-$1-trillion-over-next-20-years"
+     }
+    },
+    {
+     "v": "9.2M",
+     "l": "Lead service lines still in US systems",
+     "s": {
+      "name": "Pew",
+      "url": "https://www.pew.org/ru/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "324B m³",
+     "l": "Freshwater the world loses every year, enough for 280 million people",
+     "s": {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/11/04/world-annual-fresh-water-losses-could-supply-280-million-people"
+     }
+    }
+   ],
+   "note": "Distribution and transmission pipe is the largest single piece of the US drinking water need."
+  },
+  "sectors": [
+   {
+    "name": "Data centers",
+    "fig": "Up to 12%",
+    "l": "Share of US electricity data centers could use by 2028",
+    "line": "Direct cooling water was about 17 billion gallons in 2023; the water behind their power is about 12 times larger.",
+    "s": {
+     "name": "Lawrence Berkeley National Laboratory via Latitude Media",
+     "url": "https://www.latitudemedia.com/news/data-centers-hidden-water-footprint-is-linked-to-the-grid/"
+    }
+   },
+   {
+    "name": "Semiconductors",
+    "fig": "+63%",
+    "l": "Ecolab High-Tech organic growth, Q3",
+    "line": "Ultrapure water and water circularity are now strategic inputs for every new fab.",
+    "s": {
+     "name": "Quartr",
+     "url": "https://quartr.com/events/ecolab-ecl-q3-2026_3eHQ1294"
+    }
+   },
+   {
+    "name": "PFAS destruction",
+    "fig": "$2.65B",
+    "l": "Projected PFAS treatment market by 2030",
+    "line": "The market moves from capturing PFAS to destroying them, led by UV, plasma and supercritical oxidation.",
+    "s": {
+     "name": "Cleantech Group",
+     "url": "https://cleantech.com/release/pfas-destruction-technologies-see-surge-in-innovation-and-investment/"
+    }
+   },
+   {
+    "name": "Desalination and reuse",
+    "fig": "+40%",
+    "l": "Growth in global desalination capacity, 2020 to 2025",
+    "line": "Seawater and reuse now supply cities from the Gulf to Baja California.",
+    "s": {
+     "name": "Aquatech, citing IDRA",
+     "url": "https://www.aquatechtrade.com/news/desalination/energy-efficient-desalination-continues-to-drive-water-security-strategies"
+    }
+   }
+  ],
+  "security": [
+   {
+    "headline": "The UN says the world has entered water bankruptcy",
+    "text": "A UN University report in January argued that groundwater depletion, overallocation and pollution have pushed many basins past the point of recovery, and that \"crisis\" no longer describes it.",
+    "s": {
+     "name": "UN University",
+     "url": "https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy"
+    }
+   },
+   {
+    "headline": "The US and Mexico set Colorado River rules for 2027 and 2028",
+    "text": "The two countries signed a formal agreement in September on new operating guidelines for the river that supplies seven US states and northern Mexico.",
+    "s": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/hub/bucket/HomeLatestHeadlines?page=10"
+    }
+   },
+   {
+    "headline": "The Gulf runs on desalination",
+    "text": "The Middle East and North Africa host over 40% of global desalination capacity, and the Gulf Cooperation Council countries alone hold 33%.",
+    "s": {
+     "name": "IEA",
+     "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination"
+    }
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Dec 8 to 10",
+   "year": "2026",
+   "name": "UN Water Conference",
+   "where": "Abu Dhabi National Exhibition Centre, UAE",
+   "url": "https://sdgs.un.org/conferences/water2026",
+   "start": "2026-12-08"
+  },
+  {
+   "when": "Feb 8 to 11",
+   "year": "2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Houston Marriott Sugar Land, Texas",
+   "url": "https://producedwatersociety.com/annual-events/",
+   "pws": true
+  },
+  {
+   "when": "Mar 9 to 12",
+   "year": "2027",
+   "name": "Aquatech Amsterdam",
+   "where": "RAI Amsterdam, Netherlands",
+   "url": "https://www.aquatechtrade.com/amsterdam"
+  },
+  {
+   "when": "Mar 22",
+   "year": "2027",
+   "name": "World Water Day",
+   "where": "Worldwide",
+   "url": "https://www.unwater.org/"
+  },
+  {
+   "when": "Apr 6 to 8",
+   "year": "2027",
+   "name": "IWA Global Utilities Summit",
+   "where": "Hong Kong",
+   "url": "https://www.iwa-network.org/events/iwa-global-utilities-summit"
+  },
+  {
+   "when": "Apr 11 to 15",
+   "year": "2027",
+   "name": "Produced Water Society, Middle East Edition",
+   "where": "Ad'darah, Dammam, Saudi Arabia",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Apr 19 to 21",
+   "year": "2027",
+   "name": "Produced Water Society 4th Annual African Conference",
+   "where": "Eko Hotel, Lagos, Nigeria",
+   "url": "https://producedwatersociety.com/4th-annual-african-conference/",
+   "pws": true
+  },
+  {
+   "when": "May 24 to 26",
+   "year": "2027",
+   "name": "Global Water Summit",
+   "where": "Prague Hilton Atrium, Czech Republic",
+   "url": "https://www.watermeetsmoney.com/venue"
+  },
+  {
+   "when": "Jun 1 to 2",
+   "year": "2027",
+   "name": "Produced Water Society, UK Edition",
+   "where": "Ardoe House Hotel and Spa, Aberdeen, Scotland",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Jun 13 to 16",
+   "year": "2027",
+   "name": "AWWA ACE27",
+   "where": "San Diego Convention Center, California",
+   "url": "https://ace.awwa.org/"
+  },
+  {
+   "when": "Aug 3 to 5",
+   "year": "2027",
+   "name": "Produced Water Society, Permian Basin",
+   "where": "Bush Convention Center, Midland, Texas",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late August",
+   "year": "2027",
+   "name": "World Water Week",
+   "where": "Stockholm; theme: water for human and planetary health",
+   "url": "https://siwi.org/news/world-water-week-2026-what-five-days-in-stockholm-told-us-about-the-future-of-water"
+  },
+  {
+   "when": "Sep 16 to 17",
+   "year": "2027",
+   "name": "Produced Water Society, Argentina Edition",
+   "where": "Neuquén and Buenos Aires, Argentina",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Sep 25 to 29",
+   "year": "2027",
+   "name": "WEFTEC, WEF centennial",
+   "where": "McCormick Place, Chicago",
+   "url": "https://www.weftec.org"
+  },
+  {
+   "when": "Oct 4 to 8",
+   "year": "2027",
+   "name": "IWRA XX World Water Congress",
+   "where": "Istanbul, Türkiye",
+   "url": "https://www.iwra.org/iwra-xx-world-water-congress-2027"
+  },
+  {
+   "when": "November",
+   "year": "2027",
+   "name": "Produced Water Society, Asia Edition",
+   "where": "Host country and venue to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late Nov or Dec",
+   "year": "2027",
+   "name": "Produced Water Society, UAE Edition",
+   "where": "City, venue and dates to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the wire",
+  "format": "question",
+  "headline": "LA region halves its Colorado River use",
+  "question": {
+   "ask": "Cities take 93% of California's Colorado River cut. A fair split?",
+   "a": "Yes, cities have stored water",
+   "b": "No, farms should share the cut",
+   "fact": "Metropolitan gives up to 818,000 acre-feet over 2027 and 2028."
+  },
+  "points": [
+   "Up to 818,000 acre-feet over two years",
+   "93% of California's required cut",
+   "19M people keep full deliveries"
+  ],
+  "watch": "Arizona's vote on the three state deal.",
+  "caption": "About half as much Colorado River water will flow to Southern California's 19 million people in 2027 and 2028. The Metropolitan Water District voted to take 93% of California's required cut and says stored water avoids rate increases.\n\nFull edition: watercapitalwire.com\n\n#Water #ColoradoRiver #California #Arizona #WaterSupply\n\nCities take 93% of California's Colorado River cut. A fair split? A or B?"
+ },
+ "social_slots": {
+  "afternoon": {
+   "format": "timeline",
+   "kicker": "Afternoon: the capital",
+   "headline": "Kuwait's $3.66B water plant is funded",
+   "timeline": [
+    {
+     "when": "Jul 2022",
+     "what": "Kuwait opens the qualifying round"
+    },
+    {
+     "when": "Aug 2025",
+     "what": "Acwa and GIC sign the letter of agreement"
+    },
+    {
+     "when": "Feb 2026",
+     "what": "State signs to buy all output for 25 years"
+    },
+    {
+     "when": "Dec 2026",
+     "what": "15 lenders close $3.66 billion of debt"
+    }
+   ],
+   "points": [
+    "$3.66B from 15 lenders",
+    "545,500 m³ of water a day",
+    "State buys all output for 25 years"
+   ],
+   "watch": "A firm start date; 2025 target was mid 2028.",
+   "caption": "$3.66 billion is now in place for Kuwait's largest independent power and desalination plant, which will sell all its water to the state. Saudi developer Acwa told the exchange today; J.P. Morgan, MUFG and ICBC are among 15 lenders.\n\nMore: watercapitalwire.com\n\n#Desalination #ProjectFinance #Kuwait #Acwa #Infrastructure"
+  },
+  "evening": {
+   "format": "number",
+   "kicker": "Evening: the world",
+   "headline": "IFC buys into Gulf and Indian water",
+   "stat": {
+    "value": "$125M",
+    "label": "Equity raised by Dubai's Metito Utilities in a round led by the World Bank's IFC"
+   },
+   "points": [
+    "$125M round for Metito Utilities",
+    "$100M+ platform with India's WABAG",
+    "18 countries sign water compacts"
+   ],
+   "watch": "The first Indian cities WABAG signs.",
+   "caption": "$125 million of new equity goes to Dubai's Metito Utilities to build and run water plants across emerging markets. The World Bank's IFC led the round and joined a $100 million platform with India's VA Tech WABAG.\n\nMore: watercapitalwire.com\n\n#Water #IFC #India #Dubai #WaterFinance"
+  }
+ },
+ "place": {
+  "week_of": "Week of December 7",
+  "name": "Hoover Dam",
+  "location": "Black Canyon, Nevada and Arizona border, United States",
+  "art": "hoover-dam.svg",
+  "art_alt": "Illustration of Hoover Dam: a pale concrete arch wall between dark canyon walls, with intake towers on the blue lake behind it",
+  "headline": "The concrete arch that holds Lake Mead and lights the Southwest",
+  "body": [
+   "Hoover Dam rises 726.4 feet from foundation rock to its crest in Black Canyon on the Colorado River, about 30 miles southeast of Las Vegas. Concrete was first poured in June 1933 and last poured in May 1935, and President Franklin D. Roosevelt dedicated it on September 30, 1935. About 3.25 million cubic yards of concrete went into the dam itself.",
+   "The Bureau of Reclamation runs it. Lake Mead behind it holds about 28.9 million acre-feet at full pool, and 17 main turbines give a nameplate capacity of 2,074 megawatts. Power goes to Arizona, Nevada, Los Angeles, Southern California Edison and the Metropolitan Water District of Southern California, which takes the largest share, about 28.5%."
+  ],
+  "facts": [
+   {
+    "v": "726.4 ft",
+    "l": "Height, foundation to crest"
+   },
+   {
+    "v": "28.9M af",
+    "l": "Lake Mead capacity"
+   },
+   {
+    "v": "2,074 MW",
+    "l": "Nameplate power capacity"
+   }
+  ],
+  "visit": "The visitor center, with exhibits and a rooftop overlook, opens 9 a.m. to 5 p.m. Pacific daily except Thanksgiving and Christmas; guided tours have run since 1937. Check Reclamation's site for tickets.",
+  "why": "Glendale's rate vote traces back here: imported Colorado River water reaches Southern California through the Metropolitan Water District, Hoover's largest power customer.",
+  "sources": [
+   {
+    "name": "Bureau of Reclamation, Hoover Dam FAQ",
+    "url": "https://www.usbr.gov/lc/region/pao/faq.html"
+   },
+   {
+    "name": "Bureau of Reclamation, Lake Mead FAQ",
+    "url": "https://usbr.gov/lc/hooverdam/faqs/lakefaqs.html"
+   },
+   {
+    "name": "Recreation.gov, Hoover Dam",
+    "url": "https://www.recreation.gov/gateways/29"
+   }
+  ]
+ }
+}

@@ -3,11 +3,13 @@
 > A free daily read on the business of water for managers, investors and operators: capital, companies, technology, infrastructure and water security, with every fact sourced and dated. Each edition has a lead story traced through the water cycle (source, treatment, use, reuse, discharge), briefs across the water economy, weekly spotlights on a company, a leader, a supplier, an innovation and an investor, a capital desk of deals and firms, a water atlas on stress, demand, infrastructure, emerging sectors and security, a watchlist of water equities, a project calculator and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Permian water disposal limits could force oil output cuts within five years, a federal advisory study warns](https://watercapitalwire.com/): December 9, 2026. 22 million barrels of water a day could force Permian oil output cuts within five years, hitting producers and water handlers. The National Petroleum Council warned in a study for Energy Secretary Chris Wright.
-- [Capital: EtihadWE closes $400 million of bank financing for a 60 million gallon a day desalination plant in Fujairah](https://watercapitalwire.com/news/2026-12-09/etihadwe-closes-400-million-of-bank-financing-for-a-60-million-gallon-a.html)
-- [Mining: Chile reissues the desalination permit for Collahuasi's $3.5 billion copper expansion after a court annulled it](https://watercapitalwire.com/news/2026-12-09/chile-reissues-the-desalination-permit-for-collahuasi-s-3-5-billion.html)
-- [Utilities: Columbus approves an 18% water rate increase for 2027 on a 5 to 4 vote as its fourth treatment plant stalls](https://watercapitalwire.com/news/2026-12-09/columbus-approves-an-18-percent-water-rate-increase-for-2027-on-a-5-to.html)
-- [Technology: Phoenix area cities say they can supply TSMC and Intel, which use nearly 11 million gallons a day](https://watercapitalwire.com/news/2026-12-09/phoenix-area-cities-say-they-can-supply-tsmc-and-intel-which-use-nearly.html)
+- [Southern California votes to halve its Colorado River use for two years, aiding a three state deal](https://watercapitalwire.com/): December 10, 2026. About half as much Colorado River water will flow to Southern California's 19 million people in 2027 and 2028. The Metropolitan Water District voted to take 93% of California's required cut and says stored water avoids rate increases.
+- [Capital: Acwa closes $3.66 billion of financing for Kuwait's largest independent power and desalination plant](https://watercapitalwire.com/news/2026-12-10/acwa-closes-3-66-billion-of-financing-for-kuwait-s-largest-independent.html)
+- [Capital: World Bank's IFC backs two water companies with equity as 18 more countries sign water compacts](https://watercapitalwire.com/news/2026-12-10/world-bank-s-ifc-backs-two-water-companies-with-equity-as-18-more.html)
+- [Security: Summer hacks on more than 100 US water utilities needed no passwords, Dragos finds](https://watercapitalwire.com/news/2026-12-10/summer-hacks-on-more-than-100-us-water-utilities-needed-no-passwords.html)
+- [Energy: Aquafortus raises $17 million to turn Permian oilfield brine into usable water](https://watercapitalwire.com/news/2026-12-10/aquafortus-raises-17-million-to-turn-permian-oilfield-brine-into-usable.html)
+- [Utilities: Cincinnati approves five years of 9.5% water rate increases to replace lead pipes and remove PFAS](https://watercapitalwire.com/news/2026-12-10/cincinnati-approves-five-years-of-9-5-percent-water-rate-increases-to.html)
+- [Regulation: Four West African states sign a pact to manage an aquifer that supplies more than 20 million people](https://watercapitalwire.com/news/2026-12-10/four-west-african-states-sign-a-pact-to-manage-an-aquifer-that-supplies.html)
 
 ## About
 - [How we work](https://watercapitalwire.com/method.html)
@@ -16,6 +18,7 @@
 - [Sitemap](https://watercapitalwire.com/sitemap.xml)
 
 ## Recent editions
+- [December 10, 2026: Southern California votes to halve its Colorado River use for two years, aiding a three state deal](https://watercapitalwire.com/archive/2026-12-10.html)
 - [December 9, 2026: Permian water disposal limits could force oil output cuts within five years, a federal advisory study warns](https://watercapitalwire.com/archive/2026-12-09.html)
 - [December 8, 2026: UN Water Conference opens with $43.2 billion secured by the UAE and a $10 billion push for household water](https://watercapitalwire.com/archive/2026-12-08.html)
 - [December 7, 2026: Glendale approves a 45% water revenue increase as US cities pass rising pipe and supply costs to customers](https://watercapitalwire.com/archive/2026-12-07.html)
