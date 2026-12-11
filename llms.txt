@@ -3,13 +3,12 @@
 > A free daily read on the business of water for managers, investors and operators: capital, companies, technology, infrastructure and water security, with every fact sourced and dated. Each edition has a lead story traced through the water cycle (source, treatment, use, reuse, discharge), briefs across the water economy, weekly spotlights on a company, a leader, a supplier, an innovation and an investor, a capital desk of deals and firms, a water atlas on stress, demand, infrastructure, emerging sectors and security, a watchlist of water equities, a project calculator and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Southern California votes to halve its Colorado River use for two years, aiding a three state deal](https://watercapitalwire.com/): December 10, 2026. About half as much Colorado River water will flow to Southern California's 19 million people in 2027 and 2028. The Metropolitan Water District voted to take 93% of California's required cut and says stored water avoids rate increases.
-- [Capital: Acwa closes $3.66 billion of financing for Kuwait's largest independent power and desalination plant](https://watercapitalwire.com/news/2026-12-10/acwa-closes-3-66-billion-of-financing-for-kuwait-s-largest-independent.html)
-- [Capital: World Bank's IFC backs two water companies with equity as 18 more countries sign water compacts](https://watercapitalwire.com/news/2026-12-10/world-bank-s-ifc-backs-two-water-companies-with-equity-as-18-more.html)
-- [Security: Summer hacks on more than 100 US water utilities needed no passwords, Dragos finds](https://watercapitalwire.com/news/2026-12-10/summer-hacks-on-more-than-100-us-water-utilities-needed-no-passwords.html)
-- [Energy: Aquafortus raises $17 million to turn Permian oilfield brine into usable water](https://watercapitalwire.com/news/2026-12-10/aquafortus-raises-17-million-to-turn-permian-oilfield-brine-into-usable.html)
-- [Utilities: Cincinnati approves five years of 9.5% water rate increases to replace lead pipes and remove PFAS](https://watercapitalwire.com/news/2026-12-10/cincinnati-approves-five-years-of-9-5-percent-water-rate-increases-to.html)
-- [Regulation: Four West African states sign a pact to manage an aquifer that supplies more than 20 million people](https://watercapitalwire.com/news/2026-12-10/four-west-african-states-sign-a-pact-to-manage-an-aquifer-that-supplies.html)
+- [First national count puts US data centers at 104 million gallons of water a day, from 857 utilities](https://watercapitalwire.com/): December 11, 2026. 104 million gallons of water a day went to 1,451 US data centers in 2024, from 857 systems that also serve 42.2 million people. A UC Riverside preprint reported by Nature made the count; it is not yet peer reviewed.
+- [Capital: California backs a $5.14 billion Navajo and Hopi water settlement that Interior says its fund cannot cover](https://watercapitalwire.com/news/2026-12-11/california-backs-a-5-14-billion-navajo-and-hopi-water-settlement-that.html)
+- [Security: Panama Canal cuts the Neopanamax draft to 49 feet after its driest month on record, with El Niño near its peak](https://watercapitalwire.com/news/2026-12-11/panama-canal-cuts-the-neopanamax-draft-to-49-feet-after-its-driest.html)
+- [Utilities: Veolia starts a $63 million storage and pumping upgrade for 130,000 people in Bergen County](https://watercapitalwire.com/news/2026-12-11/veolia-starts-a-63-million-storage-and-pumping-upgrade-for-130-000.html)
+- [Reuse: Liberty Hill, Texas, hires STV to steer a 5 million gallon a day drinking water reuse plant](https://watercapitalwire.com/news/2026-12-11/liberty-hill-texas-hires-stv-to-steer-a-5-million-gallon-a-day-drinking.html)
+- [Desalination: Omani and Singapore partners sign up for a $300 million deep ocean water hub at Qurayyat](https://watercapitalwire.com/news/2026-12-11/omani-and-singapore-partners-sign-up-for-a-300-million-deep-ocean-water.html)
 
 ## About
 - [How we work](https://watercapitalwire.com/method.html)
@@ -18,6 +17,7 @@
 - [Sitemap](https://watercapitalwire.com/sitemap.xml)
 
 ## Recent editions
+- [December 11, 2026: First national count puts US data centers at 104 million gallons of water a day, from 857 utilities](https://watercapitalwire.com/archive/2026-12-11.html)
 - [December 10, 2026: Southern California votes to halve its Colorado River use for two years, aiding a three state deal](https://watercapitalwire.com/archive/2026-12-10.html)
 - [December 9, 2026: Permian water disposal limits could force oil output cuts within five years, a federal advisory study warns](https://watercapitalwire.com/archive/2026-12-09.html)
 - [December 8, 2026: UN Water Conference opens with $43.2 billion secured by the UAE and a $10 billion push for household water](https://watercapitalwire.com/archive/2026-12-08.html)

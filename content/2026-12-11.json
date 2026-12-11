@@ -1,0 +1,1094 @@
+{
+ "date": "2026-12-11",
+ "date_long": "December 11, 2026",
+ "edition": 22,
+ "lead": {
+  "kicker": "Data centers",
+  "stages": [
+   "source",
+   "use",
+   "discharge"
+  ],
+  "headline": "First national count puts US data centers at 104 million gallons of water a day, from 857 utilities",
+  "dek": "A UC Riverside preprint counts 1,451 facilities in 2024, power plants included, on water systems that also serve 42.2 million people. Washington state found it cannot measure its own.",
+  "body": [
+   "Researchers led by Shaolei Ren at the University of California, Riverside posted a count on December 7 of 1,451 US data centers and the water they used in 2024: nearly 104 million gallons a day, including water used at the power plants that supply them. The facilities draw on 857 of the country's 86,733 public water systems, which also serve about 42.2 million people. Nature reported the work on December 9. It is a preprint, it has not been peer reviewed, and it does not break use out by operator.",
+   "Site data shows why a national total hides the problem. A Pacific Institute brief published in September compiled data for 65 data centers and found average daily withdrawals from 270 gallons to 3.9 million gallons, with a median near 121,000. At the 36 sites that reported both figures, the typical facility consumed 74% of what it withdrew, mostly through evaporation, and the highest consumed 94%. The authors put the water used to make the electricity and chips at 2.4 to 12 times the water used on site. One of them, Heather Cooley, called water a hyper local issue.",
+   "States are still short of their own numbers. A report from Washington's Department of Ecology, ordered by the Legislature for $50,000, could not determine statewide data center water use. It tracked water rights for only three facilities, all in the Quincy Basin, and two suppliers did not provide data. Washington ranks 10th nationally for data centers by industry counts. State Representative Beth Doglio plans a 2027 bill with a disclosure provision."
+  ],
+  "pipe": {
+   "source": "857 public water systems supplied the 1,451 data centers counted for 2024.",
+   "treat": "The national count does not split potable, reclaimed and raw water supply.",
+   "use": "The median site in the Pacific Institute data withdraws about 121,000 gallons a day.",
+   "reuse": "The brief asks for monthly facility reporting of water sources and cooling type.",
+   "discharge": "A typical site consumes 74% of what it withdraws, so about a quarter returns."
+  },
+  "use": [
+   {
+    "who": "Water utilities",
+    "text": "Ask large customers for peak day demand, not annual averages, before committing capacity."
+   },
+   {
+    "who": "Data center developers",
+    "text": "Plan for disclosure; Washington's 2027 bill is the next test of facility reporting."
+   },
+   {
+    "who": "Local governments",
+    "text": "Weigh siting against the residents who share the same system in hot, dry months."
+   },
+   {
+    "who": "Water technology suppliers",
+    "text": "Reporting rules would raise demand for metering, reuse and lower water cooling."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Nature, Dec 9, 2026",
+    "url": "https://nature.com/articles/d41586-026-04017-8"
+   },
+   {
+    "name": "AI Weekly, Dec 10, 2026",
+    "url": "https://aiweekly.co/alerts/uc-riverside-us-data-centres-used-104m-gallons-daily-in-2024"
+   },
+   {
+    "name": "Pacific Institute issue brief, Sep 2026",
+    "url": "https://pacinst.org/wp-content/uploads/2026/09/Issue-Brief_AI-Data-Centers-2026_Final.pdf"
+   },
+   {
+    "name": "Washington State Standard via 92.9 ZZU, Dec 10, 2026",
+    "url": "https://929zzu.com/2026/12/10/how-much-power-and-water-do-wa-data-centers-use-the-state-doesnt-know-report-finds/"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "Ren's group has worked on this since its 2023 paper, Making AI Less Thirsty, which estimated that training GPT-3 in Microsoft's US data centers could evaporate about 700,000 liters of fresh water. In June 2026 a UN analysis projected that AI would double data center electricity and water use by 2030, and Secretary General António Guterres launched a transparency initiative asking operators to disclose what they use.",
+      "The Pacific Institute brief followed in September, built from facility data published by Google and Microsoft and from academic work. This week's preprint applies the same question nationally."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "The 104 million gallon figure includes water at power plants, so it cannot be set directly against site withdrawals. Single sites can still be large. The Pacific Institute's top facility withdrew 3.9 million gallons a day, close to the 4.75 million gallons a day that TSMC's north Phoenix chip plant uses, according to KJZZ reporting.",
+      "The 857 systems serving data centers are about 1% of the 86,733 in the country. That is why the Pacific Institute treats the issue as local: the national share is small, but the load lands on particular systems, and use peaks in hot, dry periods."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "The 42.2 million people on systems that also serve data centers share summer peak capacity with them. In Washington, Ecology warned that in drought prone basins such as the Yakima, water may have to be split between housing and data centers, and two suppliers, East Wenatchee Water District and the City of Quincy, did not hand over data.",
+      "Arizona shows the other path. Chandler says it has secured water for 100 years of current and projected demand, and it split the cost of a reclaimed water facility designed for 10 million gallons a day with Intel, whose Chandler site uses about 6 million gallons a day."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "Ren's count still has to pass peer review. In Washington, Doglio's bill comes in the 2027 session, and activists there want a three year moratorium. In Phoenix, TSMC plans to finish a water recycling plant in 2028 that would lift its reuse rate from about 65% to at least 90%. The Pacific Institute wants monthly withdrawals, consumption, peak demand and cooling type reported for every facility."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Ren and others, Making AI Less Thirsty, arXiv, 2023",
+     "url": "https://arxiv.org/abs/2304.03271"
+    },
+    {
+     "name": "Newzino, Dec 10, 2026",
+     "url": "https://newzino.com/story/ai-s-water-use-is-colossal-scientists-are-now-revealing-just-how-big-0a9ea1"
+    },
+    {
+     "name": "Wisevoter, from KJZZ reporting, Dec 8, 2026",
+     "url": "https://wisevoter.com/world/us/az/2026/12/09/phoenix-chandler-water-plans-tsmc-intel"
+    },
+    {
+     "name": "Washington State Standard via 92.9 ZZU, Dec 10, 2026",
+     "url": "https://929zzu.com/2026/12/10/how-much-power-and-water-do-wa-data-centers-use-the-state-doesnt-know-report-finds/"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "sector": "Capital",
+   "region": "Arizona, US",
+   "headline": "California backs a $5.14 billion Navajo and Hopi water settlement that Interior says its fund cannot cover",
+   "text": "The Colorado River Board of California voted unanimously on December 9 to urge Congress to pass and fully fund the Northeastern Arizona Indian Water Rights Settlement Act, which settles claims by the Navajo Nation, the Hopi Tribe and the San Juan Southern Paiute Tribe. The bills would authorize about $5.14 billion, including a $1.7 billion pipeline carrying Lake Powell water to tribal communities. In return the tribes accept less water than they might be owed, and could lease up to 341,000 acre-feet to Arizona users in the Lower Basin over 20 years. About a third of Navajo homes lack running water.",
+   "why": "The money is the obstacle. Reclamation told the Senate in March that its settlement fund could not pay for this deal, and more than $13 billion of tribal settlements are pending.",
+   "sources": [
+    {
+     "name": "KJZZ, Dec 9, 2026",
+     "url": "https://www.kjzz.org/tribal-natural-resources/2026-12-09/california-supports-deal-for-arizona-tribes-colorado-river-water"
+    },
+    {
+     "name": "Western Water, Dec 11, 2026",
+     "url": "https://www.western-water.com/2026/12/11/california-board-backs-5-billion-arizona-tribal-water-deal/"
+    },
+    {
+     "name": "Tribal Business News, Mar 12, 2026",
+     "url": "https://tribalbusinessnews.com/sections/policy-and-law/15526-interior-warns-of-funding-gap-as-tribes-back-5b-arizona-water-settlement"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The settlement comes out of negotiations that ran almost 30 years. Representative Juan Ciscomani reintroduced it in the House in March 2025 with five Arizona colleagues, and Senators Mark Kelly and Ruben Gallego filed the Senate version, S. 953. The Senate Committee on Indian Affairs heard it on March 11, 2026.",
+       "At that hearing Scott Cameron, acting director of the Bureau of Reclamation, said Interior supports negotiated settlements but that the Reclamation Water Settlement Fund lacks the money even for settlements Congress has already approved."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The largest pieces are $2.8 billion for a Navajo Nation water trust fund, covering groundwater projects, treatment and storage, and $1.7 billion for the pipeline from Lake Powell. The San Juan Southern Paiute would get about 5,400 acres for a first reservation of their own and up to 350 acre-feet of water a year.",
+       "Against the river, the volumes are modest. The deal conserves 341,000 acre-feet over the first 20 years, and pays the Navajo and Hopi for water they store in Lake Powell, up to 17,050 acre-feet a year."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Tribal households carry the cost of delay. More than 30% of Navajo households lack running water, according to coverage of the Senate hearing, and the California board puts the share of Hopi Reservation residents without it at about 30%.",
+       "The leasing terms worry the Upper Basin. The deal lets the Navajo and Hopi lease water for up to 40 years, likely to cities around Phoenix, and Utah and Wyoming wrote to the Senate in March that this could move water across the basin line the Colorado River Compact draws. New Mexico supports it; Colorado says its position has not changed."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The bill still needs votes in both chambers and a way to pay for it. Navajo Nation President Buu Nygren took the case to the Upper Colorado River Commission on December 9; the commission has not signaled support. The same week, the Lower Basin states were working to finish their two year shortage deal, which the Arizona Legislature still has to approve."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Tribal Business News, Mar 12, 2026",
+      "url": "https://tribalbusinessnews.com/sections/policy-and-law/15526-interior-warns-of-funding-gap-as-tribes-back-5b-arizona-water-settlement"
+     },
+     {
+      "name": "The Salt Lake Tribune, Dec 10, 2026",
+      "url": "https://www.sltrib.com/news/environment/2026/12/10/navajo-nation-urges-utah-back/"
+     },
+     {
+      "name": "Office of Rep. Juan Ciscomani, Mar 11, 2025",
+      "url": "https://ciscomani.house.gov/media/press-releases/ciscomani-leads-effort-ratify-historic-navajo-tribes-water-rights-settlement"
+     },
+     {
+      "name": "Western Water, Dec 11, 2026",
+      "url": "https://www.western-water.com/2026/12/11/california-board-backs-5-billion-arizona-tribal-water-deal/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "sector": "Security",
+   "region": "Panama",
+   "headline": "Panama Canal cuts the Neopanamax draft to 49 feet after its driest month on record, with El Niño near its peak",
+   "text": "The Panama Canal Authority will lower the maximum draft at its Neopanamax locks from 50 feet to 49 feet, or 14.94 metres, from December 27. November brought 75 mm of rain to the watershed against a monthly average of 415 mm, the driest month in the canal's hydrological record. Gatun Lake stood at 86.29 feet when the advisory went out on December 2, and the canal is running 34 transits a day, 10 of them through the Neopanamax locks. On December 10 the International Transport Forum warned a record El Niño could raise freight costs and force rerouting into 2027.",
+   "why": "The locks run on fresh water from Gatun Lake, so rainfall decides how much cargo crosses. In the 2023 to 2024 drought, daily transits fell from 36 to 24.",
+   "sources": [
+    {
+     "name": "Safety4Sea, Dec 4, 2026",
+     "url": "https://safety4sea.com/panama-canal-to-reduce-neopanamax-draft-following-record-low-rainfall/"
+    },
+    {
+     "name": "gCaptain, Dec 10, 2026",
+     "url": "https://gcaptain.com/record-el-nino-threatens-shipping-capacity-and-port-operations-into-2027"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The last drought set the playbook. By January 2024 the canal had cut daily crossings to 24, from 38 a year earlier, and its administrator, Ricaurte Vásquez, estimated lost revenue at $500 million to $700 million for the year. Full capacity of 36 daily transits and the 50 foot draft came back in the second half of 2024.",
+       "In December 2025 the authority began an operational water strategy, and heavy rain in February 2026 refilled Gatun and Alhajuela. November then came in at under a fifth of its usual rainfall."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "This cut is small next to 2023 and 2024: one foot of draft, with transits at 34 a day against a normal 36. November's 75 mm of rain was 18% of the 415 mm average. The risk is timing. The World Meteorological Organization calls this El Niño the strongest since records began in 1950, expects it to peak in December or January, and puts the chance it lasts through March near 100%."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "The largest ships feel it first, since the draft limit applies at the Neopanamax locks; each foot less means less cargo per ship. Carriers without slots in the Transit Reservation System, the only guaranteed way to book a crossing, face the longest waits. The ITF expects higher freight costs and rerouting, and Peru has already approved an El Niño plan for its ports.",
+       "Trade between Asia and the US felt it last time: in late 2023, cargo through the canal fell 20% in the first quarter of its fiscal year from a year earlier, the AP reported."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The new draft takes effect December 27, and the authority says it will adjust again if lake levels and projections require it. The long term answer is the Río Indio reservoir, which the authority costed at $1.6 billion in 2024; it could add up to 15 transits a day but would take five years or more and faces opposition from farmers whose land would flood."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Associated Press via The Daily Record, Jan 19, 2024",
+      "url": "https://thedailyrecord.com/2024/01/19/the-drop-in-panama-canal-traffic-due-to-a-severe-drought-could-cost-up-to-700-million/"
+     },
+     {
+      "name": "FreightWaves, Aug 26, 2024",
+      "url": "https://www.freightwaves.com/news/panama-canal-authority-sees-rio-indio-project-as-answer-to-future-droughts"
+     },
+     {
+      "name": "Shipping Telegraph, Dec 7, 2026",
+      "url": "https://shippingtelegraph.com/shipping-reports/driest-november-forces-panama-canal-to-adjust-draft-el-nino-peaks/"
+     },
+     {
+      "name": "gCaptain, Dec 10, 2026",
+      "url": "https://gcaptain.com/record-el-nino-threatens-shipping-capacity-and-port-operations-into-2027"
+     }
+    ]
+   }
+  },
+  {
+   "id": "veolia",
+   "sector": "Utilities",
+   "region": "New Jersey, US",
+   "headline": "Veolia starts a $63 million storage and pumping upgrade for 130,000 people in Bergen County",
+   "text": "Veolia broke ground in Montvale, New Jersey, on December 10 on its Bergen Water Resiliency Initiative: two storage tanks holding 4.25 million gallons combined, a new pump station and more than 3.2 miles of new mains. It serves about 130,000 residents in Montvale, Allendale and Franklin Lakes and in seven towns that buy bulk water from Veolia, among them Ramsey, Mahwah and Ridgewood. Main installation has begun and the work should be finished by the end of 2029. It is part of $188 million Veolia is investing in New Jersey water and wastewater this year.",
+   "why": "Storage, pressure and fire flow projects like this are the capital an investor owned utility seeks to recover in rates once regulators approve it.",
+   "sources": [
+    {
+     "name": "Veolia via PR Newswire, Dec 10, 2026",
+     "url": "https://www.prnewswire.com/news-releases/veolia-breaks-ground-on-63-million-water-project-in-northern-new-jersey-302963846.html"
+    }
+   ]
+  },
+  {
+   "id": "libertyhill",
+   "sector": "Reuse",
+   "region": "Texas, US",
+   "headline": "Liberty Hill, Texas, hires STV to steer a 5 million gallon a day drinking water reuse plant",
+   "text": "The city of Liberty Hill has picked STV as owner's representative for Pure Water LHTX, a plant that would purify treated wastewater from its South Fork plant into up to 5 million gallons of drinking water a day, Construction Owners reported December 11. STV covers pilot testing, design, construction, commissioning and startup. Two multi barrier treatment approaches are in pilot testing, and deliveries could start as early as mid 2031. No cost has been published.",
+   "why": "Small Texas cities without new raw water are turning their own wastewater into a supply they control.",
+   "sources": [
+    {
+     "name": "Construction Owners, Dec 11, 2026",
+     "url": "https://www.constructionowners.com/news/stv-selected-for-liberty-hills-5-million-gallon-potable-reuse-facility"
+    }
+   ]
+  },
+  {
+   "id": "oman",
+   "sector": "Desalination",
+   "region": "Oman",
+   "headline": "Omani and Singapore partners sign up for a $300 million deep ocean water hub at Qurayyat",
+   "text": "Oman Deep Ocean, a joint venture of Singapore's Transocean Fortune Integrator (Water) and an Omani investment company, signed five agreements on December 7 at the Oman Singapore Business Forum in Muscat for a project valued above $300 million. Nama Water Services signed heads of terms, and Recursal AI, INNEOVA Engineering, Surbana Jurong and Vidacity signed memoranda. The plan draws cold seawater from at least 450 metres down and includes a desalination plant of 100,000 cubic metres a day, expected around 2030.",
+   "why": "The heads of terms with Nama, Oman's water services company, is the commercial step to watch; the memoranda are statements of intent.",
+   "sources": [
+    {
+     "name": "ARY News, Dec 11, 2026",
+     "url": "https://arynews.tv/oman-and-singapore-advance-300m-deep-ocean-water-hub-in-qurayyat"
+    }
+   ]
+  }
+ ],
+ "spotlight": {
+  "company": {
+   "week_of": "Week of December 7",
+   "name": "Veralto",
+   "headline": "Veralto buys its way deeper into water testing and treatment while lifting its 2026 outlook",
+   "figs": [
+    {
+     "v": "$1.51B",
+     "l": "Q3 sales, up 7.5%"
+    },
+    {
+     "v": "$1.1B",
+     "l": "Spent on four acquisitions in 2026"
+    }
+   ],
+   "body": "Veralto, a water quality and product quality group, reported third quarter sales of $1.509 billion, up 7.5%, with core sales up 5.1%. Its Water Quality segment grew total sales 9.8% and core sales 6.4%. Adjusted earnings rose 19.2% to $1.18 a share and free cash flow was $304 million. This year it has deployed $1.1 billion on four acquisitions, In-Situ, GlobalVision, Alfaa UV and Cleanwater1, the last closing on October 5, and bought back $550 million of stock. It raised full year adjusted earnings guidance to $4.49 to $4.52 a share and expects fourth quarter core growth of 5.5% to 6.5%. Jennifer Honeycutt is president and chief executive.",
+   "sources": [
+    {
+     "name": "Veralto Q3 2026 results (SEC exhibit), Oct 29, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001967680/000196768026000047/vlto-20261029xex991.htm"
+    }
+   ]
+  },
+  "leader": {
+   "week_of": "Week of December 7",
+   "name": "Matthew Pine",
+   "role": "President and chief executive, Xylem",
+   "figs": [
+    {
+     "v": "$2.3B",
+     "l": "Q3 orders, up 10% organic"
+    },
+    {
+     "v": "About 9%",
+     "l": "Revenue in two units Xylem plans to sell"
+    }
+   ],
+   "body": "Pine became chief executive of Xylem, the pumps, treatment and metering group, in January 2024, after four years as chief operating officer and earlier roles at United Technologies, Vestas, Lennox and Trane. In October he reshaped the company: Xylem plans to sell Applied Water International and Specialty Flow Control, about 9% of revenue but under 5% of EBITDA, and from January 1, 2027 will run three segments, Treatment and Services, Flow Solutions, and Measurement and Analytics, putting more money into data centers and microelectronics. Third quarter orders rose 10% organically to $2.3 billion and data center orders in Applied Water rose over 200%, but revenue was flat organically as utilities delayed projects and metering purchases. Xylem cut 2026 adjusted earnings guidance to $5.40 to $5.45 a share, and the stock fell about 19% after the report. Pine said the timing of large project conversion will set the growth pace into 2027.",
+   "sources": [
+    {
+     "name": "Xylem Q3 2026 results via Finviz, Oct 27, 2026",
+     "url": "https://finviz.com/news/408570/xylem-reports-third-quarter-2026-results-and-announces-strategic-actions-to-accelerate-growth"
+    },
+    {
+     "name": "StockStory, Oct 29, 2026",
+     "url": "https://stockstory.org/us/stocks/nyse/xyl/news/earnings-call/xyl-q3-deep-dive-portfolio-reshaping-and-delayed-utility-spending-drive-guidance-revision"
+    },
+    {
+     "name": "Xylem, executive leadership",
+     "url": "https://www.xylem.com/en-us/about/executive-leadership/matthew-pine/"
+    }
+   ]
+  },
+  "supplier": {
+   "week_of": "Week of December 7",
+   "name": "Kemira",
+   "kicker": "Water treatment chemicals and industrial water services",
+   "headline": "Kemira buys its way into US water services while raw material costs squeeze its margins",
+   "figs": [
+    {
+     "v": "€2.8B",
+     "l": "2025 revenue"
+    },
+    {
+     "v": "15.9%",
+     "l": "Q3 operative EBITDA margin, from 20.0%"
+    }
+   ],
+   "body": [
+    "Kemira, based in Helsinki with about 4,900 employees, makes the chemicals that municipal and industrial plants use to treat water, along with chemistry for pulp, packaging and paper. Its Water Solutions segment covers drinking water, wastewater and industrial water, and it has set out to double its water revenue.",
+    "The route is acquisitions, mostly in North America. It agreed to buy Nebraska based Water Engineering for about $150 million in 2025, moving from selling chemicals into running boiler, cooling tower and wastewater programs for food, manufacturing and healthcare plants. In 2026 it added ANMAC in California, Clear Water Technologies and Italy's REPUR, which reactivates activated carbon, and closed Germany's SIDRA Wasserchemie in October.",
+    "Margins are the problem. Third quarter revenue rose 3% to €708.9 million, mainly from acquisitions, but operative EBITDA fell 18% to €112.8 million as raw material and logistics costs rose after the Middle East conflict. Water Solutions' margin slipped to 19.7% from 23.1%. Kemira expects about €100 million of extra costs this year and to recover roughly half through price increases, and kept 2026 guidance of €2.6 to €3.0 billion of revenue."
+   ],
+   "why": "Kemira sells treatment chemicals to utilities and industry, so its pricing flows into their chemical budgets. Watch whether price increases catch up with costs in 2027.",
+   "sources": [
+    {
+     "name": "Kemira Q3 2026 interim report via Inderes, Oct 23, 2026",
+     "url": "https://www.inderes.fi/releases/kemira-oyjs-january-september-2026-interim-report-revenue-increased-mainly-driven-by-acquisitions-profitability-burdened-by-high-raw-material-costs"
+    },
+    {
+     "name": "Kemira, Jul 23, 2026",
+     "url": "https://www.kemira.com/news-and-stories/newsroom/releases/kemira-acquires-the-business-of-anmac-water-treatment-service-inc/"
+    },
+    {
+     "name": "WWD, Sep 16, 2025",
+     "url": "https://www.wwdmag.com/wastewater-treatment/news/55317008/kemira-kemira-enters-industrial-water-treatment-services-with-150m-water-engineering-acquisition"
+    },
+    {
+     "name": "Water Online, Jun 16, 2026",
+     "url": "https://www.wateronline.com/doc/kemira-acquires-the-business-of-clear-water-technologies-llc-0001"
+    }
+   ]
+  },
+  "innovation": {
+   "week_of": "Week of December 7",
+   "name": "University of Queensland",
+   "headline": "Queensland's reusable PFAS sorbents get a commercial partner in Onterris",
+   "figs": [
+    {
+     "v": ">95%",
+     "l": "Capture of some ultra short chain PFAS, in the lab"
+    },
+    {
+     "v": "2",
+     "l": "Sorbents licensed to Onterris"
+    }
+   ],
+   "body": "The smallest PFAS molecules slip past many filters, and biosolids are dirty enough to foul ordinary sorbents. Cheng Zhang, a polymer chemist at the University of Queensland's Australian Institute for Bioengineering and Nanotechnology, has developed a material for each problem: one for wastewater and industrial water, and a magnetic resin for complex waste such as biosolids. Both can be regenerated and reused. In studies they captured more than 95% of some ultra short chain PFAS. UniQuest, the university's commercial arm, has licensed both to Onterris, a New York listed environmental services company, which also names drug and semiconductor manufacturing as markets. So far the results come from laboratory tests and small columns; scale up and validation come next. The resin is also in a separate three year, A$7 million trial at Australian treatment plants, announced in 2025.",
+   "sources": [
+    {
+     "name": "University of Queensland via National Tribune, Dec 10, 2026",
+     "url": "https://nationaltribune.com.au/uq-technologies-target-stubborn-forever-chemicals-in-water-and-waste"
+    },
+    {
+     "name": "University of Queensland AIBN, Sep 22, 2025",
+     "url": "https://aibn.uq.edu.au/article/2025/09/uq-magnet-tech-offers-hope-pfas-removal-water-treatment"
+    }
+   ]
+  },
+  "investor": {
+   "week_of": "Week of December 7",
+   "name": "WaterEquity",
+   "headline": "The impact manager that grew out of Water.org now writes equity checks, from Indian city plants to Asian wastewater",
+   "figs": [
+    {
+     "v": "$485M+",
+     "l": "Committed capital raised since 2016"
+    },
+    {
+     "v": "9M+",
+     "l": "People with better water or sanitation access"
+    }
+   ],
+   "body": "WaterEquity, based in Kansas City and cofounded by Gary White and Matt Damon of Water.org, began by lending to banks and microfinance groups that finance household taps, toilets and filters in Asia, Africa and Latin America. Its Global Access Fund IV closed at $150 million in 2023, anchored by Starbucks, with a $100 million commitment from the US International Development Finance Corporation. Its evergreen Everspring Fund, launched in July 2025, takes new money on each subscription date; Ecolab, Reckitt and Colgate Palmolive are investors. It has since moved into equity. In January its Water and Climate Resilience Fund, whose investors include Microsoft and Xylem, put $5 million into Organica Water, and on December 9 it joined IFC, Norfund and VA Tech WABAG in a platform putting more than $100 million of equity into Indian municipal water projects.",
+   "sources": [
+    {
+     "name": "WaterEquity via Newswire, Sep 15, 2023",
+     "url": "https://www.newswire.com/news/waterequity-announces-final-close-of-150-million-global-access-fund-iv-22128210"
+    },
+    {
+     "name": "WaterEquity via PR Newswire, Mar 19, 2026",
+     "url": "https://www.prnewswire.com/news-releases/waterequitys-everspring-fund-expands-household-access-to-water-and-sanitation-across-emerging-markets-302718348.html"
+    },
+    {
+     "name": "WaterEquity via PR Newswire, Jan 14, 2026",
+     "url": "https://www.prnewswire.com/news-releases/waterequity-invests-in-organica-water-advancing-decentralized-wastewater-solutions-across-south--southeast-asia-302660719.html"
+    },
+    {
+     "name": "Water and Wastewater Asia, Dec 10, 2026",
+     "url": "https://waterwastewaterasia.com/wabag-ifc-norfund-and-waterequity-launch-100m-water-investment-platform-in-india/"
+    }
+   ]
+  }
+ },
+ "capital": {
+  "intro": "A $5.14 billion tribal water settlement won California's backing this week, but the deals that closed were smaller: Veolia's $63 million New Jersey build and a UK pump services purchase. Gulf desalination and World Bank equity still top the list.",
+  "intro_source": {
+   "name": "Western Water, Dec 11, 2026",
+   "url": "https://www.western-water.com/2026/12/11/california-board-backs-5-billion-arizona-tribal-water-deal/"
+  },
+  "deals": [
+   {
+    "date": "Dec 11, 2026",
+    "deal": "Purchase of Willow Pumps, UK pumping and wastewater treatment services",
+    "who": "Ipsum Group from Franchise Brands",
+    "value": "Undisclosed",
+    "source": {
+     "name": "Water Magazine",
+     "url": "https://www.watermagazine.co.uk/2026/12/11/ipsum-strengthens-national-water-and-wastewater-capabilities-with-acquisition-of-willow-pumps/"
+    }
+   },
+   {
+    "date": "Dec 10, 2026",
+    "deal": "Financial close on Az-Zour North phases 2 and 3, Kuwait, power and 545,500 m³ a day of desalination",
+    "who": "Acwa, Gulf Investment Corporation; 15 lenders",
+    "value": "$3.66B",
+    "source": {
+     "name": "Maaal",
+     "url": "https://maaal.com/en/news/details/acwa-power-achieves-financial-close-for-kuwaits-az-zour/"
+    }
+   },
+   {
+    "date": "Dec 10, 2026",
+    "deal": "Bergen Water Resiliency Initiative, two tanks, pump station and 3.2 miles of mains, New Jersey",
+    "who": "Veolia",
+    "value": "$63M",
+    "source": {
+     "name": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/veolia-breaks-ground-on-63-million-water-project-in-northern-new-jersey-302963846.html"
+    }
+   },
+   {
+    "date": "Dec 9, 2026",
+    "deal": "Growth equity round in Metito Utilities",
+    "who": "IFC, The Arab Energy Fund, Zamil",
+    "value": "$125M",
+    "source": {
+     "name": "World Bank Group",
+     "url": "https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs"
+    }
+   },
+   {
+    "date": "Dec 9, 2026",
+    "deal": "Equity platform for Indian municipal water partnerships",
+    "who": "VA Tech WABAG, IFC, Norfund, WaterEquity",
+    "value": "$100M+",
+    "source": {
+     "name": "Water and Wastewater Asia",
+     "url": "https://waterwastewaterasia.com/wabag-ifc-norfund-and-waterequity-launch-100m-water-investment-platform-in-india/"
+    }
+   },
+   {
+    "date": "Dec 9, 2026",
+    "deal": "Series B for oilfield and industrial brine treatment",
+    "who": "Aquafortus; Icehouse Ventures, DCVC",
+    "value": "$17M",
+    "source": {
+     "name": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/aquafortus-raises-17-million-series-b-to-turn-the-hardest-industrial-brines-into-new-water-starting-in-the-permian-302961432.html"
+    }
+   },
+   {
+    "date": "Dec 8, 2026",
+    "deal": "Financial close on the Riwaa (Fujairah I) desalination plant, 60 million gallons a day",
+    "who": "EtihadWE; Standard Chartered, HSBC, National Bank of Fujairah, RAKBANK, Emirates Development Bank",
+    "value": "$400M",
+    "source": {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/uae/fujairah/etihadwe-secures-400m-financing-for-fujairah-desalination-plant-1.500775862"
+    }
+   },
+   {
+    "date": "Dec 7, 2026",
+    "deal": "Agreements for a deep ocean water hub and 100,000 m³ a day desalination plant at Qurayyat, Oman",
+    "who": "Oman Deep Ocean; Nama Water Services; four Singapore firms",
+    "value": "$300M+",
+    "source": {
+     "name": "ARY News",
+     "url": "https://arynews.tv/oman-and-singapore-advance-300m-deep-ocean-water-hub-in-qurayyat"
+    }
+   }
+  ],
+  "firm": {
+   "name": "Quaero Capital",
+   "type": "Independent asset manager, mid market infrastructure",
+   "base": "Geneva",
+   "headline": "Quaero rolled its Spanish and French water platform into a continuation fund, then refinanced it to buy more",
+   "figs": [
+    {
+     "v": "€3.8B",
+     "l": "Total assets under management, Mar 2026"
+    },
+    {
+     "v": "€240M",
+     "l": "Water platform refinancing, Oct 2026"
+    }
+   ],
+   "body": "Quaero Capital, an independent asset manager based in Geneva, has raised €2.7 billion for infrastructure over ten years and manages €3.8 billion in all. In 2022 it bought Socamex, a Spanish wastewater operator running more than 200 treatment plants. Its water platform now includes Aqlara, which manages water for Spanish municipalities, and Forafrance, an industrial water specialist in France, covering drinking water distribution, municipal wastewater and industrial services. In March Quaero moved the platform into a single asset continuation vehicle led by funds managed by Hamilton Lane, with HarbourVest investing and its third flagship fund, which closed above €1.4 billion, co investing. In October it refinanced the platform with €240 million of debt that leaves room for more acquisitions in Spain and France.",
+   "sources": [
+    {
+     "name": "Hamilton Lane, Mar 18, 2026",
+     "url": "https://www.hamiltonlane.com/en-us/news/continuation-fund-quaero-capital"
+    },
+    {
+     "name": "A&O Shearman, Oct 8, 2026",
+     "url": "https://www.aoshearman.com/en/news/ao-shearman-advised-quaero-capital-on-the-refinancing-of-its-water-platform"
+    },
+    {
+     "name": "finews.ch, Nov 18, 2022",
+     "url": "https://www.finews.ch/news/finanzplatz/54407-quaero-capital-kauft-spanischen-klaerwerkbetreiber"
+    }
+   ]
+  }
+ },
+ "watchlist": [
+  {
+   "ticker": "XYL",
+   "name": "Xylem",
+   "seg": "Pumps, treatment, metering",
+   "note": "Air Selangor adds its acoustic leak sensors"
+  },
+  {
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "seg": "Treatment chemistry",
+   "note": "High-Tech water for fabs and data centers"
+  },
+  {
+   "ticker": "VIE (Paris)",
+   "name": "Veolia",
+   "seg": "Utilities and water technology",
+   "note": "Breaks ground on $63M Bergen County, NJ upgrade"
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto",
+   "seg": "Water quality and testing",
+   "note": "$1.1B on four deals in 2026; guidance raised"
+  },
+  {
+   "ticker": "AWK",
+   "name": "American Water Works",
+   "seg": "Regulated utility",
+   "note": "Missouri unit seeks new rate rise for $1.6B plan"
+  },
+  {
+   "ticker": "WTRG",
+   "name": "Essential Utilities",
+   "seg": "Regulated utility",
+   "note": "Being acquired by American Water"
+  },
+  {
+   "ticker": "HTO",
+   "name": "H2O America",
+   "seg": "Regulated utility",
+   "note": "Texas expansion through Quadvest"
+  },
+  {
+   "ticker": "CWT",
+   "name": "Watermark Utilities",
+   "seg": "Regulated utility",
+   "note": "Closed Nexus Nevada and Oregon systems Dec 1"
+  },
+  {
+   "ticker": "PNR",
+   "name": "Pentair",
+   "seg": "Residential and commercial",
+   "note": "Pool and water treatment"
+  },
+  {
+   "ticker": "WTS",
+   "name": "Watts Water",
+   "seg": "Building water systems",
+   "note": "Flow control inside buildings"
+  },
+  {
+   "ticker": "BMI",
+   "name": "Badger Meter",
+   "seg": "Smart metering",
+   "note": "Utility metering and software"
+  },
+  {
+   "ticker": "MWA",
+   "name": "Mueller Water Products",
+   "seg": "Valves, hydrants, pipe",
+   "note": "Aging network replacement"
+  },
+  {
+   "ticker": "ERII",
+   "name": "Energy Recovery",
+   "seg": "Desalination energy recovery",
+   "note": "Backlog over $60M; guidance still suspended"
+  },
+  {
+   "ticker": "6370 (Tokyo)",
+   "name": "Kurita Water",
+   "seg": "Chemistry and services",
+   "note": "Ultrapure water; new India joint venture"
+  },
+  {
+   "ticker": "PHO, CGW, FIW",
+   "name": "Water ETFs",
+   "seg": "Funds",
+   "note": "Invesco and First Trust water baskets"
+  }
+ ],
+ "atlas": {
+  "stress": {
+   "title": "A quarter of humanity lives in extremely water stressed countries",
+   "intro": "Twenty five countries, home to one quarter of the world's population, use more than 80% of their renewable water supply every year. Even a short drought puts them at risk of running out.",
+   "regions": [
+    {
+     "name": "Middle East and North Africa",
+     "pct": 83,
+     "note": "Rises to 100% by 2050"
+    },
+    {
+     "name": "South Asia",
+     "pct": 74,
+     "note": "India carries most of the exposure"
+    }
+   ],
+   "regions_label": "Share of population exposed to extremely high water stress",
+   "facts": [
+    {
+     "v": "4 billion",
+     "l": "People facing high water stress at least one month a year"
+    },
+    {
+     "v": "$70T",
+     "l": "GDP exposed to high water stress by 2050, 31% of the world total"
+    },
+    {
+     "v": "60%",
+     "l": "Irrigated agriculture facing extremely high water stress"
+    }
+   ],
+   "hotspots": "Most stressed: Bahrain, Cyprus, Kuwait, Lebanon, Oman and Qatar. India, Mexico, Egypt and Turkey hold over half of the GDP exposed by 2050.",
+   "sources": [
+    {
+     "name": "WRI Aqueduct",
+     "url": "https://www.wri.org/insights/highest-water-stressed-countries"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/world-resources-institute-wri/25-countries-housing-one-quarter-population-face-extremely-high"
+    }
+   ]
+  },
+  "demand": {
+   "title": "Demand keeps climbing as the world adds two billion people",
+   "intro": "Global water demand has more than doubled since 1960 and has grown by just under 1% a year since the 1980s. The UN expects the population to rise from 8.2 billion in 2024 to a peak of about 10.3 billion in the mid 2080s.",
+   "pop": [
+    {
+     "y": "2024",
+     "v": 8.2
+    },
+    {
+     "y": "Mid 2080s peak",
+     "v": 10.3
+    },
+    {
+     "y": "2100",
+     "v": 10.2
+    }
+   ],
+   "facts": [
+    {
+     "v": "+20 to 25%",
+     "l": "Global water demand growth by 2050"
+    },
+    {
+     "v": "+163%",
+     "l": "Sub-Saharan Africa demand growth by 2050"
+    },
+    {
+     "v": "40%",
+     "l": "Shortfall of freshwater supply against demand by 2030 under current trends"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UN World Population Prospects 2024",
+     "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "World Economic Forum",
+     "url": "https://www.weforum.org/stories/2023/08/countries-extremely-high-water-stress/"
+    },
+    {
+     "name": "UN concept paper citing UN WWDR 2024",
+     "url": "https://sdgs.un.org/sites/default/files/2026-09/26-01371%20ATT%20Concept%20Paper%20UNWC_IDB.pdf"
+    },
+    {
+     "name": "Global Commission on the Economics of Water via WEF",
+     "url": "https://www.weforum.org/stories/2023/03/global-freshwater-demand-will-exceed-supply-40-by-2030-experts-warn/"
+    }
+   ]
+  },
+  "infra": {
+   "title": "The pipes are the biggest bill",
+   "items": [
+    {
+     "v": "$625B",
+     "l": "US drinking water needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's 7th DWINSA",
+      "url": "https://www.pew.org/en/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "$630.1B",
+     "l": "US wastewater and stormwater needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's Clean Watersheds Needs Survey",
+      "url": "https://www.pew.org/pl/research-and-analysis/articles/2024/09/05/water-system-upgrades-could-require-more-than-$1-trillion-over-next-20-years"
+     }
+    },
+    {
+     "v": "9.2M",
+     "l": "Lead service lines still in US systems",
+     "s": {
+      "name": "Pew",
+      "url": "https://www.pew.org/ru/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "324B m³",
+     "l": "Freshwater the world loses every year, enough for 280 million people",
+     "s": {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/11/04/world-annual-fresh-water-losses-could-supply-280-million-people"
+     }
+    }
+   ],
+   "note": "Distribution and transmission pipe is the largest single piece of the US drinking water need."
+  },
+  "sectors": [
+   {
+    "name": "Data centers",
+    "fig": "Up to 12%",
+    "l": "Share of US electricity data centers could use by 2028",
+    "line": "Direct cooling water was about 17 billion gallons in 2023; the water behind their power is about 12 times larger.",
+    "s": {
+     "name": "Lawrence Berkeley National Laboratory via Latitude Media",
+     "url": "https://www.latitudemedia.com/news/data-centers-hidden-water-footprint-is-linked-to-the-grid/"
+    }
+   },
+   {
+    "name": "Semiconductors",
+    "fig": "+63%",
+    "l": "Ecolab High-Tech organic growth, Q3",
+    "line": "Ultrapure water and water circularity are now strategic inputs for every new fab.",
+    "s": {
+     "name": "Quartr",
+     "url": "https://quartr.com/events/ecolab-ecl-q3-2026_3eHQ1294"
+    }
+   },
+   {
+    "name": "PFAS destruction",
+    "fig": "$2.65B",
+    "l": "Projected PFAS treatment market by 2030",
+    "line": "The market moves from capturing PFAS to destroying them, led by UV, plasma and supercritical oxidation.",
+    "s": {
+     "name": "Cleantech Group",
+     "url": "https://cleantech.com/release/pfas-destruction-technologies-see-surge-in-innovation-and-investment/"
+    }
+   },
+   {
+    "name": "Desalination and reuse",
+    "fig": "+40%",
+    "l": "Growth in global desalination capacity, 2020 to 2025",
+    "line": "Seawater and reuse now supply cities from the Gulf to Baja California.",
+    "s": {
+     "name": "Aquatech, citing IDRA",
+     "url": "https://www.aquatechtrade.com/news/desalination/energy-efficient-desalination-continues-to-drive-water-security-strategies"
+    }
+   }
+  ],
+  "security": [
+   {
+    "headline": "The UN says the world has entered water bankruptcy",
+    "text": "A UN University report in January argued that groundwater depletion, overallocation and pollution have pushed many basins past the point of recovery, and that \"crisis\" no longer describes it.",
+    "s": {
+     "name": "UN University",
+     "url": "https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy"
+    }
+   },
+   {
+    "headline": "The US and Mexico set Colorado River rules for 2027 and 2028",
+    "text": "The two countries signed a formal agreement in September on new operating guidelines for the river that supplies seven US states and northern Mexico.",
+    "s": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/hub/bucket/HomeLatestHeadlines?page=10"
+    }
+   },
+   {
+    "headline": "The Gulf runs on desalination",
+    "text": "The Middle East and North Africa host over 40% of global desalination capacity, and the Gulf Cooperation Council countries alone hold 33%.",
+    "s": {
+     "name": "IEA",
+     "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination"
+    }
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 8 to 11",
+   "year": "2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Houston Marriott Sugar Land, Texas",
+   "url": "https://producedwatersociety.com/annual-events/",
+   "pws": true,
+   "start": "2027-02-08"
+  },
+  {
+   "when": "Mar 9 to 12",
+   "year": "2027",
+   "name": "Aquatech Amsterdam",
+   "where": "RAI Amsterdam, Netherlands",
+   "url": "https://www.aquatechtrade.com/amsterdam"
+  },
+  {
+   "when": "Mar 22",
+   "year": "2027",
+   "name": "World Water Day",
+   "where": "Worldwide",
+   "url": "https://www.unwater.org/"
+  },
+  {
+   "when": "Apr 6 to 8",
+   "year": "2027",
+   "name": "IWA Global Utilities Summit",
+   "where": "Hong Kong",
+   "url": "https://www.iwa-network.org/events/iwa-global-utilities-summit"
+  },
+  {
+   "when": "Apr 11 to 15",
+   "year": "2027",
+   "name": "Produced Water Society, Middle East Edition",
+   "where": "Ad'darah, Dammam, Saudi Arabia",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Apr 19 to 21",
+   "year": "2027",
+   "name": "Produced Water Society 4th Annual African Conference",
+   "where": "Eko Hotel, Lagos, Nigeria",
+   "url": "https://producedwatersociety.com/4th-annual-african-conference/",
+   "pws": true
+  },
+  {
+   "when": "May 24 to 26",
+   "year": "2027",
+   "name": "Global Water Summit",
+   "where": "Prague Hilton Atrium, Czech Republic",
+   "url": "https://www.watermeetsmoney.com/venue"
+  },
+  {
+   "when": "Jun 1 to 2",
+   "year": "2027",
+   "name": "Produced Water Society, UK Edition",
+   "where": "Ardoe House Hotel and Spa, Aberdeen, Scotland",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Jun 13 to 16",
+   "year": "2027",
+   "name": "AWWA ACE27",
+   "where": "San Diego Convention Center, California",
+   "url": "https://ace.awwa.org/"
+  },
+  {
+   "when": "Aug 3 to 5",
+   "year": "2027",
+   "name": "Produced Water Society, Permian Basin",
+   "where": "Bush Convention Center, Midland, Texas",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late August",
+   "year": "2027",
+   "name": "World Water Week",
+   "where": "Stockholm; theme: water for human and planetary health",
+   "url": "https://siwi.org/news/world-water-week-2026-what-five-days-in-stockholm-told-us-about-the-future-of-water"
+  },
+  {
+   "when": "Sep 16 to 17",
+   "year": "2027",
+   "name": "Produced Water Society, Argentina Edition",
+   "where": "Neuquén and Buenos Aires, Argentina",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Sep 25 to 29",
+   "year": "2027",
+   "name": "WEFTEC, WEF centennial",
+   "where": "McCormick Place, Chicago",
+   "url": "https://www.weftec.org"
+  },
+  {
+   "when": "Oct 4 to 8",
+   "year": "2027",
+   "name": "IWRA XX World Water Congress",
+   "where": "Istanbul, Türkiye",
+   "url": "https://www.iwra.org/iwra-xx-world-water-congress-2027"
+  },
+  {
+   "when": "November",
+   "year": "2027",
+   "name": "Produced Water Society, Asia Edition",
+   "where": "Host country and venue to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late Nov or Dec",
+   "year": "2027",
+   "name": "Produced Water Society, UAE Edition",
+   "where": "City, venue and dates to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the wire",
+  "format": "number",
+  "headline": "US data centers use 104M gallons of water a day",
+  "stat": {
+   "value": "104M",
+   "label": "Gallons of water a day used by 1,451 US data centers in 2024, power plants included."
+  },
+  "points": [
+   "1,451 data centers counted",
+   "857 water systems supply them",
+   "42.2M people share those systems"
+  ],
+  "watch": "Washington's 2027 disclosure bill.",
+  "caption": "104 million gallons of water a day went to 1,451 US data centers in 2024, from 857 systems that also serve 42.2 million people. A UC Riverside preprint reported by Nature made the count; it is not yet peer reviewed.\n\nFull edition: watercapitalwire.com\n\n#Water #DataCenters #AI #WaterUtilities #Infrastructure"
+ },
+ "social_slots": {
+  "afternoon": {
+   "kicker": "Afternoon: the capital",
+   "format": "question",
+   "headline": "$5.14B Navajo and Hopi water deal goes to Congress",
+   "question": {
+    "ask": "Congress weighs a $5.14B Navajo and Hopi water deal. How should it pay?",
+    "a": "Fund it in full now",
+    "b": "Phase it as the fund allows",
+    "fact": "Reclamation said in March its settlement fund cannot cover it."
+   },
+   "points": [
+    "$5.14B for tribal water",
+    "$1.7B Lake Powell pipeline",
+    "California's river board backs it"
+   ],
+   "watch": "Votes in the House and Senate.",
+   "caption": "$5.14 billion for water to Navajo, Hopi and San Juan Southern Paiute homes now depends on Congress, where Interior says its fund falls short. California's Colorado River board backed the settlement on December 9.\n\nAbout a third of Navajo homes lack running water. The deal includes a $1.7 billion pipeline from Lake Powell.\n\nIn today's edition: watercapitalwire.com\n\n#Water #ColoradoRiver #Navajo #Arizona #WaterRights\n\nCongress weighs a $5.14B Navajo and Hopi water deal. How should it pay? A or B?"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "versus",
+   "headline": "Panama Canal cuts draft as rains fail",
+   "versus": {
+    "title": "Panama Canal watershed rain, November, mm",
+    "a": {
+     "label": "Monthly average",
+     "value": "415 mm",
+     "n": 415
+    },
+    "b": {
+     "label": "November 2026",
+     "value": "75 mm",
+     "n": 75
+    },
+    "note": "The driest month on record. The Neopanamax draft drops to 49 feet on December 27."
+   },
+   "points": [
+    "75 mm of rain vs a 415 mm average",
+    "Draft cut to 49 feet from Dec 27",
+    "34 transits a day now"
+   ],
+   "watch": "Gatun Lake as El Niño peaks.",
+   "caption": "Neopanamax ships crossing the Panama Canal must carry less from December 27, when the draft limit drops to 49 feet after 75 mm of rain against a 415 mm average. The Panama Canal Authority called November its driest month on record.\n\nMore: watercapitalwire.com\n\n#Water #PanamaCanal #Shipping #ElNino #Drought"
+  }
+ },
+ "place": {
+  "week_of": "Week of December 7",
+  "name": "Hoover Dam",
+  "location": "Black Canyon, Nevada and Arizona border, United States",
+  "art": "hoover-dam.svg",
+  "art_alt": "Illustration of Hoover Dam: a pale concrete arch wall between dark canyon walls, with intake towers on the blue lake behind it",
+  "headline": "The concrete arch that holds Lake Mead and lights the Southwest",
+  "body": [
+   "Hoover Dam rises 726.4 feet from foundation rock to its crest in Black Canyon on the Colorado River, about 30 miles southeast of Las Vegas. Concrete was first poured in June 1933 and last poured in May 1935, and President Franklin D. Roosevelt dedicated it on September 30, 1935. About 3.25 million cubic yards of concrete went into the dam itself.",
+   "The Bureau of Reclamation runs it. Lake Mead behind it holds about 28.9 million acre-feet at full pool, and 17 main turbines give a nameplate capacity of 2,074 megawatts. Power goes to Arizona, Nevada, Los Angeles, Southern California Edison and the Metropolitan Water District of Southern California, which takes the largest share, about 28.5%."
+  ],
+  "facts": [
+   {
+    "v": "726.4 ft",
+    "l": "Height, foundation to crest"
+   },
+   {
+    "v": "28.9M af",
+    "l": "Lake Mead capacity"
+   },
+   {
+    "v": "2,074 MW",
+    "l": "Nameplate power capacity"
+   }
+  ],
+  "visit": "The visitor center, with exhibits and a rooftop overlook, opens 9 a.m. to 5 p.m. Pacific daily except Thanksgiving and Christmas; guided tours have run since 1937. Check Reclamation's site for tickets.",
+  "why": "Glendale's rate vote traces back here: imported Colorado River water reaches Southern California through the Metropolitan Water District, Hoover's largest power customer.",
+  "sources": [
+   {
+    "name": "Bureau of Reclamation, Hoover Dam FAQ",
+    "url": "https://www.usbr.gov/lc/region/pao/faq.html"
+   },
+   {
+    "name": "Bureau of Reclamation, Lake Mead FAQ",
+    "url": "https://usbr.gov/lc/hooverdam/faqs/lakefaqs.html"
+   },
+   {
+    "name": "Recreation.gov, Hoover Dam",
+    "url": "https://www.recreation.gov/gateways/29"
+   }
+  ]
+ }
+}
