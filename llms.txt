@@ -3,12 +3,13 @@
 > A free daily read on the business of water for managers, investors and operators: capital, companies, technology, infrastructure and water security, with every fact sourced and dated. Each edition has a lead story traced through the water cycle (source, treatment, use, reuse, discharge), briefs across the water economy, weekly spotlights on a company, a leader, a supplier, an innovation and an investor, a capital desk of deals and firms, a water atlas on stress, demand, infrastructure, emerging sectors and security, a watchlist of water equities, a project calculator and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [First national count puts US data centers at 104 million gallons of water a day, from 857 utilities](https://watercapitalwire.com/): December 11, 2026. 104 million gallons of water a day went to 1,451 US data centers in 2024, from 857 systems that also serve 42.2 million people. A UC Riverside preprint reported by Nature made the count; it is not yet peer reviewed.
-- [Capital: California backs a $5.14 billion Navajo and Hopi water settlement that Interior says its fund cannot cover](https://watercapitalwire.com/news/2026-12-11/california-backs-a-5-14-billion-navajo-and-hopi-water-settlement-that.html)
-- [Security: Panama Canal cuts the Neopanamax draft to 49 feet after its driest month on record, with El Niño near its peak](https://watercapitalwire.com/news/2026-12-11/panama-canal-cuts-the-neopanamax-draft-to-49-feet-after-its-driest.html)
-- [Utilities: Veolia starts a $63 million storage and pumping upgrade for 130,000 people in Bergen County](https://watercapitalwire.com/news/2026-12-11/veolia-starts-a-63-million-storage-and-pumping-upgrade-for-130-000.html)
-- [Reuse: Liberty Hill, Texas, hires STV to steer a 5 million gallon a day drinking water reuse plant](https://watercapitalwire.com/news/2026-12-11/liberty-hill-texas-hires-stv-to-steer-a-5-million-gallon-a-day-drinking.html)
-- [Desalination: Omani and Singapore partners sign up for a $300 million deep ocean water hub at Qurayyat](https://watercapitalwire.com/news/2026-12-11/omani-and-singapore-partners-sign-up-for-a-300-million-deep-ocean-water.html)
+- [Congress's water deal renews state loan funds, but it rides on a defense bill the House just stalled](https://watercapitalwire.com/): December 12, 2026. Up to $3.5 billion a year for clean water loans and $16.5 billion for drinking water now wait on a stalled defense bill. Leaders folded the water bill into the NDAA on December 8; a House procedural vote failed 197 to 224 on December 10.
+- [Capital: Gradiant books $270 million of chip, data center and solar water contracts and targets $150 million EBITDA](https://watercapitalwire.com/news/2026-12-12/gradiant-books-270-million-of-chip-data-center-and-solar-water.html)
+- [Mining: Namibia's uranium miners and NamWater start a N$2.5 billion desalination plant built by China Harbour](https://watercapitalwire.com/news/2026-12-12/namibia-s-uranium-miners-and-namwater-start-a-n2-5-billion-desalination.html)
+- [Utilities: Kentucky regulators trim Bluegrass Water's sewer rate request but still allow a 34% increase](https://watercapitalwire.com/news/2026-12-12/kentucky-regulators-trim-bluegrass-water-s-sewer-rate-request-but-still.html)
+- [Security: EPA delivered about a third of the water cybersecurity work Congress ordered in 2021, its inspector general finds](https://watercapitalwire.com/news/2026-12-12/epa-delivered-about-a-third-of-the-water-cybersecurity-work-congress.html)
+- [Innovation: NSF gives OceanWell $4.4 million to study subsea desalination as a California and Arizona water exchange](https://watercapitalwire.com/news/2026-12-12/nsf-gives-oceanwell-4-4-million-to-study-subsea-desalination-as-a.html)
+- [Technology: Fluidstack gives $20 million to a Rio Grande Valley water supplier ahead of a $4 billion data center](https://watercapitalwire.com/news/2026-12-12/fluidstack-gives-20-million-to-a-rio-grande-valley-water-supplier-ahead.html)
 
 ## About
 - [How we work](https://watercapitalwire.com/method.html)
@@ -17,6 +18,7 @@
 - [Sitemap](https://watercapitalwire.com/sitemap.xml)
 
 ## Recent editions
+- [December 12, 2026: Congress's water deal renews state loan funds, but it rides on a defense bill the House just stalled](https://watercapitalwire.com/archive/2026-12-12.html)
 - [December 11, 2026: First national count puts US data centers at 104 million gallons of water a day, from 857 utilities](https://watercapitalwire.com/archive/2026-12-11.html)
 - [December 10, 2026: Southern California votes to halve its Colorado River use for two years, aiding a three state deal](https://watercapitalwire.com/archive/2026-12-10.html)
 - [December 9, 2026: Permian water disposal limits could force oil output cuts within five years, a federal advisory study warns](https://watercapitalwire.com/archive/2026-12-09.html)

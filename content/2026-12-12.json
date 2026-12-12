@@ -1,0 +1,1113 @@
+{
+ "date": "2026-12-12",
+ "date_long": "December 12, 2026",
+ "edition": 23,
+ "lead": {
+  "kicker": "Washington",
+  "stages": [
+   "source",
+   "treat",
+   "discharge"
+  ],
+  "headline": "Congress's water deal renews state loan funds, but it rides on a defense bill the House just stalled",
+  "dek": "The final Water Resources Development Act reauthorizes the drinking water and clean water loan funds, whose authority lapsed September 30. It sits inside the defense bill, which failed a House procedural vote 197 to 224 on December 10.",
+  "body": [
+   "House and Senate committee leaders released the final text of the Water Resources Development Act of 2026 on December 8. It authorizes more than 170 new Army Corps feasibility studies and more than 20 projects ready for construction, and it reauthorizes the Clean Water and Drinking Water State Revolving Funds. Construction Dive reports the deal authorizes up to $3.5 billion a year for the clean water fund, $16.5 billion over four years for the drinking water fund and $65 million a year for WIFIA loans.",
+   "The text is not a standalone bill. It sits in Division G of the fiscal 2027 National Defense Authorization Act. On December 10 the House rule to open debate on that defense bill and a surveillance law extension failed 197 to 224, with 14 Republicans voting no, Stars and Stripes reported. The Waterways Journal said no final vote had been scheduled as of December 11.",
+   "For utilities the loan funds are the point. Authority for the SRFs and other water programs expired on September 30, 2026, NACo noted; they were last authorized by the 2021 infrastructure law. An authorization sets a ceiling, and Congress still has to appropriate the money each year. Committee chairman Sam Graves said he expects the agreement to be signed into law before year end. WateReuse said it is not yet clear the defense bill has the same bipartisan support the water bill had."
+  ],
+  "pipe": {
+   "source": "The House version added a Corps program for drought resiliency projects.",
+   "treat": "Drinking water loan fund: $16.5 billion authorized over four years.",
+   "use": "WIFIA loan authority: $65 million a year, up from $50 million.",
+   "reuse": "Alternative water source grants: $25 million a year.",
+   "discharge": "Clean water loan fund: up to $3.5 billion a year for wastewater."
+  },
+  "use": [
+   {
+    "who": "State SRF managers",
+    "text": "Build 2027 project lists on current appropriations; an authorization alone adds no cash."
+   },
+   {
+    "who": "Utilities seeking loans",
+    "text": "Keep projects ready; the Senate text lifts the drinking water ceiling to $4.5 billion by 2030."
+   },
+   {
+    "who": "Waterway shippers",
+    "text": "Kentucky Lock and Chickamauga Lock are among 19 Corps projects authorized in Section 7401."
+   },
+   {
+    "who": "Water contractors and investors",
+    "text": "Watch the next House rule vote, then the fiscal 2027 appropriation that sets real dollars."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Construction Dive, Dec 11, 2026",
+    "url": "https://www.constructiondive.com/news/congress-authorizes-billions-water-infrastructure-bill/877059/"
+   },
+   {
+    "name": "House Transportation and Infrastructure Committee, Dec 8, 2026",
+    "url": "https://transportation.house.gov/news/documentsingle.aspx?DocumentID=410373"
+   },
+   {
+    "name": "The Waterways Journal, Dec 11, 2026",
+    "url": "https://www.waterwaysjournal.net/2026/12/11/congress-reaches-wrda-agreement/"
+   },
+   {
+    "name": "Stars and Stripes, Dec 10, 2026",
+    "url": "https://www.stripes.com/theaters/us/2026-12-10/house-defense-policy-bill-in-jeopardy-23723760.html"
+   },
+   {
+    "name": "NACo, updated Sep 18, 2026",
+    "url": "https://www.naco.org/news/senate-begins-reauthorization-process-state-revolving-fund-programs-and-other-water"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "The House Transportation and Infrastructure Committee reported its version, H.R. 9497, 66 to 0 on July 14, and the full House passed it 415 to 9 on September 16. That bill did not extend the State Revolving Fund authorizations. The Senate Environment and Public Works Committee released its own text on July 13 and advanced it on July 15, with the SRF reauthorization included.",
+      "The defense bill moved on a separate track. The House passed its fiscal 2027 NDAA in July, while the Senate version stalled after a cloture vote on the motion to proceed failed 50 to 46 on July 14. On December 8 committee leaders placed the final water agreement inside the defense bill rather than send it alone."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "The 2021 infrastructure law provided $43.4 billion for the SRFs, according to NACo. The Senate committee text authorized $14 billion for the clean water fund over fiscal 2027 to 2030, at $3.5 billion a year, and $16.5 billion for the drinking water fund, rising from $3.75 billion in fiscal 2027 to $4.5 billion in fiscal 2030. WIFIA authority rises to $65 million a year from $50 million.",
+      "The final deal is larger than the House bill on Corps work. H.R. 9497 carried 131 new feasibility studies and 10 new construction projects; the agreement carries more than 170 studies and more than 20 projects."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "State loan programs and the utilities that borrow from them carry the gap between authority and cash. Water cybersecurity shows how wide it can get: EPA's inspector general reported on December 11 that Congress authorized $250 million over five years for several water security programs in the 2021 law and appropriated none of it.",
+      "Barge operators and ports have a stake in the Corps list, which includes the Kentucky Lock Addition and the Chickamauga Lock Replacement, according to The Waterways Journal."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "House leaders need a new rule to bring the defense bill to the floor, and the Senate needs 60 votes to proceed. The House passed a stopgap on December 9 that funds agencies through March 19, so fiscal 2027 water appropriations come later. The 119th Congress ends on January 3, 2027; bills not enacted by then have to start over in the new Congress."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "NACo, Sep 2026",
+     "url": "https://www.naco.org/news/us-house-passes-2026-water-resources-development-act"
+    },
+    {
+     "name": "NACo, updated Sep 18, 2026",
+     "url": "https://www.naco.org/news/senate-begins-reauthorization-process-state-revolving-fund-programs-and-other-water"
+    },
+    {
+     "name": "MeriTalk, Jul 2026",
+     "url": "https://www.meritalk.com/articles/house-passes-fy-2027-defense-policy-bill-sends-ndaa-to-senate/"
+    },
+    {
+     "name": "Cybersecurity Dive, Dec 11, 2026",
+     "url": "https://www.cybersecuritydive.com/news/epa-water-cybersecurity-grants-studies-iija-audit/877073/"
+    },
+    {
+     "name": "Stars and Stripes, Dec 10, 2026",
+     "url": "https://www.stripes.com/theaters/us/2026-12-10/house-defense-policy-bill-in-jeopardy-23723760.html"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "sector": "Capital",
+   "region": "US, India, Southeast Asia, Europe",
+   "headline": "Gradiant books $270 million of chip, data center and solar water contracts and targets $150 million EBITDA",
+   "text": "Boston based Gradiant said on December 9 it has won $270 million in new contracts and scope expansions since October, from semiconductor fabs, a hyperscale data center and solar manufacturing in the US, India, Southeast Asia and Europe. The largest covers ultrapure water, wastewater and zero liquid discharge for a new US solar campus. A US chipmaker added $70 million of wastewater treatment and resource recovery at a fab under construction, and a global chipmaker chose Gradiant for a $25 million contract in India. Four of the five largest awards came from returning customers. No customer was named.",
+   "why": "Gradiant says contracts already signed support its 2027 target of $150 million in core EBITDA, more than double its expected 2026 result. Chip and data center water is where industrial order books are filling.",
+   "sources": [
+    {
+     "name": "TradeArabia, Dec 9, 2026",
+     "url": "https://tradearabia.com/News/491093/Gradiant-wins-%24270m-in-new-semiconductor-data-centre-and-solar-contracts"
+    },
+    {
+     "name": "Gradiant via Business Wire, Dec 9, 2026",
+     "url": "https://newshub.medianet.com.au/2026/12/gradiant-wins-270-million-in-new-orders-for-semiconductor-data-center-and-solar-projects-locking-in-path-to-150-million-2027-ebitda/185922/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Gradiant, founded at MIT, has been building a book around the AI supply chain all year. In early September it announced a turnkey water and wastewater package for a hyperscale AI data center campus in West Texas, designed for zero discharge to surface water. On September 15 it said it had won $300 million of contracts from chipmakers since the start of 2026, at five fabs in New York, Virginia, Idaho and Utah, and its Americas head set a goal of a $1 billion US order book in 2027. Five India awards followed in October."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The $270 million came in roughly ten weeks, against $300 million of US chip contracts over the first eight and a half months of the year. The company says core EBITDA tripled from 2024 to 2026, and its 2027 target is more than double the 2026 result it expects. It has built more than 3,000 treatment plants in 92 countries.",
+       "Demand sits behind the orders. A UC Riverside preprint reported by Nature this week counted 1,451 US data centers using about 104 million gallons of water a day in 2024, power plants included."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Chipmakers are the main buyers, and ultrapure water and fab wastewater are specialized work; Gradiant says it beat incumbents on their own ground without naming them. Local utilities near new fabs carry the rest of the load. In Phoenix, TSMC's north fab uses about 4.75 million gallons a day, according to KJZZ reporting, and plans a recycling plant to raise its reuse rate. Data center operators are a second buyer group: in Southeast Asia, Gradiant will supply an alternative water source for a hyperscale campus, and the India award came through open competition for a chipmaker's next expansion."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Two things will test the claim: whether the 2027 EBITDA target lands, and whether the company reaches the $1 billion US order book it set in September. None of the customers in this week's release were named, so outside checks on the awards are limited."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Gradiant via Business Wire, Sep 15, 2026",
+      "url": "https://www.businesswire.com/news/home/20260915041166/en"
+     },
+     {
+      "name": "Gradiant via Business Wire, Sep 2, 2026",
+      "url": "https://www.businesswire.com/news/home/20260902307203/en"
+     },
+     {
+      "name": "Nature, Dec 9, 2026",
+      "url": "https://nature.com/articles/d41586-026-04017-8"
+     },
+     {
+      "name": "Wisevoter, from KJZZ reporting, Dec 8, 2026",
+      "url": "https://wisevoter.com/world/us/az/2026/12/09/phoenix-chandler-water-plans-tsmc-intel"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "sector": "Mining",
+   "region": "Erongo, Namibia",
+   "headline": "Namibia's uranium miners and NamWater start a N$2.5 billion desalination plant built by China Harbour",
+   "text": "Erongo SUNAM Desalination, owned 70% by Swakop Uranium and 30% by state utility NamWater, signed agreements on December 7 for a seawater plant at Wlotzkasbaken, about 35 km north of Swakopmund. China Harbour Engineering holds the engineering, procurement and construction contract, and financing mixes debt and shareholder equity. The plant is designed for about 20 million cubic metres a year. NamWater will buy all of the output for its bulk network, and commercial operation is targeted for the end of 2028.",
+   "why": "Coastal Erongo uses about 29 million cubic metres a year, roughly twice what its two aquifers may supply, and mines buy most of it. Swakop Uranium, part of China General Nuclear, is expected to use at least half of the new water.",
+   "sources": [
+    {
+     "name": "The Economist (Namibia), Dec 8, 2026",
+     "url": "https://economist.com.na/n2-5-billion-desalination-plant-moves-to-construction-to-boost-erongo-water-supply/"
+    },
+    {
+     "name": "New Era, Nov 12, 2026",
+     "url": "https://neweralive.na/water-pressure-mounts-across-namibia/"
+    },
+    {
+     "name": "The Namibian via allAfrica, Mar 15, 2026",
+     "url": "https://allafrica.com/stories/202603160174.html"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Namibia's cabinet named NamWater to lead a second coastal desalination plant in July 2021. NamWater and Swakop Uranium signed a joint venture agreement on December 5, 2025, and the project company was incorporated on January 27, 2026. Construction bids came in on May 8, and in June the partners targeted financial close in July 2026. This week's agreements start a two year build."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The price has moved. Reports in June and November put the plant at N$2.1 billion; the agreements signed this week put it at N$2.5 billion. In March NamWater said about 60% would be debt raised by the joint venture.",
+       "The coast already runs on desalination. The Omdel and Kuiseb aquifers have a permitted limit of about 14 million cubic metres a year, and the Orano plant covered the shortfall with a record 18 million cubic metres last financial year. NamWater's coastal unit sold 28.4 million cubic metres, mostly to mines. The new plant's 20 million cubic metres would more than double the coast's desalinated supply."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Swakop Uranium's Husab mine, described as the world's third largest uranium producing mine, is the anchor buyer and buys on the same terms as other industrial customers. NamWater carries the bulk supply role on tariffs unchanged since 2019, which limits what it can reinvest. NamWater has argued that mines, which run 15 to 25 years, should share the risk of infrastructure built to last 30 to 50. Coastal towns draw on the same network, where demand rose 10% and then a further 6% over two years, New Era reported."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Commercial operation is targeted for the end of 2028, later than the June 2028 date set in June. Extending supply to north eastern Erongo depends on commitments from mines, industry and government, and pipelines to Windhoek or Botswana remain long term options that have not been approved. The project was expected in June to create about 500 direct construction jobs."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "The Brief, Jun 25, 2026",
+      "url": "https://thebrief.com.na/2026/06/namwater-swakop-uranium-target-july-financial-close-for-n2-1bn-desalination-plant/"
+     },
+     {
+      "name": "New Era, Nov 12, 2026",
+      "url": "https://neweralive.na/water-pressure-mounts-across-namibia/"
+     },
+     {
+      "name": "The Namibian via allAfrica, Mar 15, 2026",
+      "url": "https://allafrica.com/stories/202603160174.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bluegrass",
+   "sector": "Utilities",
+   "region": "Kentucky, US",
+   "headline": "Kentucky regulators trim Bluegrass Water's sewer rate request but still allow a 34% increase",
+   "text": "The Kentucky Public Service Commission approved a flat residential wastewater rate of $104.05 a month for Bluegrass Water, below the $114 the company asked for and up from $77.77, WKYT reported December 11. Customers of the newly acquired Commonwealth Wastewater and Magruder Village systems will pay about $69 more a month, and Yung Farm Estates customers more than $44 more.",
+   "why": "The commission said the systems had long term compliance and operating problems when Bluegrass bought them, and the company has spent heavily to fix them. Buying small, failing systems brings that cost onto customer bills.",
+   "sources": [
+    {
+     "name": "WKYT, Dec 11, 2026",
+     "url": "https://www.wkyt.com/2026/12/12/psc-approves-partial-rate-increase-requested-by-bluegrass-water/"
+    }
+   ]
+  },
+  {
+   "id": "epacyber",
+   "sector": "Security",
+   "region": "US",
+   "headline": "EPA delivered about a third of the water cybersecurity work Congress ordered in 2021, its inspector general finds",
+   "text": "EPA's Office of Inspector General said on December 11 that the agency carried out roughly one third of its water cybersecurity assignments under the 2021 infrastructure law. It set up a grant program that will fund improvements at 10 drinking water systems serving at least 10,000 people, a framework for ranking systemically important systems, and a support plan for them. It has not evaluated the sector's defenses or launched grants for information sharing, resilience and better technology.",
+   "why": "Congress authorized $250 million over five years for the programs left undone and appropriated none of it. EPA told auditors it could not find the money elsewhere.",
+   "sources": [
+    {
+     "name": "Cybersecurity Dive, Dec 11, 2026",
+     "url": "https://www.cybersecuritydive.com/news/epa-water-cybersecurity-grants-studies-iija-audit/877073/"
+    }
+   ]
+  },
+  {
+   "id": "oceanwell",
+   "sector": "Innovation",
+   "region": "California and Arizona, US",
+   "headline": "NSF gives OceanWell $4.4 million to study subsea desalination as a California and Arizona water exchange",
+   "text": "The National Science Foundation awarded OceanWell $4.4 million on December 11 under its Energy Water Security Initiative, which put more than $31 million into six projects. OceanWell leads a consortium with Stanford, Scripps Institution of Oceanography, Arizona State University's Kyl Center, the City of Phoenix, the Arizona Municipal Water Users Association, Salt River Project and Las Virgenes Municipal Water District. Its deep sea units use ocean pressure to drive reverse osmosis. The first phase looks at how Arizona buyers could pay for new supply.",
+   "why": "Reclamation has proposed Colorado River cuts for 2027 and 2028 of 760,000 acre-feet a year for Arizona and 440,000 for California, so new water traded across the state line is getting serious study.",
+   "sources": [
+    {
+     "name": "Wisevoter, from Water Online and NSF, Dec 11, 2026",
+     "url": "https://wisevoter.com/world/us/2026/12/11/oceanwell-nsf-subsea-desalination-award"
+    }
+   ]
+  },
+  {
+   "id": "riohondo",
+   "sector": "Technology",
+   "region": "Texas, US",
+   "headline": "Fluidstack gives $20 million to a Rio Grande Valley water supplier ahead of a $4 billion data center",
+   "text": "Fluidstack is donating $20 million to East Rio Hondo Water Supply Corporation, which serves about 34,000 people in northern Cameron County, KRGV reported December 8. The money pays for a water tower, backup generators at a treatment plant and a pipeline at the desalination plant, adding 2 million gallons a day of treatment capacity. The company's $4 billion, two building data center near Rio Hondo is due to run by the end of 2027; each cooling tank needs about 400,000 gallons to fill.",
+   "why": "Developers are paying for local water upgrades to win approval. The supplier's manager says the Rio Grande's reliability has been its main problem.",
+   "sources": [
+    {
+     "name": "KRGV, Dec 8, 2026",
+     "url": "https://www.krgv.com/news/fluidstack-donates-20m-for-rio-hondo-water-upgrades-amid-data-center-questions/"
+    }
+   ]
+  }
+ ],
+ "spotlight": {
+  "company": {
+   "week_of": "Week of December 7",
+   "name": "Veralto",
+   "headline": "Veralto buys its way deeper into water testing and treatment while lifting its 2026 outlook",
+   "figs": [
+    {
+     "v": "$1.51B",
+     "l": "Q3 sales, up 7.5%"
+    },
+    {
+     "v": "$1.1B",
+     "l": "Spent on four acquisitions in 2026"
+    }
+   ],
+   "body": "Veralto, a water quality and product quality group, reported third quarter sales of $1.509 billion, up 7.5%, with core sales up 5.1%. Its Water Quality segment grew total sales 9.8% and core sales 6.4%. Adjusted earnings rose 19.2% to $1.18 a share and free cash flow was $304 million. This year it has deployed $1.1 billion on four acquisitions, In-Situ, GlobalVision, Alfaa UV and Cleanwater1, the last closing on October 5, and bought back $550 million of stock. It raised full year adjusted earnings guidance to $4.49 to $4.52 a share and expects fourth quarter core growth of 5.5% to 6.5%. Jennifer Honeycutt is president and chief executive.",
+   "sources": [
+    {
+     "name": "Veralto Q3 2026 results (SEC exhibit), Oct 29, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001967680/000196768026000047/vlto-20261029xex991.htm"
+    }
+   ]
+  },
+  "leader": {
+   "week_of": "Week of December 7",
+   "name": "Matthew Pine",
+   "role": "President and chief executive, Xylem",
+   "figs": [
+    {
+     "v": "$2.3B",
+     "l": "Q3 orders, up 10% organic"
+    },
+    {
+     "v": "About 9%",
+     "l": "Revenue in two units Xylem plans to sell"
+    }
+   ],
+   "body": "Pine became chief executive of Xylem, the pumps, treatment and metering group, in January 2024, after four years as chief operating officer and earlier roles at United Technologies, Vestas, Lennox and Trane. In October he reshaped the company: Xylem plans to sell Applied Water International and Specialty Flow Control, about 9% of revenue but under 5% of EBITDA, and from January 1, 2027 will run three segments, Treatment and Services, Flow Solutions, and Measurement and Analytics, putting more money into data centers and microelectronics. Third quarter orders rose 10% organically to $2.3 billion and data center orders in Applied Water rose over 200%, but revenue was flat organically as utilities delayed projects and metering purchases. Xylem cut 2026 adjusted earnings guidance to $5.40 to $5.45 a share, and the stock fell about 19% after the report. Pine said the timing of large project conversion will set the growth pace into 2027.",
+   "sources": [
+    {
+     "name": "Xylem Q3 2026 results via Finviz, Oct 27, 2026",
+     "url": "https://finviz.com/news/408570/xylem-reports-third-quarter-2026-results-and-announces-strategic-actions-to-accelerate-growth"
+    },
+    {
+     "name": "StockStory, Oct 29, 2026",
+     "url": "https://stockstory.org/us/stocks/nyse/xyl/news/earnings-call/xyl-q3-deep-dive-portfolio-reshaping-and-delayed-utility-spending-drive-guidance-revision"
+    },
+    {
+     "name": "Xylem, executive leadership",
+     "url": "https://www.xylem.com/en-us/about/executive-leadership/matthew-pine/"
+    }
+   ]
+  },
+  "supplier": {
+   "week_of": "Week of December 7",
+   "name": "Kemira",
+   "kicker": "Water treatment chemicals and industrial water services",
+   "headline": "Kemira buys its way into US water services while raw material costs squeeze its margins",
+   "figs": [
+    {
+     "v": "€2.8B",
+     "l": "2025 revenue"
+    },
+    {
+     "v": "15.9%",
+     "l": "Q3 operative EBITDA margin, from 20.0%"
+    }
+   ],
+   "body": [
+    "Kemira, based in Helsinki with about 4,900 employees, makes the chemicals that municipal and industrial plants use to treat water, along with chemistry for pulp, packaging and paper. Its Water Solutions segment covers drinking water, wastewater and industrial water, and it has set out to double its water revenue.",
+    "The route is acquisitions, mostly in North America. It agreed to buy Nebraska based Water Engineering for about $150 million in 2025, moving from selling chemicals into running boiler, cooling tower and wastewater programs for food, manufacturing and healthcare plants. In 2026 it added ANMAC in California, Clear Water Technologies and Italy's REPUR, which reactivates activated carbon, and closed Germany's SIDRA Wasserchemie in October.",
+    "Margins are the problem. Third quarter revenue rose 3% to €708.9 million, mainly from acquisitions, but operative EBITDA fell 18% to €112.8 million as raw material and logistics costs rose after the Middle East conflict. Water Solutions' margin slipped to 19.7% from 23.1%. Kemira expects about €100 million of extra costs this year and to recover roughly half through price increases, and kept 2026 guidance of €2.6 to €3.0 billion of revenue."
+   ],
+   "why": "Kemira sells treatment chemicals to utilities and industry, so its pricing flows into their chemical budgets. Watch whether price increases catch up with costs in 2027.",
+   "sources": [
+    {
+     "name": "Kemira Q3 2026 interim report via Inderes, Oct 23, 2026",
+     "url": "https://www.inderes.fi/releases/kemira-oyjs-january-september-2026-interim-report-revenue-increased-mainly-driven-by-acquisitions-profitability-burdened-by-high-raw-material-costs"
+    },
+    {
+     "name": "Kemira, Jul 23, 2026",
+     "url": "https://www.kemira.com/news-and-stories/newsroom/releases/kemira-acquires-the-business-of-anmac-water-treatment-service-inc/"
+    },
+    {
+     "name": "WWD, Sep 16, 2025",
+     "url": "https://www.wwdmag.com/wastewater-treatment/news/55317008/kemira-kemira-enters-industrial-water-treatment-services-with-150m-water-engineering-acquisition"
+    },
+    {
+     "name": "Water Online, Jun 16, 2026",
+     "url": "https://www.wateronline.com/doc/kemira-acquires-the-business-of-clear-water-technologies-llc-0001"
+    }
+   ]
+  },
+  "innovation": {
+   "week_of": "Week of December 7",
+   "name": "University of Queensland",
+   "headline": "Queensland's reusable PFAS sorbents get a commercial partner in Onterris",
+   "figs": [
+    {
+     "v": ">95%",
+     "l": "Capture of some ultra short chain PFAS, in the lab"
+    },
+    {
+     "v": "2",
+     "l": "Sorbents licensed to Onterris"
+    }
+   ],
+   "body": "The smallest PFAS molecules slip past many filters, and biosolids are dirty enough to foul ordinary sorbents. Cheng Zhang, a polymer chemist at the University of Queensland's Australian Institute for Bioengineering and Nanotechnology, has developed a material for each problem: one for wastewater and industrial water, and a magnetic resin for complex waste such as biosolids. Both can be regenerated and reused. In studies they captured more than 95% of some ultra short chain PFAS. UniQuest, the university's commercial arm, has licensed both to Onterris, a New York listed environmental services company, which also names drug and semiconductor manufacturing as markets. So far the results come from laboratory tests and small columns; scale up and validation come next. The resin is also in a separate three year, A$7 million trial at Australian treatment plants, announced in 2025.",
+   "sources": [
+    {
+     "name": "University of Queensland via National Tribune, Dec 10, 2026",
+     "url": "https://nationaltribune.com.au/uq-technologies-target-stubborn-forever-chemicals-in-water-and-waste"
+    },
+    {
+     "name": "University of Queensland AIBN, Sep 22, 2025",
+     "url": "https://aibn.uq.edu.au/article/2025/09/uq-magnet-tech-offers-hope-pfas-removal-water-treatment"
+    }
+   ]
+  },
+  "investor": {
+   "week_of": "Week of December 7",
+   "name": "WaterEquity",
+   "headline": "The impact manager that grew out of Water.org now writes equity checks, from Indian city plants to Asian wastewater",
+   "figs": [
+    {
+     "v": "$485M+",
+     "l": "Committed capital raised since 2016"
+    },
+    {
+     "v": "9M+",
+     "l": "People with better water or sanitation access"
+    }
+   ],
+   "body": "WaterEquity, based in Kansas City and cofounded by Gary White and Matt Damon of Water.org, began by lending to banks and microfinance groups that finance household taps, toilets and filters in Asia, Africa and Latin America. Its Global Access Fund IV closed at $150 million in 2023, anchored by Starbucks, with a $100 million commitment from the US International Development Finance Corporation. Its evergreen Everspring Fund, launched in July 2025, takes new money on each subscription date; Ecolab, Reckitt and Colgate Palmolive are investors. It has since moved into equity. In January its Water and Climate Resilience Fund, whose investors include Microsoft and Xylem, put $5 million into Organica Water, and on December 9 it joined IFC, Norfund and VA Tech WABAG in a platform putting more than $100 million of equity into Indian municipal water projects.",
+   "sources": [
+    {
+     "name": "WaterEquity via Newswire, Sep 15, 2023",
+     "url": "https://www.newswire.com/news/waterequity-announces-final-close-of-150-million-global-access-fund-iv-22128210"
+    },
+    {
+     "name": "WaterEquity via PR Newswire, Mar 19, 2026",
+     "url": "https://www.prnewswire.com/news-releases/waterequitys-everspring-fund-expands-household-access-to-water-and-sanitation-across-emerging-markets-302718348.html"
+    },
+    {
+     "name": "WaterEquity via PR Newswire, Jan 14, 2026",
+     "url": "https://www.prnewswire.com/news-releases/waterequity-invests-in-organica-water-advancing-decentralized-wastewater-solutions-across-south--southeast-asia-302660719.html"
+    },
+    {
+     "name": "Water and Wastewater Asia, Dec 10, 2026",
+     "url": "https://waterwastewaterasia.com/wabag-ifc-norfund-and-waterequity-launch-100m-water-investment-platform-in-india/"
+    }
+   ]
+  }
+ },
+ "capital": {
+  "intro": "Congress set new ceilings this week, up to $3.5 billion a year for clean water loans, but only if the defense bill carrying them passes. The money that moved was private: Gradiant's $270 million in orders and a N$2.5 billion desalination build in Namibia.",
+  "intro_source": {
+   "name": "Construction Dive, Dec 11, 2026",
+   "url": "https://www.constructiondive.com/news/congress-authorizes-billions-water-infrastructure-bill/877059/"
+  },
+  "deals": [
+   {
+    "date": "Dec 11, 2026",
+    "deal": "NSF award for a subsea desalination consortium studying a California and Arizona water exchange",
+    "who": "OceanWell with Stanford, Scripps, ASU, Phoenix and Salt River Project",
+    "value": "$4.4M",
+    "source": {
+     "name": "Wisevoter",
+     "url": "https://wisevoter.com/world/us/2026/12/11/oceanwell-nsf-subsea-desalination-award"
+    }
+   },
+   {
+    "date": "Dec 11, 2026",
+    "deal": "Purchase of Willow Pumps, UK pumping and wastewater treatment services",
+    "who": "Ipsum Group from Franchise Brands",
+    "value": "Undisclosed",
+    "source": {
+     "name": "Water Magazine",
+     "url": "https://www.watermagazine.co.uk/2026/12/11/ipsum-strengthens-national-water-and-wastewater-capabilities-with-acquisition-of-willow-pumps/"
+    }
+   },
+   {
+    "date": "Dec 10, 2026",
+    "deal": "Financial close on Az-Zour North phases 2 and 3, Kuwait, power and 545,500 m³ a day of desalination",
+    "who": "Acwa, Gulf Investment Corporation; 15 lenders",
+    "value": "$3.66B",
+    "source": {
+     "name": "Maaal",
+     "url": "https://maaal.com/en/news/details/acwa-power-achieves-financial-close-for-kuwaits-az-zour/"
+    }
+   },
+   {
+    "date": "Dec 10, 2026",
+    "deal": "Bergen Water Resiliency Initiative, two tanks, pump station and 3.2 miles of mains, New Jersey",
+    "who": "Veolia",
+    "value": "$63M",
+    "source": {
+     "name": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/veolia-breaks-ground-on-63-million-water-project-in-northern-new-jersey-302963846.html"
+    }
+   },
+   {
+    "date": "Dec 9, 2026",
+    "deal": "Growth equity round in Metito Utilities",
+    "who": "IFC, The Arab Energy Fund, Zamil",
+    "value": "$125M",
+    "source": {
+     "name": "World Bank Group",
+     "url": "https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs"
+    }
+   },
+   {
+    "date": "Dec 9, 2026",
+    "deal": "Equity platform for Indian municipal water partnerships",
+    "who": "VA Tech WABAG, IFC, Norfund, WaterEquity",
+    "value": "$100M+",
+    "source": {
+     "name": "Water and Wastewater Asia",
+     "url": "https://waterwastewaterasia.com/wabag-ifc-norfund-and-waterequity-launch-100m-water-investment-platform-in-india/"
+    }
+   },
+   {
+    "date": "Dec 9, 2026",
+    "deal": "Series B for oilfield and industrial brine treatment",
+    "who": "Aquafortus; Icehouse Ventures, DCVC",
+    "value": "$17M",
+    "source": {
+     "name": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/aquafortus-raises-17-million-series-b-to-turn-the-hardest-industrial-brines-into-new-water-starting-in-the-permian-302961432.html"
+    }
+   },
+   {
+    "date": "Dec 7, 2026",
+    "deal": "EPC and offtake agreements for the Erongo SUNAM seawater desalination plant, Namibia, 20 million m³ a year",
+    "who": "Swakop Uranium, NamWater; EPC China Harbour Engineering",
+    "value": "N$2.5B",
+    "source": {
+     "name": "The Economist (Namibia)",
+     "url": "https://economist.com.na/n2-5-billion-desalination-plant-moves-to-construction-to-boost-erongo-water-supply/"
+    }
+   }
+  ],
+  "firm": {
+   "name": "Quaero Capital",
+   "type": "Independent asset manager, mid market infrastructure",
+   "base": "Geneva",
+   "headline": "Quaero rolled its Spanish and French water platform into a continuation fund, then refinanced it to buy more",
+   "figs": [
+    {
+     "v": "€3.8B",
+     "l": "Total assets under management, Mar 2026"
+    },
+    {
+     "v": "€240M",
+     "l": "Water platform refinancing, Oct 2026"
+    }
+   ],
+   "body": "Quaero Capital, an independent asset manager based in Geneva, has raised €2.7 billion for infrastructure over ten years and manages €3.8 billion in all. In 2022 it bought Socamex, a Spanish wastewater operator running more than 200 treatment plants. Its water platform now includes Aqlara, which manages water for Spanish municipalities, and Forafrance, an industrial water specialist in France, covering drinking water distribution, municipal wastewater and industrial services. In March Quaero moved the platform into a single asset continuation vehicle led by funds managed by Hamilton Lane, with HarbourVest investing and its third flagship fund, which closed above €1.4 billion, co investing. In October it refinanced the platform with €240 million of debt that leaves room for more acquisitions in Spain and France.",
+   "sources": [
+    {
+     "name": "Hamilton Lane, Mar 18, 2026",
+     "url": "https://www.hamiltonlane.com/en-us/news/continuation-fund-quaero-capital"
+    },
+    {
+     "name": "A&O Shearman, Oct 8, 2026",
+     "url": "https://www.aoshearman.com/en/news/ao-shearman-advised-quaero-capital-on-the-refinancing-of-its-water-platform"
+    },
+    {
+     "name": "finews.ch, Nov 18, 2022",
+     "url": "https://www.finews.ch/news/finanzplatz/54407-quaero-capital-kauft-spanischen-klaerwerkbetreiber"
+    }
+   ]
+  }
+ },
+ "watchlist": [
+  {
+   "ticker": "XYL",
+   "name": "Xylem",
+   "seg": "Pumps, treatment, metering",
+   "note": "Air Selangor adds its acoustic leak sensors"
+  },
+  {
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "seg": "Treatment chemistry",
+   "note": "High-Tech water for fabs and data centers"
+  },
+  {
+   "ticker": "VIE (Paris)",
+   "name": "Veolia",
+   "seg": "Utilities and water technology",
+   "note": "Breaks ground on $63M Bergen County, NJ upgrade"
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto",
+   "seg": "Water quality and testing",
+   "note": "$1.1B on four deals in 2026; guidance raised"
+  },
+  {
+   "ticker": "AWK",
+   "name": "American Water Works",
+   "seg": "Regulated utility",
+   "note": "Missouri unit seeks new rate rise for $1.6B plan"
+  },
+  {
+   "ticker": "WTRG",
+   "name": "Essential Utilities",
+   "seg": "Regulated utility",
+   "note": "Being acquired by American Water"
+  },
+  {
+   "ticker": "HTO",
+   "name": "H2O America",
+   "seg": "Regulated utility",
+   "note": "Texas expansion through Quadvest"
+  },
+  {
+   "ticker": "CWT",
+   "name": "Watermark Utilities",
+   "seg": "Regulated utility",
+   "note": "Closed Nexus Nevada and Oregon systems Dec 1"
+  },
+  {
+   "ticker": "PNR",
+   "name": "Pentair",
+   "seg": "Residential and commercial",
+   "note": "Pool and water treatment"
+  },
+  {
+   "ticker": "WTS",
+   "name": "Watts Water",
+   "seg": "Building water systems",
+   "note": "Flow control inside buildings"
+  },
+  {
+   "ticker": "BMI",
+   "name": "Badger Meter",
+   "seg": "Smart metering",
+   "note": "Utility metering and software"
+  },
+  {
+   "ticker": "MWA",
+   "name": "Mueller Water Products",
+   "seg": "Valves, hydrants, pipe",
+   "note": "Aging network replacement"
+  },
+  {
+   "ticker": "ERII",
+   "name": "Energy Recovery",
+   "seg": "Desalination energy recovery",
+   "note": "Backlog over $60M; guidance still suspended"
+  },
+  {
+   "ticker": "6370 (Tokyo)",
+   "name": "Kurita Water",
+   "seg": "Chemistry and services",
+   "note": "Ultrapure water; new India joint venture"
+  },
+  {
+   "ticker": "PHO, CGW, FIW",
+   "name": "Water ETFs",
+   "seg": "Funds",
+   "note": "Invesco and First Trust water baskets"
+  }
+ ],
+ "atlas": {
+  "stress": {
+   "title": "A quarter of humanity lives in extremely water stressed countries",
+   "intro": "Twenty five countries, home to one quarter of the world's population, use more than 80% of their renewable water supply every year. Even a short drought puts them at risk of running out.",
+   "regions": [
+    {
+     "name": "Middle East and North Africa",
+     "pct": 83,
+     "note": "Rises to 100% by 2050"
+    },
+    {
+     "name": "South Asia",
+     "pct": 74,
+     "note": "India carries most of the exposure"
+    }
+   ],
+   "regions_label": "Share of population exposed to extremely high water stress",
+   "facts": [
+    {
+     "v": "4 billion",
+     "l": "People facing high water stress at least one month a year"
+    },
+    {
+     "v": "$70T",
+     "l": "GDP exposed to high water stress by 2050, 31% of the world total"
+    },
+    {
+     "v": "60%",
+     "l": "Irrigated agriculture facing extremely high water stress"
+    }
+   ],
+   "hotspots": "Most stressed: Bahrain, Cyprus, Kuwait, Lebanon, Oman and Qatar. India, Mexico, Egypt and Turkey hold over half of the GDP exposed by 2050.",
+   "sources": [
+    {
+     "name": "WRI Aqueduct",
+     "url": "https://www.wri.org/insights/highest-water-stressed-countries"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/world-resources-institute-wri/25-countries-housing-one-quarter-population-face-extremely-high"
+    }
+   ]
+  },
+  "demand": {
+   "title": "Demand keeps climbing as the world adds two billion people",
+   "intro": "Global water demand has more than doubled since 1960 and has grown by just under 1% a year since the 1980s. The UN expects the population to rise from 8.2 billion in 2024 to a peak of about 10.3 billion in the mid 2080s.",
+   "pop": [
+    {
+     "y": "2024",
+     "v": 8.2
+    },
+    {
+     "y": "Mid 2080s peak",
+     "v": 10.3
+    },
+    {
+     "y": "2100",
+     "v": 10.2
+    }
+   ],
+   "facts": [
+    {
+     "v": "+20 to 25%",
+     "l": "Global water demand growth by 2050"
+    },
+    {
+     "v": "+163%",
+     "l": "Sub-Saharan Africa demand growth by 2050"
+    },
+    {
+     "v": "40%",
+     "l": "Shortfall of freshwater supply against demand by 2030 under current trends"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UN World Population Prospects 2024",
+     "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "World Economic Forum",
+     "url": "https://www.weforum.org/stories/2023/08/countries-extremely-high-water-stress/"
+    },
+    {
+     "name": "UN concept paper citing UN WWDR 2024",
+     "url": "https://sdgs.un.org/sites/default/files/2026-09/26-01371%20ATT%20Concept%20Paper%20UNWC_IDB.pdf"
+    },
+    {
+     "name": "Global Commission on the Economics of Water via WEF",
+     "url": "https://www.weforum.org/stories/2023/03/global-freshwater-demand-will-exceed-supply-40-by-2030-experts-warn/"
+    }
+   ]
+  },
+  "infra": {
+   "title": "The pipes are the biggest bill",
+   "items": [
+    {
+     "v": "$625B",
+     "l": "US drinking water needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's 7th DWINSA",
+      "url": "https://www.pew.org/en/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "$630.1B",
+     "l": "US wastewater and stormwater needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's Clean Watersheds Needs Survey",
+      "url": "https://www.pew.org/pl/research-and-analysis/articles/2024/09/05/water-system-upgrades-could-require-more-than-$1-trillion-over-next-20-years"
+     }
+    },
+    {
+     "v": "9.2M",
+     "l": "Lead service lines still in US systems",
+     "s": {
+      "name": "Pew",
+      "url": "https://www.pew.org/ru/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "324B m³",
+     "l": "Freshwater the world loses every year, enough for 280 million people",
+     "s": {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/11/04/world-annual-fresh-water-losses-could-supply-280-million-people"
+     }
+    }
+   ],
+   "note": "Distribution and transmission pipe is the largest single piece of the US drinking water need."
+  },
+  "sectors": [
+   {
+    "name": "Data centers",
+    "fig": "Up to 12%",
+    "l": "Share of US electricity data centers could use by 2028",
+    "line": "Direct cooling water was about 17 billion gallons in 2023; the water behind their power is about 12 times larger.",
+    "s": {
+     "name": "Lawrence Berkeley National Laboratory via Latitude Media",
+     "url": "https://www.latitudemedia.com/news/data-centers-hidden-water-footprint-is-linked-to-the-grid/"
+    }
+   },
+   {
+    "name": "Semiconductors",
+    "fig": "+63%",
+    "l": "Ecolab High-Tech organic growth, Q3",
+    "line": "Ultrapure water and water circularity are now strategic inputs for every new fab.",
+    "s": {
+     "name": "Quartr",
+     "url": "https://quartr.com/events/ecolab-ecl-q3-2026_3eHQ1294"
+    }
+   },
+   {
+    "name": "PFAS destruction",
+    "fig": "$2.65B",
+    "l": "Projected PFAS treatment market by 2030",
+    "line": "The market moves from capturing PFAS to destroying them, led by UV, plasma and supercritical oxidation.",
+    "s": {
+     "name": "Cleantech Group",
+     "url": "https://cleantech.com/release/pfas-destruction-technologies-see-surge-in-innovation-and-investment/"
+    }
+   },
+   {
+    "name": "Desalination and reuse",
+    "fig": "+40%",
+    "l": "Growth in global desalination capacity, 2020 to 2025",
+    "line": "Seawater and reuse now supply cities from the Gulf to Baja California.",
+    "s": {
+     "name": "Aquatech, citing IDRA",
+     "url": "https://www.aquatechtrade.com/news/desalination/energy-efficient-desalination-continues-to-drive-water-security-strategies"
+    }
+   }
+  ],
+  "security": [
+   {
+    "headline": "The UN says the world has entered water bankruptcy",
+    "text": "A UN University report in January argued that groundwater depletion, overallocation and pollution have pushed many basins past the point of recovery, and that \"crisis\" no longer describes it.",
+    "s": {
+     "name": "UN University",
+     "url": "https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy"
+    }
+   },
+   {
+    "headline": "The US and Mexico set Colorado River rules for 2027 and 2028",
+    "text": "The two countries signed a formal agreement in September on new operating guidelines for the river that supplies seven US states and northern Mexico.",
+    "s": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/hub/bucket/HomeLatestHeadlines?page=10"
+    }
+   },
+   {
+    "headline": "The Gulf runs on desalination",
+    "text": "The Middle East and North Africa host over 40% of global desalination capacity, and the Gulf Cooperation Council countries alone hold 33%.",
+    "s": {
+     "name": "IEA",
+     "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination"
+    }
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 8 to 11",
+   "year": "2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Houston Marriott Sugar Land, Texas",
+   "url": "https://producedwatersociety.com/annual-events/",
+   "pws": true,
+   "start": "2027-02-08"
+  },
+  {
+   "when": "Mar 9 to 12",
+   "year": "2027",
+   "name": "Aquatech Amsterdam",
+   "where": "RAI Amsterdam, Netherlands",
+   "url": "https://www.aquatechtrade.com/amsterdam"
+  },
+  {
+   "when": "Mar 22",
+   "year": "2027",
+   "name": "World Water Day",
+   "where": "Worldwide",
+   "url": "https://www.unwater.org/"
+  },
+  {
+   "when": "Apr 6 to 8",
+   "year": "2027",
+   "name": "IWA Global Utilities Summit",
+   "where": "Hong Kong",
+   "url": "https://www.iwa-network.org/events/iwa-global-utilities-summit"
+  },
+  {
+   "when": "Apr 11 to 15",
+   "year": "2027",
+   "name": "Produced Water Society, Middle East Edition",
+   "where": "Ad'darah, Dammam, Saudi Arabia",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Apr 19 to 21",
+   "year": "2027",
+   "name": "Produced Water Society 4th Annual African Conference",
+   "where": "Eko Hotel, Lagos, Nigeria",
+   "url": "https://producedwatersociety.com/4th-annual-african-conference/",
+   "pws": true
+  },
+  {
+   "when": "May 24 to 26",
+   "year": "2027",
+   "name": "Global Water Summit",
+   "where": "Prague Hilton Atrium, Czech Republic",
+   "url": "https://www.watermeetsmoney.com/venue"
+  },
+  {
+   "when": "Jun 1 to 2",
+   "year": "2027",
+   "name": "Produced Water Society, UK Edition",
+   "where": "Ardoe House Hotel and Spa, Aberdeen, Scotland",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Jun 13 to 16",
+   "year": "2027",
+   "name": "AWWA ACE27",
+   "where": "San Diego Convention Center, California",
+   "url": "https://ace.awwa.org/"
+  },
+  {
+   "when": "Aug 3 to 5",
+   "year": "2027",
+   "name": "Produced Water Society, Permian Basin",
+   "where": "Bush Convention Center, Midland, Texas",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late August",
+   "year": "2027",
+   "name": "World Water Week",
+   "where": "Stockholm; theme: water for human and planetary health",
+   "url": "https://siwi.org/news/world-water-week-2026-what-five-days-in-stockholm-told-us-about-the-future-of-water"
+  },
+  {
+   "when": "Sep 16 to 17",
+   "year": "2027",
+   "name": "Produced Water Society, Argentina Edition",
+   "where": "Neuquén and Buenos Aires, Argentina",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Sep 25 to 29",
+   "year": "2027",
+   "name": "WEFTEC, WEF centennial",
+   "where": "McCormick Place, Chicago",
+   "url": "https://www.weftec.org"
+  },
+  {
+   "when": "Oct 4 to 8",
+   "year": "2027",
+   "name": "IWRA XX World Water Congress",
+   "where": "Istanbul, Türkiye",
+   "url": "https://www.iwra.org/iwra-xx-world-water-congress-2027"
+  },
+  {
+   "when": "November",
+   "year": "2027",
+   "name": "Produced Water Society, Asia Edition",
+   "where": "Host country and venue to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late Nov or Dec",
+   "year": "2027",
+   "name": "Produced Water Society, UAE Edition",
+   "where": "City, venue and dates to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the wire",
+  "format": "timeline",
+  "headline": "Water loan funds ride on a stalled defense bill",
+  "timeline": [
+   {
+    "when": "Sep 16",
+    "what": "House passes its water bill 415 to 9"
+   },
+   {
+    "when": "Sep 30",
+    "what": "State loan fund authority lapses"
+   },
+   {
+    "when": "Dec 8",
+    "what": "Final deal folded into the defense bill"
+   },
+   {
+    "when": "Dec 10",
+    "what": "House rule on that bill fails 197 to 224"
+   }
+  ],
+  "points": [
+   "Up to $3.5B a year for clean water loans",
+   "$16.5B over 4 years for drinking water",
+   "170+ Corps studies, 20+ projects"
+  ],
+  "watch": "A new House rule vote on the defense bill.",
+  "caption": "Up to $3.5 billion a year for clean water loans and $16.5 billion for drinking water now wait on a stalled defense bill. Leaders folded the water bill into the NDAA on December 8; a House procedural vote failed 197 to 224 on December 10.\n\nThe state loan fund authority lapsed September 30. Utilities planning 2027 borrowing should watch the next vote.\n\nFull edition: watercapitalwire.com\n\n#Water #WaterInfrastructure #WRDA #Congress #WaterUtilities"
+ },
+ "social_slots": {
+  "afternoon": {
+   "kicker": "Afternoon: the capital",
+   "format": "number",
+   "headline": "Gradiant wins $270M of chip and data center water work",
+   "stat": {
+    "value": "$270M",
+    "label": "New water contracts Gradiant has won since October from chip, data center and solar plants."
+   },
+   "points": [
+    "$70M add on at a US chip fab",
+    "$25M contract from a chipmaker in India",
+    "$150M EBITDA target for 2027"
+   ],
+   "watch": "Whether customers are named.",
+   "caption": "$270 million of new water contracts since October puts Gradiant on course, it says, for $150 million of core EBITDA in 2027. The Boston company announced the chip, data center and solar awards on December 9.\n\nFour of the five largest came from returning customers, including a $70 million expansion at a US fab under construction.\n\nIn today's edition: watercapitalwire.com\n\n#Water #Semiconductors #DataCenters #WaterTech #Gradiant"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "question",
+   "headline": "Namibia's mines anchor a N$2.5B desal plant",
+   "question": {
+    "ask": "A uranium mine will take at least half a new desal plant's water. Who pays?",
+    "a": "The mines, as anchor buyers",
+    "b": "All users, through utility tariffs",
+    "fact": "Swakop Uranium owns 70% of the N$2.5B plant; NamWater owns 30%."
+   },
+   "points": [
+    "20M m³ a year from end 2028",
+    "Coast uses 29M m³; aquifers allow 14M",
+    "China Harbour builds it"
+   ],
+   "watch": "The two year build to end 2028.",
+   "caption": "N$2.5 billion buys Namibia's coast a second seawater desalination plant, and its uranium mines are the anchor buyers. Swakop Uranium owns 70% and NamWater 30%; China Harbour Engineering will build it, the partners said on December 7.\n\nCoastal Erongo uses about 29 million m³ of water a year, about twice what its aquifers may supply.\n\nMore: watercapitalwire.com\n\n#Water #Desalination #Namibia #Mining #Uranium\n\nA uranium mine will take at least half a new desal plant's water. Who pays? A or B?"
+  }
+ },
+ "place": {
+  "week_of": "Week of December 7",
+  "name": "Hoover Dam",
+  "location": "Black Canyon, Nevada and Arizona border, United States",
+  "art": "hoover-dam.svg",
+  "art_alt": "Illustration of Hoover Dam: a pale concrete arch wall between dark canyon walls, with intake towers on the blue lake behind it",
+  "headline": "The concrete arch that holds Lake Mead and lights the Southwest",
+  "body": [
+   "Hoover Dam rises 726.4 feet from foundation rock to its crest in Black Canyon on the Colorado River, about 30 miles southeast of Las Vegas. Concrete was first poured in June 1933 and last poured in May 1935, and President Franklin D. Roosevelt dedicated it on September 30, 1935. About 3.25 million cubic yards of concrete went into the dam itself.",
+   "The Bureau of Reclamation runs it. Lake Mead behind it holds about 28.9 million acre-feet at full pool, and 17 main turbines give a nameplate capacity of 2,074 megawatts. Power goes to Arizona, Nevada, Los Angeles, Southern California Edison and the Metropolitan Water District of Southern California, which takes the largest share, about 28.5%."
+  ],
+  "facts": [
+   {
+    "v": "726.4 ft",
+    "l": "Height, foundation to crest"
+   },
+   {
+    "v": "28.9M af",
+    "l": "Lake Mead capacity"
+   },
+   {
+    "v": "2,074 MW",
+    "l": "Nameplate power capacity"
+   }
+  ],
+  "visit": "The visitor center, with exhibits and a rooftop overlook, opens 9 a.m. to 5 p.m. Pacific daily except Thanksgiving and Christmas; guided tours have run since 1937. Check Reclamation's site for tickets.",
+  "why": "Glendale's rate vote traces back here: imported Colorado River water reaches Southern California through the Metropolitan Water District, Hoover's largest power customer.",
+  "sources": [
+   {
+    "name": "Bureau of Reclamation, Hoover Dam FAQ",
+    "url": "https://www.usbr.gov/lc/region/pao/faq.html"
+   },
+   {
+    "name": "Bureau of Reclamation, Lake Mead FAQ",
+    "url": "https://usbr.gov/lc/hooverdam/faqs/lakefaqs.html"
+   },
+   {
+    "name": "Recreation.gov, Hoover Dam",
+    "url": "https://www.recreation.gov/gateways/29"
+   }
+  ]
+ }
+}
