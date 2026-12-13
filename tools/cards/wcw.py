@@ -82,7 +82,9 @@ def _card(fmt, d, s, slot, W, H, pad):
             tank.paste(Image.new("RGB", (tw, th), T["top"] if side == "b" else mix(T["top"], T["sky"], 0.45)), (0, 0), tm)
             im.paste(tank, (x, yt)); dr = ImageDraw.Draw(im)
             dr.rounded_rectangle((x, yt, x + tw, yt + th), 18, outline=ink, width=5)
-            dr.text((x + 24, yt + th - 54), it["label"].upper(), font=font(SANSX, 26), fill=WHITE)
+            lf = font(SANSX, 26)
+            while dr.textlength(it["label"].upper(), font=lf) > tw - 48 and lf.size > 18: lf = font(SANSX, lf.size - 2)
+            dr.text((x + 24, yt + th - 54), it["label"].upper(), font=lf, fill=WHITE if lvl >= 70 else ink)
         y += 110 + th + 34
         if v.get("note"): y = block(dr, M, y, v["note"], font(SANSM, 32), mute, IW, 1.3, 2)
     elif fmt == "timeline":

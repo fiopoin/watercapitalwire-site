@@ -1,0 +1,1069 @@
+{
+ "date": "2026-12-13",
+ "date_long": "December 13, 2026",
+ "edition": 24,
+ "lead": {
+  "kicker": "Energy and produced water",
+  "stages": [
+   "source",
+   "treat",
+   "reuse",
+   "discharge"
+  ],
+  "headline": "Texas issues its first draft permits to release treated Permian oilfield water into the Pecos River system",
+  "dek": "Three draft permits would let NGL, Western Midstream and Texas Pacific Water Resources discharge up to 33.7 million gallons a day of treated produced water. A 30 day comment period is open.",
+  "body": [
+   "Texas regulators have released the state's first draft permits to discharge treated wastewater from shale oil wells into the Pecos River system, Inside Climate News reported on December 11. The Texas Commission on Environmental Quality drafts cover three companies: NGL Water Solutions, up to 21 million gallons a day; Western Midstream, up to 10 million; and Texas Pacific Water Resources, up to 2.73 million. The water would go into tributaries of Salt Creek and into Red Bluff Reservoir, both of which feed the Pecos. Until now Texas had permitted only small discharges from conventional wells.",
+   "Each draft spells out treatment, desalination and polishing steps, daily maximum and average limits for pollutants, and whole effluent toxicity testing. The daily maximum for radium 226 and 228 is 12 times the federal drinking water standard; the benzene limit equals it. The drafts say there are no drinking water supplies within 50 miles downstream. Produced water can carry hundreds of compounds, and many lack EPA approved test methods or toxicity data, the report noted.",
+   "The pressure behind the permits is disposal space. The Permian brings up more than 22 million barrels of water a day, and on December 7 the National Petroleum Council warned that limits on underground injection could cut oil and gas output within five years. State officials urged the agency to finish the permits quickly. The Sierra Club and Friends of the Pecos River asked for more outreach, noting the drafts came out before the holidays while the agency's website was offline after a cyber incident. A 30 day comment period is open, and TCEQ plans a public meeting on each permit in January."
+  ],
+  "pipe": {
+   "source": "Produced water from Permian shale wells: more than 22 million barrels a day.",
+   "treat": "Each draft sets treatment, desalination and polishing steps plus toxicity tests.",
+   "use": "No drinking water supplies within 50 miles downstream, the drafts say.",
+   "reuse": "NGL calls it a new long term water resource for the Pecos River Basin.",
+   "discharge": "Up to 33.7 million gallons a day into Salt Creek tributaries and Red Bluff Reservoir."
+  },
+  "use": [
+   {
+    "who": "Permian operators",
+    "text": "A river outlet frees disposal space only after final permits issue and treatment plants run at scale."
+   },
+   {
+    "who": "Water midstream investors",
+    "text": "NGL, Western Midstream and Texas Pacific Land hold the first three drafts; later applicants still wait."
+   },
+   {
+    "who": "Pecos water users",
+    "text": "Comment within 30 days; TCEQ holds a public meeting on each permit in January."
+   },
+   {
+    "who": "Treatment suppliers",
+    "text": "Each permit names desalination and polishing steps, at up to 21 million gallons a day at one site."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Inside Climate News, Dec 11, 2026",
+    "url": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/"
+   },
+   {
+    "name": "S&P Global Commodity Insights, Dec 7, 2026",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/120726-permian-basin-oil-output-faces-threat-from-water-disposal-crunch-npc-report"
+   },
+   {
+    "name": "National Petroleum Council via PR Newswire, Dec 7, 2026",
+    "url": "https://www.prnewswire.com/news-releases/expert-panel-delivers-report-to-energy-secretary-wright-on-boosting-gas-storage-deliverability-and-expanding-produced-water-options-302959336.html"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "Texas has held permitting authority for these discharges since EPA delegated it in 2021, and had issued no permit for shale produced water by August 2026, the Texas Tribune reported. The TCEQ received four applications in 2023 and 2024. Texas Pacific Water Resources then sought up to 840,000 gallons a day into a Salt Creek tributary, and NGL up to 16.9 million near Red Bluff Reservoir. In November 2026 NGL accepted a draft permit that started at 650,000 gallons a day and rose in phases to 16.9 million. The drafts released this week list NGL at up to 21 million and Texas Pacific at 2.73 million, and add Western Midstream at 10 million."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "Combined, the three drafts allow up to 33.7 million gallons a day, about 800,000 barrels. Against the more than 22 million barrels of water the Permian produces daily, that is under 4%. Treatment is still being proven at small scale: Texas Pacific Land, parent of Texas Pacific Water Resources, lists a Phase 2B desalination test plant of about 10,000 barrels a day in its November investor presentation, with commercial operation shown for 2027 or later. Its water services and operations revenue was $71.8 million in the third quarter, most of it produced water royalties."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "The three permit holders gain an outlet that does not depend on disposal well capacity, which the National Petroleum Council says is under strain from leaks and earthquakes. Downstream, the Red Bluff Water Power Control District has its attorney reviewing the drafts, its general manager said. The drafts say two endangered species upstream, the Pecos pupfish and the Texas hornshell mussel, will not be affected. Upstream in New Mexico, reuse of treated produced water is not allowed, and an industry backed group has sought a rule change. Wyoming and Pennsylvania are among the few states that allow such discharges."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "The 30 day comment period runs from the release of the drafts, and TCEQ will hold a public meeting on each permit in January. With the agency's website down, a printed copy sits at the Reeves County Library in Pecos. Companies that applied after these three are still waiting for their drafts."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Texas Tribune, Aug 21, 2026",
+     "url": "https://www.texastribune.org/2026/08/21/texas-oil-gas-wastewater-produced-water-disposal/"
+    },
+    {
+     "name": "Inside Climate News via Texas Tribune, Apr 29, 2024",
+     "url": "https://www.texastribune.org/?p=127466"
+    },
+    {
+     "name": "NGL Energy Partners via Stock Titan, Nov 10, 2026",
+     "url": "https://www.stocktitan.net/news/NGL/ngl-energy-partners-accepts-tceq-draft-permit-for-west-texas-n20arkgobsvp.html"
+    },
+    {
+     "name": "Texas Pacific Land investor presentation (SEC 8-K), Nov 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001811074/000181107426000075/a3q2026tplinvestorpresen.htm"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "sector": "Capital",
+   "region": "US",
+   "headline": "Karman raises $320 million at a $1.6 billion valuation for data center cooling that uses no water",
+   "text": "Karman Industries of Torrance, California, raised a $320 million Series B at a $1.6 billion post money valuation on December 11. Interlagos and Riot Ventures led, with Vertiv as a strategic investor, and The Next Web reports Google, Microsoft and Jane Street also took part. Karman's 10 megawatt heat processing unit circulates carbon dioxide in a closed loop. The company says each unit uses no water and replaces five conventional chillers. First units ship to customers in summer 2027, later than the third quarter 2026 start once planned.",
+   "why": "Investors are paying for cooling that takes water out of the data center equation. Karman says demand from cloud and data center operators tops 3 gigawatts, and its new Torrance plant is designed to build 2 gigawatts of units a year. No customers were named.",
+   "sources": [
+    {
+     "name": "The Next Web, Dec 11, 2026",
+     "url": "https://thenextweb.com/news/karman-industries-320m-series-b-1-6b-data-centre-cooling"
+    },
+    {
+     "name": "Unite.AI, Dec 11, 2026",
+     "url": "https://www.unite.ai/karman-industries-raises-320m-series-b-at-1-6b-valuation-to-scale-hpus/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Data center water got a national number this month. A UC Riverside preprint reported by Nature on December 9 counted 1,451 US data centers using nearly 104 million gallons a day in 2024, including water at the power plants that supply them. Much of the on site use is evaporation: a Pacific Institute brief published in September found the typical facility among 36 that reported both figures consumed 74% of the water it withdrew, mostly through evaporation. Karman's answer is to replace chillers with a factory built machine that runs supercritical carbon dioxide in a sealed loop."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The round values Karman at $1.6 billion. The company claims each 10 megawatt unit does the work of five chillers in 80% less space, with more than 10% less electricity and 75% fewer installation labor hours. Those are company figures, not field results; no unit has shipped. For scale on the water side, the Pacific Institute compiled withdrawals at 65 data centers ranging from 270 gallons to 3.9 million gallons a day, with a median near 121,000."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Utilities that serve data centers have the most to gain if dry cooling spreads: the UC Riverside count put data centers on 857 public water systems that also serve about 42.2 million people. Makers of conventional cooling gear face a new competitor, though one of them, Vertiv, chose to invest. The case is not settled. The Next Web notes that Trane's chief executive calls heavy data center water use a myth because most sites recycle water, and that Nvidia says its own design can cut cooling water to almost zero."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "First units are due at customer sites in summer 2027 from Gigawerx 1, a 150,000 square foot plant in Torrance. That date has already slipped once, from the third quarter of 2026. Named customers and delivered units are the next tests."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Nature, Dec 9, 2026",
+      "url": "https://nature.com/articles/d41586-026-04017-8"
+     },
+     {
+      "name": "Pacific Institute issue brief, Sep 2026",
+      "url": "https://pacinst.org/wp-content/uploads/2026/09/Issue-Brief_AI-Data-Centers-2026_Final.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "sector": "Regulation",
+   "region": "England and Wales, UK",
+   "headline": "UK statisticians weigh moving £91 billion of water company liabilities onto the public balance sheet",
+   "text": "The Office for National Statistics is reviewing whether the water companies of England and Wales, classed as private since 1989, now belong in the public sector, The Guardian reported on December 12. The Office for Budget Responsibility says the review follows the Water (Special Measures) Act 2025 and the government's plan to remove caps on its shareholdings in water firms. Reclassifying the whole sector would add £91 billion of gross liabilities, including £66 billion of debt, against £12 billion of financial assets, raising net public liabilities by £78 billion, or 2.8% of GDP. A decision is expected in the first quarter of 2027.",
+   "why": "Reclassification would not change who owns the companies, but it would put their borrowing on the government's books, adding about £4 billion a year to public borrowing on OBR estimates. It lands while Ofwat weighs the creditor rescue of Thames Water.",
+   "sources": [
+    {
+     "name": "The Guardian via Wisevoter, Dec 12, 2026",
+     "url": "https://wisevoter.com/world/uk/2026/12/12/ons-water-company-liabilities-public-debt"
+    },
+    {
+     "name": "Office for Budget Responsibility, Economic and fiscal outlook, Box 6.3, Oct 30, 2026",
+     "url": "https://www.gov.uk/government/publications/october-2026-economic-and-fiscal-outlook/economic-and-fiscal-outlook-october-2026"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Water in England and Wales was privatised in 1989, and the companies have been classified in the private sector ever since. The OBR said in its October 30 outlook that the ONS was reviewing that status after the Water (Special Measures) Act 2025 and the government's plan to lift caps on how much of a water company it can own. Thames Water, the largest, has spent two years seeking new money. On December 1 its creditors submitted a revised plan with about a 40% writedown of their debt, Bloomberg reported, and Ofwat has not ruled on it."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The OBR worked from 2023 to 2024 balance sheets. Gross liabilities of £91 billion equal 3.3% of GDP; financial assets of £12 billion equal 0.4%. A wider measure of public sector net worth would also take in £94 billion of physical assets, 88% of the companies' total assets.",
+       "The flows are large too. Averaged over 2020 to 2021 through 2024 to 2025, the sector would add £13 billion a year to public receipts, £12 billion of it customer bills, £11 billion to current spending, including £3.8 billion of dividends and debt interest, and £6 billion to capital spending."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "The Treasury carries the headline risk, since the reclassified debt would count against public sector measures even though the companies would stay privately owned. Billpayers fund most of the sector's receipts. Creditors of Thames Water are negotiating a rescue whose terms could look different if the sector's borrowing is counted as public.",
+       "The argument has already started. James Meadway of the Verdant thinktank said reclassification undercuts the case for half measures on ownership, and Chris Hayes of Common Wealth said it should force a decision on the sector's future, according to the Guardian report."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The ONS decision is expected in the first quarter of 2027. Environment Secretary Angela Eagle has signalled a new water bill in 2027, and Ofwat still has to decide on the Thames creditor plan."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg, Dec 1, 2026",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/thames-water-creditors-submit-new-plan-with-40-debt-writedown"
+     },
+     {
+      "name": "Office for Budget Responsibility, Economic and fiscal outlook, Box 6.3, Oct 30, 2026",
+      "url": "https://www.gov.uk/government/publications/october-2026-economic-and-fiscal-outlook/economic-and-fiscal-outlook-october-2026"
+     }
+    ]
+   }
+  },
+  {
+   "id": "monterey",
+   "sector": "Desalination",
+   "region": "Monterey, California",
+   "headline": "California regulators approve the brine permit for American Water's Monterey Peninsula desalination plant",
+   "text": "The Central Coast Regional Water Quality Control Board voted on December 11 to let California American Water discharge brine from its Monterey Peninsula Water Supply Project through Monterey One Water's existing ocean outfall, once new piping and diffusers are installed. The permit sets limits on dozens of pollutants. The plant north of Marina will draw seawater through wells beneath the ocean floor and is expected to be finished in 2028, supplying enough water for about 18,000 households a year. A 35,000 foot pipeline will carry brine to the outfall.",
+   "why": "The California Coastal Commission approved the project with conditions in November 2022, and this permit meets a critical one. Neither the board nor the company gave an updated cost or rate impact.",
+   "sources": [
+    {
+     "name": "Local News Matters, Dec 11, 2026",
+     "url": "https://localnewsmatters.org/2026/12/11/long-planned-monterey-county-desalination-plant-clears-major-regulatory-hurdle/"
+    },
+    {
+     "name": "American Water via Stock Titan, Dec 11, 2026",
+     "url": "https://www.stocktitan.net/news/AWK/california-american-water-responds-to-regional-water-board-s-zp4kcgmz779t.html"
+    }
+   ]
+  },
+  {
+   "id": "algarve",
+   "sector": "Desalination",
+   "region": "Algarve, Portugal",
+   "headline": "Portugal moves to override a local planning block on the Algarve's €116 million desalination plant",
+   "text": "Portugal's government has drafted a Council of Ministers resolution that would suspend part of Albufeira's municipal plan for two years, covering only the land the Algarve desalination plant needs, The Portugal News reported on December 11. Albufeira's mayor halted part of the works on November 3, citing breaches of planning rules on protected agricultural and ecological reserve land near Praia da Falésia. The plant costs more than €116 million and would produce 16 million cubic metres a year, about 20% of the region's urban water use. Works are due to finish at the end of 2028.",
+   "why": "The government is worried about losing EU money: eligibility under the Sustentável 2030 programme ends in December 2029. Environmental conditions set by the national environment agency still apply, and authorities can stop the works if they are breached.",
+   "sources": [
+    {
+     "name": "The Portugal News, Dec 11, 2026",
+     "url": "https://theportugalnews.com/news/2026-12-11/portugal-moves-to-unblock-algarve-desalination-plant/1129525"
+    }
+   ]
+  },
+  {
+   "id": "colorado",
+   "sector": "Drought",
+   "region": "Lower Colorado River Basin, US",
+   "headline": "Lower Basin states aim to settle 1.25 million acre-feet of yearly Colorado River cuts by mid January",
+   "text": "Arizona, California and Nevada are finalizing a plan by mid January to cut their Colorado River use by 1.25 million acre-feet a year for the next two years, the Associated Press reported on December 11: 760,000 acre-feet from Arizona, 440,000 from California and 50,000 from Nevada. Cities are moving on their own. The Southern Nevada Water Authority approved a project of nearly $21 million to extend its Lake Mead intake about 30 feet deeper, with construction to start in a little over a year. Tucson will draw on stored surface water for about a quarter of customer demand.",
+   "why": "A long term deal is still missing. Nevada and Arizona are fighting in court a federal plan that would cut 71% of Nevada's allotment, and the Imperial Irrigation District, California's largest river user, has not agreed to new cuts.",
+   "sources": [
+    {
+     "name": "Associated Press via News4JAX, Dec 11, 2026",
+     "url": "https://www.news4jax.com/tech/2026/12/12/cities-are-stepping-up-as-a-long-term-solution-to-the-colorado-river-crisis-remains-murky/"
+    }
+   ]
+  }
+ ],
+ "spotlight": {
+  "company": {
+   "week_of": "Week of December 7",
+   "name": "Veralto",
+   "headline": "Veralto buys its way deeper into water testing and treatment while lifting its 2026 outlook",
+   "figs": [
+    {
+     "v": "$1.51B",
+     "l": "Q3 sales, up 7.5%"
+    },
+    {
+     "v": "$1.1B",
+     "l": "Spent on four acquisitions in 2026"
+    }
+   ],
+   "body": "Veralto, a water quality and product quality group, reported third quarter sales of $1.509 billion, up 7.5%, with core sales up 5.1%. Its Water Quality segment grew total sales 9.8% and core sales 6.4%. Adjusted earnings rose 19.2% to $1.18 a share and free cash flow was $304 million. This year it has deployed $1.1 billion on four acquisitions, In-Situ, GlobalVision, Alfaa UV and Cleanwater1, the last closing on October 5, and bought back $550 million of stock. It raised full year adjusted earnings guidance to $4.49 to $4.52 a share and expects fourth quarter core growth of 5.5% to 6.5%. Jennifer Honeycutt is president and chief executive.",
+   "sources": [
+    {
+     "name": "Veralto Q3 2026 results (SEC exhibit), Oct 29, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001967680/000196768026000047/vlto-20261029xex991.htm"
+    }
+   ]
+  },
+  "leader": {
+   "week_of": "Week of December 7",
+   "name": "Matthew Pine",
+   "role": "President and chief executive, Xylem",
+   "figs": [
+    {
+     "v": "$2.3B",
+     "l": "Q3 orders, up 10% organic"
+    },
+    {
+     "v": "About 9%",
+     "l": "Revenue in two units Xylem plans to sell"
+    }
+   ],
+   "body": "Pine became chief executive of Xylem, the pumps, treatment and metering group, in January 2024, after four years as chief operating officer and earlier roles at United Technologies, Vestas, Lennox and Trane. In October he reshaped the company: Xylem plans to sell Applied Water International and Specialty Flow Control, about 9% of revenue but under 5% of EBITDA, and from January 1, 2027 will run three segments, Treatment and Services, Flow Solutions, and Measurement and Analytics, putting more money into data centers and microelectronics. Third quarter orders rose 10% organically to $2.3 billion and data center orders in Applied Water rose over 200%, but revenue was flat organically as utilities delayed projects and metering purchases. Xylem cut 2026 adjusted earnings guidance to $5.40 to $5.45 a share, and the stock fell about 19% after the report. Pine said the timing of large project conversion will set the growth pace into 2027.",
+   "sources": [
+    {
+     "name": "Xylem Q3 2026 results via Finviz, Oct 27, 2026",
+     "url": "https://finviz.com/news/408570/xylem-reports-third-quarter-2026-results-and-announces-strategic-actions-to-accelerate-growth"
+    },
+    {
+     "name": "StockStory, Oct 29, 2026",
+     "url": "https://stockstory.org/us/stocks/nyse/xyl/news/earnings-call/xyl-q3-deep-dive-portfolio-reshaping-and-delayed-utility-spending-drive-guidance-revision"
+    },
+    {
+     "name": "Xylem, executive leadership",
+     "url": "https://www.xylem.com/en-us/about/executive-leadership/matthew-pine/"
+    }
+   ]
+  },
+  "supplier": {
+   "week_of": "Week of December 7",
+   "name": "Kemira",
+   "kicker": "Water treatment chemicals and industrial water services",
+   "headline": "Kemira buys its way into US water services while raw material costs squeeze its margins",
+   "figs": [
+    {
+     "v": "€2.8B",
+     "l": "2025 revenue"
+    },
+    {
+     "v": "15.9%",
+     "l": "Q3 operative EBITDA margin, from 20.0%"
+    }
+   ],
+   "body": [
+    "Kemira, based in Helsinki with about 4,900 employees, makes the chemicals that municipal and industrial plants use to treat water, along with chemistry for pulp, packaging and paper. Its Water Solutions segment covers drinking water, wastewater and industrial water, and it has set out to double its water revenue.",
+    "The route is acquisitions, mostly in North America. It agreed to buy Nebraska based Water Engineering for about $150 million in 2025, moving from selling chemicals into running boiler, cooling tower and wastewater programs for food, manufacturing and healthcare plants. In 2026 it added ANMAC in California, Clear Water Technologies and Italy's REPUR, which reactivates activated carbon, and closed Germany's SIDRA Wasserchemie in October.",
+    "Margins are the problem. Third quarter revenue rose 3% to €708.9 million, mainly from acquisitions, but operative EBITDA fell 18% to €112.8 million as raw material and logistics costs rose after the Middle East conflict. Water Solutions' margin slipped to 19.7% from 23.1%. Kemira expects about €100 million of extra costs this year and to recover roughly half through price increases, and kept 2026 guidance of €2.6 to €3.0 billion of revenue."
+   ],
+   "why": "Kemira sells treatment chemicals to utilities and industry, so its pricing flows into their chemical budgets. Watch whether price increases catch up with costs in 2027.",
+   "sources": [
+    {
+     "name": "Kemira Q3 2026 interim report via Inderes, Oct 23, 2026",
+     "url": "https://www.inderes.fi/releases/kemira-oyjs-january-september-2026-interim-report-revenue-increased-mainly-driven-by-acquisitions-profitability-burdened-by-high-raw-material-costs"
+    },
+    {
+     "name": "Kemira, Jul 23, 2026",
+     "url": "https://www.kemira.com/news-and-stories/newsroom/releases/kemira-acquires-the-business-of-anmac-water-treatment-service-inc/"
+    },
+    {
+     "name": "WWD, Sep 16, 2025",
+     "url": "https://www.wwdmag.com/wastewater-treatment/news/55317008/kemira-kemira-enters-industrial-water-treatment-services-with-150m-water-engineering-acquisition"
+    },
+    {
+     "name": "Water Online, Jun 16, 2026",
+     "url": "https://www.wateronline.com/doc/kemira-acquires-the-business-of-clear-water-technologies-llc-0001"
+    }
+   ]
+  },
+  "innovation": {
+   "week_of": "Week of December 7",
+   "name": "University of Queensland",
+   "headline": "Queensland's reusable PFAS sorbents get a commercial partner in Onterris",
+   "figs": [
+    {
+     "v": ">95%",
+     "l": "Capture of some ultra short chain PFAS, in the lab"
+    },
+    {
+     "v": "2",
+     "l": "Sorbents licensed to Onterris"
+    }
+   ],
+   "body": "The smallest PFAS molecules slip past many filters, and biosolids are dirty enough to foul ordinary sorbents. Cheng Zhang, a polymer chemist at the University of Queensland's Australian Institute for Bioengineering and Nanotechnology, has developed a material for each problem: one for wastewater and industrial water, and a magnetic resin for complex waste such as biosolids. Both can be regenerated and reused. In studies they captured more than 95% of some ultra short chain PFAS. UniQuest, the university's commercial arm, has licensed both to Onterris, a New York listed environmental services company, which also names drug and semiconductor manufacturing as markets. So far the results come from laboratory tests and small columns; scale up and validation come next. The resin is also in a separate three year, A$7 million trial at Australian treatment plants, announced in 2025.",
+   "sources": [
+    {
+     "name": "University of Queensland via National Tribune, Dec 10, 2026",
+     "url": "https://nationaltribune.com.au/uq-technologies-target-stubborn-forever-chemicals-in-water-and-waste"
+    },
+    {
+     "name": "University of Queensland AIBN, Sep 22, 2025",
+     "url": "https://aibn.uq.edu.au/article/2025/09/uq-magnet-tech-offers-hope-pfas-removal-water-treatment"
+    }
+   ]
+  },
+  "investor": {
+   "week_of": "Week of December 7",
+   "name": "WaterEquity",
+   "headline": "The impact manager that grew out of Water.org now writes equity checks, from Indian city plants to Asian wastewater",
+   "figs": [
+    {
+     "v": "$485M+",
+     "l": "Committed capital raised since 2016"
+    },
+    {
+     "v": "9M+",
+     "l": "People with better water or sanitation access"
+    }
+   ],
+   "body": "WaterEquity, based in Kansas City and cofounded by Gary White and Matt Damon of Water.org, began by lending to banks and microfinance groups that finance household taps, toilets and filters in Asia, Africa and Latin America. Its Global Access Fund IV closed at $150 million in 2023, anchored by Starbucks, with a $100 million commitment from the US International Development Finance Corporation. Its evergreen Everspring Fund, launched in July 2025, takes new money on each subscription date; Ecolab, Reckitt and Colgate Palmolive are investors. It has since moved into equity. In January its Water and Climate Resilience Fund, whose investors include Microsoft and Xylem, put $5 million into Organica Water, and on December 9 it joined IFC, Norfund and VA Tech WABAG in a platform putting more than $100 million of equity into Indian municipal water projects.",
+   "sources": [
+    {
+     "name": "WaterEquity via Newswire, Sep 15, 2023",
+     "url": "https://www.newswire.com/news/waterequity-announces-final-close-of-150-million-global-access-fund-iv-22128210"
+    },
+    {
+     "name": "WaterEquity via PR Newswire, Mar 19, 2026",
+     "url": "https://www.prnewswire.com/news-releases/waterequitys-everspring-fund-expands-household-access-to-water-and-sanitation-across-emerging-markets-302718348.html"
+    },
+    {
+     "name": "WaterEquity via PR Newswire, Jan 14, 2026",
+     "url": "https://www.prnewswire.com/news-releases/waterequity-invests-in-organica-water-advancing-decentralized-wastewater-solutions-across-south--southeast-asia-302660719.html"
+    },
+    {
+     "name": "Water and Wastewater Asia, Dec 10, 2026",
+     "url": "https://waterwastewaterasia.com/wabag-ifc-norfund-and-waterequity-launch-100m-water-investment-platform-in-india/"
+    }
+   ]
+  }
+ },
+ "capital": {
+  "intro": "Private money moved on water from both ends this week: $320 million for data center cooling that uses none, and $3.66 billion to close Kuwait's Az-Zour North power and desalination plant. In Texas, three draft permits would open the first river outlet for Permian oilfield water.",
+  "intro_source": {
+   "name": "The Next Web, Dec 11, 2026",
+   "url": "https://thenextweb.com/news/karman-industries-320m-series-b-1-6b-data-centre-cooling"
+  },
+  "deals": [
+   {
+    "date": "Dec 11, 2026",
+    "deal": "Series B for closed loop data center cooling that uses no water",
+    "who": "Karman Industries; Interlagos, Riot Ventures, Vertiv",
+    "value": "$320M",
+    "source": {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/karman-industries-320m-series-b-1-6b-data-centre-cooling"
+    }
+   },
+   {
+    "date": "Dec 11, 2026",
+    "deal": "NSF award for a subsea desalination consortium studying a California and Arizona water exchange",
+    "who": "OceanWell with Stanford, Scripps, ASU, Phoenix and Salt River Project",
+    "value": "$4.4M",
+    "source": {
+     "name": "Wisevoter",
+     "url": "https://wisevoter.com/world/us/2026/12/11/oceanwell-nsf-subsea-desalination-award"
+    }
+   },
+   {
+    "date": "Dec 11, 2026",
+    "deal": "Purchase of Willow Pumps, UK pumping and wastewater treatment services",
+    "who": "Ipsum Group from Franchise Brands",
+    "value": "Undisclosed",
+    "source": {
+     "name": "Water Magazine",
+     "url": "https://www.watermagazine.co.uk/2026/12/11/ipsum-strengthens-national-water-and-wastewater-capabilities-with-acquisition-of-willow-pumps/"
+    }
+   },
+   {
+    "date": "Dec 10, 2026",
+    "deal": "Financial close on Az-Zour North phases 2 and 3, Kuwait, power and 545,500 m³ a day of desalination",
+    "who": "Acwa, Gulf Investment Corporation; 15 lenders",
+    "value": "$3.66B",
+    "source": {
+     "name": "Maaal",
+     "url": "https://maaal.com/en/news/details/acwa-power-achieves-financial-close-for-kuwaits-az-zour/"
+    }
+   },
+   {
+    "date": "Dec 10, 2026",
+    "deal": "Bergen Water Resiliency Initiative, two tanks, pump station and 3.2 miles of mains, New Jersey",
+    "who": "Veolia",
+    "value": "$63M",
+    "source": {
+     "name": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/veolia-breaks-ground-on-63-million-water-project-in-northern-new-jersey-302963846.html"
+    }
+   },
+   {
+    "date": "Dec 9, 2026",
+    "deal": "Growth equity round in Metito Utilities",
+    "who": "IFC, The Arab Energy Fund, Zamil",
+    "value": "$125M",
+    "source": {
+     "name": "World Bank Group",
+     "url": "https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs"
+    }
+   },
+   {
+    "date": "Dec 9, 2026",
+    "deal": "Equity platform for Indian municipal water partnerships",
+    "who": "VA Tech WABAG, IFC, Norfund, WaterEquity",
+    "value": "$100M+",
+    "source": {
+     "name": "Water and Wastewater Asia",
+     "url": "https://waterwastewaterasia.com/wabag-ifc-norfund-and-waterequity-launch-100m-water-investment-platform-in-india/"
+    }
+   },
+   {
+    "date": "Dec 9, 2026",
+    "deal": "Series B for oilfield and industrial brine treatment",
+    "who": "Aquafortus; Icehouse Ventures, DCVC",
+    "value": "$17M",
+    "source": {
+     "name": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/aquafortus-raises-17-million-series-b-to-turn-the-hardest-industrial-brines-into-new-water-starting-in-the-permian-302961432.html"
+    }
+   }
+  ],
+  "firm": {
+   "name": "Quaero Capital",
+   "type": "Independent asset manager, mid market infrastructure",
+   "base": "Geneva",
+   "headline": "Quaero rolled its Spanish and French water platform into a continuation fund, then refinanced it to buy more",
+   "figs": [
+    {
+     "v": "€3.8B",
+     "l": "Total assets under management, Mar 2026"
+    },
+    {
+     "v": "€240M",
+     "l": "Water platform refinancing, Oct 2026"
+    }
+   ],
+   "body": "Quaero Capital, an independent asset manager based in Geneva, has raised €2.7 billion for infrastructure over ten years and manages €3.8 billion in all. In 2022 it bought Socamex, a Spanish wastewater operator running more than 200 treatment plants. Its water platform now includes Aqlara, which manages water for Spanish municipalities, and Forafrance, an industrial water specialist in France, covering drinking water distribution, municipal wastewater and industrial services. In March Quaero moved the platform into a single asset continuation vehicle led by funds managed by Hamilton Lane, with HarbourVest investing and its third flagship fund, which closed above €1.4 billion, co investing. In October it refinanced the platform with €240 million of debt that leaves room for more acquisitions in Spain and France.",
+   "sources": [
+    {
+     "name": "Hamilton Lane, Mar 18, 2026",
+     "url": "https://www.hamiltonlane.com/en-us/news/continuation-fund-quaero-capital"
+    },
+    {
+     "name": "A&O Shearman, Oct 8, 2026",
+     "url": "https://www.aoshearman.com/en/news/ao-shearman-advised-quaero-capital-on-the-refinancing-of-its-water-platform"
+    },
+    {
+     "name": "finews.ch, Nov 18, 2022",
+     "url": "https://www.finews.ch/news/finanzplatz/54407-quaero-capital-kauft-spanischen-klaerwerkbetreiber"
+    }
+   ]
+  }
+ },
+ "watchlist": [
+  {
+   "ticker": "XYL",
+   "name": "Xylem",
+   "seg": "Pumps, treatment, metering",
+   "note": "Air Selangor adds its acoustic leak sensors"
+  },
+  {
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "seg": "Treatment chemistry",
+   "note": "High-Tech water for fabs and data centers"
+  },
+  {
+   "ticker": "VIE (Paris)",
+   "name": "Veolia",
+   "seg": "Utilities and water technology",
+   "note": "Breaks ground on $63M Bergen County, NJ upgrade"
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto",
+   "seg": "Water quality and testing",
+   "note": "$1.1B on four deals in 2026; guidance raised"
+  },
+  {
+   "ticker": "AWK",
+   "name": "American Water Works",
+   "seg": "Regulated utility",
+   "note": "Monterey desalination wins its brine permit"
+  },
+  {
+   "ticker": "WTRG",
+   "name": "Essential Utilities",
+   "seg": "Regulated utility",
+   "note": "Being acquired by American Water"
+  },
+  {
+   "ticker": "HTO",
+   "name": "H2O America",
+   "seg": "Regulated utility",
+   "note": "Texas expansion through Quadvest"
+  },
+  {
+   "ticker": "CWT",
+   "name": "Watermark Utilities",
+   "seg": "Regulated utility",
+   "note": "Closed Nexus Nevada and Oregon systems Dec 1"
+  },
+  {
+   "ticker": "PNR",
+   "name": "Pentair",
+   "seg": "Residential and commercial",
+   "note": "Pool and water treatment"
+  },
+  {
+   "ticker": "WTS",
+   "name": "Watts Water",
+   "seg": "Building water systems",
+   "note": "Flow control inside buildings"
+  },
+  {
+   "ticker": "BMI",
+   "name": "Badger Meter",
+   "seg": "Smart metering",
+   "note": "Utility metering and software"
+  },
+  {
+   "ticker": "MWA",
+   "name": "Mueller Water Products",
+   "seg": "Valves, hydrants, pipe",
+   "note": "Aging network replacement"
+  },
+  {
+   "ticker": "ERII",
+   "name": "Energy Recovery",
+   "seg": "Desalination energy recovery",
+   "note": "Backlog over $60M; guidance still suspended"
+  },
+  {
+   "ticker": "6370 (Tokyo)",
+   "name": "Kurita Water",
+   "seg": "Chemistry and services",
+   "note": "Ultrapure water; new India joint venture"
+  },
+  {
+   "ticker": "PHO, CGW, FIW",
+   "name": "Water ETFs",
+   "seg": "Funds",
+   "note": "Invesco and First Trust water baskets"
+  }
+ ],
+ "atlas": {
+  "stress": {
+   "title": "A quarter of humanity lives in extremely water stressed countries",
+   "intro": "Twenty five countries, home to one quarter of the world's population, use more than 80% of their renewable water supply every year. Even a short drought puts them at risk of running out.",
+   "regions": [
+    {
+     "name": "Middle East and North Africa",
+     "pct": 83,
+     "note": "Rises to 100% by 2050"
+    },
+    {
+     "name": "South Asia",
+     "pct": 74,
+     "note": "India carries most of the exposure"
+    }
+   ],
+   "regions_label": "Share of population exposed to extremely high water stress",
+   "facts": [
+    {
+     "v": "4 billion",
+     "l": "People facing high water stress at least one month a year"
+    },
+    {
+     "v": "$70T",
+     "l": "GDP exposed to high water stress by 2050, 31% of the world total"
+    },
+    {
+     "v": "60%",
+     "l": "Irrigated agriculture facing extremely high water stress"
+    }
+   ],
+   "hotspots": "Most stressed: Bahrain, Cyprus, Kuwait, Lebanon, Oman and Qatar. India, Mexico, Egypt and Turkey hold over half of the GDP exposed by 2050.",
+   "sources": [
+    {
+     "name": "WRI Aqueduct",
+     "url": "https://www.wri.org/insights/highest-water-stressed-countries"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/world-resources-institute-wri/25-countries-housing-one-quarter-population-face-extremely-high"
+    }
+   ]
+  },
+  "demand": {
+   "title": "Demand keeps climbing as the world adds two billion people",
+   "intro": "Global water demand has more than doubled since 1960 and has grown by just under 1% a year since the 1980s. The UN expects the population to rise from 8.2 billion in 2024 to a peak of about 10.3 billion in the mid 2080s.",
+   "pop": [
+    {
+     "y": "2024",
+     "v": 8.2
+    },
+    {
+     "y": "Mid 2080s peak",
+     "v": 10.3
+    },
+    {
+     "y": "2100",
+     "v": 10.2
+    }
+   ],
+   "facts": [
+    {
+     "v": "+20 to 25%",
+     "l": "Global water demand growth by 2050"
+    },
+    {
+     "v": "+163%",
+     "l": "Sub-Saharan Africa demand growth by 2050"
+    },
+    {
+     "v": "40%",
+     "l": "Shortfall of freshwater supply against demand by 2030 under current trends"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UN World Population Prospects 2024",
+     "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "World Economic Forum",
+     "url": "https://www.weforum.org/stories/2023/08/countries-extremely-high-water-stress/"
+    },
+    {
+     "name": "UN concept paper citing UN WWDR 2024",
+     "url": "https://sdgs.un.org/sites/default/files/2026-09/26-01371%20ATT%20Concept%20Paper%20UNWC_IDB.pdf"
+    },
+    {
+     "name": "Global Commission on the Economics of Water via WEF",
+     "url": "https://www.weforum.org/stories/2023/03/global-freshwater-demand-will-exceed-supply-40-by-2030-experts-warn/"
+    }
+   ]
+  },
+  "infra": {
+   "title": "The pipes are the biggest bill",
+   "items": [
+    {
+     "v": "$625B",
+     "l": "US drinking water needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's 7th DWINSA",
+      "url": "https://www.pew.org/en/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "$630.1B",
+     "l": "US wastewater and stormwater needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's Clean Watersheds Needs Survey",
+      "url": "https://www.pew.org/pl/research-and-analysis/articles/2024/09/05/water-system-upgrades-could-require-more-than-$1-trillion-over-next-20-years"
+     }
+    },
+    {
+     "v": "9.2M",
+     "l": "Lead service lines still in US systems",
+     "s": {
+      "name": "Pew",
+      "url": "https://www.pew.org/ru/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "324B m³",
+     "l": "Freshwater the world loses every year, enough for 280 million people",
+     "s": {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/11/04/world-annual-fresh-water-losses-could-supply-280-million-people"
+     }
+    }
+   ],
+   "note": "Distribution and transmission pipe is the largest single piece of the US drinking water need."
+  },
+  "sectors": [
+   {
+    "name": "Data centers",
+    "fig": "Up to 12%",
+    "l": "Share of US electricity data centers could use by 2028",
+    "line": "Direct cooling water was about 17 billion gallons in 2023; the water behind their power is about 12 times larger.",
+    "s": {
+     "name": "Lawrence Berkeley National Laboratory via Latitude Media",
+     "url": "https://www.latitudemedia.com/news/data-centers-hidden-water-footprint-is-linked-to-the-grid/"
+    }
+   },
+   {
+    "name": "Semiconductors",
+    "fig": "+63%",
+    "l": "Ecolab High-Tech organic growth, Q3",
+    "line": "Ultrapure water and water circularity are now strategic inputs for every new fab.",
+    "s": {
+     "name": "Quartr",
+     "url": "https://quartr.com/events/ecolab-ecl-q3-2026_3eHQ1294"
+    }
+   },
+   {
+    "name": "PFAS destruction",
+    "fig": "$2.65B",
+    "l": "Projected PFAS treatment market by 2030",
+    "line": "The market moves from capturing PFAS to destroying them, led by UV, plasma and supercritical oxidation.",
+    "s": {
+     "name": "Cleantech Group",
+     "url": "https://cleantech.com/release/pfas-destruction-technologies-see-surge-in-innovation-and-investment/"
+    }
+   },
+   {
+    "name": "Desalination and reuse",
+    "fig": "+40%",
+    "l": "Growth in global desalination capacity, 2020 to 2025",
+    "line": "Seawater and reuse now supply cities from the Gulf to Baja California.",
+    "s": {
+     "name": "Aquatech, citing IDRA",
+     "url": "https://www.aquatechtrade.com/news/desalination/energy-efficient-desalination-continues-to-drive-water-security-strategies"
+    }
+   }
+  ],
+  "security": [
+   {
+    "headline": "The UN says the world has entered water bankruptcy",
+    "text": "A UN University report in January argued that groundwater depletion, overallocation and pollution have pushed many basins past the point of recovery, and that \"crisis\" no longer describes it.",
+    "s": {
+     "name": "UN University",
+     "url": "https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy"
+    }
+   },
+   {
+    "headline": "The US and Mexico set Colorado River rules for 2027 and 2028",
+    "text": "The two countries signed a formal agreement in September on new operating guidelines for the river that supplies seven US states and northern Mexico.",
+    "s": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/hub/bucket/HomeLatestHeadlines?page=10"
+    }
+   },
+   {
+    "headline": "The Gulf runs on desalination",
+    "text": "The Middle East and North Africa host over 40% of global desalination capacity, and the Gulf Cooperation Council countries alone hold 33%.",
+    "s": {
+     "name": "IEA",
+     "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination"
+    }
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 8 to 11",
+   "year": "2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Houston Marriott Sugar Land, Texas",
+   "url": "https://producedwatersociety.com/annual-events/",
+   "pws": true,
+   "start": "2027-02-08"
+  },
+  {
+   "when": "Mar 9 to 12",
+   "year": "2027",
+   "name": "Aquatech Amsterdam",
+   "where": "RAI Amsterdam, Netherlands",
+   "url": "https://www.aquatechtrade.com/amsterdam"
+  },
+  {
+   "when": "Mar 22",
+   "year": "2027",
+   "name": "World Water Day",
+   "where": "Worldwide",
+   "url": "https://www.unwater.org/"
+  },
+  {
+   "when": "Apr 6 to 8",
+   "year": "2027",
+   "name": "IWA Global Utilities Summit",
+   "where": "Hong Kong",
+   "url": "https://www.iwa-network.org/events/iwa-global-utilities-summit"
+  },
+  {
+   "when": "Apr 11 to 15",
+   "year": "2027",
+   "name": "Produced Water Society, Middle East Edition",
+   "where": "Ad'darah, Dammam, Saudi Arabia",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Apr 19 to 21",
+   "year": "2027",
+   "name": "Produced Water Society 4th Annual African Conference",
+   "where": "Eko Hotel, Lagos, Nigeria",
+   "url": "https://producedwatersociety.com/4th-annual-african-conference/",
+   "pws": true
+  },
+  {
+   "when": "May 24 to 26",
+   "year": "2027",
+   "name": "Global Water Summit",
+   "where": "Prague Hilton Atrium, Czech Republic",
+   "url": "https://www.watermeetsmoney.com/venue"
+  },
+  {
+   "when": "Jun 1 to 2",
+   "year": "2027",
+   "name": "Produced Water Society, UK Edition",
+   "where": "Ardoe House Hotel and Spa, Aberdeen, Scotland",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Jun 13 to 16",
+   "year": "2027",
+   "name": "AWWA ACE27",
+   "where": "San Diego Convention Center, California",
+   "url": "https://ace.awwa.org/"
+  },
+  {
+   "when": "Aug 3 to 5",
+   "year": "2027",
+   "name": "Produced Water Society, Permian Basin",
+   "where": "Bush Convention Center, Midland, Texas",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late August",
+   "year": "2027",
+   "name": "World Water Week",
+   "where": "Stockholm; theme: water for human and planetary health",
+   "url": "https://siwi.org/news/world-water-week-2026-what-five-days-in-stockholm-told-us-about-the-future-of-water"
+  },
+  {
+   "when": "Sep 16 to 17",
+   "year": "2027",
+   "name": "Produced Water Society, Argentina Edition",
+   "where": "Neuquén and Buenos Aires, Argentina",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Sep 25 to 29",
+   "year": "2027",
+   "name": "WEFTEC, WEF centennial",
+   "where": "McCormick Place, Chicago",
+   "url": "https://www.weftec.org"
+  },
+  {
+   "when": "Oct 4 to 8",
+   "year": "2027",
+   "name": "IWRA XX World Water Congress",
+   "where": "Istanbul, Türkiye",
+   "url": "https://www.iwra.org/iwra-xx-world-water-congress-2027"
+  },
+  {
+   "when": "November",
+   "year": "2027",
+   "name": "Produced Water Society, Asia Edition",
+   "where": "Host country and venue to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late Nov or Dec",
+   "year": "2027",
+   "name": "Produced Water Society, UAE Edition",
+   "where": "City, venue and dates to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the wire",
+  "format": "versus",
+  "headline": "Texas drafts first Pecos permits for oilfield water",
+  "versus": {
+   "title": "Permian water, gallons a day",
+   "a": {
+    "label": "Three draft permits",
+    "value": "33.7M",
+    "n": 33.7
+   },
+   "b": {
+    "label": "Basin produced water",
+    "value": "924M",
+    "n": 924
+   },
+   "note": "Draft permits for NGL, Western Midstream and Texas Pacific Water, against the basin's 22 million barrels a day."
+  },
+  "points": [
+   "Up to 33.7M gallons a day combined",
+   "Radium limit 12x the drinking water rule",
+   "Comments open for 30 days"
+  ],
+  "watch": "TCEQ public meetings in January.",
+  "caption": "Up to 33.7 million gallons a day of treated Permian oilfield water could flow into the Pecos River system under Texas's first draft permits, for NGL, Western Midstream and Texas Pacific Water. Inside Climate News reported them on December 11.\n\nThe basin brings up more than 22 million barrels of water a day. A 30 day comment period is open, with public meetings in January.\n\nFull edition: watercapitalwire.com\n\n#Water #ProducedWater #Permian #OilAndGas #Texas"
+ },
+ "social_slots": {
+  "afternoon": {
+   "kicker": "Afternoon: the capital",
+   "format": "question",
+   "headline": "Karman raises $320M for cooling with no water",
+   "question": {
+    "ask": "AI data centers need cooling. Which approach wins on water?",
+    "a": "Closed loop units that use no water",
+    "b": "Evaporative cooling with recycled water",
+    "fact": "Karman raised $320M at a $1.6B valuation on Dec 11."
+   },
+   "points": [
+    "$320M Series B at a $1.6B valuation",
+    "Google and Microsoft among backers",
+    "First units ship summer 2027"
+   ],
+   "watch": "First shipments in summer 2027.",
+   "caption": "$320 million at a $1.6 billion valuation backs Karman Industries' bet that AI data centers can be cooled without water. Interlagos and Riot Ventures led the December 11 round; Google, Microsoft and Vertiv joined.\n\nIts 10 MW units run carbon dioxide in a closed loop. First deliveries have slipped to summer 2027.\n\nIn today's edition: watercapitalwire.com\n\n#Water #DataCenters #AI #Cooling #VentureCapital\n\nAI data centers need cooling. Which approach wins on water? A or B?"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "number",
+   "headline": "UK may count £91B of water debt as public",
+   "stat": {
+    "value": "£91B",
+    "label": "Water company liabilities that would move onto UK public books if statisticians reclassify the sector."
+   },
+   "points": [
+    "£78B net, 2.8% of GDP",
+    "Private sector since 1989",
+    "Decision due early 2027"
+   ],
+   "watch": "The ONS ruling in early 2027.",
+   "caption": "£91 billion of water company liabilities could move onto the UK government's books if statisticians reclassify the water firms of England and Wales. The Guardian reported the ONS review on December 12; the OBR puts the net hit at £78 billion.\n\nOwnership would not change. A decision is expected in the first quarter of 2027.\n\nMore: watercapitalwire.com\n\n#Water #UK #WaterUtilities #ThamesWater #PublicFinance"
+  }
+ },
+ "place": {
+  "week_of": "Week of December 7",
+  "name": "Hoover Dam",
+  "location": "Black Canyon, Nevada and Arizona border, United States",
+  "art": "hoover-dam.svg",
+  "art_alt": "Illustration of Hoover Dam: a pale concrete arch wall between dark canyon walls, with intake towers on the blue lake behind it",
+  "headline": "The concrete arch that holds Lake Mead and lights the Southwest",
+  "body": [
+   "Hoover Dam rises 726.4 feet from foundation rock to its crest in Black Canyon on the Colorado River, about 30 miles southeast of Las Vegas. Concrete was first poured in June 1933 and last poured in May 1935, and President Franklin D. Roosevelt dedicated it on September 30, 1935. About 3.25 million cubic yards of concrete went into the dam itself.",
+   "The Bureau of Reclamation runs it. Lake Mead behind it holds about 28.9 million acre-feet at full pool, and 17 main turbines give a nameplate capacity of 2,074 megawatts. Power goes to Arizona, Nevada, Los Angeles, Southern California Edison and the Metropolitan Water District of Southern California, which takes the largest share, about 28.5%."
+  ],
+  "facts": [
+   {
+    "v": "726.4 ft",
+    "l": "Height, foundation to crest"
+   },
+   {
+    "v": "28.9M af",
+    "l": "Lake Mead capacity"
+   },
+   {
+    "v": "2,074 MW",
+    "l": "Nameplate power capacity"
+   }
+  ],
+  "visit": "The visitor center, with exhibits and a rooftop overlook, opens 9 a.m. to 5 p.m. Pacific daily except Thanksgiving and Christmas; guided tours have run since 1937. Check Reclamation's site for tickets.",
+  "why": "Glendale's rate vote traces back here: imported Colorado River water reaches Southern California through the Metropolitan Water District, Hoover's largest power customer.",
+  "sources": [
+   {
+    "name": "Bureau of Reclamation, Hoover Dam FAQ",
+    "url": "https://www.usbr.gov/lc/region/pao/faq.html"
+   },
+   {
+    "name": "Bureau of Reclamation, Lake Mead FAQ",
+    "url": "https://usbr.gov/lc/hooverdam/faqs/lakefaqs.html"
+   },
+   {
+    "name": "Recreation.gov, Hoover Dam",
+    "url": "https://www.recreation.gov/gateways/29"
+   }
+  ]
+ }
+}
