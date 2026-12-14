@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://watercapitalwire.com/</loc><lastmod>2026-12-13</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-<url><loc>https://watercapitalwire.com/method.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://watercapitalwire.com/archive/</loc><lastmod>2026-12-13</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://watercapitalwire.com/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+<url><loc>https://watercapitalwire.com/method.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://watercapitalwire.com/archive/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://watercapitalwire.com/archive/2026-12-14.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://watercapitalwire.com/archive/2026-12-13.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://watercapitalwire.com/archive/2026-12-12.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://watercapitalwire.com/archive/2026-12-11.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -27,6 +28,12 @@
 <url><loc>https://watercapitalwire.com/archive/2026-11-22.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://watercapitalwire.com/archive/2026-11-21.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://watercapitalwire.com/archive/2026-11-20.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://watercapitalwire.com/news/2026-12-14/india-and-bangladesh-let-the-ganges-water-treaty-lapse-with-no-deal-for.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://watercapitalwire.com/news/2026-12-14/saudi-arabia-s-water-parts-localization-program-reaches-800-million.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://watercapitalwire.com/news/2026-12-14/fiji-s-drought-leaves-92-communities-with-no-water-as-its-bottled-water.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://watercapitalwire.com/news/2026-12-14/thames-water-clears-its-creditor-vote-threshold-to-push-2027-debt.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://watercapitalwire.com/news/2026-12-14/washington-says-it-cannot-count-data-center-water-use-nevada-records.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://watercapitalwire.com/news/2026-12-14/spartanburg-water-approves-three-years-of-rate-increases-weeks-after-a.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://watercapitalwire.com/news/2026-12-13/texas-issues-its-first-draft-permits-to-release-treated-permian.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://watercapitalwire.com/news/2026-12-13/karman-raises-320-million-at-a-1-6-billion-valuation-for-data-center.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://watercapitalwire.com/news/2026-12-13/uk-statisticians-weigh-moving-91-billion-of-water-company-liabilities.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -171,5 +178,5 @@
 <url><loc>https://watercapitalwire.com/news/2026-11-20/veolia-adds-two-gulf-desalination-contracts-worth-nearly-200-million.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://watercapitalwire.com/news/2026-11-20/cox-wins-the-construction-contract-for-mexico-s-rosarito-desalination.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://watercapitalwire.com/news/2026-11-20/utilities-still-wait-on-epa-s-final-pfas-rule.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://watercapitalwire.com/privacy.html</loc><lastmod>2026-12-13</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
+<url><loc>https://watercapitalwire.com/privacy.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
 </urlset>

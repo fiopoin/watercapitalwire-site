@@ -1,0 +1,1089 @@
+{
+ "date": "2026-12-14",
+ "date_long": "December 14, 2026",
+ "edition": 25,
+ "lead": {
+  "kicker": "Water security",
+  "stages": [
+   "source",
+   "use"
+  ],
+  "headline": "India and Bangladesh let the Ganges water treaty lapse with no deal for the dry season that opens January 1",
+  "dek": "The 30 year pact that split the river's lean season flow at Farakka expired on December 12. Dhaka wants a guaranteed minimum; New Delhi wants talks through the Joint Rivers Commission.",
+  "body": [
+   "The Ganges Water Sharing Treaty, signed by India and Bangladesh on December 12, 1996, expired on December 12 without renewal or a replacement, ANI reported. It has no automatic renewal clause. The treaty divided the river's flow at India's Farakka Barrage in 10 day periods from January 1 to May 31: equal shares when flow is 70,000 cubic feet per second or less, a fixed 35,000 for Bangladesh between 70,000 and 75,000, and 40,000 for India above that. The two countries share 54 rivers, and the Ganges is the only one with a dedicated sharing treaty.",
+   "The sides disagree on both the forum and the terms. Bangladesh's water resources minister, Shahiduddin Chowdhury Anee, has proposed a joint committee to negotiate a new treaty and says it must include a guaranteed clause, like the 1977 agreement that protected 80% of Bangladesh's scheduled share when flows dropped. India's foreign ministry says river issues belong in the Joint Rivers Commission, set up in 1972. Dhaka wrote to New Delhi four times this year; India replied on December 4 without setting a date for talks, the Dhaka Tribune reported.",
+   "Pressure also comes from inside India. West Bengal wants enough flow to keep Kolkata port navigable, and Bihar, Jharkhand and Uttar Pradesh cite rising demand, as does the Farakka Super Thermal Power Station. Bangladeshi ministers have said they could take the dispute to the United Nations if bilateral talks fail. As of December 14, Dhaka was still waiting for India's response, Nation Press reported."
+  ],
+  "pipe": {
+   "source": "The Ganges at Farakka Barrage, where the treaty measured flow in 10 day periods.",
+   "treat": "No treatment question here; the dispute is over raw river flow.",
+   "use": "Farms, fisheries and drinking water in Bangladesh's southwest; Kolkata port and a power plant in India.",
+   "reuse": "Bangladesh's fallback is storage: a proposed $2.8 billion Padma Barrage and canal digging.",
+   "discharge": "The Gorai, which carries fresh water to the Sundarbans, has nearly dried up as salinity rises."
+  },
+  "use": [
+   {
+    "who": "Food and farm buyers",
+    "text": "Bangladesh's southwest irrigation and fisheries lean on January to May flow with no rules in place."
+   },
+   {
+    "who": "Port and power operators",
+    "text": "Kolkata port and the Farakka power station draw on the same water on the Indian side."
+   },
+   {
+    "who": "Development lenders",
+    "text": "A $2.8 billion Padma Barrage is Dhaka's fallback if talks stall."
+   },
+   {
+    "who": "Risk teams",
+    "text": "Unlike the Indus treaty, the Ganges pact had no third party arbitration to fall back on."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Business Standard (ANI), Dec 12, 2026",
+    "url": "https://www.business-standard.com/amp/external-affairs-defence-security/news/india-bangladesh-ganges-water-sharing-treaty-expires-without-renewal-126121200243_1.html"
+   },
+   {
+    "name": "Dhaka Tribune, Dec 11, 2026",
+    "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/427246/ganges-treaty-expires-tomorrow-no-new-deal-in"
+   },
+   {
+    "name": "Nation Press, Dec 14, 2026",
+    "url": "https://www.nationpress.com/international/ganges-treaty-lapses-dhaka-awaits-india"
+   },
+   {
+    "name": "Al Jazeera, Dec 8, 2026",
+    "url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry"
+   },
+   {
+    "name": "Business Today, Dec 11, 2026",
+    "url": "https://www.businesstoday.in/india/story/bangladesh-seeks-urgent-ganges-water-talks-with-india-as-1996-treaty-nears-expiry-amid-strained-ties-572617-2026-12-11"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "India commissioned the Farakka Barrage in 1975 to divert Ganges water toward the Hooghly and keep Kolkata port navigable. A 1977 agreement gave Bangladesh a guaranteed share; it lapsed after five years, and interim understandings in 1982 and 1985 carried the two countries to the 1996 treaty. That treaty based its allocations on average flows from 1949 to 1988 and dropped the 1977 guarantee. In its place it set a floor of 35,000 cubic feet per second for each side in alternating 10 day periods from March 11 to May 10, with emergency consultations if flow fell below 50,000. A June 2024 joint statement created a technical committee to start renewal talks, but no new text emerged before the deadline."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "Bangladesh now seeks a guaranteed flow of about 40,000 cubic feet per second from February through May, Business Today reported, above the 35,000 floor in the old schedule. The ecological stake is measurable. Bangladesh's Sundarbans World Heritage property covers about 139,500 hectares, according to UNESCO. IUCN's 2025 World Heritage Outlook rates the site's outlook as a significant concern, rates dams and water management a very high threat, and links lower freshwater inflow since Farakka to rising salinity and a 21% fall in pure stands of Sundri trees since 1926."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "In Bangladesh, the Ganges Kobadak irrigation scheme was designed to serve about 956 square kilometers, and parts of its canal network already sit idle for lack of water, Al Jazeera reported. Farmers, fishers and towns in the southwest depend on the river for irrigation and drinking water. In India, the states of West Bengal and Bihar want a say in any new deal, and Bihar's Janata Dal (United) has urged India to exit the treaty. Bangladesh is also working with China on a Teesta River project, which India watches closely, Business Today noted."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "Dry season sharing would normally begin on January 1, so any interim arrangement has to come within weeks to avoid a lean season with no rules. Diplomats have floated a one or two year extension, and a possible visit to India by Bangladesh's prime minister, Tarique Rahman, could open talks. If bilateral talks fail, Dhaka has named the United Nations and mediation as options, though neither country has joined the 1997 UN Watercourses Convention."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "IUCN World Heritage Outlook, Sundarbans, Oct 2025",
+     "url": "https://worldheritageoutlook.iucn.org/explore-sites/sundarbans"
+    },
+    {
+     "name": "UNESCO World Heritage Centre, The Sundarbans",
+     "url": "https://whc.unesco.org/en/list/798/"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "sector": "Capital",
+   "region": "Saudi Arabia",
+   "headline": "Saudi Arabia's water parts localization program reaches $800 million with a desalination filter plant",
+   "text": "The Saudi Water Authority opened a cartridge filter factory built by Pure Life Industries Middle East in Rabigh Industrial City on December 13, the ninth factory under its Water Industries and Services Localization Program. The SR120 million plant is designed to make more than 2 million filters a year for desalination plants, plus fiberglass filter housings. The authority has committed to buy more than 1 million filters over five years, and local production could cut costs by up to 30% against imports. Projects in industrial implementation now total about SR3 billion ($800 million).",
+   "why": "Gulf buyers are pulling their supply chains onshore. The program targets 18 components, about 90% of the core parts a water plant needs, and puts cumulative Saudi demand for them above SR15 billion through 2033. Suppliers that want that business are being asked to build in the kingdom.",
+   "sources": [
+    {
+     "name": "Arab News, Dec 13, 2026",
+     "url": "https://www.arabnews.com/business/saudi-arabias-water-localization-investments-reach-800m-with-new-factory-3016318"
+    },
+    {
+     "name": "GCC Business News, Dec 12, 2026",
+     "url": "https://www.gccbusinessnews.com/rabigh-plant-water-industries-program/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The localization program was built around 18 investment opportunities, one for each targeted component. By September 3, six had reached industrial implementation under agreements for eight factories worth about SR2.8 billion, Arab News Japan reported. They include a Toray reverse osmosis membrane plant in Dammam that began production in 2025, a Torishima high pressure pump factory in Jeddah, an alfanar control systems plant in Riyadh, four Italmatch Chemicals factories due to start in 2028, and an Energy Recovery plant in Dammam. The filter plant opened on December 13 is the seventh opportunity and the ninth factory."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Investment moved from about SR2.8 billion in September to about SR3 billion now. The full program aims to attract about SR11 billion by 2033 and create about 12,000 specialized jobs. Local content in the sector rose from 45% in 2020 to 68.27% in the first half of 2026, and registered suppliers grew from 739 in 2022 to 3,441 in 2026. For the filter plant alone, the authority projects about SR1.39 billion of cumulative revenue from 2026 to 2035 and about 17.5 million imported filters replaced."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Importers of desalination consumables face a buyer that now prefers local output and has a five year purchase commitment in place for filters. Foreign technology firms are taking the other route and building locally. Energy Recovery, which makes pressure exchangers for reverse osmosis plants, reported third quarter revenue down 65% to $11.2 million as megaproject sales nearly vanished, and its Dammam plant is on track to begin manufacturing in 2027. Locally made membranes already ship to 27 countries, the authority said in September."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Eleven of the 18 opportunities have yet to reach industrial implementation. Energy Recovery expects its Dammam plant to supply about a third of its global customers from the first quarter of 2027, and Italmatch's four plants are due in 2028. Each new agreement will show whether the SR11 billion target is on track."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Arab News Japan, Sep 3, 2026",
+      "url": "https://www.arabnews.jp/en/business/saudi-arabia-advances-water-industry-localization-with-747m-investment-177157"
+     },
+     {
+      "name": "Energy Recovery Q3 2026 results (Business Wire via Morningstar), Nov 4, 2026",
+      "url": "https://www.morningstar.com/news/business-wire/20261104849732/energy-recovery-reports-its-third-quarter-2026-financial-results"
+     },
+     {
+      "name": "Finviz, Nov 4, 2026",
+      "url": "https://finviz.com/news/416409/energy-recovery-misses-badly-as-megaproject-revenue-nearly-vanishes-but-a-doubled-backlog-shifts-the-debate-to-2027"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "sector": "Drought",
+   "region": "Fiji",
+   "headline": "Fiji's drought leaves 92 communities with no water as its bottled water exports draw scrutiny",
+   "text": "Fiji declared a nationwide state of disaster on November 18 as an El Niño drought hit its water supplies. About two thirds of the country's water sources are at critical levels, and 92 communities, just over 9,100 people, have no water at all, ABC News reported on December 13, citing government figures. The Water Authority of Fiji has delivered about 72 million litres to affected communities, and the Fiji Meteorological Service says dry conditions could last until the middle of 2027. Fiji exports about 300 million litres of water a year, most of it through Fiji Water, which says it draws from a deep aquifer separate from household supplies.",
+   "why": "Water is Fiji's largest export, which puts a bottler owned by California's The Wonderful Company at the center of a public debate even though its source is separate. Government modelling expects El Niño to peak in January, with impacts for months after.",
+   "sources": [
+    {
+     "name": "ABC News (Australia), Dec 13, 2026",
+     "url": "https://abc.net.au/news/2026-12-13/pacific-el-nino-drought-fiji-water/107456062"
+    },
+    {
+     "name": "Fiji Sun, Dec 13, 2026",
+     "url": "https://fijisun.com.fj/news/nation/72-million-litres-of-water-delivered-more-communities-affected-daily"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The World Meteorological Organization said on December 3 that the strongest El Niño on record has near 100% odds of lasting through March 2027. Fiji's cabinet declared a national state of disaster on November 18 on the advice of its disaster risk council, after assessments showed the drought response had reached crisis thresholds, 1News reported. Under the National Disaster Risk Management Act 2024, a declaration lasts up to 30 days and can be extended. Tonga declared its own state of disaster in November."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Emergency deliveries so far, about 72 million litres, compare with about 300 million litres of water the country exports in a year. The two are not interchangeable: Fiji Water says its aquifer is separate and that stopping bottling would add no water to affected communities. The company won a seven year corporate tax exemption in 2023, and Fiji's consumer watchdog has reported a recent jump in local bottled water prices."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Rural and maritime communities that rely on rain and small sources are first in line, followed by farmers worried about crops and livestock. The Wonderful Company, a private California group valued at about $6 billion, faces reputational exposure in its supply country. Retailers and hotels that buy bottled water locally face higher prices. The strain is regional: Tonga has restricted kava drinking in some areas to save water, and Fiji's deputy prime minister, Manoa Kamikamica, has called getting water to people the government's main priority. University of Melbourne climate scientist Mandy Freund, who works with coral records back to 1600, has described this El Niño as extraordinary."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The WMO puts El Niño odds at 80% for March to May 2027, and Fiji's forecasters see dry conditions to mid 2027. Each 30 day renewal of the disaster declaration is the next marker, along with the start of the wet season rains."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "WMO, Dec 3, 2026",
+      "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027"
+     },
+     {
+      "name": "1News, Nov 18, 2026",
+      "url": "https://www.1news.co.nz/2026/11/18/fiji-declares-nationwide-state-of-disaster-as-el-nino-drought-worsens/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "thames",
+   "sector": "Capital",
+   "region": "England, UK",
+   "headline": "Thames Water clears its creditor vote threshold to push 2027 debt maturities to March 2028",
+   "text": "Thames Water said on December 11 that enough creditors had signed its transaction support agreement to clear the voting threshold in each creditor class, Water Magazine reported. The interim deal moves all senior secured debt due in 2027, including super senior, Class A and Class B, to March 2028; creditors holding over £12 billion of secured debt had signed in November. Creditor meetings are on December 17, the court sanction hearing is on January 13, and the deal should take effect around the week of February 1. Statutory net debt stood at £18.5 billion on March 31.",
+   "why": "This buys time, not a rescue. A full recapitalisation still needs agreement among Class A creditors, Ofwat and the London & Valley Water consortium, whose non binding proposal would write off 30% of Class A debt and all Class B debt.",
+   "sources": [
+    {
+     "name": "Water Magazine, Dec 14, 2026",
+     "url": "https://www.watermagazine.co.uk/2026/12/14/thames-water-secures-creditor-support-for-interim-debt-restructuring/"
+    },
+    {
+     "name": "Financial News, Dec 1, 2026",
+     "url": "https://www.financial-news.co.uk/thames-water-signs-support-deal-with-creditors-holding-over-12bn/"
+    }
+   ]
+  },
+  {
+   "id": "datacenters",
+   "sector": "Technology",
+   "region": "Washington and Nevada, US",
+   "headline": "Washington says it cannot count data center water use; Nevada records put it near 2% of top accounts",
+   "text": "A $50,000 report by Washington's Department of Ecology, ordered by the Legislature, found it is not possible to give a statewide figure for data center water use; data existed for only three facilities, all in the Quincy Basin, the Washington State Standard reported on December 12. In Nevada, utility records compiled by The Nevada Independent show data centers used about 2% of the roughly 89,000 acre-feet drawn by the top 100 accounts at three utilities in 2025, and 0.52% of total use in the Las Vegas area. Google's Henderson account alone used about 1,241 acre-feet, nearly six times its 2021 level.",
+   "why": "Disclosure is coming before limits. Washington Rep. Beth Doglio plans a data center bill with a transparency provision for the 2027 session, and New Jersey already requires data centers to report water and energy use twice a year.",
+   "sources": [
+    {
+     "name": "Washington State Standard via Spokane Public Radio, Dec 12, 2026",
+     "url": "https://www.spokanepublicradio.org/2026-12-12/how-much-power-water-do-wa-data-centers-use-the-state-doesnt-know-report-finds"
+    },
+    {
+     "name": "The Nevada Independent via Carson Now, Dec 13, 2026",
+     "url": "https://www.carsonnow.org/12/13/2026/worried-over-how-much-water-data-centers-use-heres-why-nevada-water-managers-arent"
+    },
+    {
+     "name": "NJ Spotlight News, Dec 10, 2026",
+     "url": "https://www.njspotlightnews.org/2026/12/giant-data-centers-insatiable-thirst-for-water/"
+    }
+   ]
+  },
+  {
+   "id": "spartanburg",
+   "sector": "Utilities",
+   "region": "South Carolina, US",
+   "headline": "Spartanburg Water approves three years of rate increases weeks after a 42 inch main burst",
+   "text": "Spartanburg Water's commissioners unanimously approved water rate increases of 5% in 2027 and 4.5% in 2028 and 2029 on December 8, and its sewer district approved 4% a year for three years. On November 18 a 10 second power failure set off a water hammer that burst a 42 inch main and damaged a 24 inch main, leading to a boil water advisory lifted on November 22. A typical in city customer will pay about $1.75 more a month for water and $2.48 more for sewer. The utility serves about 75,000 customers.",
+   "why": "Modest, steady increases are paying for resilience after a failure. The utility has hired outside experts for a hydraulic analysis and a list of emergency repair parts, but has not given their cost.",
+   "sources": [
+    {
+     "name": "Spartanburg Herald-Journal via Yahoo News, Dec 9, 2026",
+     "url": "https://www.yahoo.com/news/us/articles/less-month-historic-outage-spartanburg-153000889.html"
+    }
+   ]
+  }
+ ],
+ "spotlight": {
+  "company": {
+   "week_of": "Week of December 14",
+   "name": "Energy Recovery",
+   "headline": "Energy Recovery waits on desalination megaprojects while it builds a plant in Saudi Arabia",
+   "figs": [
+    {
+     "v": "$11.2M",
+     "l": "Q3 revenue, down 65%"
+    },
+    {
+     "v": "$60M+",
+     "l": "Backlog, up from $27M in Q2"
+    }
+   ],
+   "body": "Energy Recovery makes pressure exchangers that recover energy in seawater reverse osmosis plants. Third quarter revenue fell 65% to $11.2 million as megaproject revenue dropped to $0.9 million from $18.4 million; the company tied the decline mainly to the war in Iran. It posted a net loss of $6.3 million, and gross margin fell to 37.5% from 64.2%. Cash and investments were $85.6 million on September 30. Backlog more than doubled to over $60 million, management says it sees at least $50 million of 2027 megaproject revenue, and guidance withdrawn in the first quarter remains suspended. Its Dammam factory, part of Saudi Arabia's localization program, is on track to start manufacturing in 2027. The chief executive and finance chief roles are filled on an interim basis.",
+   "sources": [
+    {
+     "name": "Energy Recovery Q3 2026 results (Business Wire via Morningstar), Nov 4, 2026",
+     "url": "https://www.morningstar.com/news/business-wire/20261104849732/energy-recovery-reports-its-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Finviz, Nov 4, 2026",
+     "url": "https://finviz.com/news/416409/energy-recovery-misses-badly-as-megaproject-revenue-nearly-vanishes-but-a-doubled-backlog-shifts-the-debate-to-2027"
+    },
+    {
+     "name": "Arab News Japan, Sep 3, 2026",
+     "url": "https://www.arabnews.jp/en/business/saudi-arabia-advances-water-industry-localization-with-747m-investment-177157"
+    }
+   ]
+  },
+  "leader": {
+   "week_of": "Week of December 7",
+   "name": "Matthew Pine",
+   "role": "President and chief executive, Xylem",
+   "figs": [
+    {
+     "v": "$2.3B",
+     "l": "Q3 orders, up 10% organic"
+    },
+    {
+     "v": "About 9%",
+     "l": "Revenue in two units Xylem plans to sell"
+    }
+   ],
+   "body": "Pine became chief executive of Xylem, the pumps, treatment and metering group, in January 2024, after four years as chief operating officer and earlier roles at United Technologies, Vestas, Lennox and Trane. In October he reshaped the company: Xylem plans to sell Applied Water International and Specialty Flow Control, about 9% of revenue but under 5% of EBITDA, and from January 1, 2027 will run three segments, Treatment and Services, Flow Solutions, and Measurement and Analytics, putting more money into data centers and microelectronics. Third quarter orders rose 10% organically to $2.3 billion and data center orders in Applied Water rose over 200%, but revenue was flat organically as utilities delayed projects and metering purchases. Xylem cut 2026 adjusted earnings guidance to $5.40 to $5.45 a share, and the stock fell about 19% after the report. Pine said the timing of large project conversion will set the growth pace into 2027.",
+   "sources": [
+    {
+     "name": "Xylem Q3 2026 results via Finviz, Oct 27, 2026",
+     "url": "https://finviz.com/news/408570/xylem-reports-third-quarter-2026-results-and-announces-strategic-actions-to-accelerate-growth"
+    },
+    {
+     "name": "StockStory, Oct 29, 2026",
+     "url": "https://stockstory.org/us/stocks/nyse/xyl/news/earnings-call/xyl-q3-deep-dive-portfolio-reshaping-and-delayed-utility-spending-drive-guidance-revision"
+    },
+    {
+     "name": "Xylem, executive leadership",
+     "url": "https://www.xylem.com/en-us/about/executive-leadership/matthew-pine/"
+    }
+   ]
+  },
+  "supplier": {
+   "week_of": "Week of December 7",
+   "name": "Kemira",
+   "kicker": "Water treatment chemicals and industrial water services",
+   "headline": "Kemira buys its way into US water services while raw material costs squeeze its margins",
+   "figs": [
+    {
+     "v": "€2.8B",
+     "l": "2025 revenue"
+    },
+    {
+     "v": "15.9%",
+     "l": "Q3 operative EBITDA margin, from 20.0%"
+    }
+   ],
+   "body": [
+    "Kemira, based in Helsinki with about 4,900 employees, makes the chemicals that municipal and industrial plants use to treat water, along with chemistry for pulp, packaging and paper. Its Water Solutions segment covers drinking water, wastewater and industrial water, and it has set out to double its water revenue.",
+    "The route is acquisitions, mostly in North America. It agreed to buy Nebraska based Water Engineering for about $150 million in 2025, moving from selling chemicals into running boiler, cooling tower and wastewater programs for food, manufacturing and healthcare plants. In 2026 it added ANMAC in California, Clear Water Technologies and Italy's REPUR, which reactivates activated carbon, and closed Germany's SIDRA Wasserchemie in October.",
+    "Margins are the problem. Third quarter revenue rose 3% to €708.9 million, mainly from acquisitions, but operative EBITDA fell 18% to €112.8 million as raw material and logistics costs rose after the Middle East conflict. Water Solutions' margin slipped to 19.7% from 23.1%. Kemira expects about €100 million of extra costs this year and to recover roughly half through price increases, and kept 2026 guidance of €2.6 to €3.0 billion of revenue."
+   ],
+   "why": "Kemira sells treatment chemicals to utilities and industry, so its pricing flows into their chemical budgets. Watch whether price increases catch up with costs in 2027.",
+   "sources": [
+    {
+     "name": "Kemira Q3 2026 interim report via Inderes, Oct 23, 2026",
+     "url": "https://www.inderes.fi/releases/kemira-oyjs-january-september-2026-interim-report-revenue-increased-mainly-driven-by-acquisitions-profitability-burdened-by-high-raw-material-costs"
+    },
+    {
+     "name": "Kemira, Jul 23, 2026",
+     "url": "https://www.kemira.com/news-and-stories/newsroom/releases/kemira-acquires-the-business-of-anmac-water-treatment-service-inc/"
+    },
+    {
+     "name": "WWD, Sep 16, 2025",
+     "url": "https://www.wwdmag.com/wastewater-treatment/news/55317008/kemira-kemira-enters-industrial-water-treatment-services-with-150m-water-engineering-acquisition"
+    },
+    {
+     "name": "Water Online, Jun 16, 2026",
+     "url": "https://www.wateronline.com/doc/kemira-acquires-the-business-of-clear-water-technologies-llc-0001"
+    }
+   ]
+  },
+  "innovation": {
+   "week_of": "Week of December 7",
+   "name": "University of Queensland",
+   "headline": "Queensland's reusable PFAS sorbents get a commercial partner in Onterris",
+   "figs": [
+    {
+     "v": ">95%",
+     "l": "Capture of some ultra short chain PFAS, in the lab"
+    },
+    {
+     "v": "2",
+     "l": "Sorbents licensed to Onterris"
+    }
+   ],
+   "body": "The smallest PFAS molecules slip past many filters, and biosolids are dirty enough to foul ordinary sorbents. Cheng Zhang, a polymer chemist at the University of Queensland's Australian Institute for Bioengineering and Nanotechnology, has developed a material for each problem: one for wastewater and industrial water, and a magnetic resin for complex waste such as biosolids. Both can be regenerated and reused. In studies they captured more than 95% of some ultra short chain PFAS. UniQuest, the university's commercial arm, has licensed both to Onterris, a New York listed environmental services company, which also names drug and semiconductor manufacturing as markets. So far the results come from laboratory tests and small columns; scale up and validation come next. The resin is also in a separate three year, A$7 million trial at Australian treatment plants, announced in 2025.",
+   "sources": [
+    {
+     "name": "University of Queensland via National Tribune, Dec 10, 2026",
+     "url": "https://nationaltribune.com.au/uq-technologies-target-stubborn-forever-chemicals-in-water-and-waste"
+    },
+    {
+     "name": "University of Queensland AIBN, Sep 22, 2025",
+     "url": "https://aibn.uq.edu.au/article/2025/09/uq-magnet-tech-offers-hope-pfas-removal-water-treatment"
+    }
+   ]
+  },
+  "investor": {
+   "week_of": "Week of December 7",
+   "name": "WaterEquity",
+   "headline": "The impact manager that grew out of Water.org now writes equity checks, from Indian city plants to Asian wastewater",
+   "figs": [
+    {
+     "v": "$485M+",
+     "l": "Committed capital raised since 2016"
+    },
+    {
+     "v": "9M+",
+     "l": "People with better water or sanitation access"
+    }
+   ],
+   "body": "WaterEquity, based in Kansas City and cofounded by Gary White and Matt Damon of Water.org, began by lending to banks and microfinance groups that finance household taps, toilets and filters in Asia, Africa and Latin America. Its Global Access Fund IV closed at $150 million in 2023, anchored by Starbucks, with a $100 million commitment from the US International Development Finance Corporation. Its evergreen Everspring Fund, launched in July 2025, takes new money on each subscription date; Ecolab, Reckitt and Colgate Palmolive are investors. It has since moved into equity. In January its Water and Climate Resilience Fund, whose investors include Microsoft and Xylem, put $5 million into Organica Water, and on December 9 it joined IFC, Norfund and VA Tech WABAG in a platform putting more than $100 million of equity into Indian municipal water projects.",
+   "sources": [
+    {
+     "name": "WaterEquity via Newswire, Sep 15, 2023",
+     "url": "https://www.newswire.com/news/waterequity-announces-final-close-of-150-million-global-access-fund-iv-22128210"
+    },
+    {
+     "name": "WaterEquity via PR Newswire, Mar 19, 2026",
+     "url": "https://www.prnewswire.com/news-releases/waterequitys-everspring-fund-expands-household-access-to-water-and-sanitation-across-emerging-markets-302718348.html"
+    },
+    {
+     "name": "WaterEquity via PR Newswire, Jan 14, 2026",
+     "url": "https://www.prnewswire.com/news-releases/waterequity-invests-in-organica-water-advancing-decentralized-wastewater-solutions-across-south--southeast-asia-302660719.html"
+    },
+    {
+     "name": "Water and Wastewater Asia, Dec 10, 2026",
+     "url": "https://waterwastewaterasia.com/wabag-ifc-norfund-and-waterequity-launch-100m-water-investment-platform-in-india/"
+    }
+   ]
+  }
+ },
+ "capital": {
+  "intro": "Saudi Arabia's program to build water plant parts at home passed $800 million with a ninth factory on December 13. In London, Thames Water cleared the creditor threshold it needs to push 2027 debt maturities to March 2028.",
+  "intro_source": {
+   "name": "Arab News, Dec 13, 2026",
+   "url": "https://www.arabnews.com/business/saudi-arabias-water-localization-investments-reach-800m-with-new-factory-3016318"
+  },
+  "deals": [
+   {
+    "date": "Dec 13, 2026",
+    "deal": "Cartridge filter factory for desalination plants opens in Rabigh, Saudi Arabia",
+    "who": "Pure Life Industries Middle East; Saudi Water Authority as offtaker",
+    "value": "SR120M",
+    "source": {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/business/saudi-arabias-water-localization-investments-reach-800m-with-new-factory-3016318"
+    }
+   },
+   {
+    "date": "Dec 11, 2026",
+    "deal": "Series B for closed loop data center cooling that uses no water",
+    "who": "Karman Industries; Interlagos, Riot Ventures, Vertiv",
+    "value": "$320M",
+    "source": {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/karman-industries-320m-series-b-1-6b-data-centre-cooling"
+    }
+   },
+   {
+    "date": "Dec 11, 2026",
+    "deal": "NSF award for a subsea desalination consortium studying a California and Arizona water exchange",
+    "who": "OceanWell with Stanford, Scripps, ASU, Phoenix and Salt River Project",
+    "value": "$4.4M",
+    "source": {
+     "name": "Wisevoter",
+     "url": "https://wisevoter.com/world/us/2026/12/11/oceanwell-nsf-subsea-desalination-award"
+    }
+   },
+   {
+    "date": "Dec 11, 2026",
+    "deal": "Purchase of Willow Pumps, UK pumping and wastewater treatment services",
+    "who": "Ipsum Group from Franchise Brands",
+    "value": "Undisclosed",
+    "source": {
+     "name": "Water Magazine",
+     "url": "https://www.watermagazine.co.uk/2026/12/11/ipsum-strengthens-national-water-and-wastewater-capabilities-with-acquisition-of-willow-pumps/"
+    }
+   },
+   {
+    "date": "Dec 10, 2026",
+    "deal": "Financial close on Az-Zour North phases 2 and 3, Kuwait, power and 545,500 m³ a day of desalination",
+    "who": "Acwa, Gulf Investment Corporation; 15 lenders",
+    "value": "$3.66B",
+    "source": {
+     "name": "Maaal",
+     "url": "https://maaal.com/en/news/details/acwa-power-achieves-financial-close-for-kuwaits-az-zour/"
+    }
+   },
+   {
+    "date": "Dec 10, 2026",
+    "deal": "Bergen Water Resiliency Initiative, two tanks, pump station and 3.2 miles of mains, New Jersey",
+    "who": "Veolia",
+    "value": "$63M",
+    "source": {
+     "name": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/veolia-breaks-ground-on-63-million-water-project-in-northern-new-jersey-302963846.html"
+    }
+   },
+   {
+    "date": "Dec 9, 2026",
+    "deal": "Growth equity round in Metito Utilities",
+    "who": "IFC, The Arab Energy Fund, Zamil",
+    "value": "$125M",
+    "source": {
+     "name": "World Bank Group",
+     "url": "https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs"
+    }
+   },
+   {
+    "date": "Dec 9, 2026",
+    "deal": "Equity platform for Indian municipal water partnerships",
+    "who": "VA Tech WABAG, IFC, Norfund, WaterEquity",
+    "value": "$100M+",
+    "source": {
+     "name": "Water and Wastewater Asia",
+     "url": "https://waterwastewaterasia.com/wabag-ifc-norfund-and-waterequity-launch-100m-water-investment-platform-in-india/"
+    }
+   }
+  ],
+  "firm": {
+   "name": "Quaero Capital",
+   "type": "Independent asset manager, mid market infrastructure",
+   "base": "Geneva",
+   "headline": "Quaero rolled its Spanish and French water platform into a continuation fund, then refinanced it to buy more",
+   "figs": [
+    {
+     "v": "€3.8B",
+     "l": "Total assets under management, Mar 2026"
+    },
+    {
+     "v": "€240M",
+     "l": "Water platform refinancing, Oct 2026"
+    }
+   ],
+   "body": "Quaero Capital, an independent asset manager based in Geneva, has raised €2.7 billion for infrastructure over ten years and manages €3.8 billion in all. In 2022 it bought Socamex, a Spanish wastewater operator running more than 200 treatment plants. Its water platform now includes Aqlara, which manages water for Spanish municipalities, and Forafrance, an industrial water specialist in France, covering drinking water distribution, municipal wastewater and industrial services. In March Quaero moved the platform into a single asset continuation vehicle led by funds managed by Hamilton Lane, with HarbourVest investing and its third flagship fund, which closed above €1.4 billion, co investing. In October it refinanced the platform with €240 million of debt that leaves room for more acquisitions in Spain and France.",
+   "sources": [
+    {
+     "name": "Hamilton Lane, Mar 18, 2026",
+     "url": "https://www.hamiltonlane.com/en-us/news/continuation-fund-quaero-capital"
+    },
+    {
+     "name": "A&O Shearman, Oct 8, 2026",
+     "url": "https://www.aoshearman.com/en/news/ao-shearman-advised-quaero-capital-on-the-refinancing-of-its-water-platform"
+    },
+    {
+     "name": "finews.ch, Nov 18, 2022",
+     "url": "https://www.finews.ch/news/finanzplatz/54407-quaero-capital-kauft-spanischen-klaerwerkbetreiber"
+    }
+   ]
+  }
+ },
+ "watchlist": [
+  {
+   "ticker": "XYL",
+   "name": "Xylem",
+   "seg": "Pumps, treatment, metering",
+   "note": "Air Selangor adds its acoustic leak sensors"
+  },
+  {
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "seg": "Treatment chemistry",
+   "note": "High-Tech water for fabs and data centers"
+  },
+  {
+   "ticker": "VIE (Paris)",
+   "name": "Veolia",
+   "seg": "Utilities and water technology",
+   "note": "Breaks ground on $63M Bergen County, NJ upgrade"
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto",
+   "seg": "Water quality and testing",
+   "note": "$1.1B on four deals in 2026; guidance raised"
+  },
+  {
+   "ticker": "AWK",
+   "name": "American Water Works",
+   "seg": "Regulated utility",
+   "note": "Monterey desalination wins its brine permit"
+  },
+  {
+   "ticker": "WTRG",
+   "name": "Essential Utilities",
+   "seg": "Regulated utility",
+   "note": "Being acquired by American Water"
+  },
+  {
+   "ticker": "HTO",
+   "name": "H2O America",
+   "seg": "Regulated utility",
+   "note": "Texas expansion through Quadvest"
+  },
+  {
+   "ticker": "CWT",
+   "name": "Watermark Utilities",
+   "seg": "Regulated utility",
+   "note": "Closed Nexus Nevada and Oregon systems Dec 1"
+  },
+  {
+   "ticker": "PNR",
+   "name": "Pentair",
+   "seg": "Residential and commercial",
+   "note": "Pool and water treatment"
+  },
+  {
+   "ticker": "WTS",
+   "name": "Watts Water",
+   "seg": "Building water systems",
+   "note": "Flow control inside buildings"
+  },
+  {
+   "ticker": "BMI",
+   "name": "Badger Meter",
+   "seg": "Smart metering",
+   "note": "Utility metering and software"
+  },
+  {
+   "ticker": "MWA",
+   "name": "Mueller Water Products",
+   "seg": "Valves, hydrants, pipe",
+   "note": "Aging network replacement"
+  },
+  {
+   "ticker": "ERII",
+   "name": "Energy Recovery",
+   "seg": "Desalination energy recovery",
+   "note": "Saudi plant due 2027; backlog over $60M"
+  },
+  {
+   "ticker": "6370 (Tokyo)",
+   "name": "Kurita Water",
+   "seg": "Chemistry and services",
+   "note": "Ultrapure water; new India joint venture"
+  },
+  {
+   "ticker": "PHO, CGW, FIW",
+   "name": "Water ETFs",
+   "seg": "Funds",
+   "note": "Invesco and First Trust water baskets"
+  }
+ ],
+ "atlas": {
+  "stress": {
+   "title": "A quarter of humanity lives in extremely water stressed countries",
+   "intro": "Twenty five countries, home to one quarter of the world's population, use more than 80% of their renewable water supply every year. Even a short drought puts them at risk of running out.",
+   "regions": [
+    {
+     "name": "Middle East and North Africa",
+     "pct": 83,
+     "note": "Rises to 100% by 2050"
+    },
+    {
+     "name": "South Asia",
+     "pct": 74,
+     "note": "India carries most of the exposure"
+    }
+   ],
+   "regions_label": "Share of population exposed to extremely high water stress",
+   "facts": [
+    {
+     "v": "4 billion",
+     "l": "People facing high water stress at least one month a year"
+    },
+    {
+     "v": "$70T",
+     "l": "GDP exposed to high water stress by 2050, 31% of the world total"
+    },
+    {
+     "v": "60%",
+     "l": "Irrigated agriculture facing extremely high water stress"
+    }
+   ],
+   "hotspots": "Most stressed: Bahrain, Cyprus, Kuwait, Lebanon, Oman and Qatar. India, Mexico, Egypt and Turkey hold over half of the GDP exposed by 2050.",
+   "sources": [
+    {
+     "name": "WRI Aqueduct",
+     "url": "https://www.wri.org/insights/highest-water-stressed-countries"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/world-resources-institute-wri/25-countries-housing-one-quarter-population-face-extremely-high"
+    }
+   ]
+  },
+  "demand": {
+   "title": "Demand keeps climbing as the world adds two billion people",
+   "intro": "Global water demand has more than doubled since 1960 and has grown by just under 1% a year since the 1980s. The UN expects the population to rise from 8.2 billion in 2024 to a peak of about 10.3 billion in the mid 2080s.",
+   "pop": [
+    {
+     "y": "2024",
+     "v": 8.2
+    },
+    {
+     "y": "Mid 2080s peak",
+     "v": 10.3
+    },
+    {
+     "y": "2100",
+     "v": 10.2
+    }
+   ],
+   "facts": [
+    {
+     "v": "+20 to 25%",
+     "l": "Global water demand growth by 2050"
+    },
+    {
+     "v": "+163%",
+     "l": "Sub-Saharan Africa demand growth by 2050"
+    },
+    {
+     "v": "40%",
+     "l": "Shortfall of freshwater supply against demand by 2030 under current trends"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UN World Population Prospects 2024",
+     "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "World Economic Forum",
+     "url": "https://www.weforum.org/stories/2023/08/countries-extremely-high-water-stress/"
+    },
+    {
+     "name": "UN concept paper citing UN WWDR 2024",
+     "url": "https://sdgs.un.org/sites/default/files/2026-09/26-01371%20ATT%20Concept%20Paper%20UNWC_IDB.pdf"
+    },
+    {
+     "name": "Global Commission on the Economics of Water via WEF",
+     "url": "https://www.weforum.org/stories/2023/03/global-freshwater-demand-will-exceed-supply-40-by-2030-experts-warn/"
+    }
+   ]
+  },
+  "infra": {
+   "title": "The pipes are the biggest bill",
+   "items": [
+    {
+     "v": "$625B",
+     "l": "US drinking water needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's 7th DWINSA",
+      "url": "https://www.pew.org/en/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "$630.1B",
+     "l": "US wastewater and stormwater needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's Clean Watersheds Needs Survey",
+      "url": "https://www.pew.org/pl/research-and-analysis/articles/2024/09/05/water-system-upgrades-could-require-more-than-$1-trillion-over-next-20-years"
+     }
+    },
+    {
+     "v": "9.2M",
+     "l": "Lead service lines still in US systems",
+     "s": {
+      "name": "Pew",
+      "url": "https://www.pew.org/ru/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "324B m³",
+     "l": "Freshwater the world loses every year, enough for 280 million people",
+     "s": {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/11/04/world-annual-fresh-water-losses-could-supply-280-million-people"
+     }
+    }
+   ],
+   "note": "Distribution and transmission pipe is the largest single piece of the US drinking water need."
+  },
+  "sectors": [
+   {
+    "name": "Data centers",
+    "fig": "Up to 12%",
+    "l": "Share of US electricity data centers could use by 2028",
+    "line": "Direct cooling water was about 17 billion gallons in 2023; the water behind their power is about 12 times larger.",
+    "s": {
+     "name": "Lawrence Berkeley National Laboratory via Latitude Media",
+     "url": "https://www.latitudemedia.com/news/data-centers-hidden-water-footprint-is-linked-to-the-grid/"
+    }
+   },
+   {
+    "name": "Semiconductors",
+    "fig": "+63%",
+    "l": "Ecolab High-Tech organic growth, Q3",
+    "line": "Ultrapure water and water circularity are now strategic inputs for every new fab.",
+    "s": {
+     "name": "Quartr",
+     "url": "https://quartr.com/events/ecolab-ecl-q3-2026_3eHQ1294"
+    }
+   },
+   {
+    "name": "PFAS destruction",
+    "fig": "$2.65B",
+    "l": "Projected PFAS treatment market by 2030",
+    "line": "The market moves from capturing PFAS to destroying them, led by UV, plasma and supercritical oxidation.",
+    "s": {
+     "name": "Cleantech Group",
+     "url": "https://cleantech.com/release/pfas-destruction-technologies-see-surge-in-innovation-and-investment/"
+    }
+   },
+   {
+    "name": "Desalination and reuse",
+    "fig": "+40%",
+    "l": "Growth in global desalination capacity, 2020 to 2025",
+    "line": "Seawater and reuse now supply cities from the Gulf to Baja California.",
+    "s": {
+     "name": "Aquatech, citing IDRA",
+     "url": "https://www.aquatechtrade.com/news/desalination/energy-efficient-desalination-continues-to-drive-water-security-strategies"
+    }
+   }
+  ],
+  "security": [
+   {
+    "headline": "The UN says the world has entered water bankruptcy",
+    "text": "A UN University report in January argued that groundwater depletion, overallocation and pollution have pushed many basins past the point of recovery, and that \"crisis\" no longer describes it.",
+    "s": {
+     "name": "UN University",
+     "url": "https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy"
+    }
+   },
+   {
+    "headline": "The US and Mexico set Colorado River rules for 2027 and 2028",
+    "text": "The two countries signed a formal agreement in September on new operating guidelines for the river that supplies seven US states and northern Mexico.",
+    "s": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/hub/bucket/HomeLatestHeadlines?page=10"
+    }
+   },
+   {
+    "headline": "The Gulf runs on desalination",
+    "text": "The Middle East and North Africa host over 40% of global desalination capacity, and the Gulf Cooperation Council countries alone hold 33%.",
+    "s": {
+     "name": "IEA",
+     "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination"
+    }
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 8 to 11",
+   "year": "2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Houston Marriott Sugar Land, Texas",
+   "url": "https://producedwatersociety.com/annual-events/",
+   "pws": true,
+   "start": "2027-02-08"
+  },
+  {
+   "when": "Mar 9 to 12",
+   "year": "2027",
+   "name": "Aquatech Amsterdam",
+   "where": "RAI Amsterdam, Netherlands",
+   "url": "https://www.aquatechtrade.com/amsterdam"
+  },
+  {
+   "when": "Mar 22",
+   "year": "2027",
+   "name": "World Water Day",
+   "where": "Worldwide",
+   "url": "https://www.unwater.org/"
+  },
+  {
+   "when": "Apr 6 to 8",
+   "year": "2027",
+   "name": "IWA Global Utilities Summit",
+   "where": "Hong Kong",
+   "url": "https://www.iwa-network.org/events/iwa-global-utilities-summit"
+  },
+  {
+   "when": "Apr 11 to 15",
+   "year": "2027",
+   "name": "Produced Water Society, Middle East Edition",
+   "where": "Ad'darah, Dammam, Saudi Arabia",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Apr 19 to 21",
+   "year": "2027",
+   "name": "Produced Water Society 4th Annual African Conference",
+   "where": "Eko Hotel, Lagos, Nigeria",
+   "url": "https://producedwatersociety.com/4th-annual-african-conference/",
+   "pws": true
+  },
+  {
+   "when": "May 24 to 26",
+   "year": "2027",
+   "name": "Global Water Summit",
+   "where": "Prague Hilton Atrium, Czech Republic",
+   "url": "https://www.watermeetsmoney.com/venue"
+  },
+  {
+   "when": "Jun 1 to 2",
+   "year": "2027",
+   "name": "Produced Water Society, UK Edition",
+   "where": "Ardoe House Hotel and Spa, Aberdeen, Scotland",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Jun 13 to 16",
+   "year": "2027",
+   "name": "AWWA ACE27",
+   "where": "San Diego Convention Center, California",
+   "url": "https://ace.awwa.org/"
+  },
+  {
+   "when": "Aug 3 to 5",
+   "year": "2027",
+   "name": "Produced Water Society, Permian Basin",
+   "where": "Bush Convention Center, Midland, Texas",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late August",
+   "year": "2027",
+   "name": "World Water Week",
+   "where": "Stockholm; theme: water for human and planetary health",
+   "url": "https://siwi.org/news/world-water-week-2026-what-five-days-in-stockholm-told-us-about-the-future-of-water"
+  },
+  {
+   "when": "Sep 16 to 17",
+   "year": "2027",
+   "name": "Produced Water Society, Argentina Edition",
+   "where": "Neuquén and Buenos Aires, Argentina",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Sep 25 to 29",
+   "year": "2027",
+   "name": "WEFTEC, WEF centennial",
+   "where": "McCormick Place, Chicago",
+   "url": "https://www.weftec.org"
+  },
+  {
+   "when": "Oct 4 to 8",
+   "year": "2027",
+   "name": "IWRA XX World Water Congress",
+   "where": "Istanbul, Türkiye",
+   "url": "https://www.iwra.org/iwra-xx-world-water-congress-2027"
+  },
+  {
+   "when": "November",
+   "year": "2027",
+   "name": "Produced Water Society, Asia Edition",
+   "where": "Host country and venue to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late Nov or Dec",
+   "year": "2027",
+   "name": "Produced Water Society, UAE Edition",
+   "where": "City, venue and dates to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the wire",
+  "format": "timeline",
+  "headline": "The Ganges water treaty lapses with no new deal",
+  "timeline": [
+   {
+    "when": "Dec 1996",
+    "what": "India and Bangladesh sign a 30 year Ganges pact"
+   },
+   {
+    "when": "Dec 12",
+    "what": "Treaty expires with no renewal or stopgap"
+   },
+   {
+    "when": "Jan 1",
+    "what": "Dry season sharing at Farakka would begin"
+   },
+   {
+    "when": "May 31",
+    "what": "Lean season ends; 10 day schedule would stop"
+   }
+  ],
+  "points": [
+   "Treaty lapsed Dec 12 after 30 years",
+   "54 shared rivers, one treaty",
+   "Dry season sharing starts Jan 1"
+  ],
+  "watch": "India's reply on a forum for talks.",
+  "caption": "No treaty now governs how India and Bangladesh share the Ganges in a dry season that starts January 1. The 1996 pact expired December 12, ANI and the Dhaka Tribune reported.\n\nDhaka wants a guaranteed minimum flow and a new negotiating committee; New Delhi points to the Joint Rivers Commission. Farms, fisheries, Kolkata port and the Sundarbans all draw on the same lean season water.\n\nFull edition: watercapitalwire.com\n\n#Water #WaterSecurity #Ganges #Bangladesh #India"
+ },
+ "social_slots": {
+  "afternoon": {
+   "kicker": "Afternoon: the capital",
+   "format": "number",
+   "headline": "Saudi Arabia opens its ninth water parts factory",
+   "stat": {
+    "value": "$800M",
+    "label": "Invested so far in Saudi Arabia's program to make desalination and water plant parts at home."
+   },
+   "points": [
+    "SR120M filter plant opens in Rabigh",
+    "Up to 30% cheaper than imports",
+    "Ninth factory; 18 parts targeted"
+   ],
+   "watch": "Energy Recovery's Dammam plant in 2027.",
+   "caption": "$800 million is now committed to making desalination parts inside Saudi Arabia, and importers of water plant components are the ones squeezed. Arab News reported the ninth factory, a SR120 million filter plant in Rabigh, opened December 13.\n\nThe Saudi Water Authority will buy more than 1 million filters over five years. Toray, Torishima and Energy Recovery are among the firms building plants in the kingdom.\n\nIn today's edition: watercapitalwire.com\n\n#Water #Desalination #SaudiArabia #Manufacturing #Infrastructure"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "question",
+   "headline": "Fiji's drought puts water exports in focus",
+   "question": {
+    "ask": "In a national drought, should Fiji's water bottlers slow their exports?",
+    "a": "Yes, until the rains return",
+    "b": "No, their deep aquifer is separate",
+    "fact": "92 Fijian communities had no water at all, ABC reported Dec 13."
+   },
+   "points": [
+    "State of disaster since Nov 18",
+    "92 communities with no water",
+    "Dry spell may last to mid 2027"
+   ],
+   "watch": "El Niño's peak in January.",
+   "caption": "92 communities in Fiji, just over 9,100 people, have no water at all, while the country exports about 300 million litres of bottled water a year. ABC News reported the figures on December 13.\n\nFiji Water says its deep aquifer is separate from household supply. Forecasters see dry conditions to mid 2027.\n\nMore: watercapitalwire.com\n\n#Water #Fiji #Drought #ElNino #Pacific\n\nIn a national drought, should Fiji's water bottlers slow their exports? A or B?"
+  }
+ },
+ "place": {
+  "week_of": "Week of December 14",
+  "name": "The Sundarbans",
+  "location": "Ganges, Brahmaputra and Meghna delta, Bangladesh and India",
+  "art": "sundarbans.svg",
+  "art_alt": "Illustration of the Sundarbans: dense green mangroves on stilt roots along winding brown and blue tidal channels under a warm morning sky, with a small wooden boat",
+  "headline": "The world's largest mangrove forest, at the end of the Ganges",
+  "body": [
+   "The Sundarbans spread across the delta where the Ganges, Brahmaputra and Meghna rivers meet the Bay of Bengal. The whole region covers about 10,000 square kilometers, about 60% of it in Bangladesh, and UNESCO describes it as the largest contiguous mangrove forest in the world. Bangladesh's World Heritage property, about 139,500 hectares, was inscribed in 1997; India's adjoining Sundarbans site was inscribed in 1987.",
+   "Bengal tigers, estuarine crocodiles, and Ganges and Irrawaddy dolphins live in its tidal channels, UNESCO says. The forest depends on fresh water reaching the coast. IUCN's 2025 World Heritage Outlook rates the site a significant concern, linking lower freshwater inflow since the Farakka Barrage opened in 1975 to rising salinity and top dying disease in Sundri trees; pure Sundri stands are down 21% since 1926."
+  ],
+  "facts": [
+   {
+    "v": "10,000 km²",
+    "l": "Sundarbans region, about 60% in Bangladesh"
+   },
+   {
+    "v": "139,500 ha",
+    "l": "Bangladesh World Heritage property"
+   },
+   {
+    "v": "21%",
+    "l": "Fall in pure Sundri stands since 1926"
+   }
+  ],
+  "visit": "Bangladesh's Forest Department issues entry permits. On December 3 it resumed tourist permits through the Satkhira Range for three day tours on licensed vessels that follow set routes; Alorkol and Mandarbari remain closed to visitors.",
+  "why": "Today's lead: lean season Ganges flow is what holds salt water back from these forests, and the treaty that shared it has lapsed.",
+  "sources": [
+   {
+    "name": "UNESCO World Heritage Centre, The Sundarbans",
+    "url": "https://whc.unesco.org/en/list/798/"
+   },
+   {
+    "name": "IUCN World Heritage Outlook, Sundarbans, Oct 2025",
+    "url": "https://worldheritageoutlook.iucn.org/explore-sites/sundarbans"
+   },
+   {
+    "name": "Dhaka Tribune, Dec 3, 2026",
+    "url": "https://www.dhakatribune.com/bangladesh/426488/tourists-allowed-back-into-sundarbans-through"
+   }
+  ]
+ }
+}

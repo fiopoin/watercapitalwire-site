@@ -3,12 +3,12 @@
 > A free daily read on the business of water for managers, investors and operators: capital, companies, technology, infrastructure and water security, with every fact sourced and dated. Each edition has a lead story traced through the water cycle (source, treatment, use, reuse, discharge), briefs across the water economy, weekly spotlights on a company, a leader, a supplier, an innovation and an investor, a capital desk of deals and firms, a water atlas on stress, demand, infrastructure, emerging sectors and security, a watchlist of water equities, a project calculator and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Texas issues its first draft permits to release treated Permian oilfield water into the Pecos River system](https://watercapitalwire.com/): December 13, 2026. Up to 33.7 million gallons a day of treated Permian oilfield water could flow into the Pecos River system under Texas's first draft permits, for NGL, Western Midstream and Texas Pacific Water. Inside Climate News reported them on December 11.
-- [Capital: Karman raises $320 million at a $1.6 billion valuation for data center cooling that uses no water](https://watercapitalwire.com/news/2026-12-13/karman-raises-320-million-at-a-1-6-billion-valuation-for-data-center.html)
-- [Regulation: UK statisticians weigh moving £91 billion of water company liabilities onto the public balance sheet](https://watercapitalwire.com/news/2026-12-13/uk-statisticians-weigh-moving-91-billion-of-water-company-liabilities.html)
-- [Desalination: California regulators approve the brine permit for American Water's Monterey Peninsula desalination plant](https://watercapitalwire.com/news/2026-12-13/california-regulators-approve-the-brine-permit-for-american-water-s.html)
-- [Desalination: Portugal moves to override a local planning block on the Algarve's €116 million desalination plant](https://watercapitalwire.com/news/2026-12-13/portugal-moves-to-override-a-local-planning-block-on-the-algarve-s-116.html)
-- [Drought: Lower Basin states aim to settle 1.25 million acre-feet of yearly Colorado River cuts by mid January](https://watercapitalwire.com/news/2026-12-13/lower-basin-states-aim-to-settle-1-25-million-acre-feet-of-yearly.html)
+- [India and Bangladesh let the Ganges water treaty lapse with no deal for the dry season that opens January 1](https://watercapitalwire.com/): December 14, 2026. No treaty now governs how India and Bangladesh share the Ganges in a dry season that starts January 1. The 1996 pact expired December 12, ANI and the Dhaka Tribune reported.
+- [Capital: Saudi Arabia's water parts localization program reaches $800 million with a desalination filter plant](https://watercapitalwire.com/news/2026-12-14/saudi-arabia-s-water-parts-localization-program-reaches-800-million.html)
+- [Drought: Fiji's drought leaves 92 communities with no water as its bottled water exports draw scrutiny](https://watercapitalwire.com/news/2026-12-14/fiji-s-drought-leaves-92-communities-with-no-water-as-its-bottled-water.html)
+- [Capital: Thames Water clears its creditor vote threshold to push 2027 debt maturities to March 2028](https://watercapitalwire.com/news/2026-12-14/thames-water-clears-its-creditor-vote-threshold-to-push-2027-debt.html)
+- [Technology: Washington says it cannot count data center water use; Nevada records put it near 2% of top accounts](https://watercapitalwire.com/news/2026-12-14/washington-says-it-cannot-count-data-center-water-use-nevada-records.html)
+- [Utilities: Spartanburg Water approves three years of rate increases weeks after a 42 inch main burst](https://watercapitalwire.com/news/2026-12-14/spartanburg-water-approves-three-years-of-rate-increases-weeks-after-a.html)
 
 ## About
 - [How we work](https://watercapitalwire.com/method.html)
@@ -17,6 +17,7 @@
 - [Sitemap](https://watercapitalwire.com/sitemap.xml)
 
 ## Recent editions
+- [December 14, 2026: India and Bangladesh let the Ganges water treaty lapse with no deal for the dry season that opens January 1](https://watercapitalwire.com/archive/2026-12-14.html)
 - [December 13, 2026: Texas issues its first draft permits to release treated Permian oilfield water into the Pecos River system](https://watercapitalwire.com/archive/2026-12-13.html)
 - [December 12, 2026: Congress's water deal renews state loan funds, but it rides on a defense bill the House just stalled](https://watercapitalwire.com/archive/2026-12-12.html)
 - [December 11, 2026: First national count puts US data centers at 104 million gallons of water a day, from 857 utilities](https://watercapitalwire.com/archive/2026-12-11.html)
