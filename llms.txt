@@ -3,11 +3,12 @@
 > A free daily read on the business of water for managers, investors and operators: capital, companies, technology, infrastructure and water security, with every fact sourced and dated. Each edition has a lead story traced through the water cycle (source, treatment, use, reuse, discharge), briefs across the water economy, weekly spotlights on a company, a leader, a supplier, an innovation and an investor, a capital desk of deals and firms, a water atlas on stress, demand, infrastructure, emerging sectors and security, a watchlist of water equities, a project calculator and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Argentina hands Buenos Aires water utility AySA to a private group on Thursday for $340 million](https://watercapitalwire.com/): December 15, 2026. $340.2 million buys 90% of AySA, the water and sewage utility for about 14 million people around Buenos Aires, on Thursday. Diario Río Negro and the Rio Times reported the December 17 closing.
-- [Capital: Water funds gained about 4% in November as the S&P 500 fell 3%, helped by a pet diagnostics stock](https://watercapitalwire.com/news/2026-12-15/water-funds-gained-about-4-percent-in-november-as-the-s-and-p-500-fell.html)
-- [Floods: Dubai tenders a $190 million stormwater pump station for Deira as its drainage overhaul gathers pace](https://watercapitalwire.com/news/2026-12-15/dubai-tenders-a-190-million-stormwater-pump-station-for-deira-as-its.html)
-- [Regulation: Upper Basin states push to rethink Flaming Gorge releases as Interior says it is open to a mediator](https://watercapitalwire.com/news/2026-12-15/upper-basin-states-push-to-rethink-flaming-gorge-releases-as-interior.html)
-- [Utilities: Two months of double normal rain end Tampa Bay's drought and lift regional lawn watering limits](https://watercapitalwire.com/news/2026-12-15/two-months-of-double-normal-rain-end-tampa-bay-s-drought-and-lift.html)
+- [Texas audit finds planned data centers need at least 4.4 billion gallons of water a year, mostly from cities](https://watercapitalwire.com/): December 16, 2026. Planned Texas data centers expect to draw at least 4.4 billion gallons of water a year, 57% of it around Dallas Fort Worth. ERCOT's audit, filed December 10, set out the numbers.
+- [Capital: Moroccan desalination builder Watec opens a $76 million Casablanca IPO, with orders closing Friday](https://watercapitalwire.com/news/2026-12-16/moroccan-desalination-builder-watec-opens-a-76-million-casablanca-ipo.html)
+- [Regulation: EU chemicals agency committees back a sweeping PFAS restriction and hand the decision to Brussels](https://watercapitalwire.com/news/2026-12-16/eu-chemicals-agency-committees-back-a-sweeping-pfas-restriction-and.html)
+- [Contaminants: Wisconsin adds $35 million to pay for treating or replacing PFAS contaminated private wells](https://watercapitalwire.com/news/2026-12-16/wisconsin-adds-35-million-to-pay-for-treating-or-replacing-pfas.html)
+- [Utilities: Great Barrington moves to take over troubled Housatonic Water Works and its $1.7 million of debt](https://watercapitalwire.com/news/2026-12-16/great-barrington-moves-to-take-over-troubled-housatonic-water-works-and.html)
+- [Desalination: Cyprus's €92 million Mazotos desalination deal draws a complaint to the European Commission](https://watercapitalwire.com/news/2026-12-16/cyprus-s-92-million-mazotos-desalination-deal-draws-a-complaint-to-the.html)
 
 ## About
 - [How we work](https://watercapitalwire.com/method.html)
@@ -16,6 +17,7 @@
 - [Sitemap](https://watercapitalwire.com/sitemap.xml)
 
 ## Recent editions
+- [December 16, 2026: Texas audit finds planned data centers need at least 4.4 billion gallons of water a year, mostly from cities](https://watercapitalwire.com/archive/2026-12-16.html)
 - [December 15, 2026: Argentina hands Buenos Aires water utility AySA to a private group on Thursday for $340 million](https://watercapitalwire.com/archive/2026-12-15.html)
 - [December 14, 2026: India and Bangladesh let the Ganges water treaty lapse with no deal for the dry season that opens January 1](https://watercapitalwire.com/archive/2026-12-14.html)
 - [December 13, 2026: Texas issues its first draft permits to release treated Permian oilfield water into the Pecos River system](https://watercapitalwire.com/archive/2026-12-13.html)
