@@ -3,11 +3,12 @@
 > A free daily read on the business of water for managers, investors and operators: capital, companies, technology, infrastructure and water security, with every fact sourced and dated. Each edition has a lead story traced through the water cycle (source, treatment, use, reuse, discharge), briefs across the water economy, weekly spotlights on a company, a leader, a supplier, an innovation and an investor, a capital desk of deals and firms, a water atlas on stress, demand, infrastructure, emerging sectors and security, a watchlist of water equities, a project calculator and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [New Jersey approves American Water's $63 billion merger with Essential Utilities, leaving three states to go](https://watercapitalwire.com/): December 17, 2026. American Water's $63 billion merger with Essential Utilities cleared New Jersey on December 16, the fifth state approval. The companies announced the order; Pennsylvania, North Carolina and Texas still have to rule.
-- [Capital: Veralto raises its quarterly dividend 15% to 15 cents after $1.1 billion of water deals this year](https://watercapitalwire.com/news/2026-12-17/veralto-raises-its-quarterly-dividend-15-percent-to-15-cents-after-1-1.html)
-- [Infrastructure: Canberra pulls A$600 million from Queensland's Paradise Dam rebuild, putting a A$4.4 billion plan in doubt](https://watercapitalwire.com/news/2026-12-17/canberra-pulls-a600-million-from-queensland-s-paradise-dam-rebuild.html)
-- [Regulation: New York's governor has until December 18 to act on a bill cutting PFOA and PFOS limits to 4 parts per trillion](https://watercapitalwire.com/news/2026-12-17/new-york-s-governor-has-until-december-18-to-act-on-a-bill-cutting-pfoa.html)
-- [Technology: Salt Lake City drafts data center rules that make mid sized sites give back their water to the Great Salt Lake](https://watercapitalwire.com/news/2026-12-17/salt-lake-city-drafts-data-center-rules-that-make-mid-sized-sites-give.html)
+- [IFM agrees to pay €2.9 billion for FCC's 51% of Aqualia, taking full control of the Spanish water operator](https://watercapitalwire.com/): December 18, 2026. €2.9 billion in cash goes to FCC as IFM Investors takes full control of Aqualia, a water operator serving 45 million people. IFM announced the deal on December 17; it already owns 49%.
+- [Capital: WSSC Water borrows $385.7 million at 4.66%, up from 4.08% in February, and keeps its AAA](https://watercapitalwire.com/news/2026-12-18/wssc-water-borrows-385-7-million-at-4-66-percent-up-from-4-08-percent.html)
+- [Regulation: England sets a legal route to move persistently failing water companies into public or not for profit hands](https://watercapitalwire.com/news/2026-12-18/england-sets-a-legal-route-to-move-persistently-failing-water-companies.html)
+- [Technology: Power plants, not cooling, drive data center water use in new Nevada and Texas estimates](https://watercapitalwire.com/news/2026-12-18/power-plants-not-cooling-drive-data-center-water-use-in-new-nevada-and.html)
+- [Utilities: Harare's $342 million meter and treatment deal runs into a 61% tariff rise and collections under 55%](https://watercapitalwire.com/news/2026-12-18/harare-s-342-million-meter-and-treatment-deal-runs-into-a-61-percent.html)
+- [Funding: EPA and the Indian Health Service put nearly $50 million into Tribal water and wastewater projects](https://watercapitalwire.com/news/2026-12-18/epa-and-the-indian-health-service-put-nearly-50-million-into-tribal.html)
 
 ## About
 - [How we work](https://watercapitalwire.com/method.html)
@@ -16,6 +17,7 @@
 - [Sitemap](https://watercapitalwire.com/sitemap.xml)
 
 ## Recent editions
+- [December 18, 2026: IFM agrees to pay €2.9 billion for FCC's 51% of Aqualia, taking full control of the Spanish water operator](https://watercapitalwire.com/archive/2026-12-18.html)
 - [December 17, 2026: New Jersey approves American Water's $63 billion merger with Essential Utilities, leaving three states to go](https://watercapitalwire.com/archive/2026-12-17.html)
 - [December 16, 2026: Texas audit finds planned data centers need at least 4.4 billion gallons of water a year, mostly from cities](https://watercapitalwire.com/archive/2026-12-16.html)
 - [December 15, 2026: Argentina hands Buenos Aires water utility AySA to a private group on Thursday for $340 million](https://watercapitalwire.com/archive/2026-12-15.html)
