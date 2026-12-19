@@ -1,0 +1,1115 @@
+{
+ "date": "2026-12-19",
+ "date_long": "December 19, 2026",
+ "edition": 30,
+ "lead": {
+  "kicker": "Washington",
+  "stages": [
+   "source",
+   "treat",
+   "use",
+   "reuse",
+   "discharge"
+  ],
+  "headline": "The House passes the water bill 416 to 4, putting $30.5 billion of loan fund renewals before the Senate",
+  "dek": "H.R. 11424 passed on December 16 as a standalone bill after the defense bill that carried it failed again. It renews the clean water and drinking water state revolving funds, lapsed since September 30, for four years. The Senate has not scheduled a vote.",
+  "body": [
+   "The House passed H.R. 11424, the Sam Graves Water Resources Development Act of 2026, by 416 to 4 on December 16 as standalone legislation, TG&A Policy Insights reported. The text reconciles the House and Senate committee versions and now goes to the Senate. The same agreement had been placed inside the fiscal 2027 defense bill on December 8. That bill failed in the House again this week, 212 to 216 on a procedural vote on December 15 and 205 to 216 under suspension on December 16.",
+   "For utilities the money sits in Title II. Section 2108 authorizes $3.5 billion a year for the Clean Water State Revolving Fund in fiscal 2027 through 2030. Section 2204 authorizes the Drinking Water fund at $3.75 billion in fiscal 2027, rising each year to $4.5 billion in 2030, or $16.5 billion over four years. Section 2303 sets WIFIA at $65 million a year. Together the two loan funds come to $30.5 billion of authority. An authorization is a ceiling; appropriators still decide the cash each year.",
+   "The bill also authorizes more than 170 new Army Corps feasibility studies and more than 20 projects ready for construction, WaterWorld reported, along with Corps delivery reforms and work on ports, inland waterways, flood risk and dam safety. The Senate passed the Farm Bill 88 to 9 on December 18 and turned to nominations, and its holiday departure date is uncertain, TG&A said. Congress has funded the government only through March 19, 2027, The Waterways Journal noted."
+  ],
+  "pipe": {
+   "source": "The bill covers flood and storm risk, dam safety and inland waterways as well as water supply.",
+   "treat": "Drinking water fund: $3.75 billion in fiscal 2027, rising to $4.5 billion in 2030.",
+   "use": "WIFIA, the federal water loan program, is authorized at $65 million a year through 2030.",
+   "reuse": "Water reuse projects are among the uses the clean water fund can finance.",
+   "discharge": "Clean water fund: $3.5 billion a year for wastewater and water quality, 2027 to 2030."
+  },
+  "use": [
+   {
+    "who": "State SRF managers",
+    "text": "Build 2027 intended use plans on current appropriations; the new ceilings add no cash on their own."
+   },
+   {
+    "who": "Utilities seeking loans",
+    "text": "Keep projects in the state queue; the drinking water ceiling climbs each year to $4.5 billion in 2030."
+   },
+   {
+    "who": "Contractors and suppliers",
+    "text": "More than 20 Corps construction projects and 170 studies now wait on one Senate vote."
+   },
+   {
+    "who": "Investors",
+    "text": "Watch the Senate floor before the holiday break, then the fiscal 2027 appropriations after March 19."
+   }
+  ],
+  "sources": [
+   {
+    "name": "House Transportation and Infrastructure Committee, Dec 16, 2026",
+    "url": "https://transportation.house.gov/news/documentsingle.aspx?DocumentID=410381"
+   },
+   {
+    "name": "TG&A Policy Insights, Dec 18, 2026",
+    "url": "https://tgapolicyinsights.substack.com/p/tg-and-a-weekly-digest-transportation-81c"
+   },
+   {
+    "name": "WaterWorld, Dec 18, 2026",
+    "url": "https://www.waterworld.com/water-utility-management/news/55426195/house-approves-2026-water-resources-development-act"
+   },
+   {
+    "name": "H.R. 11424 text, House Rules, week of Dec 14, 2026",
+    "url": "https://docs.house.gov/billsthisweek/20261214/WRDA26_02_xml[3].pdf"
+   },
+   {
+    "name": "The Waterways Journal, Dec 18, 2026",
+    "url": "https://www.waterwaysjournal.net/2026/12/18/house-passes-standalone-wrda/"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "The House Transportation and Infrastructure Committee reported its version, H.R. 9497, by 66 to 0 on July 14, and the full House passed it 415 to 9 on September 16, NACo reported. That version did not renew the state revolving funds; the Senate Environment and Public Works text, released July 13, did. Authority for the funds, last set by the 2021 infrastructure law, expired on September 30.",
+      "On December 8 committee leaders released a final agreement and placed it in Division G of the fiscal 2027 defense bill. The House rule for that bill failed 197 to 224 on December 10, Stars and Stripes reported, and two more defense bill votes failed this week. Leaders then moved the water text on its own, and it passed 416 to 4."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "The 2021 infrastructure law provided $43.4 billion for the state revolving funds, according to NACo. The new bill authorizes $14 billion for the clean water fund over four years, at $3.5 billion a year, and $16.5 billion for the drinking water fund, a combined $30.5 billion. WIFIA authority rises to $65 million a year from $50 million, Construction Dive reported. The House vote of 416 to 4 compares with 415 to 9 for the House's own version in September."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "State loan programs and the utilities that borrow from them have had no current authorization since September 30, though existing appropriations still flow. Utility contractors have pressed for the Senate text with the fund renewals; the National Utility Contractors Association urged lawmakers in September to reconcile the two bills. Coastal and river communities have projects riding on the Corps sections; Representative Nancy Mace, for one, counted $126 million of new and increased authorizations for South Carolina's Lowcountry, all subject to appropriation."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "The bill needs Senate passage and a signature. The House returns on December 21, TG&A reported, and the window before the end of the 119th Congress is narrowing. If it lapses, the process starts again next year. Whatever passes, the money depends on fiscal 2027 appropriations, and current funding runs through March 19, 2027."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "NACo, Sep 17, 2026",
+     "url": "https://www.naco.org/news/us-house-passes-2026-water-resources-development-act"
+    },
+    {
+     "name": "Construction Dive, Dec 11, 2026",
+     "url": "https://www.constructiondive.com/news/congress-authorizes-billions-water-infrastructure-bill/877059/"
+    },
+    {
+     "name": "Stars and Stripes, Dec 10, 2026",
+     "url": "https://www.stripes.com/theaters/us/2026-12-10/house-defense-policy-bill-in-jeopardy-23723760.html"
+    },
+    {
+     "name": "Utility Contractor magazine, NUCA statement, Sep 18, 2026",
+     "url": "https://utilitycontractormagazine.com/nuca-statement-on-passage-of-wrda-2026/"
+    },
+    {
+     "name": "Office of Rep. Nancy Mace via GSM Global News, Dec 18, 2026",
+     "url": "https://gsmglobalnews.com/article/d20261218-sub13631-macewrda1.html"
+    },
+    {
+     "name": "Office of Rep. Brian Mast, Dec 17, 2026",
+     "url": "https://mast.house.gov/2026/12/17/mast-water-priorities-pass-house-in-wrda-2026/"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "sector": "Capital",
+   "region": "England, UK",
+   "headline": "Thames Water's creditors vote 100% in every class to push 2027 debt maturities to March 2028",
+   "text": "Thames Water's creditors approved two linked restructuring plans at meetings on December 16, Water Magazine reported. All five creditor classes voted 100% for the extension plan, which moves certain senior debt due in 2027 to March 2028, with no votes against. More than 99.99% of voting lenders and bondholders backed a second plan that extends the company's stable platform period. The High Court hears both on January 13, and the deal should take effect in the week of February 1 if sanctioned.",
+   "why": "The votes buy about a year, not a rescue. The recapitalisation still rests with Ofwat, which expects to decide in early January on the London & Valley Water creditor offer of £3.5 billion of equity and a 40%, or £6.4 billion, debt write off, ITV reported.",
+   "sources": [
+    {
+     "name": "Water Magazine, Dec 18, 2026",
+     "url": "https://www.watermagazine.co.uk/2026/12/18/thames-water-creditors-back-interim-debt-restructuring/"
+    },
+    {
+     "name": "ITV News, Dec 1, 2026",
+     "url": "https://www.itv.com/news/2026-12-01/thames-water-creditors-submit-final-10bn-rescue-plan-to-get-government-backing"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "On December 1 the London & Valley Water creditor group put a final offer to Ofwat: £3.5 billion of equity, access to more than £6.5 billion of new debt and a write off of 40% of what creditors are owed, up from 30%, ITV reported. Creditors holding more than £12 billion of secured debt signed a support agreement the same week, Financial News reported. Thames said on December 11 that enough creditors had signed to clear the voting threshold in each class, and the meetings on December 16 confirmed it."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Thames Water's debts are around £20 billion and it serves around 16 million customers, ITV reported. The creditor offer would raise a ring fenced fund for fixing problems to £1.47 billion from £858 million and lift spending in the next regulatory period to £21.1 billion from £20.4 billion. Lenders also agreed another £2.4 billion of emergency funding to keep the company running to next autumn. On December 15 Ofwat allowed Thames £301.9 million of extra spending, mostly development allowances for White Horse Reservoir and Teddington, and named it among eight companies that will return money to customers next year for missed targets."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Senior creditors swap a 2027 maturity wall for March 2028 and keep their seat at the recapitalisation table. Customers face the outcome of the bigger deal: the creditor offer asks for some performance penalties to be waived until 2030 in return for the larger repair fund. The government would receive a golden share with a veto over major asset sales and foreign takeovers. Under the plan published on December 17, failing English water companies can be moved into public or not for profit ownership."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The High Court sanction hearing is on January 13, with the interim deal effective in the week of February 1 if approved. Ofwat expects to decide on the creditor offer in early January and must then run a six week consultation; the government can veto the deal. A Water Bill expected next year will set the thresholds for persistent failure."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Financial News, Dec 1, 2026",
+      "url": "https://www.financial-news.co.uk/thames-water-signs-support-deal-with-creditors-holding-over-12bn/"
+     },
+     {
+      "name": "Water Magazine, Dec 14, 2026",
+      "url": "https://www.watermagazine.co.uk/2026/12/14/thames-water-secures-creditor-support-for-interim-debt-restructuring/"
+     },
+     {
+      "name": "Water Magazine, Dec 15, 2026",
+      "url": "https://www.watermagazine.co.uk/2026/12/15/ofwat-approves-3-1bn-extra-water-company-investment-with-86m-returned-to-customers/"
+     },
+     {
+      "name": "Water Magazine, Dec 17, 2026",
+      "url": "https://www.watermagazine.co.uk/2026/12/17/failing-water-companies-face-public-or-not-for-profit-ownership-under-major-industry-overhaul/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "sector": "Security",
+   "region": "Nairobi, Kenya",
+   "headline": "Nairobi's main dam falls to 47.5% and its water company puts the city's Day Zero at April 8",
+   "text": "Ndakaini Dam, which supplies about 84% of Nairobi's water, stood at 47.5% this month against 84% a year earlier, Nairobi City Water and Sewerage Company said. The city needs about 950,000 cubic metres a day; managing director Martin Nang'ole put production at about 780,000 on December 9 and about 710,000 on December 15. Rationing began December 9 in eight constituencies, with supply windows of 8 to 16 hours. Nang'ole said reserves could last to April 8, 2027 if dry conditions continue.",
+   "why": "The utility says about 40% of treated water is lost to leaks, illegal connections and theft, a larger volume than the daily shortfall. Its quickest addition is recovering about 60,000 cubic metres a day of backwash water now released to rivers. Beyond that it is counting on the long rains expected in April.",
+   "sources": [
+    {
+     "name": "Capital FM, Dec 9, 2026",
+     "url": "https://capitalfm.africa/nairobi-faces-april-8-2027-day-zero-as-ndakaini-dam-drops-to-47-5-per-cent/"
+    },
+    {
+     "name": "The Kenya Times, Dec 16, 2026",
+     "url": "https://thekenyatimes.com/national/nairobi-water-introduces-new-water-supply-schedule-as-dam-levels-fall/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Failed rains cut inflows from the Aberdares into Ndakaini and Thika Dam. On December 9 Nairobi Water started its Equitable Water Distribution Programme across Dagoretti, Langata, Central, Upper Embakasi, Lower Embakasi, Kasarani, Roysambu and Westlands, The Standard reported. On December 10 Governor Johnson Sakaja warned the city could run out by April 8, 2027; Nairobi Water reported a 35% supply reduction after the Athi Water Works Development Agency cut bulk supply by 72 million litres a day, Kenyans.co.ke reported."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Ndakaini holds 70 million cubic metres when full. At 47.5% it is about seven points above its 2017 low of roughly 40%. The daily deficit was put at 170,000 cubic metres on December 9 and about 240,000 on December 15 as production fell from 780,000 to 710,000. Boreholes add about 40,000 cubic metres a day, with some yields declining.",
+       "The level has fallen 36.5 percentage points in a year. A shortfall of 170,000 cubic metres against demand of 950,000 is about 18% of what the city needs each day. Losses to leaks, illegal connections and theft, at about 40% of treated water by the utility's count, are the largest single gap in the system."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Households in the eight rationed constituencies now get water in windows rather than on set days; Kibra, Mukuru and Korogocho get water four days a week. Hospitals, schools and security installations are exempt. Businesses that rely on city supply face the same windows, and the county projects Nairobi's population at 10.5 million by 2050."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The utility says supplies should last until the long rains expected in April 2027, and the schedule may ease if enough rain falls sooner. It is working with the Water Police Unit on illegal connections and theft, and plans to recover backwash water now lost to rivers.",
+       "Sakaja and Nang'ole have both urged residents to cut use. If the long rains are late or weak, the April 8 date is the one the utility itself has put on the record."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "The Standard, Dec 11, 2026",
+      "url": "https://www.standardmedia.co.ke/article/2001564062/nairobi-to-face-water-shortage-as-ndakaini-dam-levels-fall-to-47-5pc"
+     },
+     {
+      "name": "Kenyans.co.ke, Dec 10, 2026",
+      "url": "https://kenyans.co.ke/news/130177-sakaja-warns-nairobi-could-run-out-water-april-2027"
+     }
+    ]
+   }
+  },
+  {
+   "id": "tule",
+   "sector": "Agriculture",
+   "region": "California, US",
+   "headline": "California proposes its first SGMA pumping ban, on farm wells near the sinking Friant-Kern Canal",
+   "text": "The State Water Resources Control Board released a draft plan on December 16 that would bar pumping from wells within two miles of the Friant-Kern Canal in the Tule Subbasin from May 1, 2027, the board said. It covers about 1,265 farm parcels owned by roughly 500 entities and exempts domestic and health and safety wells. The board expects the first phase to cut pumping by at least 28,000 acre-feet a year against average overdraft of about 282,000. Comments close February 15 and the board plans to vote in April.",
+   "why": "Land along the canal has sunk up to 3.5 feet since 2015, cutting its carrying capacity by 40% on a 33 mile stretch, and repairs run to almost $800 million. The canal serves more than 250,000 residents and one million acres of farmland. Tule East's groundwater agency called the ban devastating for landowners. A basin wide plan follows by early 2028.",
+   "sources": [
+    {
+     "name": "State Water Board release via Maven's Notebook, Dec 16, 2026",
+     "url": "https://mavensnotebook.com/2026/12/16/water-board-releases-draft-plan-to-control-groundwater-pumping-in-part-of-tule-subbasin/"
+    },
+    {
+     "name": "SJV Water via Maven's Notebook, Dec 18, 2026",
+     "url": "https://mavensnotebook.com/2026/12/18/state-wants-to-ban-pumping-along-friant-kern-canal-to-keep-it-from-sinking-more/"
+    }
+   ]
+  },
+  {
+   "id": "ofwat",
+   "sector": "Regulation",
+   "region": "England and Wales, UK",
+   "headline": "Ofwat allows water companies £3.1 billion more spending, led by Southern Water and United Utilities",
+   "text": "Ofwat approved £3.1 billion of extra investment through its cost change process on December 15, £37 million below its draft and short of the £3.95 billion companies sought, Water Magazine and ITV reported. Southern Water gets £683.2 million, United Utilities £639.4 million, Northumbrian £567.5 million, Severn Trent £414.8 million and Thames £301.9 million. Separately, companies will return about £209 million to customers for missed targets over coming years, £86 million of it in 2027 to 2028.",
+   "why": "Seven companies, including Anglian, Severn Trent and Southern, will recover more revenue from April 2027, while eight will cut bills. Water UK puts the effect at about £2 a year on the average household bill; Ofwat publishes average bills in the new year. PFAS work now gets named money, including £25.4 million at Wessex and £23.5 million at South East Water.",
+   "sources": [
+    {
+     "name": "Water Magazine, Dec 15, 2026",
+     "url": "https://www.watermagazine.co.uk/2026/12/15/ofwat-approves-3-1bn-extra-water-company-investment-with-86m-returned-to-customers/"
+    },
+    {
+     "name": "ITV News, Dec 15, 2026",
+     "url": "https://www.itv.com/news/2026-12-15/water-firms-to-knock-209m-off-household-bills-over-poor-performance-ofwat"
+    }
+   ]
+  },
+  {
+   "id": "ncpfas",
+   "sector": "Regulation",
+   "region": "North Carolina, US",
+   "headline": "North Carolina drafts the rules for a $45 million fund to help local utilities treat PFAS and 1,4-dioxane",
+   "text": "The state Division of Water Infrastructure opened comments on December 18 on a draft plan and priority rating systems for its Emerging Contaminant Mitigation Fund, NC DEQ said. The fund holds $45 million appropriated under the 2026 Water Safety Act, and DEQ expects about $55 million more over 15 years from a September 9 settlement with DuPont, Corteva and Chemours. Local governments that run water or wastewater systems can use it for sampling, treatment upgrades, remediation and help for industrial dischargers. Comments close January 19, 2027.",
+   "why": "The rating system decides which towns are paid first. The State Water Infrastructure Authority approved the draft on December 9, and DEQ says it can still change, so utilities planning PFAS treatment should weigh in before scoring is fixed.",
+   "sources": [
+    {
+     "name": "NC DEQ, Dec 18, 2026",
+     "url": "https://www.deq.nc.gov/news/press-releases/2026/12/18/division-water-infrastructure-accepting-public-comments-draft-plan-and-priority-rating-systems"
+    }
+   ]
+  }
+ ],
+ "spotlight": {
+  "company": {
+   "week_of": "Week of December 14",
+   "name": "Energy Recovery",
+   "headline": "Energy Recovery waits on desalination megaprojects while it builds a plant in Saudi Arabia",
+   "figs": [
+    {
+     "v": "$11.2M",
+     "l": "Q3 revenue, down 65%"
+    },
+    {
+     "v": "$60M+",
+     "l": "Backlog, up from $27M in Q2"
+    }
+   ],
+   "body": "Energy Recovery makes pressure exchangers that recover energy in seawater reverse osmosis plants. Third quarter revenue fell 65% to $11.2 million as megaproject revenue dropped to $0.9 million from $18.4 million; the company tied the decline mainly to the war in Iran. It posted a net loss of $6.3 million, and gross margin fell to 37.5% from 64.2%. Cash and investments were $85.6 million on September 30. Backlog more than doubled to over $60 million, management says it sees at least $50 million of 2027 megaproject revenue, and guidance withdrawn in the first quarter remains suspended. Its Dammam factory, part of Saudi Arabia's localization program, is on track to start manufacturing in 2027. The chief executive and finance chief roles are filled on an interim basis.",
+   "sources": [
+    {
+     "name": "Energy Recovery Q3 2026 results (Business Wire via Morningstar), Nov 4, 2026",
+     "url": "https://www.morningstar.com/news/business-wire/20261104849732/energy-recovery-reports-its-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Finviz, Nov 4, 2026",
+     "url": "https://finviz.com/news/416409/energy-recovery-misses-badly-as-megaproject-revenue-nearly-vanishes-but-a-doubled-backlog-shifts-the-debate-to-2027"
+    },
+    {
+     "name": "Arab News Japan, Sep 3, 2026",
+     "url": "https://www.arabnews.jp/en/business/saudi-arabia-advances-water-industry-localization-with-747m-investment-177157"
+    }
+   ]
+  },
+  "leader": {
+   "week_of": "Week of December 14",
+   "name": "Chris Weston",
+   "role": "Chief executive, Thames Water",
+   "figs": [
+    {
+     "v": "£19.8bn",
+     "l": "Net debt at September 30"
+    },
+    {
+     "v": "March 2028",
+     "l": "New date for some senior debt, if a court agrees"
+    }
+   ],
+   "body": "Weston became chief executive of Thames Water in January 2024 after running Aggreko, the power rental group taken private in 2021, and holding several Centrica roles, including managing director of British Gas Services and head of Direct Energy in North America. He served in the Royal Artillery and holds a PhD and an MBA from Imperial College London. His task is running the London utility while creditors and regulators decide who will own it. Net debt rose to £19.8 billion at September 30 from £18.5 billion in March, and half year profit before tax fell to £156 million from £414 million even as capital investment rose 21% to £1.52 billion. On December 11 enough creditors signed an interim deal to push some senior debt maturities to March 2028, with creditor meetings on December 17 and a court hearing on January 13. Separately, the board has recommended to Ofwat a London & Valley Water consortium plan that writes off 40% of Class A debt and adds £3.5 billion of equity; Ofwat has not decided.",
+   "sources": [
+    {
+     "name": "Thames Water, executive team",
+     "url": "https://www.thameswater.co.uk/about-us/governance/meet-our-executive-team/chris-weston"
+    },
+    {
+     "name": "Smart Water Magazine, Dec 9, 2026",
+     "url": "https://smartwatermagazine.com/news/newsroom/thames-waters-net-debt-rises-to-19-8bn-as-half-year-profit-falls"
+    },
+    {
+     "name": "Water Magazine, Dec 14, 2026",
+     "url": "https://www.watermagazine.co.uk/2026/12/14/thames-water-secures-creditor-support-for-interim-debt-restructuring/"
+    },
+    {
+     "name": "Water Magazine, Dec 1, 2026",
+     "url": "https://www.watermagazine.co.uk/2026/12/01/thames-water-board-backs-10bn-lvw-rescue-and-recapitalisation-proposal/"
+    }
+   ]
+  },
+  "supplier": {
+   "week_of": "Week of December 14",
+   "name": "Kurita Water Industries",
+   "kicker": "Ultrapure water systems, treatment chemicals and services",
+   "headline": "Kurita's chip water orders nearly doubled, but one US project is eating its profit",
+   "figs": [
+    {
+     "v": "¥359.6B",
+     "l": "First half orders, up 81.8%"
+    },
+    {
+     "v": "74%",
+     "l": "Fall in first half business profit"
+    }
+   ],
+   "body": [
+    "Kurita Water Industries, founded in 1949 and listed in Tokyo, sells water treatment chemicals, ultrapure water systems, wastewater treatment, maintenance and long term water supply, with electronics makers its biggest customers. Chip plants use ultrapure water to rinse wafers, and the recurring service revenue that follows a plant build is central to the model.",
+    "The chip build out shows in orders. In the six months to September 30, orders rose 81.8% to ¥359.6 billion, and electronics orders nearly tripled to about ¥231.3 billion on large facility orders in Japan, East Asia and the US. Revenue rose 9.3% to ¥206.9 billion. In June Kurita formed Kurita Membrane India with Membrane Group India, holding 51%, to serve India's chip and electronics plants.",
+    "Delivery is the problem. A large US water treatment project for an electronics customer ran into US design certification, changed customer specifications, design delays and the redesign and remanufacturing of equipment modules. Kurita booked ¥8.8 billion of construction loss provisions and a ¥1.6 billion impairment at Kurita America, and business profit fell 74% to ¥6.3 billion. Its full year forecast of ¥455 billion of sales and ¥40 billion of business profit implies about ¥33.7 billion in the second half."
+   ],
+   "why": "Kurita's order book is a read on fab construction, and its US losses show what building to American standards can cost. Fab owners and rivals bidding US ultrapure water jobs should watch whether the second half delivers.",
+   "sources": [
+    {
+     "name": "Kurita first half results via FilingReader, Nov 5, 2026",
+     "url": "https://filingreader.com/news-wire/tokyo/2026-11-05/kurita-posts-lower-profit-on-us-project-costs"
+    },
+    {
+     "name": "Japan Corporate Brief, Nov 8, 2026",
+     "url": "https://japancorporatebrief.substack.com/p/kurita-water-industries-orders-surge"
+    },
+    {
+     "name": "WaterTech Online, Jun 30, 2026",
+     "url": "https://www.watertechonline.com/industry/news/55387680/kurita-forms-joint-venture-to-expand-semiconductor-water-treatment-business-in-india"
+    }
+   ]
+  },
+  "innovation": {
+   "week_of": "Week of December 14",
+   "name": "Swansea University",
+   "headline": "Swansea's chemical free plasma treatment gets UK funding to move from pilot to market",
+   "figs": [
+    {
+     "v": "£200,000+",
+     "l": "UKRI proof of concept funding"
+    },
+    {
+     "v": "0",
+     "l": "Chemicals added to treat the water"
+    }
+   ],
+   "body": "Professor Chedly Tizaoui's team in Swansea University's chemical engineering department has built a patent pending treatment system around an enhanced non thermal plasma. The plasma creates reactive species that break down pollutants without any added chemicals, and a new reactor design raises how many of those species form and how well they move into the water, which improves treatment while cutting energy use. It also disinfects, which supports reuse of treated water. Targets include pharmaceuticals, pesticides, textile dyes, natural organic matter and PFAS. Pilot scale trials are complete. More than £200,000 of UK Research and Innovation proof of concept money, announced December 4, pays for demonstration under real operating conditions and work with water companies, technology developers and investors. No commercial partner has been named yet, and the university has not published removal rates.",
+   "sources": [
+    {
+     "name": "Swansea University, Dec 4, 2026",
+     "url": "https://www.swansea.ac.uk/press-office/news-events/news/2026/12/ukri-funding-to-boost-commercialisation-of-next-generation-water-treatment-technology.php"
+    }
+   ]
+  },
+  "investor": {
+   "week_of": "Week of December 14",
+   "name": "CPP Investments",
+   "headline": "Canada's pension fund is the largest owner of Anglian Water, and has told regulators the returns are too thin",
+   "figs": [
+    {
+     "v": "32.9%",
+     "l": "Stake in Anglian Water Group"
+    },
+    {
+     "v": "C$866.2B",
+     "l": "Net assets, Sep 30, 2026"
+    }
+   ],
+   "body": "CPP Investments manages the Canada Pension Plan fund, which had net assets of C$866.2 billion at September 30 after a 0.5% loss in its fiscal second quarter. It has been the largest shareholder in Anglian Water since 2006 and holds 32.9% of the group, alongside IFM, the Abu Dhabi Investment Authority, Ontario Teachers' and a Dalmore and GLIL vehicle. In April 2025 its head of infrastructure, James Bryce, told the Competition and Markets Authority that Anglian's 2025 to 2030 settlement fell some way short of an attractive investment proposition: the allowed return on regulated equity was 5.10% nominal, existing investors were forgoing £1.5 billion of dividends, and Anglian had to raise £306 million of new equity. CPP said its continued support depended on returns. England's December 17 plan adds hard debt limits and payout curbs to that calculation.",
+   "sources": [
+    {
+     "name": "Anglian Water Group, ownership page",
+     "url": "https://www.anglianwatergroup.co.uk/about-us"
+    },
+    {
+     "name": "CPP Investments letter to the CMA, Apr 22, 2025",
+     "url": "https://assets.publishing.service.gov.uk/media/681317c40a8696a367e727d5/CPP_Investment.pdf"
+    },
+    {
+     "name": "The Canadian Press via CP24, Nov 10, 2026",
+     "url": "https://www.cp24.com/news/money/2026/11/10/cpp-investments-posts-05-loss-for-q2-weighed-down-by-fixed-income-losses/"
+    }
+   ]
+  }
+ },
+ "capital": {
+  "intro": "An IFM Investors fund agreed to pay €2.9 billion for FCC's 51% of Aqualia, taking full control of a Spanish operator that serves about 45 million people. In Maryland, AAA rated WSSC Water borrowed $385.7 million for 30 years at 4.66%, against 4.08% in February.",
+  "intro_source": {
+   "name": "IFM Investors, Dec 17, 2026",
+   "url": "https://www.ifminvestors.com/news-and-insights/media-centre/ifm-investors-announces-the-acquisition-of-fccs-51-stake-in-aqualia-for-2.9-billion-securing-full-ownership-for-an-ifm-managed-fund"
+  },
+  "deals": [
+   {
+    "date": "Dec 17, 2026",
+    "deal": "Concessional loan for 1,790 km of water mains and 65,000 metered connections in eight Bangladeshi towns",
+    "who": "Asian Development Bank; Government of Bangladesh",
+    "value": "$150M",
+    "source": {
+     "name": "The Business Standard",
+     "url": "https://www.tbsnews.net/economy/adb-bangladesh-sign-795m-loans-improve-education-agriculture-water-and-rail-services-1635836"
+    }
+   },
+   {
+    "date": "Dec 17, 2026",
+    "deal": "Purchase of FCC's 51% of Aqualia, Spanish water operator serving about 45 million people in 19 countries",
+    "who": "IFM Investors fund (already owns 49%); seller FCC Group",
+    "value": "€2.9B (values Aqualia at about €5.7B)",
+    "source": {
+     "name": "IFM Investors",
+     "url": "https://www.ifminvestors.com/news-and-insights/media-centre/ifm-investors-announces-the-acquisition-of-fccs-51-stake-in-aqualia-for-2.9-billion-securing-full-ownership-for-an-ifm-managed-fund"
+    }
+   },
+   {
+    "date": "Dec 17, 2026",
+    "deal": "Purchase of Alpha Plus, Sheffield maker of stainless steel pipework for water treatment plants",
+    "who": "Uniwater Group (third UK acquisition)",
+    "value": "Undisclosed",
+    "source": {
+     "name": "Water Magazine",
+     "url": "https://www.watermagazine.co.uk/2026/12/17/uniwater-makes-third-uk-acquisition-with-sheffield-based-alpha-plus/"
+    }
+   },
+   {
+    "date": "Dec 16, 2026",
+    "deal": "AAA rated 30 year bond sale for sewer and water main renewal, lead and copper work and smart meters",
+    "who": "WSSC Water, Maryland; Bank of America won the bonds",
+    "value": "$385.7M at 4.66%",
+    "source": {
+     "name": "WSSC Water",
+     "url": "https://www.wsscwater.com/news/2026/december/wssc-water-earns-aaa-bond-rating-26th-consecutive-sale-totaling-3857-million"
+    }
+   },
+   {
+    "date": "Dec 15, 2026",
+    "deal": "IPO of Watec, Moroccan desalination and water treatment builder, on the Casablanca Stock Exchange",
+    "who": "Watec; AM Invest Morocco and founder selling part",
+    "value": "MAD782.7M (about $76M)",
+    "source": {
+     "name": "Rio Times",
+     "url": "https://www.riotimesonline.com/watec-ipo-casablanca-bourse-opens-december-2026"
+    }
+   },
+   {
+    "date": "Dec 13, 2026",
+    "deal": "Sale of 90% of AySA, Buenos Aires water and sewage, set to close Dec 17",
+    "who": "PHX Aqua, Rowing, Arcos, Transclor; Argentina as seller",
+    "value": "$340.2M",
+    "source": {
+     "name": "Diario Río Negro",
+     "url": "https://www.rionegro.com.ar/economia/aysa-el-gobierno-cobrara-us-340-millones-por-su-privatizacion-y-busca-fondos-para-afrontar-la-deuda-de-2027-4835810/"
+    }
+   },
+   {
+    "date": "Dec 13, 2026",
+    "deal": "Cartridge filter factory for desalination plants opens in Rabigh, Saudi Arabia",
+    "who": "Pure Life Industries Middle East; Saudi Water Authority as offtaker",
+    "value": "SR120M",
+    "source": {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/business/saudi-arabias-water-localization-investments-reach-800m-with-new-factory-3016318"
+    }
+   },
+   {
+    "date": "Dec 11, 2026",
+    "deal": "Series B for closed loop data center cooling that uses no water",
+    "who": "Karman Industries; Interlagos, Riot Ventures, Vertiv",
+    "value": "$320M",
+    "source": {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/karman-industries-320m-series-b-1-6b-data-centre-cooling"
+    }
+   }
+  ],
+  "firm": {
+   "name": "IFM Investors",
+   "type": "Infrastructure manager founded by not for profit pension funds",
+   "base": "Australia, with 18 offices worldwide",
+   "headline": "IFM spent eight years as Aqualia's minority partner; now it is buying the rest for €2.9 billion",
+   "figs": [
+    {
+     "v": "€181.37B",
+     "l": "Assets under management, Sep 30, 2026"
+    },
+    {
+     "v": "19.8%",
+     "l": "IFM fund's stake in Anglian Water Group"
+    }
+   ],
+   "body": "IFM Investors was set up by Australian not for profit pension funds and manages €181.37 billion for more than 900 institutional investors from 18 offices in Australia, Europe, North America and Asia. Water has been part of its infrastructure book for two decades: it backed Wyuna Water in Australia in 2003 and Anglian Water in England in 2006, where an IFM advised fund holds 19.8% today. In 2018 it paid €1,024 million for 49% of FCC's water arm, Aqualia, its first continental European water deal. On December 17 an IFM fund agreed to buy FCC's remaining 51% for €2.9 billion, valuing Aqualia at about €5.7 billion, with closing expected in the first half of 2027. IFM funds hold more than €19 billion of investments headquartered in Spain, including Naturgy and Aleatica.",
+   "sources": [
+    {
+     "name": "IFM Investors news release, Dec 17, 2026",
+     "url": "https://www.ifminvestors.com/news-and-insights/media-centre/ifm-investors-announces-the-acquisition-of-fccs-51-stake-in-aqualia-for-2.9-billion-securing-full-ownership-for-an-ifm-managed-fund"
+    },
+    {
+     "name": "IFM Investors news release, Mar 19, 2018",
+     "url": "https://www.ifminvestors.com/news-and-insights/media-centre/ifm-investors-to-invest-in-fcc-aqualia-with-49-stake/"
+    },
+    {
+     "name": "Anglian Water Group, ownership page",
+     "url": "https://www.anglianwatergroup.co.uk/about-us"
+    },
+    {
+     "name": "IFM Investors letter to the CMA, Jan 17, 2021",
+     "url": "https://assets.publishing.service.gov.uk/media/60095247e90e073ecaca4825/IFM_Investors.pdf"
+    }
+   ]
+  }
+ },
+ "watchlist": [
+  {
+   "ticker": "XYL",
+   "name": "Xylem",
+   "seg": "Pumps, treatment, metering",
+   "note": "Air Selangor adds its acoustic leak sensors"
+  },
+  {
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "seg": "Treatment chemistry",
+   "note": "High-Tech water for fabs and data centers"
+  },
+  {
+   "ticker": "VIE (Paris)",
+   "name": "Veolia",
+   "seg": "Utilities and water technology",
+   "note": "Breaks ground on $63M Bergen County, NJ upgrade"
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto",
+   "seg": "Water quality and testing",
+   "note": "Dividend up 15% to $0.15 a quarter"
+  },
+  {
+   "ticker": "AWK",
+   "name": "American Water Works",
+   "seg": "Regulated utility",
+   "note": "New Jersey approves Essential merger Dec 16"
+  },
+  {
+   "ticker": "WTRG",
+   "name": "Essential Utilities",
+   "seg": "Regulated utility",
+   "note": "Merger: PA, NC and TX approvals still pending"
+  },
+  {
+   "ticker": "HTO",
+   "name": "H2O America",
+   "seg": "Regulated utility",
+   "note": "Texas expansion through Quadvest"
+  },
+  {
+   "ticker": "CWT",
+   "name": "Watermark Utilities",
+   "seg": "Regulated utility",
+   "note": "Closed Nexus Nevada and Oregon systems Dec 1"
+  },
+  {
+   "ticker": "PNR",
+   "name": "Pentair",
+   "seg": "Residential and commercial",
+   "note": "Pool and water treatment"
+  },
+  {
+   "ticker": "WTS",
+   "name": "Watts Water",
+   "seg": "Building water systems",
+   "note": "Flow control inside buildings"
+  },
+  {
+   "ticker": "BMI",
+   "name": "Badger Meter",
+   "seg": "Smart metering",
+   "note": "Utility metering and software"
+  },
+  {
+   "ticker": "MWA",
+   "name": "Mueller Water Products",
+   "seg": "Valves, hydrants, pipe",
+   "note": "Aging network replacement"
+  },
+  {
+   "ticker": "ERII",
+   "name": "Energy Recovery",
+   "seg": "Desalination energy recovery",
+   "note": "Saudi plant due 2027; backlog over $60M"
+  },
+  {
+   "ticker": "6370 (Tokyo)",
+   "name": "Kurita Water",
+   "seg": "Chemistry and services",
+   "note": "H1 orders up 82%; US chip project losses"
+  },
+  {
+   "ticker": "PHO, CGW, FIW",
+   "name": "Water ETFs",
+   "seg": "Funds",
+   "note": "PHO up 4.8% in November as the S&P 500 fell 3%"
+  }
+ ],
+ "atlas": {
+  "stress": {
+   "title": "A quarter of humanity lives in extremely water stressed countries",
+   "intro": "Twenty five countries, home to one quarter of the world's population, use more than 80% of their renewable water supply every year. Even a short drought puts them at risk of running out.",
+   "regions": [
+    {
+     "name": "Middle East and North Africa",
+     "pct": 83,
+     "note": "Rises to 100% by 2050"
+    },
+    {
+     "name": "South Asia",
+     "pct": 74,
+     "note": "India carries most of the exposure"
+    }
+   ],
+   "regions_label": "Share of population exposed to extremely high water stress",
+   "facts": [
+    {
+     "v": "4 billion",
+     "l": "People facing high water stress at least one month a year"
+    },
+    {
+     "v": "$70T",
+     "l": "GDP exposed to high water stress by 2050, 31% of the world total"
+    },
+    {
+     "v": "60%",
+     "l": "Irrigated agriculture facing extremely high water stress"
+    }
+   ],
+   "hotspots": "Most stressed: Bahrain, Cyprus, Kuwait, Lebanon, Oman and Qatar. India, Mexico, Egypt and Turkey hold over half of the GDP exposed by 2050.",
+   "sources": [
+    {
+     "name": "WRI Aqueduct",
+     "url": "https://www.wri.org/insights/highest-water-stressed-countries"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/world-resources-institute-wri/25-countries-housing-one-quarter-population-face-extremely-high"
+    }
+   ]
+  },
+  "demand": {
+   "title": "Demand keeps climbing as the world adds two billion people",
+   "intro": "Global water demand has more than doubled since 1960 and has grown by just under 1% a year since the 1980s. The UN expects the population to rise from 8.2 billion in 2024 to a peak of about 10.3 billion in the mid 2080s.",
+   "pop": [
+    {
+     "y": "2024",
+     "v": 8.2
+    },
+    {
+     "y": "Mid 2080s peak",
+     "v": 10.3
+    },
+    {
+     "y": "2100",
+     "v": 10.2
+    }
+   ],
+   "facts": [
+    {
+     "v": "+20 to 25%",
+     "l": "Global water demand growth by 2050"
+    },
+    {
+     "v": "+163%",
+     "l": "Sub-Saharan Africa demand growth by 2050"
+    },
+    {
+     "v": "40%",
+     "l": "Shortfall of freshwater supply against demand by 2030 under current trends"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UN World Population Prospects 2024",
+     "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "World Economic Forum",
+     "url": "https://www.weforum.org/stories/2023/08/countries-extremely-high-water-stress/"
+    },
+    {
+     "name": "UN concept paper citing UN WWDR 2024",
+     "url": "https://sdgs.un.org/sites/default/files/2026-09/26-01371%20ATT%20Concept%20Paper%20UNWC_IDB.pdf"
+    },
+    {
+     "name": "Global Commission on the Economics of Water via WEF",
+     "url": "https://www.weforum.org/stories/2023/03/global-freshwater-demand-will-exceed-supply-40-by-2030-experts-warn/"
+    }
+   ]
+  },
+  "infra": {
+   "title": "The pipes are the biggest bill",
+   "items": [
+    {
+     "v": "$625B",
+     "l": "US drinking water needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's 7th DWINSA",
+      "url": "https://www.pew.org/en/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "$630.1B",
+     "l": "US wastewater and stormwater needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's Clean Watersheds Needs Survey",
+      "url": "https://www.pew.org/pl/research-and-analysis/articles/2024/09/05/water-system-upgrades-could-require-more-than-$1-trillion-over-next-20-years"
+     }
+    },
+    {
+     "v": "9.2M",
+     "l": "Lead service lines still in US systems",
+     "s": {
+      "name": "Pew",
+      "url": "https://www.pew.org/ru/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "324B m³",
+     "l": "Freshwater the world loses every year, enough for 280 million people",
+     "s": {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/11/04/world-annual-fresh-water-losses-could-supply-280-million-people"
+     }
+    }
+   ],
+   "note": "Distribution and transmission pipe is the largest single piece of the US drinking water need."
+  },
+  "sectors": [
+   {
+    "name": "Data centers",
+    "fig": "Up to 12%",
+    "l": "Share of US electricity data centers could use by 2028",
+    "line": "Direct cooling water was about 17 billion gallons in 2023; the water behind their power is about 12 times larger.",
+    "s": {
+     "name": "Lawrence Berkeley National Laboratory via Latitude Media",
+     "url": "https://www.latitudemedia.com/news/data-centers-hidden-water-footprint-is-linked-to-the-grid/"
+    }
+   },
+   {
+    "name": "Semiconductors",
+    "fig": "+63%",
+    "l": "Ecolab High-Tech organic growth, Q3",
+    "line": "Ultrapure water and water circularity are now strategic inputs for every new fab.",
+    "s": {
+     "name": "Quartr",
+     "url": "https://quartr.com/events/ecolab-ecl-q3-2026_3eHQ1294"
+    }
+   },
+   {
+    "name": "PFAS destruction",
+    "fig": "$2.65B",
+    "l": "Projected PFAS treatment market by 2030",
+    "line": "The market moves from capturing PFAS to destroying them, led by UV, plasma and supercritical oxidation.",
+    "s": {
+     "name": "Cleantech Group",
+     "url": "https://cleantech.com/release/pfas-destruction-technologies-see-surge-in-innovation-and-investment/"
+    }
+   },
+   {
+    "name": "Desalination and reuse",
+    "fig": "+40%",
+    "l": "Growth in global desalination capacity, 2020 to 2025",
+    "line": "Seawater and reuse now supply cities from the Gulf to Baja California.",
+    "s": {
+     "name": "Aquatech, citing IDRA",
+     "url": "https://www.aquatechtrade.com/news/desalination/energy-efficient-desalination-continues-to-drive-water-security-strategies"
+    }
+   }
+  ],
+  "security": [
+   {
+    "headline": "The UN says the world has entered water bankruptcy",
+    "text": "A UN University report in January argued that groundwater depletion, overallocation and pollution have pushed many basins past the point of recovery, and that \"crisis\" no longer describes it.",
+    "s": {
+     "name": "UN University",
+     "url": "https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy"
+    }
+   },
+   {
+    "headline": "The US and Mexico set Colorado River rules for 2027 and 2028",
+    "text": "The two countries signed a formal agreement in September on new operating guidelines for the river that supplies seven US states and northern Mexico.",
+    "s": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/hub/bucket/HomeLatestHeadlines?page=10"
+    }
+   },
+   {
+    "headline": "The Gulf runs on desalination",
+    "text": "The Middle East and North Africa host over 40% of global desalination capacity, and the Gulf Cooperation Council countries alone hold 33%.",
+    "s": {
+     "name": "IEA",
+     "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination"
+    }
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 8 to 11",
+   "year": "2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Houston Marriott Sugar Land, Texas",
+   "url": "https://producedwatersociety.com/annual-events/",
+   "pws": true,
+   "start": "2027-02-08"
+  },
+  {
+   "when": "Mar 9 to 12",
+   "year": "2027",
+   "name": "Aquatech Amsterdam",
+   "where": "RAI Amsterdam, Netherlands",
+   "url": "https://www.aquatechtrade.com/amsterdam"
+  },
+  {
+   "when": "Mar 22",
+   "year": "2027",
+   "name": "World Water Day",
+   "where": "Worldwide",
+   "url": "https://www.unwater.org/"
+  },
+  {
+   "when": "Apr 6 to 8",
+   "year": "2027",
+   "name": "IWA Global Utilities Summit",
+   "where": "Hong Kong",
+   "url": "https://www.iwa-network.org/events/iwa-global-utilities-summit"
+  },
+  {
+   "when": "Apr 11 to 15",
+   "year": "2027",
+   "name": "Produced Water Society, Middle East Edition",
+   "where": "Ad'darah, Dammam, Saudi Arabia",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Apr 19 to 21",
+   "year": "2027",
+   "name": "Produced Water Society 4th Annual African Conference",
+   "where": "Eko Hotel, Lagos, Nigeria",
+   "url": "https://producedwatersociety.com/4th-annual-african-conference/",
+   "pws": true
+  },
+  {
+   "when": "May 24 to 26",
+   "year": "2027",
+   "name": "Global Water Summit",
+   "where": "Prague Hilton Atrium, Czech Republic",
+   "url": "https://www.watermeetsmoney.com/venue"
+  },
+  {
+   "when": "Jun 1 to 2",
+   "year": "2027",
+   "name": "Produced Water Society, UK Edition",
+   "where": "Ardoe House Hotel and Spa, Aberdeen, Scotland",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Jun 13 to 16",
+   "year": "2027",
+   "name": "AWWA ACE27",
+   "where": "San Diego Convention Center, California",
+   "url": "https://ace.awwa.org/"
+  },
+  {
+   "when": "Aug 3 to 5",
+   "year": "2027",
+   "name": "Produced Water Society, Permian Basin",
+   "where": "Bush Convention Center, Midland, Texas",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late August",
+   "year": "2027",
+   "name": "World Water Week",
+   "where": "Stockholm; theme: water for human and planetary health",
+   "url": "https://siwi.org/news/world-water-week-2026-what-five-days-in-stockholm-told-us-about-the-future-of-water"
+  },
+  {
+   "when": "Sep 16 to 17",
+   "year": "2027",
+   "name": "Produced Water Society, Argentina Edition",
+   "where": "Neuquén and Buenos Aires, Argentina",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Sep 25 to 29",
+   "year": "2027",
+   "name": "WEFTEC, WEF centennial",
+   "where": "McCormick Place, Chicago",
+   "url": "https://www.weftec.org"
+  },
+  {
+   "when": "Oct 4 to 8",
+   "year": "2027",
+   "name": "IWRA XX World Water Congress",
+   "where": "Istanbul, Türkiye",
+   "url": "https://www.iwra.org/iwra-xx-world-water-congress-2027"
+  },
+  {
+   "when": "November",
+   "year": "2027",
+   "name": "Produced Water Society, Asia Edition",
+   "where": "Host country and venue to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late Nov or Dec",
+   "year": "2027",
+   "name": "Produced Water Society, UAE Edition",
+   "where": "City, venue and dates to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the wire",
+  "format": "timeline",
+  "headline": "House passes the water bill on its own",
+  "timeline": [
+   {
+    "when": "Sep 16",
+    "what": "House passes its first version 415 to 9"
+   },
+   {
+    "when": "Dec 8",
+    "what": "Final deal folded into the defense bill"
+   },
+   {
+    "when": "Dec 16",
+    "what": "Defense bill fails; water bill passes 416 to 4"
+   },
+   {
+    "when": "Next",
+    "what": "Senate vote; loan fund authority lapsed Sep 30"
+   }
+  ],
+  "points": [
+   "Clean water fund: $3.5B a year",
+   "Drinking water fund: $16.5B over 4 years",
+   "WIFIA loans: $65M a year"
+  ],
+  "watch": "Whether the Senate votes before the holiday break.",
+  "caption": "$30.5 billion of state water loan fund authority, lapsed since September 30, now waits on the Senate. The House passed the water bill 416 to 4 on December 16, after the defense bill carrying it failed again.\n\nThe bill sets the clean water fund at $3.5 billion a year and the drinking water fund at $16.5 billion over four years. An authorization is a ceiling; appropriators still set the cash.\n\nFull edition: watercapitalwire.com\n\n#Water #WaterInfrastructure #WRDA #Congress #Utilities"
+ },
+ "social_slots": {
+  "afternoon": {
+   "kicker": "Afternoon: the capital",
+   "format": "number",
+   "headline": "Thames Water's lenders vote to buy time",
+   "stat": {
+    "value": "100%",
+    "label": "Support in all five Thames Water creditor classes for moving 2027 debt to March 2028."
+   },
+   "points": [
+    "Debt due 2027 moves to March 2028",
+    "High Court hearing on January 13",
+    "Ofwat rescue call due early January"
+   ],
+   "watch": "Ofwat's decision on the £3.5B creditor equity offer.",
+   "caption": "Thames Water, with 16 million customers, pushes debt due in 2027 to March 2028 with 100% support in all five creditor classes. Water Magazine reported the December 16 results.\n\nThe High Court hears the plans on January 13. The bigger call is Ofwat's, expected in early January, on a creditor offer of £3.5 billion of equity and a £6.4 billion debt write off. General information, not investment advice.\n\nIn today's edition: watercapitalwire.com\n\n#Water #ThamesWater #UK #Restructuring #Infrastructure"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "versus",
+   "headline": "Nairobi's main dam falls to 47.5%",
+   "versus": {
+    "title": "Ndakaini Dam, share full",
+    "a": {
+     "label": "A year ago",
+     "value": "84%",
+     "n": 84
+    },
+    "b": {
+     "label": "December 2026",
+     "value": "47.5%",
+     "n": 47.5
+    },
+    "note": "Ndakaini supplies most of Nairobi's water. Its utility says reserves could last to April 8, 2027 if dry weather holds."
+   },
+   "points": [
+    "Demand: 950,000 m³ a day",
+    "Rationing in eight constituencies",
+    "About 40% lost to leaks and theft"
+   ],
+   "watch": "Whether the April long rains arrive on time.",
+   "caption": "Nairobi could run out of water by April 8, 2027, its utility warns, with Ndakaini Dam at 47.5% against 84% a year ago. Nairobi City Water and Sewerage Company gave the figures this month.\n\nThe city needs about 950,000 cubic metres a day and produces far less; rationing covers eight constituencies. About 40% of treated water is lost to leaks and theft.\n\nMore: watercapitalwire.com\n\n#Water #Kenya #Nairobi #Drought #WaterSecurity"
+  }
+ },
+ "place": {
+  "week_of": "Week of December 14",
+  "name": "The Sundarbans",
+  "location": "Ganges, Brahmaputra and Meghna delta, Bangladesh and India",
+  "art": "sundarbans.svg",
+  "art_alt": "Illustration of the Sundarbans: dense green mangroves on stilt roots along winding brown and blue tidal channels under a warm morning sky, with a small wooden boat",
+  "headline": "The world's largest mangrove forest, at the end of the Ganges",
+  "body": [
+   "The Sundarbans spread across the delta where the Ganges, Brahmaputra and Meghna rivers meet the Bay of Bengal. The whole region covers about 10,000 square kilometers, about 60% of it in Bangladesh, and UNESCO describes it as the largest contiguous mangrove forest in the world. Bangladesh's World Heritage property, about 139,500 hectares, was inscribed in 1997; India's adjoining Sundarbans site was inscribed in 1987.",
+   "Bengal tigers, estuarine crocodiles, and Ganges and Irrawaddy dolphins live in its tidal channels, UNESCO says. The forest depends on fresh water reaching the coast. IUCN's 2025 World Heritage Outlook rates the site a significant concern, linking lower freshwater inflow since the Farakka Barrage opened in 1975 to rising salinity and top dying disease in Sundri trees; pure Sundri stands are down 21% since 1926."
+  ],
+  "facts": [
+   {
+    "v": "10,000 km²",
+    "l": "Sundarbans region, about 60% in Bangladesh"
+   },
+   {
+    "v": "139,500 ha",
+    "l": "Bangladesh World Heritage property"
+   },
+   {
+    "v": "21%",
+    "l": "Fall in pure Sundri stands since 1926"
+   }
+  ],
+  "visit": "Bangladesh's Forest Department issues entry permits. On December 3 it resumed tourist permits through the Satkhira Range for three day tours on licensed vessels that follow set routes; Alorkol and Mandarbari remain closed to visitors.",
+  "why": "Lean season Ganges flow is what holds salt water back from these forests, and the treaty that shared it lapsed on December 12.",
+  "sources": [
+   {
+    "name": "UNESCO World Heritage Centre, The Sundarbans",
+    "url": "https://whc.unesco.org/en/list/798/"
+   },
+   {
+    "name": "IUCN World Heritage Outlook, Sundarbans, Oct 2025",
+    "url": "https://worldheritageoutlook.iucn.org/explore-sites/sundarbans"
+   },
+   {
+    "name": "Dhaka Tribune, Dec 3, 2026",
+    "url": "https://www.dhakatribune.com/bangladesh/426488/tourists-allowed-back-into-sundarbans-through"
+   }
+  ]
+ }
+}
