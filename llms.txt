@@ -3,12 +3,12 @@
 > A free daily read on the business of water for managers, investors and operators: capital, companies, technology, infrastructure and water security, with every fact sourced and dated. Each edition has a lead story traced through the water cycle (source, treatment, use, reuse, discharge), briefs across the water economy, weekly spotlights on a company, a leader, a supplier, an innovation and an investor, a capital desk of deals and firms, a water atlas on stress, demand, infrastructure, emerging sectors and security, a watchlist of water equities, a project calculator and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [The House passes the water bill 416 to 4, putting $30.5 billion of loan fund renewals before the Senate](https://watercapitalwire.com/): December 19, 2026. $30.5 billion of state water loan fund authority, lapsed since September 30, now waits on the Senate. The House passed the water bill 416 to 4 on December 16, after the defense bill carrying it failed again.
-- [Capital: Thames Water's creditors vote 100% in every class to push 2027 debt maturities to March 2028](https://watercapitalwire.com/news/2026-12-19/thames-water-s-creditors-vote-100-percent-in-every-class-to-push-2027.html)
-- [Security: Nairobi's main dam falls to 47.5% and its water company puts the city's Day Zero at April 8](https://watercapitalwire.com/news/2026-12-19/nairobi-s-main-dam-falls-to-47-5-percent-and-its-water-company-puts-the.html)
-- [Agriculture: California proposes its first SGMA pumping ban, on farm wells near the sinking Friant-Kern Canal](https://watercapitalwire.com/news/2026-12-19/california-proposes-its-first-sgma-pumping-ban-on-farm-wells-near-the.html)
-- [Regulation: Ofwat allows water companies £3.1 billion more spending, led by Southern Water and United Utilities](https://watercapitalwire.com/news/2026-12-19/ofwat-allows-water-companies-3-1-billion-more-spending-led-by-southern.html)
-- [Regulation: North Carolina drafts the rules for a $45 million fund to help local utilities treat PFAS and 1,4-dioxane](https://watercapitalwire.com/news/2026-12-19/north-carolina-drafts-the-rules-for-a-45-million-fund-to-help-local.html)
+- [New York proposes 4 parts per trillion PFAS limits and keeps the federal standards EPA wants to repeal](https://watercapitalwire.com/): December 20, 2026. New York water suppliers face a 4 parts per trillion limit for PFOA and PFOS, down from 10, under rules proposed December 18. The governor's office announced the health department plan.
+- [Capital: Veolia wins a €120 million, eight year contract to rebuild the Lys plant that serves 900,000 people](https://watercapitalwire.com/news/2026-12-20/veolia-wins-a-120-million-eight-year-contract-to-rebuild-the-lys-plant.html)
+- [Technology: SK hynix will pipe Yongin chip wastewater 23 km past a farm reservoir, but not before the end of 2031](https://watercapitalwire.com/news/2026-12-20/sk-hynix-will-pipe-yongin-chip-wastewater-23-km-past-a-farm-reservoir.html)
+- [Security: A cyber incident at billing vendor CSG stops DC Water from sending bills, so it suspends late fees](https://watercapitalwire.com/news/2026-12-20/a-cyber-incident-at-billing-vendor-csg-stops-dc-water-from-sending.html)
+- [Capital: South East Water pulls a £250 million bond after a roadshow fails to win investors at about 11%](https://watercapitalwire.com/news/2026-12-20/south-east-water-pulls-a-250-million-bond-after-a-roadshow-fails-to-win.html)
+- [Regulation: New Mexico and the Air Force sign a deal to finish mapping the PFAS plume around Cannon Air Force Base](https://watercapitalwire.com/news/2026-12-20/new-mexico-and-the-air-force-sign-a-deal-to-finish-mapping-the-pfas.html)
 
 ## About
 - [How we work](https://watercapitalwire.com/method.html)
@@ -17,6 +17,7 @@
 - [Sitemap](https://watercapitalwire.com/sitemap.xml)
 
 ## Recent editions
+- [December 20, 2026: New York proposes 4 parts per trillion PFAS limits and keeps the federal standards EPA wants to repeal](https://watercapitalwire.com/archive/2026-12-20.html)
 - [December 19, 2026: The House passes the water bill 416 to 4, putting $30.5 billion of loan fund renewals before the Senate](https://watercapitalwire.com/archive/2026-12-19.html)
 - [December 18, 2026: IFM agrees to pay €2.9 billion for FCC's 51% of Aqualia, taking full control of the Spanish water operator](https://watercapitalwire.com/archive/2026-12-18.html)
 - [December 17, 2026: New Jersey approves American Water's $63 billion merger with Essential Utilities, leaving three states to go](https://watercapitalwire.com/archive/2026-12-17.html)
@@ -46,4 +47,3 @@
 - [November 23, 2026: Nevada's planned data centers could use 4 billion gallons a year to cool, and power plants nearly twice that](https://watercapitalwire.com/archive/2026-11-23.html)
 - [November 22, 2026: Durham has paid over $4 million for borrowed water as North Carolina's drought reaches 6.2 million people](https://watercapitalwire.com/archive/2026-11-22.html)
 - [November 21, 2026: Nevada's data center boom could need about 34,000 acre-feet of water a year, most of it at power plants](https://watercapitalwire.com/archive/2026-11-21.html)
-- [November 20, 2026: Abu Dhabi will put water investment on the UN agenda for the first time since 2023](https://watercapitalwire.com/archive/2026-11-20.html)
