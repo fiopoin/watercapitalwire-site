@@ -1,0 +1,1057 @@
+{
+ "date": "2026-12-21",
+ "date_long": "December 21, 2026",
+ "edition": 32,
+ "lead": {
+  "kicker": "Chile",
+  "stages": [
+   "source",
+   "treat",
+   "use",
+   "discharge"
+  ],
+  "headline": "Chile halts Anglo American's Los Bronces mine for 10 days after a third spill into Santiago's Mapocho river",
+  "dek": "A discharge of process solution reached a Mapocho tributary on December 19 at about 340 liters a second. The Santiago region, home to 7.8 million people, is under a health alert, six drinking water plants that draw from the Mapocho remain shut, and the regulator's charges carry fines of up to about $13.8 million or closure.",
+  "body": [
+   "Chile's Second Environmental Court authorized a 10 day halt of Anglo American's Los Bronces copper mine on December 19, after process solution again reached the San Francisco stream, a tributary of the Mapocho about 65 km east of Santiago. The national disaster agency, SENAPRED, put the flow at about 340 liters a second at 4:01 that morning, Ex-Ante reported. Mining Minister Daniel Mas called the situation extremely serious; on Sunday the flow was much smaller and the company expected it to end that afternoon, AP reported. Anglo American blamed a surge of Andean snowmelt that overwhelmed its reservoirs and discharge systems, and said it would comply with the halt.",
+   "Authorities declared a health alert for the Santiago metropolitan region, which Governor Claudio Orrego said is home to 7.8 million people. Deputy Health Minister Alejandra Pizarro said water reaching homes is safe and carries no residue from the spill. Aguas Andinas said its supply to Las Condes, Lo Barnechea and Vitacura was not affected: six plants that draw from the Mapocho have been shut since the emergency began on November 25, and those communes now get 60% of their water from the Maipo river and 40% from groundwater.",
+   "This is the third discharge in four weeks. On November 25 an electrical failure stopped the pumps holding the acidic solution, and on November 27 treated solution flowed from the mine's neutralization plant. On December 17 the Environmental Superintendency, SMA, filed three charges, one rated very serious over late and incomplete contingency reports. Penalties reach about $13.8 million, revocation of the environmental permit or closure. A prosecutor's team searched the site on December 18 and took water samples. Los Bronces produced 164,600 tonnes of copper in 2025."
+  ],
+  "pipe": {
+   "source": "Anglo blamed Andean snowmelt that overran its reservoirs; the spill entered a Mapocho tributary.",
+   "treat": "Six Aguas Andinas plants that draw from the Mapocho have been shut since November 25.",
+   "use": "Health alert for a region of 7.8 million; officials say water reaching homes is safe.",
+   "reuse": "The first spill began when a power failure stopped the pumps that hold the mine's acidic solution.",
+   "discharge": "SENAPRED measured about 340 liters a second at 4:01 a.m. on December 19."
+  },
+  "use": [
+   {
+    "who": "Utilities downstream of mines",
+    "text": "A second source kept taps running: three communes switched to the Maipo river and groundwater."
+   },
+   {
+    "who": "Mine operators",
+    "text": "Two of three spills trace to equipment and power; size storage and backup for wet extremes."
+   },
+   {
+    "who": "Copper buyers",
+    "text": "A 10 day halt hits a mine that produced 164,600 tonnes of copper in 2025."
+   },
+   {
+    "who": "Investors and insurers",
+    "text": "SMA outcomes run from fines of about $13.8 million to permit revocation or closure."
+   }
+  ],
+  "sources": [
+   {
+    "name": "AP via myMotherLode, Dec 20, 2026",
+    "url": "https://mymotherlode.com/news/national/11405428/a-copper-mine-is-still-spilling-contaminated-water-into-a-chilean-river-official-says.html"
+   },
+   {
+    "name": "FRNT, Dec 20, 2026",
+    "url": "https://frnt.com/story/105359/chile-orders-10-day-suspension-at-los-bronces-copper-mine-following-water-contamination"
+   },
+   {
+    "name": "Ex-Ante, Dec 20, 2026",
+    "url": "https://www.ex-ante.cl/nacional/claves-caso-anglo-american-los-bronces/"
+   },
+   {
+    "name": "Canal 9, Dec 19, 2026",
+    "url": "https://www.canal9.cl/episodios/2026/12/19/aguas-andinas-descarta-afectacion-del-agua-potable-tras-nuevo-derrame-toxico-de-anglo-american"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "The trouble started early on November 25, when an electrical failure stopped the pumps holding the acidic solution Los Bronces uses to extract copper. The liquid overflowed for about three hours and reached the river, Emol reported. On November 27 treated solution ran into the same channel at about 150 liters a second, and the SMA's inspectors recorded a similar flow toward the San Francisco river on December 1, Redimin reported. The SMA ordered urgent measures on December 2, filed three charges on December 17, and the latest discharge began at 00:35 on December 19."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "The December 19 flow of about 340 liters a second was more than double the roughly 150 liters a second recorded in late November. On the water side, the six idle plants account for about 5% of the water used in the Metropolitan Region and serve three of its 52 communes, according to a government delegate quoted by Emol. In early December Aguas Andinas reported demand of 3.2 cubic meters a second in the area against supply of 4.0, with some days running short. The maximum SMA fine, 16,000 annual tax units, is about $13.8 million."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "Anglo American owns 50.1% of Anglo American Sur, the company that holds Los Bronces. In June it completed a joint mine plan with Codelco's neighboring Andina mine that the two companies expect to add about 120,000 tonnes of copper a year, shared equally, from about 2030, subject to environmental permits. Aguas Andinas carries the cost of extra staff and transfers from the Maipo through the holiday peak, which it says it is preparing for, and residents of Las Condes, Lo Barnechea and Vitacura depend on that backup holding."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "The 10 day halt runs on consecutive days, with exceptions for contingency control and safety. The SMA case continues and can end in fines, closure or loss of the environmental permit. Chile's Comptroller General has asked the SMA and the sanitation regulator to explain when they learned of the events and what they did. Aguas Andinas says it will not draw from the Mapocho until water quality recovers."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Emol, Dec 15, 2026",
+     "url": "https://www.emol.com/noticias/Nacional/2026/12/15/1219940/los-bronces-contaminacion-mapocho.html"
+    },
+    {
+     "name": "Redimin, Dec 4, 2026",
+     "url": "https://www.redimin.com/resources/los-bronces-water-discharges-put-anglo-american-s-chile-permit-under-scrutiny/"
+    },
+    {
+     "name": "Anglo American, Jun 24, 2026",
+     "url": "https://www.angloamerican.com/media/press-releases/2026/24-06-2026"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "sector": "Capital",
+   "region": "Sharjah, UAE",
+   "headline": "Acwa Power closes $500 million of debt for Hamriyah, Sharjah's first independent desalination plant",
+   "text": "Acwa Power said on December 20 that the Hamriyah project reached financial close on $500 million of debt with a 28 year tenor, IntelliNews reported. The plant will desalinate about 410,000 cubic meters of seawater a day. It is owned by Maeen RO Desalination Company, a venture of the Sharjah Electricity, Water and Gas Authority (Sewa), Acwa and Japan's Itochu, which will run it for 30 years after commercial operation starts. Ten lenders signed, including Saudi Exim, First Abu Dhabi Bank, Emirates Development Bank, Natixis and Standard Chartered, The National reported.",
+   "why": "Gulf desalination PPPs are still raising long debt from regional banks and export credit; Acwa's finance chief said the model holds up despite geopolitical tensions. For Sewa it is the first independent water project, buying water from a private plant under a 30 year contract.",
+   "sources": [
+    {
+     "name": "The National, Dec 20, 2026",
+     "url": "https://thenationalnews.com/business/energy/2026/12/20/financing-complete-for-500m-seawater-desalination-plant-in-sharjah"
+    },
+    {
+     "name": "IntelliNews, Dec 20, 2026",
+     "url": "https://intellinews.com/saudi-arabias-acwa-power-closes-500mn-financing-for-sharjah-desalination-plant"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Sewa signed a 30 year water purchase agreement for Hamriyah in September 2024, Arab News reported, making it the authority's first independent water project. Acwa owns 45% of the developer holding company. The plant is a build, own, operate project using seawater reverse osmosis, and Acwa disclosed the December 20 financial close in a filing to the Saudi exchange, IntelliNews reported."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Hamriyah's 410,000 cubic meters a day sits alongside a desalination portfolio that reached 9.7 million cubic meters a day at the end of September, 6.9 million of it operating and 2 million under construction. Acwa added about 1.2 million cubic meters a day in the first nine months, including the 600,000 cubic meter Rabigh 4 plant in Saudi Arabia in March and a further 272,765 cubic meters a day at Hassyan in the UAE in August. Across the UAE, desalinated water makes up 46% of water resources and eight plants are being developed or planned, The National reported."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Sewa is the buyer under the purchase agreement, so Sharjah's 1.9 million residents ultimately fund the plant through a tariff that has not been published. The ten lenders, Saudi Exim, Ajman Bank, Commercial Bank of Dubai, Emirates Development Bank, First Abu Dhabi Bank, National Bank of Kuwait, Arab Energy Fund, Warba Bank, Natixis and Standard Chartered, carry 28 years of exposure to that one offtaker. Acwa and Itochu hold equity alongside Sewa. Acwa's nine month net profit was SAR 1.29 billion, up 0.6%, with adjusted profit down 16%."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Construction, then commercial operation, which starts the 30 year operating term. The UAE plans to raise desalinated water reserves from 5.6 billion to 12 billion gallons, Energy and Infrastructure Minister Suhail Al Mazrouei has said, which points to more tenders of this kind. Acwa has also signed to add about 273,000 cubic meters a day in a second phase at Hassyan in Dubai."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Arab News, Dec 2026",
+      "url": "https://www.arabnews.com/business/acwa-reaches-financial-close-on-680m-sharjah-desalination-project-3017147"
+     },
+     {
+      "name": "Saudi Gulf Projects, Nov 6, 2026",
+      "url": "https://www.saudigulfprojects.com/2026/11/acwa-q3-2026-results-net-profit-71-percent-169-million/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "sector": "Reuse",
+   "region": "Makkah region, Saudi Arabia",
+   "headline": "Saudi Arabia signs two sewage plants worth SAR 2.2 billion that will pipe reuse water 79 km to 36 users",
+   "text": "SHARAKAT, formerly the Saudi Water Partnership Company, signed 25 year build, own, operate and transfer agreements on December 16 for the Hadda and Arana independent sewage treatment plants, with a combined 350,000 cubic meters a day. Metito Utilities leads Hadda, 100,000 cubic meters a day, with EtihadWE, SkyBridge and TamimCo. Miahona leads Arana, 250,000 cubic meters a day, with Marafiq and Buhur. Each drew five bidding consortia. Both include about 79 km of pipelines to deliver treated effluent to 36 users, with commercial operation in the second and third quarters of 2029.",
+   "why": "Saudi Arabia is paying private developers to turn sewage into a supply, not just to dispose of it. Arana's bid tariff of SAR 1.35 per cubic meter against Hadda's SAR 2.354 shows how much scale lowers the price.",
+   "sources": [
+    {
+     "name": "Smart Water Magazine (SHARAKAT release), Dec 17, 2026",
+     "url": "https://smartwatermagazine.com/news/sharakat/sharakat-signs-agreements-for-hadda-and-arana-independent-sewage-treatment-plants-with-a-combined-capacity-of-350000-m3-day"
+    },
+    {
+     "name": "Argaam, Dec 16, 2026",
+     "url": "https://www.argaam.com/en/article/articledetail/id/1961616"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "SHARAKAT named the two consortia preferred bidders in December 2025 with the tariffs they bid, Saudi Gulf Projects reported, after five consortia competed for each plant. The December 16 signing, attended by Minister of Environment, Water and Agriculture Abdulrahman Al-Fadley, turns those bids into 25 year contracts that run from each plant's commercial operation date. Miahona and Marafiq told the Saudi exchange the same day that no related parties are involved."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Private investment totals SAR 2.2 billion, about $587 million: SAR 887 million for Hadda and SAR 1.289 billion for Arana. Arana is two and a half times Hadda's size and its bid tariff is 43% lower, SAR 1.35 per cubic meter, about $0.36, against SAR 2.354, about $0.63. Hadda's pipeline runs about 38 km to 14 users and Arana's about 41 km to 22. Both can grow: Metito says Hadda could reach 250,000 cubic meters a day, and Arana could double to 500,000 at SHARAKAT's request, Argaam reported."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "In the Arana consortium, Miahona and Marafiq each hold 35% and Buhur 30%, and the companies put the value of the Arana agreements at more than SAR 3 billion, excluding expansion, against SAR 1.289 billion of upfront investment, Argaam reported. Miahona says the financial impact will show in its accounts at financial close. Metito leads Hadda with EtihadWE, SkyBridge and TamimCo. SHARAKAT carries 25 years of payments on behalf of the state, and the 36 users along the two pipelines will depend on the plants' output, which includes storage for treated effluent."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Financial close for both projects, which Miahona says it will announce, then construction toward commercial operation in the second quarter of 2029 for Hadda and the third quarter for Arana. SHARAKAT's chief executive framed the deals as part of a shift in purpose, saying sewage projects are no longer only about meeting infrastructure needs; both are tied to the National Water Strategy and Vision 2030."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Saudi Gulf Projects, Dec 2026",
+      "url": "https://www.saudigulfprojects.com/2026/12/hadda-arana-istp-agreements-signed-sharakat-saudi-arabia/"
+     },
+     {
+      "name": "Argaam, Dec 16, 2026",
+      "url": "https://www.argaam.com/en/article/articledetail/id/1961616"
+     },
+     {
+      "name": "Mubasher, Dec 16, 2026",
+      "url": "https://english.mubasher.info/news/21593371/Miahona-finalizes-agreement-for-ISTP-project-in-Makkah"
+     }
+    ]
+   }
+  },
+  {
+   "id": "esencia",
+   "sector": "Supply",
+   "region": "Puerto Rico, US",
+   "headline": "A $2 billion Puerto Rico resort needs 1.25 million gallons a day, and one of five test wells met 11% of it",
+   "text": "Esencia, a planned resort in Cabo Rojo backed by David and Simon Reuben and Three Rules Capital, would include three luxury hotels, two golf courses and a private airfield, CNN reported on December 21. The developers estimate it needs about 1.25 million gallons of potable water a day and say it will run independently of public water and power. Puerto Rico's water utility told developers and legislators it cannot supply the project. Of five test wells, one produced 11% of the project's needs in a 24 hour test, according to the environmental impact statement; the others yielded little.",
+   "why": "The local system supplies the Cabo Rojo area about four million gallons a day during the island's worst drought in a decade. The developers must run more well tests before their remaining permits, and a 2026 law requires anyone suing to stop a project to post a bond of 10% of its value, $200 million here.",
+   "sources": [
+    {
+     "name": "CNN via KRDO, Dec 21, 2026",
+     "url": "https://krdo.com/news/2026/12/21/in-puerto-ricos-dry-southwest-a-2-billion-resort-plan-fuels-a-fight-over-water/"
+    }
+   ]
+  },
+  {
+   "id": "dams",
+   "sector": "Security",
+   "region": "Alabama, US",
+   "headline": "Alabama may have 5,230 dams, more than double the federal count, and few of its high hazard dams have a plan",
+   "text": "A 2024 Hazen and Sawyer report for the legislature estimates 5,230 dams in Alabama, against 2,265 in the National Inventory of Dams, Inside Climate News reported on December 21. Of 228 federally listed high hazard dams, 83% have no condition rating and only 37 report an emergency action plan. Alabama had no dam safety program until a voluntary one in 2023; private owners control about 90% of known dams. Central Alabama Water halted a stabilization project at the 116 year old Lake Purdy Dam, which holds up to 5.6 billion gallons.",
+   "why": "Dams hold drinking water supplies: in 2023 a dam failure shut the treatment plant in Hamilton, a town of about 7,000. The state emergency agency reports to the legislature on the program in 2027.",
+   "sources": [
+    {
+     "name": "Inside Climate News, Dec 21, 2026",
+     "url": "https://insideclimatenews.org/news/21122026/alabama-dam-safety-issues"
+    }
+   ]
+  }
+ ],
+ "spotlight": {
+  "company": {
+   "week_of": "Week of December 21",
+   "name": "Acwa Power",
+   "headline": "Acwa Power runs 6.9 million cubic meters a day of desalination and keeps adding Gulf water plants",
+   "figs": [
+    {
+     "v": "9.7M m³/day",
+     "l": "Desalination portfolio, Sep 30"
+    },
+    {
+     "v": "SAR 1.29B",
+     "l": "Nine month net profit, up 0.6%"
+    }
+   ],
+   "body": "Saudi listed Acwa Power develops and runs power, desalination and green hydrogen plants, with 112 assets in 16 countries at the end of September. Its desalination portfolio reached 9.7 million cubic meters a day, 6.9 million of it operating and 2 million under construction, after adding about 1.2 million in nine months, including the 600,000 cubic meter Rabigh 4 plant in March. Third quarter net profit rose 71% to SAR 635 million, while nine month profit was flat at SAR 1.29 billion and adjusted profit fell 16%. On December 20 it closed $500 million of 28 year debt for the 410,000 cubic meter Hamriyah plant in Sharjah, built with Sewa and Itochu, and it has signed to add about 273,000 cubic meters a day at Hassyan in Dubai.",
+   "sources": [
+    {
+     "name": "Saudi Gulf Projects, Nov 6, 2026",
+     "url": "https://www.saudigulfprojects.com/2026/11/acwa-q3-2026-results-net-profit-71-percent-169-million/"
+    },
+    {
+     "name": "The National, Dec 20, 2026",
+     "url": "https://thenationalnews.com/business/energy/2026/12/20/financing-complete-for-500m-seawater-desalination-plant-in-sharjah"
+    },
+    {
+     "name": "IntelliNews, Dec 20, 2026",
+     "url": "https://intellinews.com/saudi-arabias-acwa-power-closes-500mn-financing-for-sharjah-desalination-plant"
+    }
+   ]
+  },
+  "leader": {
+   "week_of": "Week of December 14",
+   "name": "Chris Weston",
+   "role": "Chief executive, Thames Water",
+   "figs": [
+    {
+     "v": "£19.8bn",
+     "l": "Net debt at September 30"
+    },
+    {
+     "v": "March 2028",
+     "l": "New date for some senior debt, if a court agrees"
+    }
+   ],
+   "body": "Weston became chief executive of Thames Water in January 2024 after running Aggreko, the power rental group taken private in 2021, and holding several Centrica roles, including managing director of British Gas Services and head of Direct Energy in North America. He served in the Royal Artillery and holds a PhD and an MBA from Imperial College London. His task is running the London utility while creditors and regulators decide who will own it. Net debt rose to £19.8 billion at September 30 from £18.5 billion in March, and half year profit before tax fell to £156 million from £414 million even as capital investment rose 21% to £1.52 billion. On December 11 enough creditors signed an interim deal to push some senior debt maturities to March 2028, with creditor meetings on December 17 and a court hearing on January 13. Separately, the board has recommended to Ofwat a London & Valley Water consortium plan that writes off 40% of Class A debt and adds £3.5 billion of equity; Ofwat has not decided.",
+   "sources": [
+    {
+     "name": "Thames Water, executive team",
+     "url": "https://www.thameswater.co.uk/about-us/governance/meet-our-executive-team/chris-weston"
+    },
+    {
+     "name": "Smart Water Magazine, Dec 9, 2026",
+     "url": "https://smartwatermagazine.com/news/newsroom/thames-waters-net-debt-rises-to-19-8bn-as-half-year-profit-falls"
+    },
+    {
+     "name": "Water Magazine, Dec 14, 2026",
+     "url": "https://www.watermagazine.co.uk/2026/12/14/thames-water-secures-creditor-support-for-interim-debt-restructuring/"
+    },
+    {
+     "name": "Water Magazine, Dec 1, 2026",
+     "url": "https://www.watermagazine.co.uk/2026/12/01/thames-water-board-backs-10bn-lvw-rescue-and-recapitalisation-proposal/"
+    }
+   ]
+  },
+  "supplier": {
+   "week_of": "Week of December 14",
+   "name": "Kurita Water Industries",
+   "kicker": "Ultrapure water systems, treatment chemicals and services",
+   "headline": "Kurita's chip water orders nearly doubled, but one US project is eating its profit",
+   "figs": [
+    {
+     "v": "¥359.6B",
+     "l": "First half orders, up 81.8%"
+    },
+    {
+     "v": "74%",
+     "l": "Fall in first half business profit"
+    }
+   ],
+   "body": [
+    "Kurita Water Industries, founded in 1949 and listed in Tokyo, sells water treatment chemicals, ultrapure water systems, wastewater treatment, maintenance and long term water supply, with electronics makers its biggest customers. Chip plants use ultrapure water to rinse wafers, and the recurring service revenue that follows a plant build is central to the model.",
+    "The chip build out shows in orders. In the six months to September 30, orders rose 81.8% to ¥359.6 billion, and electronics orders nearly tripled to about ¥231.3 billion on large facility orders in Japan, East Asia and the US. Revenue rose 9.3% to ¥206.9 billion. In June Kurita formed Kurita Membrane India with Membrane Group India, holding 51%, to serve India's chip and electronics plants.",
+    "Delivery is the problem. A large US water treatment project for an electronics customer ran into US design certification, changed customer specifications, design delays and the redesign and remanufacturing of equipment modules. Kurita booked ¥8.8 billion of construction loss provisions and a ¥1.6 billion impairment at Kurita America, and business profit fell 74% to ¥6.3 billion. Its full year forecast of ¥455 billion of sales and ¥40 billion of business profit implies about ¥33.7 billion in the second half."
+   ],
+   "why": "Kurita's order book is a read on fab construction, and its US losses show what building to American standards can cost. Fab owners and rivals bidding US ultrapure water jobs should watch whether the second half delivers.",
+   "sources": [
+    {
+     "name": "Kurita first half results via FilingReader, Nov 5, 2026",
+     "url": "https://filingreader.com/news-wire/tokyo/2026-11-05/kurita-posts-lower-profit-on-us-project-costs"
+    },
+    {
+     "name": "Japan Corporate Brief, Nov 8, 2026",
+     "url": "https://japancorporatebrief.substack.com/p/kurita-water-industries-orders-surge"
+    },
+    {
+     "name": "WaterTech Online, Jun 30, 2026",
+     "url": "https://www.watertechonline.com/industry/news/55387680/kurita-forms-joint-venture-to-expand-semiconductor-water-treatment-business-in-india"
+    }
+   ]
+  },
+  "innovation": {
+   "week_of": "Week of December 14",
+   "name": "Swansea University",
+   "headline": "Swansea's chemical free plasma treatment gets UK funding to move from pilot to market",
+   "figs": [
+    {
+     "v": "£200,000+",
+     "l": "UKRI proof of concept funding"
+    },
+    {
+     "v": "0",
+     "l": "Chemicals added to treat the water"
+    }
+   ],
+   "body": "Professor Chedly Tizaoui's team in Swansea University's chemical engineering department has built a patent pending treatment system around an enhanced non thermal plasma. The plasma creates reactive species that break down pollutants without any added chemicals, and a new reactor design raises how many of those species form and how well they move into the water, which improves treatment while cutting energy use. It also disinfects, which supports reuse of treated water. Targets include pharmaceuticals, pesticides, textile dyes, natural organic matter and PFAS. Pilot scale trials are complete. More than £200,000 of UK Research and Innovation proof of concept money, announced December 4, pays for demonstration under real operating conditions and work with water companies, technology developers and investors. No commercial partner has been named yet, and the university has not published removal rates.",
+   "sources": [
+    {
+     "name": "Swansea University, Dec 4, 2026",
+     "url": "https://www.swansea.ac.uk/press-office/news-events/news/2026/12/ukri-funding-to-boost-commercialisation-of-next-generation-water-treatment-technology.php"
+    }
+   ]
+  },
+  "investor": {
+   "week_of": "Week of December 14",
+   "name": "CPP Investments",
+   "headline": "Canada's pension fund is the largest owner of Anglian Water, and has told regulators the returns are too thin",
+   "figs": [
+    {
+     "v": "32.9%",
+     "l": "Stake in Anglian Water Group"
+    },
+    {
+     "v": "C$866.2B",
+     "l": "Net assets, Sep 30, 2026"
+    }
+   ],
+   "body": "CPP Investments manages the Canada Pension Plan fund, which had net assets of C$866.2 billion at September 30 after a 0.5% loss in its fiscal second quarter. It has been the largest shareholder in Anglian Water since 2006 and holds 32.9% of the group, alongside IFM, the Abu Dhabi Investment Authority, Ontario Teachers' and a Dalmore and GLIL vehicle. In April 2025 its head of infrastructure, James Bryce, told the Competition and Markets Authority that Anglian's 2025 to 2030 settlement fell some way short of an attractive investment proposition: the allowed return on regulated equity was 5.10% nominal, existing investors were forgoing £1.5 billion of dividends, and Anglian had to raise £306 million of new equity. CPP said its continued support depended on returns. England's December 17 plan adds hard debt limits and payout curbs to that calculation.",
+   "sources": [
+    {
+     "name": "Anglian Water Group, ownership page",
+     "url": "https://www.anglianwatergroup.co.uk/about-us"
+    },
+    {
+     "name": "CPP Investments letter to the CMA, Apr 22, 2025",
+     "url": "https://assets.publishing.service.gov.uk/media/681317c40a8696a367e727d5/CPP_Investment.pdf"
+    },
+    {
+     "name": "The Canadian Press via CP24, Nov 10, 2026",
+     "url": "https://www.cp24.com/news/money/2026/11/10/cpp-investments-posts-05-loss-for-q2-weighed-down-by-fixed-income-losses/"
+    }
+   ]
+  }
+ },
+ "capital": {
+  "intro": "Acwa Power closed $500 million of 28 year debt for Sharjah's Hamriyah desalination plant on December 20. In Saudi Arabia, SHARAKAT signed SAR 2.2 billion of private investment in two sewage plants near Makkah that will pipe treated water to 36 users.",
+  "intro_source": {
+   "name": "The National, Dec 20, 2026",
+   "url": "https://thenationalnews.com/business/energy/2026/12/20/financing-complete-for-500m-seawater-desalination-plant-in-sharjah"
+  },
+  "deals": [
+   {
+    "date": "Dec 20, 2026",
+    "deal": "Financial close on debt for the Hamriyah seawater desalination plant, 410,000 m³ a day, Sharjah's first independent water project",
+    "who": "Acwa Power, Sewa, Itochu; ten lenders including Saudi Exim and Standard Chartered",
+    "value": "$500M of 28 year debt",
+    "source": {
+     "name": "The National",
+     "url": "https://thenationalnews.com/business/energy/2026/12/20/financing-complete-for-500m-seawater-desalination-plant-in-sharjah"
+    }
+   },
+   {
+    "date": "Dec 18, 2026",
+    "deal": "Eight year contract to modernize and run the Lys drinking water plant, 100,000 m³ a day, for nearly 900,000 people in northern France",
+    "who": "Veolia; SMAEL (Lys water supply syndicate)",
+    "value": "€120M (nearly €60M of investment)",
+    "source": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/doc/veolia-and-smael-strengthen-water-security-for-people-in-the-hauts-de-france-region-with-cutting-edge-technologies-0001"
+    }
+   },
+   {
+    "date": "Dec 17, 2026",
+    "deal": "Concessional loan for 1,790 km of water mains and 65,000 metered connections in eight Bangladeshi towns",
+    "who": "Asian Development Bank; Government of Bangladesh",
+    "value": "$150M",
+    "source": {
+     "name": "The Business Standard",
+     "url": "https://www.tbsnews.net/economy/adb-bangladesh-sign-795m-loans-improve-education-agriculture-water-and-rail-services-1635836"
+    }
+   },
+   {
+    "date": "Dec 17, 2026",
+    "deal": "Purchase of FCC's 51% of Aqualia, Spanish water operator serving about 45 million people in 19 countries",
+    "who": "IFM Investors fund (already owns 49%); seller FCC Group",
+    "value": "€2.9B (values Aqualia at about €5.7B)",
+    "source": {
+     "name": "IFM Investors",
+     "url": "https://www.ifminvestors.com/news-and-insights/media-centre/ifm-investors-announces-the-acquisition-of-fccs-51-stake-in-aqualia-for-2.9-billion-securing-full-ownership-for-an-ifm-managed-fund"
+    }
+   },
+   {
+    "date": "Dec 17, 2026",
+    "deal": "Purchase of Alpha Plus, Sheffield maker of stainless steel pipework for water treatment plants",
+    "who": "Uniwater Group (third UK acquisition)",
+    "value": "Undisclosed",
+    "source": {
+     "name": "Water Magazine",
+     "url": "https://www.watermagazine.co.uk/2026/12/17/uniwater-makes-third-uk-acquisition-with-sheffield-based-alpha-plus/"
+    }
+   },
+   {
+    "date": "Dec 16, 2026",
+    "deal": "25 year BOOT agreements for the Hadda and Arana sewage treatment plants, 350,000 m³ a day with 79 km of reuse pipelines",
+    "who": "SHARAKAT; Metito led and Miahona led consortia",
+    "value": "SAR 2.2B (about $587M)",
+    "source": {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/sharakat/sharakat-signs-agreements-for-hadda-and-arana-independent-sewage-treatment-plants-with-a-combined-capacity-of-350000-m3-day"
+    }
+   },
+   {
+    "date": "Dec 16, 2026",
+    "deal": "AAA rated 30 year bond sale for sewer and water main renewal, lead and copper work and smart meters",
+    "who": "WSSC Water, Maryland; Bank of America won the bonds",
+    "value": "$385.7M at 4.66%",
+    "source": {
+     "name": "WSSC Water",
+     "url": "https://www.wsscwater.com/news/2026/december/wssc-water-earns-aaa-bond-rating-26th-consecutive-sale-totaling-3857-million"
+    }
+   },
+   {
+    "date": "Dec 15, 2026",
+    "deal": "IPO of Watec, Moroccan desalination and water treatment builder, on the Casablanca Stock Exchange",
+    "who": "Watec; AM Invest Morocco and founder selling part",
+    "value": "MAD782.7M (about $76M)",
+    "source": {
+     "name": "Rio Times",
+     "url": "https://www.riotimesonline.com/watec-ipo-casablanca-bourse-opens-december-2026"
+    }
+   }
+  ],
+  "firm": {
+   "name": "IFM Investors",
+   "type": "Infrastructure manager founded by not for profit pension funds",
+   "base": "Australia, with 18 offices worldwide",
+   "headline": "IFM spent eight years as Aqualia's minority partner; now it is buying the rest for €2.9 billion",
+   "figs": [
+    {
+     "v": "€181.37B",
+     "l": "Assets under management, Sep 30, 2026"
+    },
+    {
+     "v": "19.8%",
+     "l": "IFM fund's stake in Anglian Water Group"
+    }
+   ],
+   "body": "IFM Investors was set up by Australian not for profit pension funds and manages €181.37 billion for more than 900 institutional investors from 18 offices in Australia, Europe, North America and Asia. Water has been part of its infrastructure book for two decades: it backed Wyuna Water in Australia in 2003 and Anglian Water in England in 2006, where an IFM advised fund holds 19.8% today. In 2018 it paid €1,024 million for 49% of FCC's water arm, Aqualia, its first continental European water deal. On December 17 an IFM fund agreed to buy FCC's remaining 51% for €2.9 billion, valuing Aqualia at about €5.7 billion, with closing expected in the first half of 2027. IFM funds hold more than €19 billion of investments headquartered in Spain, including Naturgy and Aleatica.",
+   "sources": [
+    {
+     "name": "IFM Investors news release, Dec 17, 2026",
+     "url": "https://www.ifminvestors.com/news-and-insights/media-centre/ifm-investors-announces-the-acquisition-of-fccs-51-stake-in-aqualia-for-2.9-billion-securing-full-ownership-for-an-ifm-managed-fund"
+    },
+    {
+     "name": "IFM Investors news release, Mar 19, 2018",
+     "url": "https://www.ifminvestors.com/news-and-insights/media-centre/ifm-investors-to-invest-in-fcc-aqualia-with-49-stake/"
+    },
+    {
+     "name": "Anglian Water Group, ownership page",
+     "url": "https://www.anglianwatergroup.co.uk/about-us"
+    },
+    {
+     "name": "IFM Investors letter to the CMA, Jan 17, 2021",
+     "url": "https://assets.publishing.service.gov.uk/media/60095247e90e073ecaca4825/IFM_Investors.pdf"
+    }
+   ]
+  }
+ },
+ "watchlist": [
+  {
+   "ticker": "XYL",
+   "name": "Xylem",
+   "seg": "Pumps, treatment, metering",
+   "note": "Air Selangor adds its acoustic leak sensors"
+  },
+  {
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "seg": "Treatment chemistry",
+   "note": "High-Tech water for fabs and data centers"
+  },
+  {
+   "ticker": "VIE (Paris)",
+   "name": "Veolia",
+   "seg": "Utilities and water technology",
+   "note": "€120M, eight year Lys water plant contract in France"
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto",
+   "seg": "Water quality and testing",
+   "note": "Dividend up 15% to $0.15 a quarter"
+  },
+  {
+   "ticker": "AWK",
+   "name": "American Water Works",
+   "seg": "Regulated utility",
+   "note": "New Jersey approves Essential merger Dec 16"
+  },
+  {
+   "ticker": "WTRG",
+   "name": "Essential Utilities",
+   "seg": "Regulated utility",
+   "note": "Merger: PA, NC and TX approvals still pending"
+  },
+  {
+   "ticker": "HTO",
+   "name": "H2O America",
+   "seg": "Regulated utility",
+   "note": "Texas expansion through Quadvest"
+  },
+  {
+   "ticker": "CWT",
+   "name": "Watermark Utilities",
+   "seg": "Regulated utility",
+   "note": "Closed Nexus Nevada and Oregon systems Dec 1"
+  },
+  {
+   "ticker": "PNR",
+   "name": "Pentair",
+   "seg": "Residential and commercial",
+   "note": "Pool and water treatment"
+  },
+  {
+   "ticker": "WTS",
+   "name": "Watts Water",
+   "seg": "Building water systems",
+   "note": "Flow control inside buildings"
+  },
+  {
+   "ticker": "BMI",
+   "name": "Badger Meter",
+   "seg": "Smart metering",
+   "note": "Utility metering and software"
+  },
+  {
+   "ticker": "MWA",
+   "name": "Mueller Water Products",
+   "seg": "Valves, hydrants, pipe",
+   "note": "Aging network replacement"
+  },
+  {
+   "ticker": "ERII",
+   "name": "Energy Recovery",
+   "seg": "Desalination energy recovery",
+   "note": "Saudi plant due 2027; backlog over $60M"
+  },
+  {
+   "ticker": "6370 (Tokyo)",
+   "name": "Kurita Water",
+   "seg": "Chemistry and services",
+   "note": "H1 orders up 82%; US chip project losses"
+  },
+  {
+   "ticker": "PHO, CGW, FIW",
+   "name": "Water ETFs",
+   "seg": "Funds",
+   "note": "PHO up 4.8% in November as the S&P 500 fell 3%"
+  }
+ ],
+ "atlas": {
+  "stress": {
+   "title": "A quarter of humanity lives in extremely water stressed countries",
+   "intro": "Twenty five countries, home to one quarter of the world's population, use more than 80% of their renewable water supply every year. Even a short drought puts them at risk of running out.",
+   "regions": [
+    {
+     "name": "Middle East and North Africa",
+     "pct": 83,
+     "note": "Rises to 100% by 2050"
+    },
+    {
+     "name": "South Asia",
+     "pct": 74,
+     "note": "India carries most of the exposure"
+    }
+   ],
+   "regions_label": "Share of population exposed to extremely high water stress",
+   "facts": [
+    {
+     "v": "4 billion",
+     "l": "People facing high water stress at least one month a year"
+    },
+    {
+     "v": "$70T",
+     "l": "GDP exposed to high water stress by 2050, 31% of the world total"
+    },
+    {
+     "v": "60%",
+     "l": "Irrigated agriculture facing extremely high water stress"
+    }
+   ],
+   "hotspots": "Most stressed: Bahrain, Cyprus, Kuwait, Lebanon, Oman and Qatar. India, Mexico, Egypt and Turkey hold over half of the GDP exposed by 2050.",
+   "sources": [
+    {
+     "name": "WRI Aqueduct",
+     "url": "https://www.wri.org/insights/highest-water-stressed-countries"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/world-resources-institute-wri/25-countries-housing-one-quarter-population-face-extremely-high"
+    }
+   ]
+  },
+  "demand": {
+   "title": "Demand keeps climbing as the world adds two billion people",
+   "intro": "Global water demand has more than doubled since 1960 and has grown by just under 1% a year since the 1980s. The UN expects the population to rise from 8.2 billion in 2024 to a peak of about 10.3 billion in the mid 2080s.",
+   "pop": [
+    {
+     "y": "2024",
+     "v": 8.2
+    },
+    {
+     "y": "Mid 2080s peak",
+     "v": 10.3
+    },
+    {
+     "y": "2100",
+     "v": 10.2
+    }
+   ],
+   "facts": [
+    {
+     "v": "+20 to 25%",
+     "l": "Global water demand growth by 2050"
+    },
+    {
+     "v": "+163%",
+     "l": "Sub-Saharan Africa demand growth by 2050"
+    },
+    {
+     "v": "40%",
+     "l": "Shortfall of freshwater supply against demand by 2030 under current trends"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UN World Population Prospects 2024",
+     "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "World Economic Forum",
+     "url": "https://www.weforum.org/stories/2023/08/countries-extremely-high-water-stress/"
+    },
+    {
+     "name": "UN concept paper citing UN WWDR 2024",
+     "url": "https://sdgs.un.org/sites/default/files/2026-09/26-01371%20ATT%20Concept%20Paper%20UNWC_IDB.pdf"
+    },
+    {
+     "name": "Global Commission on the Economics of Water via WEF",
+     "url": "https://www.weforum.org/stories/2023/03/global-freshwater-demand-will-exceed-supply-40-by-2030-experts-warn/"
+    }
+   ]
+  },
+  "infra": {
+   "title": "The pipes are the biggest bill",
+   "items": [
+    {
+     "v": "$625B",
+     "l": "US drinking water needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's 7th DWINSA",
+      "url": "https://www.pew.org/en/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "$630.1B",
+     "l": "US wastewater and stormwater needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's Clean Watersheds Needs Survey",
+      "url": "https://www.pew.org/pl/research-and-analysis/articles/2024/09/05/water-system-upgrades-could-require-more-than-$1-trillion-over-next-20-years"
+     }
+    },
+    {
+     "v": "9.2M",
+     "l": "Lead service lines still in US systems",
+     "s": {
+      "name": "Pew",
+      "url": "https://www.pew.org/ru/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "324B m³",
+     "l": "Freshwater the world loses every year, enough for 280 million people",
+     "s": {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/11/04/world-annual-fresh-water-losses-could-supply-280-million-people"
+     }
+    }
+   ],
+   "note": "Distribution and transmission pipe is the largest single piece of the US drinking water need."
+  },
+  "sectors": [
+   {
+    "name": "Data centers",
+    "fig": "Up to 12%",
+    "l": "Share of US electricity data centers could use by 2028",
+    "line": "Direct cooling water was about 17 billion gallons in 2023; the water behind their power is about 12 times larger.",
+    "s": {
+     "name": "Lawrence Berkeley National Laboratory via Latitude Media",
+     "url": "https://www.latitudemedia.com/news/data-centers-hidden-water-footprint-is-linked-to-the-grid/"
+    }
+   },
+   {
+    "name": "Semiconductors",
+    "fig": "+63%",
+    "l": "Ecolab High-Tech organic growth, Q3",
+    "line": "Ultrapure water and water circularity are now strategic inputs for every new fab.",
+    "s": {
+     "name": "Quartr",
+     "url": "https://quartr.com/events/ecolab-ecl-q3-2026_3eHQ1294"
+    }
+   },
+   {
+    "name": "PFAS destruction",
+    "fig": "$2.65B",
+    "l": "Projected PFAS treatment market by 2030",
+    "line": "The market moves from capturing PFAS to destroying them, led by UV, plasma and supercritical oxidation.",
+    "s": {
+     "name": "Cleantech Group",
+     "url": "https://cleantech.com/release/pfas-destruction-technologies-see-surge-in-innovation-and-investment/"
+    }
+   },
+   {
+    "name": "Desalination and reuse",
+    "fig": "+40%",
+    "l": "Growth in global desalination capacity, 2020 to 2025",
+    "line": "Seawater and reuse now supply cities from the Gulf to Baja California.",
+    "s": {
+     "name": "Aquatech, citing IDRA",
+     "url": "https://www.aquatechtrade.com/news/desalination/energy-efficient-desalination-continues-to-drive-water-security-strategies"
+    }
+   }
+  ],
+  "security": [
+   {
+    "headline": "The UN says the world has entered water bankruptcy",
+    "text": "A UN University report in January argued that groundwater depletion, overallocation and pollution have pushed many basins past the point of recovery, and that \"crisis\" no longer describes it.",
+    "s": {
+     "name": "UN University",
+     "url": "https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy"
+    }
+   },
+   {
+    "headline": "The US and Mexico set Colorado River rules for 2027 and 2028",
+    "text": "The two countries signed a formal agreement in September on new operating guidelines for the river that supplies seven US states and northern Mexico.",
+    "s": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/hub/bucket/HomeLatestHeadlines?page=10"
+    }
+   },
+   {
+    "headline": "The Gulf runs on desalination",
+    "text": "The Middle East and North Africa host over 40% of global desalination capacity, and the Gulf Cooperation Council countries alone hold 33%.",
+    "s": {
+     "name": "IEA",
+     "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination"
+    }
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 8 to 11",
+   "year": "2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Houston Marriott Sugar Land, Texas",
+   "url": "https://producedwatersociety.com/annual-events/",
+   "pws": true,
+   "start": "2027-02-08"
+  },
+  {
+   "when": "Mar 9 to 12",
+   "year": "2027",
+   "name": "Aquatech Amsterdam",
+   "where": "RAI Amsterdam, Netherlands",
+   "url": "https://www.aquatechtrade.com/amsterdam"
+  },
+  {
+   "when": "Mar 22",
+   "year": "2027",
+   "name": "World Water Day",
+   "where": "Worldwide",
+   "url": "https://www.unwater.org/"
+  },
+  {
+   "when": "Apr 6 to 8",
+   "year": "2027",
+   "name": "IWA Global Utilities Summit",
+   "where": "Hong Kong",
+   "url": "https://www.iwa-network.org/events/iwa-global-utilities-summit"
+  },
+  {
+   "when": "Apr 11 to 15",
+   "year": "2027",
+   "name": "Produced Water Society, Middle East Edition",
+   "where": "Ad'darah, Dammam, Saudi Arabia",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Apr 19 to 21",
+   "year": "2027",
+   "name": "Produced Water Society 4th Annual African Conference",
+   "where": "Eko Hotel, Lagos, Nigeria",
+   "url": "https://producedwatersociety.com/4th-annual-african-conference/",
+   "pws": true
+  },
+  {
+   "when": "May 24 to 26",
+   "year": "2027",
+   "name": "Global Water Summit",
+   "where": "Prague Hilton Atrium, Czech Republic",
+   "url": "https://www.watermeetsmoney.com/venue"
+  },
+  {
+   "when": "Jun 1 to 2",
+   "year": "2027",
+   "name": "Produced Water Society, UK Edition",
+   "where": "Ardoe House Hotel and Spa, Aberdeen, Scotland",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Jun 13 to 16",
+   "year": "2027",
+   "name": "AWWA ACE27",
+   "where": "San Diego Convention Center, California",
+   "url": "https://ace.awwa.org/"
+  },
+  {
+   "when": "Aug 3 to 5",
+   "year": "2027",
+   "name": "Produced Water Society, Permian Basin",
+   "where": "Bush Convention Center, Midland, Texas",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late August",
+   "year": "2027",
+   "name": "World Water Week",
+   "where": "Stockholm; theme: water for human and planetary health",
+   "url": "https://siwi.org/news/world-water-week-2026-what-five-days-in-stockholm-told-us-about-the-future-of-water"
+  },
+  {
+   "when": "Sep 16 to 17",
+   "year": "2027",
+   "name": "Produced Water Society, Argentina Edition",
+   "where": "Neuquén and Buenos Aires, Argentina",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Sep 25 to 29",
+   "year": "2027",
+   "name": "WEFTEC, WEF centennial",
+   "where": "McCormick Place, Chicago",
+   "url": "https://www.weftec.org"
+  },
+  {
+   "when": "Oct 4 to 8",
+   "year": "2027",
+   "name": "IWRA XX World Water Congress",
+   "where": "Istanbul, Türkiye",
+   "url": "https://www.iwra.org/iwra-xx-world-water-congress-2027"
+  },
+  {
+   "when": "November",
+   "year": "2027",
+   "name": "Produced Water Society, Asia Edition",
+   "where": "Host country and venue to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late Nov or Dec",
+   "year": "2027",
+   "name": "Produced Water Society, UAE Edition",
+   "where": "City, venue and dates to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the wire",
+  "format": "timeline",
+  "headline": "Third spill in four weeks halts a Chile copper mine",
+  "timeline": [
+   {
+    "when": "Nov 25",
+    "what": "Power failure sends acid solution into a stream"
+   },
+   {
+    "when": "Dec 17",
+    "what": "Regulator files three charges against the mine"
+   },
+   {
+    "when": "Dec 19",
+    "what": "New spill at 340 L/s; court halts mine 10 days"
+   },
+   {
+    "when": "Dec 20",
+    "what": "Flow falls; Santiago region on health alert"
+   }
+  ],
+  "points": [
+   "10 day halt at Los Bronces",
+   "Six Mapocho water plants offline",
+   "Fines up to about $13.8 million"
+  ],
+  "watch": "The SMA case: fines, permit revocation or closure.",
+  "caption": "A third spill in four weeks halts Anglo American's Los Bronces copper mine for 10 days; Santiago's region is on health alert. AP and Ex-Ante reported the December 19 discharge.\n\nAguas Andinas has kept six Mapocho plants shut since November 25 and serves three communes from the Maipo and groundwater. Charges carry fines up to about $13.8 million or closure.\n\nFull edition: watercapitalwire.com\n\n#Water #Mining #Copper #Chile #WaterQuality"
+ },
+ "social_slots": {
+  "afternoon": {
+   "kicker": "Afternoon: the capital",
+   "format": "number",
+   "headline": "Acwa Power closes $500M for a Sharjah desal plant",
+   "stat": {
+    "value": "$500M",
+    "label": "Debt closed December 20 for Sharjah's Hamriyah desalination plant, on 28 year terms."
+   },
+   "points": [
+    "410,000 m³ a day of seawater RO",
+    "Ten lenders, from Saudi Exim to Natixis",
+    "Owned by Sewa, Acwa and Itochu"
+   ],
+   "watch": "Construction at Sharjah's first independent water plant.",
+   "caption": "Sharjah's first independent water plant now has $500 million of 28 year debt behind 410,000 cubic meters a day of desalination. The National and IntelliNews reported Acwa Power's December 20 close.\n\nTen lenders back the venture of Sewa, Acwa and Itochu, which runs the plant for 30 years after it starts. General information, not investment advice.\n\nIn today's edition: watercapitalwire.com\n\n#Water #Desalination #UAE #ProjectFinance #AcwaPower"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "question",
+   "headline": "Saudi Arabia signs two sewage plants for SAR 2.2B",
+   "question": {
+    "ask": "Who should get first call on a city's treated sewage water?",
+    "a": "Farms and green spaces",
+    "b": "Factories and industrial users",
+    "fact": "Hadda and Arana will pipe treated water 79 km to 36 users from 2029."
+   },
+   "points": [
+    "350,000 m³ a day combined",
+    "Arana bid: SAR 1.35 per m³",
+    "25 year BOOT contracts"
+   ],
+   "watch": "Financial close, which Miahona says it will announce.",
+   "caption": "Two sewage plants in Saudi Arabia's Makkah region will treat 350,000 cubic meters a day and pipe the water 79 km to 36 users from 2029. SHARAKAT signed the SAR 2.2 billion deals on December 16.\n\nMetito leads Hadda and Miahona leads Arana, on 25 year contracts; Arana's bid tariff is SAR 1.35 per cubic meter.\n\nMore: watercapitalwire.com\n\n#Water #Reuse #SaudiArabia #Wastewater #PPP\n\nWho should get first call on a city's treated sewage water? A or B?"
+  }
+ },
+ "place": {
+  "week_of": "Week of December 21",
+  "name": "Pont du Gard",
+  "location": "Vers Pont du Gard, near Nîmes, France",
+  "art": "pont-du-gard.svg",
+  "art_alt": "Illustration of the Pont du Gard: three tiers of honey colored stone arches spanning a blue river between green hills under a clear sky, with a small sailboat",
+  "headline": "The Roman bridge that carried a city's water 50 km by gravity",
+  "body": [
+   "The Pont du Gard is the bridge section of a Roman aqueduct built around 50 AD that ran about 50 km from a spring near Uzès to Nîmes. Its three tiers of arches rise 48.77 meters above the Gardon river, with six arches on the lowest level, eleven on the second and originally 47 on the top, and its largest arch spans 25 meters. Nearly 1,000 men built it in about five years, the site operator says.",
+   "The aqueduct fell an average of only 25 centimeters per kilometer and carried 30,000 to 40,000 cubic meters of water a day by gravity alone. It supplied Nîmes for five centuries. The stone came from the Estel quarry 600 meters downstream, and the bridge weighs about 50,000 tonnes."
+  ],
+  "facts": [
+   {
+    "v": "48.77 m",
+    "l": "Height above the Gardon"
+   },
+   {
+    "v": "25 cm/km",
+    "l": "Average fall of the aqueduct"
+   },
+   {
+    "v": "30,000 to 40,000 m³",
+    "l": "Water carried a day"
+   }
+  ],
+  "visit": "The site is open every day from 8 a.m. to midnight; parking is €9 a car. From November to February the museum and cinema close and the ticket office runs 9 a.m. to 5 p.m. Shuttle buses run from Nîmes and Avignon.",
+  "why": "A gravity line with a fall this shallow served a city for five centuries; modern utilities still design long transfers around the same rule of keeping pumping to a minimum.",
+  "sources": [
+   {
+    "name": "Pont du Gard site, The monument",
+    "url": "https://pontdugard.fr/en/discover/monument"
+   },
+   {
+    "name": "Pont du Gard site, Practical information",
+    "url": "https://pontdugard.fr/en/getting-here"
+   }
+  ]
+ }
+}
