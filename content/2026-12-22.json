@@ -1,0 +1,1091 @@
+{
+ "date": "2026-12-22",
+ "date_long": "Tuesday, December 22, 2026",
+ "edition": 33,
+ "lead": {
+  "kicker": "Washington",
+  "stages": [
+   "source",
+   "treat",
+   "use",
+   "discharge"
+  ],
+  "headline": "Congress sends the water bill to the president with $30.5 billion of state loan fund authority",
+  "dek": "The Senate passed H.R. 11424 by unanimous consent on the evening of December 19, three days after the House voted 416 to 4. It renews the clean water and drinking water state revolving funds, lapsed since September 30, through fiscal 2030. Appropriators still decide the cash.",
+  "body": [
+   "The Senate cleared the Sam Graves Water Resources Development Act of 2026 by unanimous consent on December 19, without amendment, completing action in Congress, the Senate Environment and Public Works Committee said. The House had passed the same text 416 to 4 on December 16, after the defense bill that first carried it failed. The bill now goes to President Trump; no signing date has been announced.",
+   "For utilities the core is the two loan funds. The Clean Water State Revolving Fund is authorized at $3.5 billion a year for fiscal 2027 through 2030, up from $3.25 billion, and the Drinking Water fund at $3.75 billion in 2027, rising $250 million a year to $4.5 billion in 2030, Senator Kevin Cramer's office said. AWWA counts $16.5 billion for drinking water, $14 billion for clean water and $260 million for WIFIA over four years. The bill also sets $32 million a year of technical help for small systems and folds 11 EPA grant programs into the two funds.",
+   "For the Army Corps it authorizes more than 170 new feasibility studies and more than 20 projects ready for construction, and it extends dam and levee safety programs through 2031, including $60 million for high hazard dam rehabilitation. Senator Alex Padilla's office said it lengthens the maximum WIFIA loan term to 45 years after substantial completion. An authorization is a ceiling: appropriators set each year's cash, and current government funding runs through March 19, 2027."
+  ],
+  "pipe": {
+   "source": "More than 170 Corps feasibility studies, and dam safety aid extended through 2031.",
+   "treat": "Drinking water loan fund authority rises to $4.5 billion a year by fiscal 2030.",
+   "use": "$32 million a year of technical help for small public water systems.",
+   "reuse": "WIFIA loans can run up to 45 years after a project is substantially complete.",
+   "discharge": "Clean water loan fund authorized at $3.5 billion a year for wastewater work."
+  },
+  "use": [
+   {
+    "who": "State loan fund managers",
+    "text": "Authority now runs through 2030; plan lending to appropriations, not to the ceiling."
+   },
+   {
+    "who": "Utility finance chiefs",
+    "text": "WIFIA terms can stretch to 45 years after completion; rerun long term debt models."
+   },
+   {
+    "who": "Small water systems",
+    "text": "$32 million a year of technical assistance is authorized for small public systems."
+   },
+   {
+    "who": "Contractors and suppliers",
+    "text": "Earmarks took about 55% and 65% of the two funds in fiscal 2026; that split sets the bid pipeline."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Senate EPW Committee, Capito release, Dec 19, 2026",
+    "url": "https://www.epw.senate.gov/press/rep/capito-secures-key-national-west-virginia-wins-in-2026-bipartisan-water-resources-legislation/"
+   },
+   {
+    "name": "Office of Sen. Kevin Cramer, Dec 19, 2026",
+    "url": "https://www.cramer.senate.gov/news/press-releases/senate-passes-the-water-resources-development-act"
+   },
+   {
+    "name": "GSM Global News, Dec 20, 2026",
+    "url": "https://gsmglobalnews.com/article/d20261220-hr11424wrda1.html"
+   },
+   {
+    "name": "AWWA via Yahoo Finance, Dec 20, 2026",
+    "url": "https://finance.yahoo.com/economy/policy/articles/awwa-celebrates-passage-wrda-bill-220000153.html"
+   },
+   {
+    "name": "Office of Sen. Alex Padilla, Dec 21, 2026",
+    "url": "https://www.padilla.senate.gov/newsroom/press-releases/padilla-secures-major-california-water-infrastructure-wins-in-bipartisan-senate-deal/"
+   },
+   {
+    "name": "The Waterways Journal, Dec 18, 2026",
+    "url": "https://www.waterwaysjournal.net/2026/12/18/house-passes-standalone-wrda/"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "Authority for both loan funds, last set by the 2021 infrastructure law, expired on September 30. The Senate Environment and Public Works Committee approved its bill unanimously in July with the fund renewals; the House version passed 415 to 9 in September without them, NACo reported. Committee leaders put a negotiated text into the fiscal 2027 defense bill on December 8. When that bill stalled, the House passed the water text alone, 416 to 4, on December 16, and the Senate followed by unanimous consent three days later."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "The bill authorizes $30.5 billion for the two funds over four years. The 2021 infrastructure law provided $43.4 billion for them, NACo reported. What reaches state lending programs depends on appropriations and how they are carved up: in fiscal 2026, congressionally directed earmarks took about 55% of the clean water fund appropriation and 65% of the drinking water fund appropriation, the Environmental Policy Innovation Center found. WIFIA authority rises to $65 million a year from $50 million. AWWA estimates drinking water investment needs above $2 trillion by 2050."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "State revolving fund programs, and the cities and districts that borrow from them, get a defined authorization path after nearly three months without one. Small systems gain $32 million a year of technical assistance. Communities waiting on Army Corps work gain more than 170 study authorizations and more than 20 construction authorizations. The 11 EPA grant programs the bill eliminates lose their separate lines; Cramer's office said their resources fold into the two funds."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "The signature is the first step. Funding is the second: the government is funded through March 19, 2027, so fiscal 2027 loan fund amounts, and the earmark share within them, will be set in the appropriations bills that follow. AWWA said it will work with Congress in the coming year to make sure the programs have the funding they need."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "NACo, Sep 17, 2026",
+     "url": "https://www.naco.org/news/us-house-passes-2026-water-resources-development-act"
+    },
+    {
+     "name": "Environmental Policy Innovation Center, FY2027 decisions: earmarks and the SRFs, Oct 2026",
+     "url": "https://www.policyinnovation.org/insights/fy2027-decisions-earmarks-and-the-state-revolving-funds"
+    },
+    {
+     "name": "Construction Dive, Dec 11, 2026",
+     "url": "https://www.constructiondive.com/news/congress-authorizes-billions-water-infrastructure-bill/877059/"
+    },
+    {
+     "name": "Senate EPW Committee, Jul 2026",
+     "url": "https://www.epw.senate.gov/public/index.cfm/2026/7/epw-committee-passes-bipartisan-water-resources-development-act-of-2026"
+    },
+    {
+     "name": "Circle of Blue, Federal Water Tap, Dec 21, 2026",
+     "url": "https://www.circleofblue.org/newsletter/federal-water-tap-december-21-2026-lame-duck-congress-continues-speed-run-through-consequential-lawmaking/"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "sector": "Capital",
+   "region": "England, UK",
+   "headline": "South East Water's owners hire Macquarie Capital to explore a sale after two failed bond attempts",
+   "text": "Shareholders in South East Water have appointed Macquarie Capital to explore a sale, the Financial Times and The Times reported, Water Magazine said on December 21. The owners, Utilities Trust of Australia with 50% and Desjardins and the NatWest Group Pension Scheme with 25% each, are also reported to be weighing a further £50 million of equity early in 2027. The company dropped a £250 million bond this month after investors would not commit at an indicative cost of about 11%, following a failed attempt in September.",
+   "why": "The FT reported a sale could come at a substantial discount to the company's regulatory asset value, about £2 billion in March. A sale below that value would be a reference point for every owner and lender that marks English water assets.",
+   "sources": [
+    {
+     "name": "Water Magazine, Dec 21, 2026",
+     "url": "https://watermagazine.co.uk/2026/12/21/south-east-water-shareholders-consider-further-50m-investment-as-sale-process-develops"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "South East Water tried to raise £200 million of bonds in September and dropped the plan. In October shareholders committed a further £50 million, bringing their equity support for the 2025 to 2030 period to £250 million; Companies House recorded the share allotment on November 13. A £250 million, five year secured bond, marketed through NatWest at an indicative yield of about 11%, was postponed on December 15 after an investor roadshow, Water Magazine reported."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Ofwat's review of the first year of England's £104 billion investment program found South East Water delivered 54% less output value than targeted, and renewed 16.1 km of water mains against a target of 58.1 km, or 28%, Water Magazine reported on December 16. That was the weakest output shortfall of the four companies Ofwat singled out; Southern Water was 45% short and Thames Water 16%. Against a regulatory value of about £2 billion in March, the further £50 million now under discussion would equal about 2.5%, and the £250 million bond that failed about 12.5%."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "The three owners, Utilities Trust of Australia with half the shares and Desjardins and the NatWest Group Pension Scheme with a quarter each, face either more equity or a sale at a price the FT said could be well below regulatory value. Lenders priced the company at about 11% before walking away. Customers in Kent and Sussex depend on a mains renewal program running far behind plan. Ofwat expects South East Water, with Thames, Southern and Welsh Water, to undergo a formal delivery capability assessment, and the company has committed to a performance improvement plan."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Shareholders may put in the further £50 million early in 2027, The Times reported. Ofwat will check the companies' delivery plans every six months. No bidder, price or timetable for the sale has been disclosed."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Water Magazine, Dec 15, 2026",
+      "url": "https://www.watermagazine.co.uk/2026/12/15/south-east-water-postpones-250m-bond-issue-after-investor-talks/"
+     },
+     {
+      "name": "Water Magazine, Dec 16, 2026",
+      "url": "https://www.watermagazine.co.uk/2026/12/16/ofwat-expects-intervention-at-three-water-companies-over-investment-delays/"
+     },
+     {
+      "name": "Share Talk, citing The Telegraph, Dec 20, 2026",
+      "url": "https://www.share-talk.com/south-east-water-put-up-for-sale-after-failed-250m-fundraise-as-debt-crisis-deepens/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "sector": "Desalination",
+   "region": "Suez and Port Said, Egypt",
+   "headline": "Egypt signs $2 billion of desalination deals with Scatec and Veolia for 1.9 million m³ a day",
+   "text": "Egypt's New Urban Communities Authority signed four memorandums on December 21 with Norway's Scatec, France's Veolia, South Korea's NanoH2O and Arab Contractors for an estimated $2 billion program of renewable powered seawater desalination, Ahram Online reported. Scatec would develop and finance two plants: Ataqa in Suez at 1 million cubic meters a day and Port Said at 900,000. The other agreements cover a local reverse osmosis membrane factory with NanoH2O, a Scatec and Veolia operations company, and construction led by Arab Contractors with Veolia's design.",
+   "why": "The two plants alone would exceed Egypt's existing desalination capacity of 1.42 million cubic meters a day, the figure the Middle East Observer cited from a government presentation. These are memorandums, not contracts; financing, tariffs and power supply are still to be set.",
+   "sources": [
+    {
+     "name": "Ahram Online, Dec 21, 2026",
+     "url": "https://english.ahram.org.eg/NewsContentP/1/586433/Egypt/Egypt-signs-deals-worth--bln-for-renewablepowered-.aspx"
+    },
+    {
+     "name": "The Middle East Observer, Dec 22, 2026",
+     "url": "https://meobserver.news/infrastructure/2026/12/22/egypt-unlocks-2bn-renewable-desalination-push-to-boost-capacity-by-34"
+    },
+    {
+     "name": "Asharq Al-Awsat, Dec 22, 2026",
+     "url": "https://english.aawsat.com/business/5355472-egypt-signs-deals-norway%E2%80%99s-scatec-worth-2-billion-develop-seawater-desalination"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Egypt prequalified 17 consortia for a national desalination program in 2023, and the first tender slipped from December 2025 to January 2026, Enterprise reported in August. The state has moved away from sovereign guarantees toward free land, 20 to 30 year usufruct rights and long term water purchase commitments. On November 25 President Abdel Fattah El-Sisi met the chiefs of Scatec, NanoH2O and Veolia's SIDEM desalination unit; Scatec outlined about $5 billion of Egyptian investment over two years across renewables, storage, desalination and data centers, Ahram Online reported."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "A World Bank report cited by Enterprise sets a path from 1 million cubic meters a day of desalination in 2023 to 8.85 million by 2050, needing about $8.5 billion of capital and more than $800 million a year for operations. The 1.9 million cubic meters a day signed on December 21 would be about a fifth of that 2050 goal. At full output the two plants could make up to 693.5 million cubic meters a year, the Middle East Observer reported."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Scatec carries development and financing for both plants. NanoH2O, the former LG Chem membrane business bought in December 2025 by Glenwood Private Equity and Mubadala, would gain a local factory aimed at Middle East and African markets; more than 95% of its revenue already comes from outside Korea, according to Mubadala. Veolia gains operations work through the joint company and a pilot to recover calcium and magnesium salts from brine. Egypt's state carries the purchase commitments under the new funding model."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Renewable power for the plants must be coordinated with the Ministry of Electricity and Renewable Energy. Enterprise reported that the next public private partnership tender for desalination was expected in December 2026 and would require renewable powered operation. No financial close or construction date has been given for Ataqa or Port Said."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Enterprise, Aug 12, 2026",
+      "url": "https://enterpriseam.com/egypt/hardhats/egypt-swaps-sovereign-guarantees-for-land-and-long-term-contracts-to-fund-desalination/"
+     },
+     {
+      "name": "Ahram Online, Nov 25, 2026",
+      "url": "https://english.ahram.org.eg/News/583371.aspx"
+     },
+     {
+      "name": "Smart Water Magazine, Nov 26, 2026",
+      "url": "https://smartwatermagazine.com/news/smart-water-magazine/egypts-president-el-sisi-urges-scatec-veolia-and-membrane-maker-nanoh2o-to-localise-desalination-supply"
+     }
+    ]
+   }
+  },
+  {
+   "id": "caldwell",
+   "sector": "Technology",
+   "region": "Texas, US",
+   "headline": "Four data centers in a dry Texas county report 135,600 gallons a day on site; their power could need 25 million",
+   "text": "Four campuses planned in Caldwell County, southeast of Austin, report combined on site water use of about 135,600 gallons a day, roughly 8% of Lockhart's average daily demand, because most plan closed loop cooling, The Texas Tribune reported on December 21. Using the Houston Advanced Research Center's calculator, the Tribune estimated that the grid power they would draw could take about 25 million gallons a day at generating plants, about three times the county's projected 2030 demand. The largest, Tract's 3,000 acre campus near Uhland, is planned at more than 4 gigawatts.",
+   "why": "Closed loop cooling moves the water question to power plants and grid planning. Governor elect Gina Hinojosa has pledged a moratorium on new approvals pending legislation, and Senate Bill 338 would require data centers to estimate water needs before grid connection; the session opens in January.",
+   "sources": [
+    {
+     "name": "Inside Climate News and The Texas Tribune, Dec 21, 2026",
+     "url": "https://insideclimatenews.org/news/21122026/data-centers-are-coming-to-a-drought-prone-texas-county-how-much-water-will-they-need/"
+    },
+    {
+     "name": "The Texas Tribune, Dec 17, 2026",
+     "url": "https://www.texastribune.org/2026/12/17/texas-data-center-water-use-power-closed-loop-cooling-caldwell/"
+    }
+   ]
+  },
+  {
+   "id": "denver",
+   "sector": "Utilities",
+   "region": "Colorado, US",
+   "headline": "Denver Water's storage sits at 65% against an 88% average, and Dillon could fall to about 50% by March",
+   "text": "Dillon Reservoir, a key part of Denver Water's system, was 56% full in mid December against a typical 93% and 78% a year earlier, KUNC reported on December 19. The utility's combined storage was 65% on December 14 against a historical average of 88%, and snowpack around Dillon was 63% of average. Denver Water skipped its voluntary drought watch this year and went straight to Stage 1 outdoor restrictions, which remain in place.",
+   "why": "A Denver Water manager said a full refill would need 130% to 150% of normal snowpack, which has never been seen, and called recovery next year a really low likelihood. That points to a second constrained year for one of the West's largest municipal utilities.",
+   "sources": [
+    {
+     "name": "KUNC, Dec 19, 2026",
+     "url": "https://www.kunc.org/news/2026-12-19/dillon-reservoir-is-just-56-full-denver-water-says-it-could-take-years-for-its-water-system-to-recover"
+    }
+   ]
+  },
+  {
+   "id": "gss",
+   "sector": "Regulation",
+   "region": "England, UK",
+   "headline": "From December 23, English water companies owe at least £150 automatically if they skip new arrears steps",
+   "text": "Ofwat updated its Guaranteed Standards Scheme guidance ahead of rule changes that take effect in England on December 23, Water Magazine reported on December 21. Before reporting a household to a credit reference agency or suing over arrears, a company must send an Outstanding Charges Notice giving at least 30 days to respond; failing that triggers an automatic payment of at least £150. Missing a meter reading for 13 months without reasonable excuse now costs £40 for a first failure and £80 for later ones, and smart meter readings count.",
+   "why": "The changes put a direct price on collection and metering failures at companies already under pressure on service and finance. Wales is not covered; the Welsh Government is pursuing its own changes.",
+   "sources": [
+    {
+     "name": "Water Magazine, Dec 21, 2026",
+     "url": "https://www.watermagazine.co.uk/2026/12/21/ofwat-updates-guaranteed-standards-guidance-ahead-of-december-changes/"
+    }
+   ]
+  }
+ ],
+ "spotlight": {
+  "company": {
+   "week_of": "Week of December 21",
+   "name": "Acwa Power",
+   "headline": "Acwa Power runs 6.9 million cubic meters a day of desalination and keeps adding Gulf water plants",
+   "figs": [
+    {
+     "v": "9.7M m³/day",
+     "l": "Desalination portfolio, Sep 30"
+    },
+    {
+     "v": "SAR 1.29B",
+     "l": "Nine month net profit, up 0.6%"
+    }
+   ],
+   "body": "Saudi listed Acwa Power develops and runs power, desalination and green hydrogen plants, with 112 assets in 16 countries at the end of September. Its desalination portfolio reached 9.7 million cubic meters a day, 6.9 million of it operating and 2 million under construction, after adding about 1.2 million in nine months, including the 600,000 cubic meter Rabigh 4 plant in March. Third quarter net profit rose 71% to SAR 635 million, while nine month profit was flat at SAR 1.29 billion and adjusted profit fell 16%. On December 20 it closed $500 million of 28 year debt for the 410,000 cubic meter Hamriyah plant in Sharjah, built with Sewa and Itochu, and it has signed to add about 273,000 cubic meters a day at Hassyan in Dubai.",
+   "sources": [
+    {
+     "name": "Saudi Gulf Projects, Nov 6, 2026",
+     "url": "https://www.saudigulfprojects.com/2026/11/acwa-q3-2026-results-net-profit-71-percent-169-million/"
+    },
+    {
+     "name": "The National, Dec 20, 2026",
+     "url": "https://thenationalnews.com/business/energy/2026/12/20/financing-complete-for-500m-seawater-desalination-plant-in-sharjah"
+    },
+    {
+     "name": "IntelliNews, Dec 20, 2026",
+     "url": "https://intellinews.com/saudi-arabias-acwa-power-closes-500mn-financing-for-sharjah-desalination-plant"
+    }
+   ]
+  },
+  "leader": {
+   "week_of": "Week of December 14",
+   "name": "Chris Weston",
+   "role": "Chief executive, Thames Water",
+   "figs": [
+    {
+     "v": "£19.8bn",
+     "l": "Net debt at September 30"
+    },
+    {
+     "v": "March 2028",
+     "l": "New date for some senior debt, if a court agrees"
+    }
+   ],
+   "body": "Weston became chief executive of Thames Water in January 2024 after running Aggreko, the power rental group taken private in 2021, and holding several Centrica roles, including managing director of British Gas Services and head of Direct Energy in North America. He served in the Royal Artillery and holds a PhD and an MBA from Imperial College London. His task is running the London utility while creditors and regulators decide who will own it. Net debt rose to £19.8 billion at September 30 from £18.5 billion in March, and half year profit before tax fell to £156 million from £414 million even as capital investment rose 21% to £1.52 billion. On December 11 enough creditors signed an interim deal to push some senior debt maturities to March 2028, with creditor meetings on December 17 and a court hearing on January 13. Separately, the board has recommended to Ofwat a London & Valley Water consortium plan that writes off 40% of Class A debt and adds £3.5 billion of equity; Ofwat has not decided.",
+   "sources": [
+    {
+     "name": "Thames Water, executive team",
+     "url": "https://www.thameswater.co.uk/about-us/governance/meet-our-executive-team/chris-weston"
+    },
+    {
+     "name": "Smart Water Magazine, Dec 9, 2026",
+     "url": "https://smartwatermagazine.com/news/newsroom/thames-waters-net-debt-rises-to-19-8bn-as-half-year-profit-falls"
+    },
+    {
+     "name": "Water Magazine, Dec 14, 2026",
+     "url": "https://www.watermagazine.co.uk/2026/12/14/thames-water-secures-creditor-support-for-interim-debt-restructuring/"
+    },
+    {
+     "name": "Water Magazine, Dec 1, 2026",
+     "url": "https://www.watermagazine.co.uk/2026/12/01/thames-water-board-backs-10bn-lvw-rescue-and-recapitalisation-proposal/"
+    }
+   ]
+  },
+  "supplier": {
+   "week_of": "Week of December 14",
+   "name": "Kurita Water Industries",
+   "kicker": "Ultrapure water systems, treatment chemicals and services",
+   "headline": "Kurita's chip water orders nearly doubled, but one US project is eating its profit",
+   "figs": [
+    {
+     "v": "¥359.6B",
+     "l": "First half orders, up 81.8%"
+    },
+    {
+     "v": "74%",
+     "l": "Fall in first half business profit"
+    }
+   ],
+   "body": [
+    "Kurita Water Industries, founded in 1949 and listed in Tokyo, sells water treatment chemicals, ultrapure water systems, wastewater treatment, maintenance and long term water supply, with electronics makers its biggest customers. Chip plants use ultrapure water to rinse wafers, and the recurring service revenue that follows a plant build is central to the model.",
+    "The chip build out shows in orders. In the six months to September 30, orders rose 81.8% to ¥359.6 billion, and electronics orders nearly tripled to about ¥231.3 billion on large facility orders in Japan, East Asia and the US. Revenue rose 9.3% to ¥206.9 billion. In June Kurita formed Kurita Membrane India with Membrane Group India, holding 51%, to serve India's chip and electronics plants.",
+    "Delivery is the problem. A large US water treatment project for an electronics customer ran into US design certification, changed customer specifications, design delays and the redesign and remanufacturing of equipment modules. Kurita booked ¥8.8 billion of construction loss provisions and a ¥1.6 billion impairment at Kurita America, and business profit fell 74% to ¥6.3 billion. Its full year forecast of ¥455 billion of sales and ¥40 billion of business profit implies about ¥33.7 billion in the second half."
+   ],
+   "why": "Kurita's order book is a read on fab construction, and its US losses show what building to American standards can cost. Fab owners and rivals bidding US ultrapure water jobs should watch whether the second half delivers.",
+   "sources": [
+    {
+     "name": "Kurita first half results via FilingReader, Nov 5, 2026",
+     "url": "https://filingreader.com/news-wire/tokyo/2026-11-05/kurita-posts-lower-profit-on-us-project-costs"
+    },
+    {
+     "name": "Japan Corporate Brief, Nov 8, 2026",
+     "url": "https://japancorporatebrief.substack.com/p/kurita-water-industries-orders-surge"
+    },
+    {
+     "name": "WaterTech Online, Jun 30, 2026",
+     "url": "https://www.watertechonline.com/industry/news/55387680/kurita-forms-joint-venture-to-expand-semiconductor-water-treatment-business-in-india"
+    }
+   ]
+  },
+  "innovation": {
+   "week_of": "Week of December 14",
+   "name": "Swansea University",
+   "headline": "Swansea's chemical free plasma treatment gets UK funding to move from pilot to market",
+   "figs": [
+    {
+     "v": "£200,000+",
+     "l": "UKRI proof of concept funding"
+    },
+    {
+     "v": "0",
+     "l": "Chemicals added to treat the water"
+    }
+   ],
+   "body": "Professor Chedly Tizaoui's team in Swansea University's chemical engineering department has built a patent pending treatment system around an enhanced non thermal plasma. The plasma creates reactive species that break down pollutants without any added chemicals, and a new reactor design raises how many of those species form and how well they move into the water, which improves treatment while cutting energy use. It also disinfects, which supports reuse of treated water. Targets include pharmaceuticals, pesticides, textile dyes, natural organic matter and PFAS. Pilot scale trials are complete. More than £200,000 of UK Research and Innovation proof of concept money, announced December 4, pays for demonstration under real operating conditions and work with water companies, technology developers and investors. No commercial partner has been named yet, and the university has not published removal rates.",
+   "sources": [
+    {
+     "name": "Swansea University, Dec 4, 2026",
+     "url": "https://www.swansea.ac.uk/press-office/news-events/news/2026/12/ukri-funding-to-boost-commercialisation-of-next-generation-water-treatment-technology.php"
+    }
+   ]
+  },
+  "investor": {
+   "week_of": "Week of December 14",
+   "name": "CPP Investments",
+   "headline": "Canada's pension fund is the largest owner of Anglian Water, and has told regulators the returns are too thin",
+   "figs": [
+    {
+     "v": "32.9%",
+     "l": "Stake in Anglian Water Group"
+    },
+    {
+     "v": "C$866.2B",
+     "l": "Net assets, Sep 30, 2026"
+    }
+   ],
+   "body": "CPP Investments manages the Canada Pension Plan fund, which had net assets of C$866.2 billion at September 30 after a 0.5% loss in its fiscal second quarter. It has been the largest shareholder in Anglian Water since 2006 and holds 32.9% of the group, alongside IFM, the Abu Dhabi Investment Authority, Ontario Teachers' and a Dalmore and GLIL vehicle. In April 2025 its head of infrastructure, James Bryce, told the Competition and Markets Authority that Anglian's 2025 to 2030 settlement fell some way short of an attractive investment proposition: the allowed return on regulated equity was 5.10% nominal, existing investors were forgoing £1.5 billion of dividends, and Anglian had to raise £306 million of new equity. CPP said its continued support depended on returns. England's December 17 plan adds hard debt limits and payout curbs to that calculation.",
+   "sources": [
+    {
+     "name": "Anglian Water Group, ownership page",
+     "url": "https://www.anglianwatergroup.co.uk/about-us"
+    },
+    {
+     "name": "CPP Investments letter to the CMA, Apr 22, 2025",
+     "url": "https://assets.publishing.service.gov.uk/media/681317c40a8696a367e727d5/CPP_Investment.pdf"
+    },
+    {
+     "name": "The Canadian Press via CP24, Nov 10, 2026",
+     "url": "https://www.cp24.com/news/money/2026/11/10/cpp-investments-posts-05-loss-for-q2-weighed-down-by-fixed-income-losses/"
+    }
+   ]
+  }
+ },
+ "capital": {
+  "intro": "Egypt signed four memorandums on December 21 for an estimated $2 billion of renewable powered desalination with Scatec, Veolia, NanoH2O and Arab Contractors. In England, South East Water's owners hired Macquarie Capital to explore a sale after two bond attempts failed.",
+  "intro_source": {
+   "name": "Ahram Online, Dec 21, 2026",
+   "url": "https://english.ahram.org.eg/NewsContentP/1/586433/Egypt/Egypt-signs-deals-worth--bln-for-renewablepowered-.aspx"
+  },
+  "deals": [
+   {
+    "date": "Dec 21, 2026",
+    "deal": "Four memorandums for renewable powered seawater desalination at Ataqa (1 million m³ a day) and Port Said (900,000), a local membrane factory and an O&M venture",
+    "who": "Scatec, Veolia, NanoH2O, Arab Contractors; Egypt's NUCA",
+    "value": "About $2B (estimated, MoU stage)",
+    "source": {
+     "name": "Ahram Online",
+     "url": "https://english.ahram.org.eg/NewsContentP/1/586433/Egypt/Egypt-signs-deals-worth--bln-for-renewablepowered-.aspx"
+    }
+   },
+   {
+    "date": "Dec 20, 2026",
+    "deal": "Financial close on debt for the Hamriyah seawater desalination plant, 410,000 m³ a day, Sharjah's first independent water project",
+    "who": "Acwa Power, Sewa, Itochu; ten lenders including Saudi Exim and Standard Chartered",
+    "value": "$500M of 28 year debt",
+    "source": {
+     "name": "The National",
+     "url": "https://thenationalnews.com/business/energy/2026/12/20/financing-complete-for-500m-seawater-desalination-plant-in-sharjah"
+    }
+   },
+   {
+    "date": "Dec 18, 2026",
+    "deal": "Eight year contract to modernize and run the Lys drinking water plant, 100,000 m³ a day, for nearly 900,000 people in northern France",
+    "who": "Veolia; SMAEL (Lys water supply syndicate)",
+    "value": "€120M (nearly €60M of investment)",
+    "source": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/doc/veolia-and-smael-strengthen-water-security-for-people-in-the-hauts-de-france-region-with-cutting-edge-technologies-0001"
+    }
+   },
+   {
+    "date": "Dec 17, 2026",
+    "deal": "Concessional loan for 1,790 km of water mains and 65,000 metered connections in eight Bangladeshi towns",
+    "who": "Asian Development Bank; Government of Bangladesh",
+    "value": "$150M",
+    "source": {
+     "name": "The Business Standard",
+     "url": "https://www.tbsnews.net/economy/adb-bangladesh-sign-795m-loans-improve-education-agriculture-water-and-rail-services-1635836"
+    }
+   },
+   {
+    "date": "Dec 17, 2026",
+    "deal": "Purchase of FCC's 51% of Aqualia, Spanish water operator serving about 45 million people in 19 countries",
+    "who": "IFM Investors fund (already owns 49%); seller FCC Group",
+    "value": "€2.9B (values Aqualia at about €5.7B)",
+    "source": {
+     "name": "IFM Investors",
+     "url": "https://www.ifminvestors.com/news-and-insights/media-centre/ifm-investors-announces-the-acquisition-of-fccs-51-stake-in-aqualia-for-2.9-billion-securing-full-ownership-for-an-ifm-managed-fund"
+    }
+   },
+   {
+    "date": "Dec 17, 2026",
+    "deal": "Purchase of Alpha Plus, Sheffield maker of stainless steel pipework for water treatment plants",
+    "who": "Uniwater Group (third UK acquisition)",
+    "value": "Undisclosed",
+    "source": {
+     "name": "Water Magazine",
+     "url": "https://www.watermagazine.co.uk/2026/12/17/uniwater-makes-third-uk-acquisition-with-sheffield-based-alpha-plus/"
+    }
+   },
+   {
+    "date": "Dec 16, 2026",
+    "deal": "25 year BOOT agreements for the Hadda and Arana sewage treatment plants, 350,000 m³ a day with 79 km of reuse pipelines",
+    "who": "SHARAKAT; Metito led and Miahona led consortia",
+    "value": "SAR 2.2B (about $587M)",
+    "source": {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/sharakat/sharakat-signs-agreements-for-hadda-and-arana-independent-sewage-treatment-plants-with-a-combined-capacity-of-350000-m3-day"
+    }
+   },
+   {
+    "date": "Dec 16, 2026",
+    "deal": "AAA rated 30 year bond sale for sewer and water main renewal, lead and copper work and smart meters",
+    "who": "WSSC Water, Maryland; Bank of America won the bonds",
+    "value": "$385.7M at 4.66%",
+    "source": {
+     "name": "WSSC Water",
+     "url": "https://www.wsscwater.com/news/2026/december/wssc-water-earns-aaa-bond-rating-26th-consecutive-sale-totaling-3857-million"
+    }
+   }
+  ],
+  "firm": {
+   "name": "IFM Investors",
+   "type": "Infrastructure manager founded by not for profit pension funds",
+   "base": "Australia, with 18 offices worldwide",
+   "headline": "IFM spent eight years as Aqualia's minority partner; now it is buying the rest for €2.9 billion",
+   "figs": [
+    {
+     "v": "€181.37B",
+     "l": "Assets under management, Sep 30, 2026"
+    },
+    {
+     "v": "19.8%",
+     "l": "IFM fund's stake in Anglian Water Group"
+    }
+   ],
+   "body": "IFM Investors was set up by Australian not for profit pension funds and manages €181.37 billion for more than 900 institutional investors from 18 offices in Australia, Europe, North America and Asia. Water has been part of its infrastructure book for two decades: it backed Wyuna Water in Australia in 2003 and Anglian Water in England in 2006, where an IFM advised fund holds 19.8% today. In 2018 it paid €1,024 million for 49% of FCC's water arm, Aqualia, its first continental European water deal. On December 17 an IFM fund agreed to buy FCC's remaining 51% for €2.9 billion, valuing Aqualia at about €5.7 billion, with closing expected in the first half of 2027. IFM funds hold more than €19 billion of investments headquartered in Spain, including Naturgy and Aleatica.",
+   "sources": [
+    {
+     "name": "IFM Investors news release, Dec 17, 2026",
+     "url": "https://www.ifminvestors.com/news-and-insights/media-centre/ifm-investors-announces-the-acquisition-of-fccs-51-stake-in-aqualia-for-2.9-billion-securing-full-ownership-for-an-ifm-managed-fund"
+    },
+    {
+     "name": "IFM Investors news release, Mar 19, 2018",
+     "url": "https://www.ifminvestors.com/news-and-insights/media-centre/ifm-investors-to-invest-in-fcc-aqualia-with-49-stake/"
+    },
+    {
+     "name": "Anglian Water Group, ownership page",
+     "url": "https://www.anglianwatergroup.co.uk/about-us"
+    },
+    {
+     "name": "IFM Investors letter to the CMA, Jan 17, 2021",
+     "url": "https://assets.publishing.service.gov.uk/media/60095247e90e073ecaca4825/IFM_Investors.pdf"
+    }
+   ]
+  }
+ },
+ "watchlist": [
+  {
+   "ticker": "XYL",
+   "name": "Xylem",
+   "seg": "Pumps, treatment, metering",
+   "note": "Air Selangor adds its acoustic leak sensors"
+  },
+  {
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "seg": "Treatment chemistry",
+   "note": "High-Tech water for fabs and data centers"
+  },
+  {
+   "ticker": "VIE (Paris)",
+   "name": "Veolia",
+   "seg": "Utilities and water technology",
+   "note": "Egypt desalination MoUs with Scatec, Dec 21"
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto",
+   "seg": "Water quality and testing",
+   "note": "Dividend up 15% to $0.15 a quarter"
+  },
+  {
+   "ticker": "AWK",
+   "name": "American Water Works",
+   "seg": "Regulated utility",
+   "note": "New Jersey approves Essential merger Dec 16"
+  },
+  {
+   "ticker": "WTRG",
+   "name": "Essential Utilities",
+   "seg": "Regulated utility",
+   "note": "Merger: PA, NC and TX approvals still pending"
+  },
+  {
+   "ticker": "HTO",
+   "name": "H2O America",
+   "seg": "Regulated utility",
+   "note": "Texas expansion through Quadvest"
+  },
+  {
+   "ticker": "CWT",
+   "name": "Watermark Utilities",
+   "seg": "Regulated utility",
+   "note": "Closed Nexus Nevada and Oregon systems Dec 1"
+  },
+  {
+   "ticker": "PNR",
+   "name": "Pentair",
+   "seg": "Residential and commercial",
+   "note": "Pool and water treatment"
+  },
+  {
+   "ticker": "WTS",
+   "name": "Watts Water",
+   "seg": "Building water systems",
+   "note": "Flow control inside buildings"
+  },
+  {
+   "ticker": "BMI",
+   "name": "Badger Meter",
+   "seg": "Smart metering",
+   "note": "Utility metering and software"
+  },
+  {
+   "ticker": "MWA",
+   "name": "Mueller Water Products",
+   "seg": "Valves, hydrants, pipe",
+   "note": "Aging network replacement"
+  },
+  {
+   "ticker": "ERII",
+   "name": "Energy Recovery",
+   "seg": "Desalination energy recovery",
+   "note": "Saudi plant due 2027; backlog over $60M"
+  },
+  {
+   "ticker": "6370 (Tokyo)",
+   "name": "Kurita Water",
+   "seg": "Chemistry and services",
+   "note": "H1 orders up 82%; US chip project losses"
+  },
+  {
+   "ticker": "PHO, CGW, FIW",
+   "name": "Water ETFs",
+   "seg": "Funds",
+   "note": "PHO up 4.8% in November as the S&P 500 fell 3%"
+  }
+ ],
+ "atlas": {
+  "stress": {
+   "title": "A quarter of humanity lives in extremely water stressed countries",
+   "intro": "Twenty five countries, home to one quarter of the world's population, use more than 80% of their renewable water supply every year. Even a short drought puts them at risk of running out.",
+   "regions": [
+    {
+     "name": "Middle East and North Africa",
+     "pct": 83,
+     "note": "Rises to 100% by 2050"
+    },
+    {
+     "name": "South Asia",
+     "pct": 74,
+     "note": "India carries most of the exposure"
+    }
+   ],
+   "regions_label": "Share of population exposed to extremely high water stress",
+   "facts": [
+    {
+     "v": "4 billion",
+     "l": "People facing high water stress at least one month a year"
+    },
+    {
+     "v": "$70T",
+     "l": "GDP exposed to high water stress by 2050, 31% of the world total"
+    },
+    {
+     "v": "60%",
+     "l": "Irrigated agriculture facing extremely high water stress"
+    }
+   ],
+   "hotspots": "Most stressed: Bahrain, Cyprus, Kuwait, Lebanon, Oman and Qatar. India, Mexico, Egypt and Turkey hold over half of the GDP exposed by 2050.",
+   "sources": [
+    {
+     "name": "WRI Aqueduct",
+     "url": "https://www.wri.org/insights/highest-water-stressed-countries"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/world-resources-institute-wri/25-countries-housing-one-quarter-population-face-extremely-high"
+    }
+   ]
+  },
+  "demand": {
+   "title": "Demand keeps climbing as the world adds two billion people",
+   "intro": "Global water demand has more than doubled since 1960 and has grown by just under 1% a year since the 1980s. The UN expects the population to rise from 8.2 billion in 2024 to a peak of about 10.3 billion in the mid 2080s.",
+   "pop": [
+    {
+     "y": "2024",
+     "v": 8.2
+    },
+    {
+     "y": "Mid 2080s peak",
+     "v": 10.3
+    },
+    {
+     "y": "2100",
+     "v": 10.2
+    }
+   ],
+   "facts": [
+    {
+     "v": "+20 to 25%",
+     "l": "Global water demand growth by 2050"
+    },
+    {
+     "v": "+163%",
+     "l": "Sub-Saharan Africa demand growth by 2050"
+    },
+    {
+     "v": "40%",
+     "l": "Shortfall of freshwater supply against demand by 2030 under current trends"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UN World Population Prospects 2024",
+     "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "World Economic Forum",
+     "url": "https://www.weforum.org/stories/2023/08/countries-extremely-high-water-stress/"
+    },
+    {
+     "name": "UN concept paper citing UN WWDR 2024",
+     "url": "https://sdgs.un.org/sites/default/files/2026-09/26-01371%20ATT%20Concept%20Paper%20UNWC_IDB.pdf"
+    },
+    {
+     "name": "Global Commission on the Economics of Water via WEF",
+     "url": "https://www.weforum.org/stories/2023/03/global-freshwater-demand-will-exceed-supply-40-by-2030-experts-warn/"
+    }
+   ]
+  },
+  "infra": {
+   "title": "The pipes are the biggest bill",
+   "items": [
+    {
+     "v": "$625B",
+     "l": "US drinking water needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's 7th DWINSA",
+      "url": "https://www.pew.org/en/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "$630.1B",
+     "l": "US wastewater and stormwater needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's Clean Watersheds Needs Survey",
+      "url": "https://www.pew.org/pl/research-and-analysis/articles/2024/09/05/water-system-upgrades-could-require-more-than-$1-trillion-over-next-20-years"
+     }
+    },
+    {
+     "v": "9.2M",
+     "l": "Lead service lines still in US systems",
+     "s": {
+      "name": "Pew",
+      "url": "https://www.pew.org/ru/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "324B m³",
+     "l": "Freshwater the world loses every year, enough for 280 million people",
+     "s": {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/11/04/world-annual-fresh-water-losses-could-supply-280-million-people"
+     }
+    }
+   ],
+   "note": "Distribution and transmission pipe is the largest single piece of the US drinking water need."
+  },
+  "sectors": [
+   {
+    "name": "Data centers",
+    "fig": "Up to 12%",
+    "l": "Share of US electricity data centers could use by 2028",
+    "line": "Direct cooling water was about 17 billion gallons in 2023; the water behind their power is about 12 times larger.",
+    "s": {
+     "name": "Lawrence Berkeley National Laboratory via Latitude Media",
+     "url": "https://www.latitudemedia.com/news/data-centers-hidden-water-footprint-is-linked-to-the-grid/"
+    }
+   },
+   {
+    "name": "Semiconductors",
+    "fig": "+63%",
+    "l": "Ecolab High-Tech organic growth, Q3",
+    "line": "Ultrapure water and water circularity are now strategic inputs for every new fab.",
+    "s": {
+     "name": "Quartr",
+     "url": "https://quartr.com/events/ecolab-ecl-q3-2026_3eHQ1294"
+    }
+   },
+   {
+    "name": "PFAS destruction",
+    "fig": "$2.65B",
+    "l": "Projected PFAS treatment market by 2030",
+    "line": "The market moves from capturing PFAS to destroying them, led by UV, plasma and supercritical oxidation.",
+    "s": {
+     "name": "Cleantech Group",
+     "url": "https://cleantech.com/release/pfas-destruction-technologies-see-surge-in-innovation-and-investment/"
+    }
+   },
+   {
+    "name": "Desalination and reuse",
+    "fig": "+40%",
+    "l": "Growth in global desalination capacity, 2020 to 2025",
+    "line": "Seawater and reuse now supply cities from the Gulf to Baja California.",
+    "s": {
+     "name": "Aquatech, citing IDRA",
+     "url": "https://www.aquatechtrade.com/news/desalination/energy-efficient-desalination-continues-to-drive-water-security-strategies"
+    }
+   }
+  ],
+  "security": [
+   {
+    "headline": "The UN says the world has entered water bankruptcy",
+    "text": "A UN University report in January argued that groundwater depletion, overallocation and pollution have pushed many basins past the point of recovery, and that \"crisis\" no longer describes it.",
+    "s": {
+     "name": "UN University",
+     "url": "https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy"
+    }
+   },
+   {
+    "headline": "The US and Mexico set Colorado River rules for 2027 and 2028",
+    "text": "The two countries signed a formal agreement in September on new operating guidelines for the river that supplies seven US states and northern Mexico.",
+    "s": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/hub/bucket/HomeLatestHeadlines?page=10"
+    }
+   },
+   {
+    "headline": "The Gulf runs on desalination",
+    "text": "The Middle East and North Africa host over 40% of global desalination capacity, and the Gulf Cooperation Council countries alone hold 33%.",
+    "s": {
+     "name": "IEA",
+     "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination"
+    }
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 8 to 11",
+   "year": "2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Houston Marriott Sugar Land, Texas",
+   "url": "https://producedwatersociety.com/annual-events/",
+   "pws": true,
+   "start": "2027-02-08"
+  },
+  {
+   "when": "Mar 9 to 12",
+   "year": "2027",
+   "name": "Aquatech Amsterdam",
+   "where": "RAI Amsterdam, Netherlands",
+   "url": "https://www.aquatechtrade.com/amsterdam"
+  },
+  {
+   "when": "Mar 22",
+   "year": "2027",
+   "name": "World Water Day",
+   "where": "Worldwide",
+   "url": "https://www.unwater.org/"
+  },
+  {
+   "when": "Apr 6 to 8",
+   "year": "2027",
+   "name": "IWA Global Utilities Summit",
+   "where": "Hong Kong",
+   "url": "https://www.iwa-network.org/events/iwa-global-utilities-summit"
+  },
+  {
+   "when": "Apr 11 to 15",
+   "year": "2027",
+   "name": "Produced Water Society, Middle East Edition",
+   "where": "Ad'darah, Dammam, Saudi Arabia",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Apr 19 to 21",
+   "year": "2027",
+   "name": "Produced Water Society 4th Annual African Conference",
+   "where": "Eko Hotel, Lagos, Nigeria",
+   "url": "https://producedwatersociety.com/4th-annual-african-conference/",
+   "pws": true
+  },
+  {
+   "when": "May 24 to 26",
+   "year": "2027",
+   "name": "Global Water Summit",
+   "where": "Prague Hilton Atrium, Czech Republic",
+   "url": "https://www.watermeetsmoney.com/venue"
+  },
+  {
+   "when": "Jun 1 to 2",
+   "year": "2027",
+   "name": "Produced Water Society, UK Edition",
+   "where": "Ardoe House Hotel and Spa, Aberdeen, Scotland",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Jun 13 to 16",
+   "year": "2027",
+   "name": "AWWA ACE27",
+   "where": "San Diego Convention Center, California",
+   "url": "https://ace.awwa.org/"
+  },
+  {
+   "when": "Aug 3 to 5",
+   "year": "2027",
+   "name": "Produced Water Society, Permian Basin",
+   "where": "Bush Convention Center, Midland, Texas",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late August",
+   "year": "2027",
+   "name": "World Water Week",
+   "where": "Stockholm; theme: water for human and planetary health",
+   "url": "https://siwi.org/news/world-water-week-2026-what-five-days-in-stockholm-told-us-about-the-future-of-water"
+  },
+  {
+   "when": "Sep 16 to 17",
+   "year": "2027",
+   "name": "Produced Water Society, Argentina Edition",
+   "where": "Neuquén and Buenos Aires, Argentina",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Sep 25 to 29",
+   "year": "2027",
+   "name": "WEFTEC, WEF centennial",
+   "where": "McCormick Place, Chicago",
+   "url": "https://www.weftec.org"
+  },
+  {
+   "when": "Oct 4 to 8",
+   "year": "2027",
+   "name": "IWRA XX World Water Congress",
+   "where": "Istanbul, Türkiye",
+   "url": "https://www.iwra.org/iwra-xx-world-water-congress-2027"
+  },
+  {
+   "when": "November",
+   "year": "2027",
+   "name": "Produced Water Society, Asia Edition",
+   "where": "Host country and venue to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late Nov or Dec",
+   "year": "2027",
+   "name": "Produced Water Society, UAE Edition",
+   "where": "City, venue and dates to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the wire",
+  "format": "number",
+  "headline": "Congress sends $30.5B water loan fund bill to president",
+  "stat": {
+   "value": "$30.5B",
+   "label": "Four years of authority for the clean water and drinking water state loan funds, passed by the Senate on December 19."
+  },
+  "points": [
+   "Clean water fund: $3.5B a year",
+   "Drinking water: $4.5B by 2030",
+   "Senate vote: unanimous consent"
+  ],
+  "watch": "The signature, then fiscal 2027 appropriations.",
+  "caption": "Utilities that borrow from state loan funds get $30.5 billion of federal authority through 2030 once the president signs. The Senate passed the water bill by unanimous consent on December 19, after a 416 to 4 House vote.\n\nAn authorization is a ceiling; appropriators set the cash, and in fiscal 2026 earmarks took about 55% of the clean water fund and 65% of the drinking water fund, EPIC found.\n\nFull edition: watercapitalwire.com\n\n#Water #Infrastructure #WaterUtilities #DrinkingWater #WRDA"
+ },
+ "social_slots": {
+  "afternoon": {
+   "kicker": "Afternoon: the capital",
+   "format": "question",
+   "headline": "South East Water's owners explore a sale",
+   "question": {
+    "ask": "A water company can't borrow at 11%. What should come first?",
+    "a": "Sell it, even below asset value",
+    "b": "Owners inject more equity first",
+    "fact": "South East Water hired Macquarie Capital after two bond attempts failed."
+   },
+   "points": [
+    "Bond pulled at about 11%",
+    "Owners weigh another £50M",
+    "Regulatory value about £2B"
+   ],
+   "watch": "Bidders, and whether owners add £50M in early 2027.",
+   "caption": "A UK water company that could not borrow at about 11% may now be sold below its £2 billion regulatory value. Water Magazine, citing the FT and The Times, reported South East Water's owners hired Macquarie Capital.\n\nTwo bond attempts failed this year, and the owners are weighing another £50 million of equity. General information, not investment advice.\n\nIn today's edition: watercapitalwire.com\n\n#Water #UKWater #Infrastructure #Ofwat #PrivateCapital\n\nA water company can't borrow at 11%. What should come first? A or B?"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "versus",
+   "headline": "Egypt signs $2B for 1.9M m³ a day of desalination",
+   "versus": {
+    "title": "Egypt desalination capacity, m³ a day",
+    "a": {
+     "label": "In operation today",
+     "value": "1.42M",
+     "n": 1.42
+    },
+    "b": {
+     "label": "Planned, signed Dec 21",
+     "value": "1.9M",
+     "n": 1.9
+    },
+    "note": "Scatec would build Ataqa and Port Said on renewable power, with Veolia, NanoH2O and Arab Contractors."
+   },
+   "points": [
+    "Ataqa 1M, Port Said 900k m³/day",
+    "Local membrane factory planned",
+    "Scatec and Veolia O&M venture"
+   ],
+   "watch": "Financing and tariffs for the two plants.",
+   "caption": "Egypt could add 1.9 million cubic meters a day of seawater desalination, more than the 1.42 million it runs today, under $2 billion of deals signed December 21. Ahram Online reported the four memorandums with Scatec, Veolia, NanoH2O and Arab Contractors.\n\nScatec would develop Ataqa and Port Said on renewable power, and a local reverse osmosis membrane factory is planned. These are memorandums; financing and tariffs come next.\n\nMore: watercapitalwire.com\n\n#Water #Desalination #Egypt #MiddleEast #Infrastructure"
+  }
+ },
+ "place": {
+  "week_of": "Week of December 21",
+  "name": "Pont du Gard",
+  "location": "Vers Pont du Gard, near Nîmes, France",
+  "art": "pont-du-gard.svg",
+  "art_alt": "Illustration of the Pont du Gard: three tiers of honey colored stone arches spanning a blue river between green hills under a clear sky, with a small sailboat",
+  "headline": "The Roman bridge that carried a city's water 50 km by gravity",
+  "body": [
+   "The Pont du Gard is the bridge section of a Roman aqueduct built around 50 AD that ran about 50 km from a spring near Uzès to Nîmes. Its three tiers of arches rise 48.77 meters above the Gardon river, with six arches on the lowest level, eleven on the second and originally 47 on the top, and its largest arch spans 25 meters. Nearly 1,000 men built it in about five years, the site operator says.",
+   "The aqueduct fell an average of only 25 centimeters per kilometer and carried 30,000 to 40,000 cubic meters of water a day by gravity alone. It supplied Nîmes for five centuries. The stone came from the Estel quarry 600 meters downstream, and the bridge weighs about 50,000 tonnes."
+  ],
+  "facts": [
+   {
+    "v": "48.77 m",
+    "l": "Height above the Gardon"
+   },
+   {
+    "v": "25 cm/km",
+    "l": "Average fall of the aqueduct"
+   },
+   {
+    "v": "30,000 to 40,000 m³",
+    "l": "Water carried a day"
+   }
+  ],
+  "visit": "The site is open every day from 8 a.m. to midnight; parking is €9 a car. From November to February the museum and cinema close and the ticket office runs 9 a.m. to 5 p.m. Shuttle buses run from Nîmes and Avignon.",
+  "why": "A gravity line with a fall this shallow served a city for five centuries; modern utilities still design long transfers around the same rule of keeping pumping to a minimum.",
+  "sources": [
+   {
+    "name": "Pont du Gard site, The monument",
+    "url": "https://pontdugard.fr/en/discover/monument"
+   },
+   {
+    "name": "Pont du Gard site, Practical information",
+    "url": "https://pontdugard.fr/en/getting-here"
+   }
+  ]
+ }
+}
