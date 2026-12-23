@@ -1,0 +1,1100 @@
+{
+ "date": "2026-12-23",
+ "date_long": "Wednesday, December 23, 2026",
+ "edition": 34,
+ "lead": {
+  "kicker": "Texas",
+  "stages": [
+   "source",
+   "treat",
+   "use",
+   "reuse",
+   "discharge"
+  ],
+  "headline": "Permian drillers pitch treated wastewater to data centers as Texas disposal room runs short",
+  "dek": "The basin makes up to 25 million barrels of salty produced water a day. A forecast has Texas running 1 million barrels a day short of disposal room by 2029, and regulators drafted the first permits this month to release treated water into the Pecos watershed.",
+  "body": [
+   "Oil and gas producers in the Permian Basin are offering their wastewater to data center developers who want water that does not compete with towns and farms, The Texas Tribune reported on December 22. Each barrel of oil comes up with 3 to 5 barrels of saline produced water, and the basin generates up to 25 million barrels a day. About a quarter is recycled into new wells; most of the rest is injected underground at about $0.75 a barrel. Chevron's 2.67 gigawatt gas plant in Reeves County, which will power a Microsoft data center, draws brackish groundwater today and says it will move to treated produced water over the coming years.",
+   "The push comes as room underground tightens. B3 Insights projects Texas produced water will exceed disposal capacity by about 1 million barrels a day in 2029 and by more than 8 million in 2036, which could force 1 to 2 million barrels a day of oil curtailment. The Railroad Commission has set three seismic response areas since 2021 that limit injection. Treatment costs $2 to $3 a barrel, against about $0.75 to dispose, though scale could bring it near $1, the Tribune reported.",
+   "The rules are moving. The Texas Commission on Environmental Quality issued its first draft permits this month to discharge treated produced water into the Pecos River watershed: Western Midstream's Solaris Water Midstream for 500,000 gallons a day at first, rising to 10 million, and Texas Pacific Water Resources for 350,000 gallons a day at first. TCEQ has nine applications for irrigation use and no defined path yet for industrial reuse such as data center cooling. State Senator Charles Perry will carry a package of produced water bills."
+  ],
+  "pipe": {
+   "source": "Up to 25 million barrels a day of produced water, 3 to 5 for each barrel of oil.",
+   "treat": "Treatment costs $2 to $3 a barrel; Texas Pacific's plant recovers up to 65% as fresh water.",
+   "use": "Chevron says its plant powering a Microsoft data center will move to treated produced water.",
+   "reuse": "About a quarter of Permian produced water is recycled into new frac wells today.",
+   "discharge": "First TCEQ draft permits would release treated water into the Pecos watershed."
+  },
+  "use": [
+   {
+    "who": "Data center developers in West Texas",
+    "text": "Treated produced water is on offer, but TCEQ has no permit path yet for industrial reuse."
+   },
+   {
+    "who": "Permian producers",
+    "text": "B3 Insights projects disposal 1 million barrels a day short by 2029; price treatment now."
+   },
+   {
+    "who": "Water midstream investors",
+    "text": "Treatment at $2 to $3 a barrel competes with $0.75 disposal; scale and seismic limits set the gap."
+   },
+   {
+    "who": "Pecos River water users",
+    "text": "TCEQ holds a public meeting on the Texas Pacific permit in Pecos on January 20, 2027."
+   }
+  ],
+  "sources": [
+   {
+    "name": "The Texas Tribune, Dec 22, 2026",
+    "url": "https://texastribune.org/2026/12/22/texas-water-data-centers-permian-basin-waste-water"
+   },
+   {
+    "name": "Texas Pacific Land, TPWR draft permit release, Dec 18, 2026",
+    "url": "https://www.marketminute.com/article/bizwire-2026-12-18-texas-pacific-water-resources-llc-receives-draft-texas-pollutant-discharge-elimination-system-permit"
+   },
+   {
+    "name": "Smart Water Magazine, Dec 14, 2026",
+    "url": "https://smartwatermagazine.com/news/smart-water-magazine/texas-drafts-a-permit-for-western-midstream-to-discharge-treated-oilfield-water-into-red-bluff-reservoir"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "Texas set up the Texas Produced Water Consortium at Texas Tech University in 2021 to study treating oilfield brine for use outside the oilfield. Its first pilot plant opened in 2023 and a second started near Red Bluff Reservoir in June 2026; the consortium sent its 2026 report to the Legislature on November 4. Also since 2021, the Railroad Commission has drawn three seismic response areas, two near Midland and Odessa and one on the Culberson and Reeves county line, that cap injection. Texas Pacific Water Resources began developing its treatment process the same year.",
+      "The permits followed this month. Western Midstream said on December 11 that its Solaris Water Midstream unit had accepted the terms of a draft permit for Red Bluff Reservoir, and Texas Pacific Land said on December 18 that its water unit had received a draft permit for a Salt Creek tributary of the Pecos."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "The Texas Pacific plant near Orla is built to take about 10,000 barrels, or 420,000 gallons, of produced water a day, recover up to 65% as fresh water, and cut dissolved solids from 90,000 to 185,000 milligrams a liter to 204 to 485. That intake is 0.04% of the basin's 25 million barrels a day. The Western Midstream permit's eventual 10 million gallons a day equals about 238,000 barrels, under 1% of the basin's output, and applications on file would more than double the Pecos's average flow near Orla, Smart Water Magazine reported.",
+      "On the demand side, Texas data centers used about 33 billion gallons in 2025, about 0.5% of statewide water use, and could reach 3% to 9% by 2040, the Tribune reported, citing the University of Texas Bureau of Economic Geology."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "Texas Pacific Land owns the Orla plant through Texas Pacific Water Resources. Western Midstream leads a joint industry project with Chevron, ConocoPhillips, Devon Energy and Exxon Mobil. Chevron and Microsoft are tied to the Reeves County power plant. Aquafortus, which raised a $17 million Series B on December 9, plans a 20,000 barrel a day facility for an unnamed supermajor in 2027 and says it is in talks with several data center developers. Ranchers and towns downstream on the Pecos would receive the discharges."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "TCEQ holds a public meeting on the Texas Pacific permit on January 20, 2027, at the Reeves County Civic Center in Pecos; Western Midstream asked for a meeting of its own before a decision. Texas Pacific expects first discharge in 2027 once a final permit is issued. TCEQ's rulemaking for irrigation use is still open, and Senator Perry's bills will set whether treated produced water can stop being legally treated as waste. Aquafortus expects a final close of its round in January 2027."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Texas Pacific Land, TPWR draft permit release, Dec 18, 2026",
+     "url": "https://www.marketminute.com/article/bizwire-2026-12-18-texas-pacific-water-resources-llc-receives-draft-texas-pollutant-discharge-elimination-system-permit"
+    },
+    {
+     "name": "Smart Water Magazine, Dec 14, 2026",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/texas-drafts-a-permit-for-western-midstream-to-discharge-treated-oilfield-water-into-red-bluff-reservoir"
+    },
+    {
+     "name": "Aquafortus release, Dec 9, 2026",
+     "url": "https://www.prnewswire.com/news-releases/aquafortus-raises-17-million-series-b-to-turn-the-hardest-industrial-brines-into-new-water-starting-in-the-permian-302961432.html"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "sector": "Capital",
+   "region": "California and Kentucky, US",
+   "headline": "American Water wins $24 million in California, and $8.1 million in Kentucky against a $17.7 million ask",
+   "text": "California regulators adopted a settlement in Cal Am's general rate case on December 18, adding $24 million of annual revenue in 2027 and an estimated $21 million in 2028 and $23 million in 2029 at the existing 10.20% return on equity, American Water said in an 8-K filed December 22. Kentucky's Public Service Commission on December 21 granted Kentucky American Water $8.12 million a year, or 5.00%, against a request of about $17.68 million, at a 9.75% return on equity on a $735 million rate base, and denied a proposed infrastructure surcharge.",
+   "why": "The average Kentucky American home bill rises $4.92 a month to $56.52, and Clinton and Middlesboro customers see about 30%. Both outcomes feed the combined American Water and Essential, which still needs commissions in Pennsylvania, North Carolina, Texas, California and Indiana.",
+   "sources": [
+    {
+     "name": "American Water, Form 8-K, Dec 22, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1410636/000141063626000179/awk-20261218.htm"
+    },
+    {
+     "name": "Middlesboro Daily News, Dec 21, 2026",
+     "url": "https://middlesboronews.com/2026/12/21/psc-approves-rate-increase-for-kentucky-america-water/"
+    },
+    {
+     "name": "Kentucky American Water release, Dec 22, 2026",
+     "url": "https://newsroom.amwater.com/2026-12-22-Kentucky-American-Water-Granted-New-Rates-by-Kentucky-Public-Service-Commission"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Cal Am filed its general rate case on July 1, 2025, and reached a settlement filed June 8, 2026, which the California Public Utilities Commission adopted on December 18. Kentucky American filed case 2026-00094 on May 15, 2026, and the commission ruled on December 21, the day the new rates took effect. Both orders land while American Water and Essential Utilities work through state approvals for the all stock merger announced October 27, 2025."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Kentucky granted about 46% of what the company asked: $8.12 million against $17.68 million. The authorized 9.75% return on equity sits below Cal Am's 10.20%, and the Kentucky capital structure is 52.33% common equity. The commission recognized about $108 million of planned 2027 capital spending but denied the System Improvement Program surcharge, which the company had projected would reach 28.91% cumulatively by 2032. In California, the revenue rests mainly on about $660 million of capital completed and planned from January 2025 through December 2028."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "American Water serves about 14 million people in 14 states and on 19 military installations, the company says; Kentucky American accounts for about 550,000 of them. The average residential bill rises 9.53%, from $51.60 to $56.52 a month, while Clinton and Middlesboro customers see $11.54, or 30.12%. Cal Am customers get new rates on January 1, 2027. Essential shareholders would receive 0.305 American Water shares each and own about 31% of the combined company, so regulatory treatment across these states shapes the value of what they receive."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Five of ten state commissions have approved the merger: Kentucky, Ohio, Virginia, Illinois and, on December 17, New Jersey. Settlements await approval in Pennsylvania, North Carolina and Texas, and California and Indiana are pending. The companies target closing by the end of the first quarter of 2027; the agreement's outside date is April 26, 2027, extendable to October 26, 2027."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "American Water, Form 8-K, Dec 22, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1410636/000141063626000179/awk-20261218.htm"
+     },
+     {
+      "name": "Middlesboro Daily News, Dec 21, 2026",
+      "url": "https://middlesboronews.com/2026/12/21/psc-approves-rate-increase-for-kentucky-america-water/"
+     },
+     {
+      "name": "ROI-NJ, Dec 22, 2026",
+      "url": "https://www.roi-nj.com/2026/12/22/industry/energy-utilities/proposed-merger-of-american-water-and-essential-utilities-gets-ok-from-new-jersey-board-of-public-utilities/"
+     },
+     {
+      "name": "Smart Water Magazine, Oct 29, 2026",
+      "url": "https://smartwatermagazine.com/news/smart-water-magazine/american-water-holds-q1-2027-target-for-essential-merger-after-state-settlements"
+     },
+     {
+      "name": "Kentucky American Water release, Dec 22, 2026",
+      "url": "https://newsroom.amwater.com/2026-12-22-Kentucky-American-Water-Granted-New-Rates-by-Kentucky-Public-Service-Commission"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "sector": "Technology",
+   "region": "Barcelona, Spain",
+   "headline": "Barcelona freezes new data center licences for up to a year as Spain caps cooling water use",
+   "text": "Barcelona suspended new licences for data processing centers citywide from December 18 for up to a year while it drafts a special plan on where they can go, how large they can be and how much power they can draw, Smart Water Magazine reported on December 21. Applications filed earlier, the Barcelona Supercomputing Center area and projects the Catalan government deems strategic are exempt. SpainDC, the national data center association, said it was concerned about the effect on investment, Ara reported.",
+   "why": "Spain's Royal Decree 1032/2026, in force since November 22, already limits new centers of 10 MW or more to 0.1 litres of water per kWh of IT energy. Developers in water stressed regions now face siting rules on top of efficiency rules.",
+   "sources": [
+    {
+     "name": "Smart Water Magazine, Dec 21, 2026",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/barcelona-suspends-new-data-centre-licences-for-up-to-a-year-while-it-drafts-planning-rules"
+    },
+    {
+     "name": "Ara, Dec 18, 2026",
+     "url": "https://en.ara.cat/society/barcelona-stops-the-opening-of-new-data-processing-centers-in-the-city_1_5947417.html"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Spain's Council of Ministers approved Royal Decree 1032/2026 on November 20; it was published the next day and took effect November 22. The August draft would have applied efficiency limits from 1 MW; the final text starts at 10 MW of access power. Barcelona's Government Commission adopted the licence suspension on December 17, and it took effect on publication in the provincial gazette on December 18. In Arizona, Pima County passed a 120 day moratorium in September and on December 15 voted 4 to 1 to ban evaporative cooling at new data centers in its unincorporated area."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The 0.1 litre per kWh limit matches the EU's class A rating and counts all water entering the site, drinking or reclaimed. New centers must reach it within one year of commissioning, and a power usage effectiveness of 1.25 within two. EU funded strategic projects such as AI gigafactories get a glide path: 0.4 litres for those operating or permitted by November 22, 0.2 through 2029 and 0.1 from 2030. Any center of 500 kW or more of IT power must report its water use each year. Barcelona itself has one data center installed, in the Zona Franca, and two more projects underway, Ara reported."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Developers of the two Barcelona projects and anyone planning new capacity in the city wait for the special plan. Across Spain, applications pending when the decree took effect must prove compliance within three months or be denied, while centers already connected to the grid only report consumption. The decree sets no volume cap per basin or site; existing water concessions still apply."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The Barcelona suspension can be appealed for reconsideration within one month or in the administrative courts within two, and it lapses by December 18, 2027 at the latest. Spanish operators file water data with the environment ministry by May 15 each year and an annual compliance declaration before October 15. Pima County's ordinance takes effect in mid January 2027."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Smart Water Magazine, Dec 21, 2026",
+      "url": "https://smartwatermagazine.com/news/smart-water-magazine/barcelona-suspends-new-data-centre-licences-for-up-to-a-year-while-it-drafts-planning-rules"
+     },
+     {
+      "name": "Ara, Dec 18, 2026",
+      "url": "https://en.ara.cat/society/barcelona-stops-the-opening-of-new-data-processing-centers-in-the-city_1_5947417.html"
+     },
+     {
+      "name": "iAgua, report on Royal Decree 1032/2026",
+      "url": "https://www.iagua.es/informes/agua-decreto-centros-de-datos"
+     },
+     {
+      "name": "Smart Water Magazine, Pima County ordinance, Dec 2026",
+      "url": "https://smartwatermagazine.com/news/smart-water-magazine/arizonas-pima-county-bans-evaporative-cooling-at-new-data-centres-after-a-4-1-vote"
+     }
+    ]
+   }
+  },
+  {
+   "id": "thames",
+   "sector": "Capital",
+   "region": "London, UK",
+   "headline": "Thames Water asks creditors to release £600 million from a super senior facility of up to £5.4 billion",
+   "text": "Thames Water Utilities opened its 17th round of creditor consent requests on December 21, seeking a waiver that would let it draw an initial £600 million from an enlarged super senior funding facility with a maximum of £5.4 billion, Water Magazine reported. It also asks to extend a release condition to January 31, 2027 so it can draw £160 million in January. Voting closes January 7 unless the required majority is reached sooner.",
+   "why": "The company says the larger facility should carry its liquidity into autumn 2027, and creditors approved all 16 earlier consent rounds. A court hearing on its interim debt deal is set for January 13, while Ofwat weighs the recapitalization plan.",
+   "sources": [
+    {
+     "name": "Water Magazine, Dec 22, 2026",
+     "url": "https://www.watermagazine.co.uk/2026/12/22/thames-water-seeks-further-creditor-approval-to-access-600m-funding/"
+    },
+    {
+     "name": "Water Magazine, Dec 14, 2026",
+     "url": "https://www.watermagazine.co.uk/2026/12/14/thames-water-secures-creditor-support-for-interim-debt-restructuring/"
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "sector": "Technology",
+   "region": "India",
+   "headline": "India's data centers will need 139% more cooling water by 2030, a TERI and Grundfos study estimates",
+   "text": "Cooling demand at Indian data centers could reach 358 billion litres a year by 2030, up from about 150 billion today, as operating capacity grows from 1.575 GW in August 2026 to nearly 8 GW, according to a December 3 white paper by The Energy and Resources Institute and Grundfos, reported by Smart Water Magazine on December 21. Of eight leading operators reviewed, only STT GDC fully discloses water usage effectiveness.",
+   "why": "Capacity clusters in water short cities: Delhi NCR runs a deficit of about 1,100 million litres a day and Chennai 713. Maharashtra, with about 55% of capacity in early 2025, already requires 60% recycling.",
+   "sources": [
+    {
+     "name": "Smart Water Magazine, Dec 21, 2026",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/indias-data-centres-will-need-139-more-cooling-water-by-2030-a-study-estimates"
+    }
+   ]
+  },
+  {
+   "id": "rosarito",
+   "sector": "Desalination",
+   "region": "Baja California, Mexico",
+   "headline": "Mexico's Rosarito desalination plant, 2,200 litres a second in phase one, is due for completion in 2029",
+   "text": "President Claudia Sheinbaum toured the Rosarito seawater desalination works on December 19, Smart Water Magazine reported. The plant will supply Rosarito, Tijuana and part of Ensenada. Federal and state spending tops 15 billion pesos including distribution works. Cox Energy and Cox Water won the construction only contract in August with a bid of 5.29 billion pesos before VAT, which Cox values at $304 million for the first phase of 2,200 litres a second, about 190,000 m³ a day.",
+   "why": "An earlier private concession with Consolidated Water was cancelled in 2020, and its arbitration claim was dismissed in 2024. The project is now fully public, and operation and maintenance have not yet been contracted.",
+   "sources": [
+    {
+     "name": "Smart Water Magazine, Dec 21, 2026",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/mexicos-president-visits-the-works-on-rosaritos-15-billion-peso-desalination-project-in-baja-california"
+    }
+   ]
+  }
+ ],
+ "spotlight": {
+  "company": {
+   "week_of": "Week of December 21",
+   "name": "Acwa Power",
+   "headline": "Acwa Power runs 6.9 million cubic meters a day of desalination and keeps adding Gulf water plants",
+   "figs": [
+    {
+     "v": "9.7M m³/day",
+     "l": "Desalination portfolio, Sep 30"
+    },
+    {
+     "v": "SAR 1.29B",
+     "l": "Nine month net profit, up 0.6%"
+    }
+   ],
+   "body": "Saudi listed Acwa Power develops and runs power, desalination and green hydrogen plants, with 112 assets in 16 countries at the end of September. Its desalination portfolio reached 9.7 million cubic meters a day, 6.9 million of it operating and 2 million under construction, after adding about 1.2 million in nine months, including the 600,000 cubic meter Rabigh 4 plant in March. Third quarter net profit rose 71% to SAR 635 million, while nine month profit was flat at SAR 1.29 billion and adjusted profit fell 16%. On December 20 it closed $500 million of 28 year debt for the 410,000 cubic meter Hamriyah plant in Sharjah, built with Sewa and Itochu, and it has signed to add about 273,000 cubic meters a day at Hassyan in Dubai.",
+   "sources": [
+    {
+     "name": "Saudi Gulf Projects, Nov 6, 2026",
+     "url": "https://www.saudigulfprojects.com/2026/11/acwa-q3-2026-results-net-profit-71-percent-169-million/"
+    },
+    {
+     "name": "The National, Dec 20, 2026",
+     "url": "https://thenationalnews.com/business/energy/2026/12/20/financing-complete-for-500m-seawater-desalination-plant-in-sharjah"
+    },
+    {
+     "name": "IntelliNews, Dec 20, 2026",
+     "url": "https://intellinews.com/saudi-arabias-acwa-power-closes-500mn-financing-for-sharjah-desalination-plant"
+    }
+   ]
+  },
+  "leader": {
+   "week_of": "Week of December 21",
+   "name": "Christopher Franklin",
+   "role": "Chairman and chief executive, Essential Utilities",
+   "figs": [
+    {
+     "v": "0.305",
+     "l": "American Water shares per Essential share in the merger"
+    },
+    {
+     "v": "5 of 10",
+     "l": "State commission approvals in hand"
+    }
+   ],
+   "body": "Franklin has been chief executive of Essential Utilities since July 2015 and chairman since December 2017, after about 30 years at the company in public affairs, customer service and operations and a term as president and chief operating officer. He holds a bachelor's degree from West Chester University and an MBA from Villanova, sits on the board of CenterPoint Energy and is a past chairman of the National Association of Water Companies. His task now is closing the all stock merger with American Water announced October 27, 2025. Essential holders receive 0.305 American Water shares each and would own about 31% of a company with more than 4.7 million water and wastewater connections and more than 740,000 gas connections. Kentucky, Ohio, Virginia, Illinois and, on December 17, New Jersey have approved; settlements await approval in Pennsylvania, North Carolina and Texas, and California and Indiana are pending. The target is the end of the first quarter of 2027. At closing Franklin becomes executive vice chair of the combined board and sponsor of the integration.",
+   "sources": [
+    {
+     "name": "Essential Utilities, Christopher H. Franklin biography",
+     "url": "https://aquaamerica.gcs-web.com/node/6981"
+    },
+    {
+     "name": "American Water and Essential merger release, Oct 27, 2025",
+     "url": "https://newsroom.amwater.com/2025-10-27-American-Water-and-Essential-Utilities-to-Merge-as-a-Leading-Regulated-U-S-Water-and-Wastewater-Utility?asPDF=1"
+    },
+    {
+     "name": "ROI-NJ, Dec 22, 2026",
+     "url": "https://www.roi-nj.com/2026/12/22/industry/energy-utilities/proposed-merger-of-american-water-and-essential-utilities-gets-ok-from-new-jersey-board-of-public-utilities/"
+    },
+    {
+     "name": "Smart Water Magazine, Oct 29, 2026",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/american-water-holds-q1-2027-target-for-essential-merger-after-state-settlements"
+    }
+   ]
+  },
+  "supplier": {
+   "week_of": "Week of December 21",
+   "name": "Aquafortus Technologies",
+   "kicker": "Non-thermal desalination for hypersaline brine",
+   "headline": "Aquafortus wants to turn the Permian's saltiest water into a product, starting with 500 barrel a day units",
+   "figs": [
+    {
+     "v": "$17M",
+     "l": "Series B on Dec 9; up to $25M at final close"
+    },
+    {
+     "v": "20,000",
+     "l": "Barrels a day, first full facility, planned 2027"
+    }
+   ],
+   "body": [
+    "Aquafortus Technologies, which announced its funding from Houston, sells ABX, a non-thermal process that recovers fresh water from hypersaline industrial wastewater and oil and gas produced water. It runs at ambient temperature with proprietary solvents the company describes as non-toxic and non-flammable, and it concentrates the leftover brine, which may allow recovery of lithium, iodine and other minerals. The chief executive is Hoshang Subawalla.",
+    "On December 9 it raised a $17 million Series B co-led by Icehouse Ventures and DCVC, with HAL Labs and K1W1, and expects a final close in January 2027 that could take the round to $25 million. The money pays for 500 barrel a day mobile units at Permian customer sites, a first 20,000 barrel a day facility for an unnamed global energy supermajor planned for 2027, and larger engineering, field and commercial teams. It also targets mining, power and cooling tower blowdown.",
+    "The company says ABX uses far less energy than thermal evaporation but has not published energy figures, recovery rates or pilot results. Aquafortus told The Texas Tribune it is in talks with several data center developers. It was named to the 2026 Global Cleantech 100."
+   ],
+   "why": "Hypersaline brine is where reverse osmosis stops and evaporators get expensive. If the first Permian units publish energy and recovery data, buyers can compare them with the $2 to $3 a barrel the Tribune cites for treatment today.",
+   "sources": [
+    {
+     "name": "Aquafortus release, Dec 9, 2026",
+     "url": "https://www.prnewswire.com/news-releases/aquafortus-raises-17-million-series-b-to-turn-the-hardest-industrial-brines-into-new-water-starting-in-the-permian-302961432.html"
+    },
+    {
+     "name": "The Texas Tribune, Dec 22, 2026",
+     "url": "https://texastribune.org/2026/12/22/texas-water-data-centers-permian-basin-waste-water"
+    }
+   ]
+  },
+  "innovation": {
+   "week_of": "Week of December 14",
+   "name": "Swansea University",
+   "headline": "Swansea's chemical free plasma treatment gets UK funding to move from pilot to market",
+   "figs": [
+    {
+     "v": "£200,000+",
+     "l": "UKRI proof of concept funding"
+    },
+    {
+     "v": "0",
+     "l": "Chemicals added to treat the water"
+    }
+   ],
+   "body": "Professor Chedly Tizaoui's team in Swansea University's chemical engineering department has built a patent pending treatment system around an enhanced non thermal plasma. The plasma creates reactive species that break down pollutants without any added chemicals, and a new reactor design raises how many of those species form and how well they move into the water, which improves treatment while cutting energy use. It also disinfects, which supports reuse of treated water. Targets include pharmaceuticals, pesticides, textile dyes, natural organic matter and PFAS. Pilot scale trials are complete. More than £200,000 of UK Research and Innovation proof of concept money, announced December 4, pays for demonstration under real operating conditions and work with water companies, technology developers and investors. No commercial partner has been named yet, and the university has not published removal rates.",
+   "sources": [
+    {
+     "name": "Swansea University, Dec 4, 2026",
+     "url": "https://www.swansea.ac.uk/press-office/news-events/news/2026/12/ukri-funding-to-boost-commercialisation-of-next-generation-water-treatment-technology.php"
+    }
+   ]
+  },
+  "investor": {
+   "week_of": "Week of December 14",
+   "name": "CPP Investments",
+   "headline": "Canada's pension fund is the largest owner of Anglian Water, and has told regulators the returns are too thin",
+   "figs": [
+    {
+     "v": "32.9%",
+     "l": "Stake in Anglian Water Group"
+    },
+    {
+     "v": "C$866.2B",
+     "l": "Net assets, Sep 30, 2026"
+    }
+   ],
+   "body": "CPP Investments manages the Canada Pension Plan fund, which had net assets of C$866.2 billion at September 30 after a 0.5% loss in its fiscal second quarter. It has been the largest shareholder in Anglian Water since 2006 and holds 32.9% of the group, alongside IFM, the Abu Dhabi Investment Authority, Ontario Teachers' and a Dalmore and GLIL vehicle. In April 2025 its head of infrastructure, James Bryce, told the Competition and Markets Authority that Anglian's 2025 to 2030 settlement fell some way short of an attractive investment proposition: the allowed return on regulated equity was 5.10% nominal, existing investors were forgoing £1.5 billion of dividends, and Anglian had to raise £306 million of new equity. CPP said its continued support depended on returns. England's December 17 plan adds hard debt limits and payout curbs to that calculation.",
+   "sources": [
+    {
+     "name": "Anglian Water Group, ownership page",
+     "url": "https://www.anglianwatergroup.co.uk/about-us"
+    },
+    {
+     "name": "CPP Investments letter to the CMA, Apr 22, 2025",
+     "url": "https://assets.publishing.service.gov.uk/media/681317c40a8696a367e727d5/CPP_Investment.pdf"
+    },
+    {
+     "name": "The Canadian Press via CP24, Nov 10, 2026",
+     "url": "https://www.cp24.com/news/money/2026/11/10/cpp-investments-posts-05-loss-for-q2-weighed-down-by-fixed-income-losses/"
+    }
+   ]
+  }
+ },
+ "capital": {
+  "intro": "California and Kentucky regulators added $24 million and $8.12 million of annual revenue for two American Water units, the Kentucky award less than half the ask. In London, Thames Water asked creditors to release £600 million from a super senior facility of up to £5.4 billion.",
+  "intro_source": {
+   "name": "American Water, Form 8-K, Dec 22, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000141063626000179/awk-20261218.htm"
+  },
+  "deals": [
+   {
+    "date": "Dec 21, 2026",
+    "deal": "Creditor consent request to draw an initial £600 million from a super senior facility enlarged to as much as £5.4 billion, plus £160 million in January",
+    "who": "Thames Water Utilities and its creditors",
+    "value": "£600M initial draw; vote closes Jan 7",
+    "source": {
+     "name": "Water Magazine",
+     "url": "https://www.watermagazine.co.uk/2026/12/22/thames-water-seeks-further-creditor-approval-to-access-600m-funding/"
+    }
+   },
+   {
+    "date": "Dec 21, 2026",
+    "deal": "Four memorandums for renewable powered seawater desalination at Ataqa (1 million m³ a day) and Port Said (900,000), a local membrane factory and an O&M venture",
+    "who": "Scatec, Veolia, NanoH2O, Arab Contractors; Egypt's NUCA",
+    "value": "About $2B (estimated, MoU stage)",
+    "source": {
+     "name": "Ahram Online",
+     "url": "https://english.ahram.org.eg/NewsContentP/1/586433/Egypt/Egypt-signs-deals-worth--bln-for-renewablepowered-.aspx"
+    }
+   },
+   {
+    "date": "Dec 20, 2026",
+    "deal": "Financial close on debt for the Hamriyah seawater desalination plant, 410,000 m³ a day, Sharjah's first independent water project",
+    "who": "Acwa Power, Sewa, Itochu; ten lenders including Saudi Exim and Standard Chartered",
+    "value": "$500M of 28 year debt",
+    "source": {
+     "name": "The National",
+     "url": "https://thenationalnews.com/business/energy/2026/12/20/financing-complete-for-500m-seawater-desalination-plant-in-sharjah"
+    }
+   },
+   {
+    "date": "Dec 18, 2026",
+    "deal": "Eight year contract to modernize and run the Lys drinking water plant, 100,000 m³ a day, for nearly 900,000 people in northern France",
+    "who": "Veolia; SMAEL (Lys water supply syndicate)",
+    "value": "€120M (nearly €60M of investment)",
+    "source": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/doc/veolia-and-smael-strengthen-water-security-for-people-in-the-hauts-de-france-region-with-cutting-edge-technologies-0001"
+    }
+   },
+   {
+    "date": "Dec 17, 2026",
+    "deal": "Concessional loan for 1,790 km of water mains and 65,000 metered connections in eight Bangladeshi towns",
+    "who": "Asian Development Bank; Government of Bangladesh",
+    "value": "$150M",
+    "source": {
+     "name": "The Business Standard",
+     "url": "https://www.tbsnews.net/economy/adb-bangladesh-sign-795m-loans-improve-education-agriculture-water-and-rail-services-1635836"
+    }
+   },
+   {
+    "date": "Dec 17, 2026",
+    "deal": "Purchase of FCC's 51% of Aqualia, Spanish water operator serving about 45 million people in 19 countries",
+    "who": "IFM Investors fund (already owns 49%); seller FCC Group",
+    "value": "€2.9B (values Aqualia at about €5.7B)",
+    "source": {
+     "name": "IFM Investors",
+     "url": "https://www.ifminvestors.com/news-and-insights/media-centre/ifm-investors-announces-the-acquisition-of-fccs-51-stake-in-aqualia-for-2.9-billion-securing-full-ownership-for-an-ifm-managed-fund"
+    }
+   },
+   {
+    "date": "Dec 17, 2026",
+    "deal": "Purchase of Alpha Plus, Sheffield maker of stainless steel pipework for water treatment plants",
+    "who": "Uniwater Group (third UK acquisition)",
+    "value": "Undisclosed",
+    "source": {
+     "name": "Water Magazine",
+     "url": "https://www.watermagazine.co.uk/2026/12/17/uniwater-makes-third-uk-acquisition-with-sheffield-based-alpha-plus/"
+    }
+   },
+   {
+    "date": "Dec 16, 2026",
+    "deal": "25 year BOOT agreements for the Hadda and Arana sewage treatment plants, 350,000 m³ a day with 79 km of reuse pipelines",
+    "who": "SHARAKAT; Metito led and Miahona led consortia",
+    "value": "SAR 2.2B (about $587M)",
+    "source": {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/sharakat/sharakat-signs-agreements-for-hadda-and-arana-independent-sewage-treatment-plants-with-a-combined-capacity-of-350000-m3-day"
+    }
+   }
+  ],
+  "firm": {
+   "name": "IFM Investors",
+   "type": "Infrastructure manager founded by not for profit pension funds",
+   "base": "Australia, with 18 offices worldwide",
+   "headline": "IFM spent eight years as Aqualia's minority partner; now it is buying the rest for €2.9 billion",
+   "figs": [
+    {
+     "v": "€181.37B",
+     "l": "Assets under management, Sep 30, 2026"
+    },
+    {
+     "v": "19.8%",
+     "l": "IFM fund's stake in Anglian Water Group"
+    }
+   ],
+   "body": "IFM Investors was set up by Australian not for profit pension funds and manages €181.37 billion for more than 900 institutional investors from 18 offices in Australia, Europe, North America and Asia. Water has been part of its infrastructure book for two decades: it backed Wyuna Water in Australia in 2003 and Anglian Water in England in 2006, where an IFM advised fund holds 19.8% today. In 2018 it paid €1,024 million for 49% of FCC's water arm, Aqualia, its first continental European water deal. On December 17 an IFM fund agreed to buy FCC's remaining 51% for €2.9 billion, valuing Aqualia at about €5.7 billion, with closing expected in the first half of 2027. IFM funds hold more than €19 billion of investments headquartered in Spain, including Naturgy and Aleatica.",
+   "sources": [
+    {
+     "name": "IFM Investors news release, Dec 17, 2026",
+     "url": "https://www.ifminvestors.com/news-and-insights/media-centre/ifm-investors-announces-the-acquisition-of-fccs-51-stake-in-aqualia-for-2.9-billion-securing-full-ownership-for-an-ifm-managed-fund"
+    },
+    {
+     "name": "IFM Investors news release, Mar 19, 2018",
+     "url": "https://www.ifminvestors.com/news-and-insights/media-centre/ifm-investors-to-invest-in-fcc-aqualia-with-49-stake/"
+    },
+    {
+     "name": "Anglian Water Group, ownership page",
+     "url": "https://www.anglianwatergroup.co.uk/about-us"
+    },
+    {
+     "name": "IFM Investors letter to the CMA, Jan 17, 2021",
+     "url": "https://assets.publishing.service.gov.uk/media/60095247e90e073ecaca4825/IFM_Investors.pdf"
+    }
+   ]
+  }
+ },
+ "watchlist": [
+  {
+   "ticker": "XYL",
+   "name": "Xylem",
+   "seg": "Pumps, treatment, metering",
+   "note": "Air Selangor adds its acoustic leak sensors"
+  },
+  {
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "seg": "Treatment chemistry",
+   "note": "High-Tech water for fabs and data centers"
+  },
+  {
+   "ticker": "VIE (Paris)",
+   "name": "Veolia",
+   "seg": "Utilities and water technology",
+   "note": "Egypt desalination MoUs with Scatec, Dec 21"
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto",
+   "seg": "Water quality and testing",
+   "note": "Dividend up 15% to $0.15 a quarter"
+  },
+  {
+   "ticker": "AWK",
+   "name": "American Water Works",
+   "seg": "Regulated utility",
+   "note": "Cal Am +$24M, Kentucky +$8.1M rate orders"
+  },
+  {
+   "ticker": "WTRG",
+   "name": "Essential Utilities",
+   "seg": "Regulated utility",
+   "note": "Merger: PA, NC, TX, CA and IN still pending"
+  },
+  {
+   "ticker": "HTO",
+   "name": "H2O America",
+   "seg": "Regulated utility",
+   "note": "Texas expansion through Quadvest"
+  },
+  {
+   "ticker": "CWT",
+   "name": "Watermark Utilities",
+   "seg": "Regulated utility",
+   "note": "Closed Nexus Nevada and Oregon systems Dec 1"
+  },
+  {
+   "ticker": "PNR",
+   "name": "Pentair",
+   "seg": "Residential and commercial",
+   "note": "Pool and water treatment"
+  },
+  {
+   "ticker": "WTS",
+   "name": "Watts Water",
+   "seg": "Building water systems",
+   "note": "Flow control inside buildings"
+  },
+  {
+   "ticker": "BMI",
+   "name": "Badger Meter",
+   "seg": "Smart metering",
+   "note": "Utility metering and software"
+  },
+  {
+   "ticker": "MWA",
+   "name": "Mueller Water Products",
+   "seg": "Valves, hydrants, pipe",
+   "note": "Aging network replacement"
+  },
+  {
+   "ticker": "ERII",
+   "name": "Energy Recovery",
+   "seg": "Desalination energy recovery",
+   "note": "Saudi plant due 2027; backlog over $60M"
+  },
+  {
+   "ticker": "6370 (Tokyo)",
+   "name": "Kurita Water",
+   "seg": "Chemistry and services",
+   "note": "H1 orders up 82%; US chip project losses"
+  },
+  {
+   "ticker": "PHO, CGW, FIW",
+   "name": "Water ETFs",
+   "seg": "Funds",
+   "note": "PHO up 4.8% in November as the S&P 500 fell 3%"
+  }
+ ],
+ "atlas": {
+  "stress": {
+   "title": "A quarter of humanity lives in extremely water stressed countries",
+   "intro": "Twenty five countries, home to one quarter of the world's population, use more than 80% of their renewable water supply every year. Even a short drought puts them at risk of running out.",
+   "regions": [
+    {
+     "name": "Middle East and North Africa",
+     "pct": 83,
+     "note": "Rises to 100% by 2050"
+    },
+    {
+     "name": "South Asia",
+     "pct": 74,
+     "note": "India carries most of the exposure"
+    }
+   ],
+   "regions_label": "Share of population exposed to extremely high water stress",
+   "facts": [
+    {
+     "v": "4 billion",
+     "l": "People facing high water stress at least one month a year"
+    },
+    {
+     "v": "$70T",
+     "l": "GDP exposed to high water stress by 2050, 31% of the world total"
+    },
+    {
+     "v": "60%",
+     "l": "Irrigated agriculture facing extremely high water stress"
+    }
+   ],
+   "hotspots": "Most stressed: Bahrain, Cyprus, Kuwait, Lebanon, Oman and Qatar. India, Mexico, Egypt and Turkey hold over half of the GDP exposed by 2050.",
+   "sources": [
+    {
+     "name": "WRI Aqueduct",
+     "url": "https://www.wri.org/insights/highest-water-stressed-countries"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/world-resources-institute-wri/25-countries-housing-one-quarter-population-face-extremely-high"
+    }
+   ]
+  },
+  "demand": {
+   "title": "Demand keeps climbing as the world adds two billion people",
+   "intro": "Global water demand has more than doubled since 1960 and has grown by just under 1% a year since the 1980s. The UN expects the population to rise from 8.2 billion in 2024 to a peak of about 10.3 billion in the mid 2080s.",
+   "pop": [
+    {
+     "y": "2024",
+     "v": 8.2
+    },
+    {
+     "y": "Mid 2080s peak",
+     "v": 10.3
+    },
+    {
+     "y": "2100",
+     "v": 10.2
+    }
+   ],
+   "facts": [
+    {
+     "v": "+20 to 25%",
+     "l": "Global water demand growth by 2050"
+    },
+    {
+     "v": "+163%",
+     "l": "Sub-Saharan Africa demand growth by 2050"
+    },
+    {
+     "v": "40%",
+     "l": "Shortfall of freshwater supply against demand by 2030 under current trends"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UN World Population Prospects 2024",
+     "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "World Economic Forum",
+     "url": "https://www.weforum.org/stories/2023/08/countries-extremely-high-water-stress/"
+    },
+    {
+     "name": "UN concept paper citing UN WWDR 2024",
+     "url": "https://sdgs.un.org/sites/default/files/2026-09/26-01371%20ATT%20Concept%20Paper%20UNWC_IDB.pdf"
+    },
+    {
+     "name": "Global Commission on the Economics of Water via WEF",
+     "url": "https://www.weforum.org/stories/2023/03/global-freshwater-demand-will-exceed-supply-40-by-2030-experts-warn/"
+    }
+   ]
+  },
+  "infra": {
+   "title": "The pipes are the biggest bill",
+   "items": [
+    {
+     "v": "$625B",
+     "l": "US drinking water needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's 7th DWINSA",
+      "url": "https://www.pew.org/en/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "$630.1B",
+     "l": "US wastewater and stormwater needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's Clean Watersheds Needs Survey",
+      "url": "https://www.pew.org/pl/research-and-analysis/articles/2024/09/05/water-system-upgrades-could-require-more-than-$1-trillion-over-next-20-years"
+     }
+    },
+    {
+     "v": "9.2M",
+     "l": "Lead service lines still in US systems",
+     "s": {
+      "name": "Pew",
+      "url": "https://www.pew.org/ru/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "324B m³",
+     "l": "Freshwater the world loses every year, enough for 280 million people",
+     "s": {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/11/04/world-annual-fresh-water-losses-could-supply-280-million-people"
+     }
+    }
+   ],
+   "note": "Distribution and transmission pipe is the largest single piece of the US drinking water need."
+  },
+  "sectors": [
+   {
+    "name": "Data centers",
+    "fig": "Up to 12%",
+    "l": "Share of US electricity data centers could use by 2028",
+    "line": "Direct cooling water was about 17 billion gallons in 2023; the water behind their power is about 12 times larger.",
+    "s": {
+     "name": "Lawrence Berkeley National Laboratory via Latitude Media",
+     "url": "https://www.latitudemedia.com/news/data-centers-hidden-water-footprint-is-linked-to-the-grid/"
+    }
+   },
+   {
+    "name": "Semiconductors",
+    "fig": "+63%",
+    "l": "Ecolab High-Tech organic growth, Q3",
+    "line": "Ultrapure water and water circularity are now strategic inputs for every new fab.",
+    "s": {
+     "name": "Quartr",
+     "url": "https://quartr.com/events/ecolab-ecl-q3-2026_3eHQ1294"
+    }
+   },
+   {
+    "name": "PFAS destruction",
+    "fig": "$2.65B",
+    "l": "Projected PFAS treatment market by 2030",
+    "line": "The market moves from capturing PFAS to destroying them, led by UV, plasma and supercritical oxidation.",
+    "s": {
+     "name": "Cleantech Group",
+     "url": "https://cleantech.com/release/pfas-destruction-technologies-see-surge-in-innovation-and-investment/"
+    }
+   },
+   {
+    "name": "Desalination and reuse",
+    "fig": "+40%",
+    "l": "Growth in global desalination capacity, 2020 to 2025",
+    "line": "Seawater and reuse now supply cities from the Gulf to Baja California.",
+    "s": {
+     "name": "Aquatech, citing IDRA",
+     "url": "https://www.aquatechtrade.com/news/desalination/energy-efficient-desalination-continues-to-drive-water-security-strategies"
+    }
+   }
+  ],
+  "security": [
+   {
+    "headline": "The UN says the world has entered water bankruptcy",
+    "text": "A UN University report in January argued that groundwater depletion, overallocation and pollution have pushed many basins past the point of recovery, and that \"crisis\" no longer describes it.",
+    "s": {
+     "name": "UN University",
+     "url": "https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy"
+    }
+   },
+   {
+    "headline": "The US and Mexico set Colorado River rules for 2027 and 2028",
+    "text": "The two countries signed a formal agreement in September on new operating guidelines for the river that supplies seven US states and northern Mexico.",
+    "s": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/hub/bucket/HomeLatestHeadlines?page=10"
+    }
+   },
+   {
+    "headline": "The Gulf runs on desalination",
+    "text": "The Middle East and North Africa host over 40% of global desalination capacity, and the Gulf Cooperation Council countries alone hold 33%.",
+    "s": {
+     "name": "IEA",
+     "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination"
+    }
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 8 to 11",
+   "year": "2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Houston Marriott Sugar Land, Texas",
+   "url": "https://producedwatersociety.com/annual-events/",
+   "pws": true,
+   "start": "2027-02-08"
+  },
+  {
+   "when": "Mar 9 to 12",
+   "year": "2027",
+   "name": "Aquatech Amsterdam",
+   "where": "RAI Amsterdam, Netherlands",
+   "url": "https://www.aquatechtrade.com/amsterdam"
+  },
+  {
+   "when": "Mar 22",
+   "year": "2027",
+   "name": "World Water Day",
+   "where": "Worldwide",
+   "url": "https://www.unwater.org/"
+  },
+  {
+   "when": "Apr 6 to 8",
+   "year": "2027",
+   "name": "IWA Global Utilities Summit",
+   "where": "Hong Kong",
+   "url": "https://www.iwa-network.org/events/iwa-global-utilities-summit"
+  },
+  {
+   "when": "Apr 11 to 15",
+   "year": "2027",
+   "name": "Produced Water Society, Middle East Edition",
+   "where": "Ad'darah, Dammam, Saudi Arabia",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Apr 19 to 21",
+   "year": "2027",
+   "name": "Produced Water Society 4th Annual African Conference",
+   "where": "Eko Hotel, Lagos, Nigeria",
+   "url": "https://producedwatersociety.com/4th-annual-african-conference/",
+   "pws": true
+  },
+  {
+   "when": "May 24 to 26",
+   "year": "2027",
+   "name": "Global Water Summit",
+   "where": "Prague Hilton Atrium, Czech Republic",
+   "url": "https://www.watermeetsmoney.com/venue"
+  },
+  {
+   "when": "Jun 1 to 2",
+   "year": "2027",
+   "name": "Produced Water Society, UK Edition",
+   "where": "Ardoe House Hotel and Spa, Aberdeen, Scotland",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Jun 13 to 16",
+   "year": "2027",
+   "name": "AWWA ACE27",
+   "where": "San Diego Convention Center, California",
+   "url": "https://ace.awwa.org/"
+  },
+  {
+   "when": "Aug 3 to 5",
+   "year": "2027",
+   "name": "Produced Water Society, Permian Basin",
+   "where": "Bush Convention Center, Midland, Texas",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late August",
+   "year": "2027",
+   "name": "World Water Week",
+   "where": "Stockholm; theme: water for human and planetary health",
+   "url": "https://siwi.org/news/world-water-week-2026-what-five-days-in-stockholm-told-us-about-the-future-of-water"
+  },
+  {
+   "when": "Sep 16 to 17",
+   "year": "2027",
+   "name": "Produced Water Society, Argentina Edition",
+   "where": "Neuquén and Buenos Aires, Argentina",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Sep 25 to 29",
+   "year": "2027",
+   "name": "WEFTEC, WEF centennial",
+   "where": "McCormick Place, Chicago",
+   "url": "https://www.weftec.org"
+  },
+  {
+   "when": "Oct 4 to 8",
+   "year": "2027",
+   "name": "IWRA XX World Water Congress",
+   "where": "Istanbul, Türkiye",
+   "url": "https://www.iwra.org/iwra-xx-world-water-congress-2027"
+  },
+  {
+   "when": "November",
+   "year": "2027",
+   "name": "Produced Water Society, Asia Edition",
+   "where": "Host country and venue to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late Nov or Dec",
+   "year": "2027",
+   "name": "Produced Water Society, UAE Edition",
+   "where": "City, venue and dates to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the wire",
+  "format": "timeline",
+  "headline": "Permian drillers pitch wastewater to data centers",
+  "timeline": [
+   {
+    "when": "Dec 11",
+    "what": "Western Midstream accepts draft Pecos permit"
+   },
+   {
+    "when": "Dec 18",
+    "what": "Texas Pacific Water gets draft discharge permit"
+   },
+   {
+    "when": "Jan 20",
+    "what": "TCEQ public meeting in Pecos"
+   },
+   {
+    "when": "2029",
+    "what": "Disposal 1M barrels a day short, B3 projects"
+   }
+  ],
+  "points": [
+   "Up to 25M barrels a day of produced water",
+   "Treatment $2 to $3 a barrel vs $0.75",
+   "First Pecos discharge permits drafted"
+  ],
+  "watch": "TCEQ's Jan 20 meeting and Perry's produced water bills.",
+  "caption": "Texas could run 1 million barrels a day short of oilfield wastewater disposal by 2029, and data centers may be an outlet. The Texas Tribune reported Permian producers are pitching treated water to developers.\n\nTreatment costs $2 to $3 a barrel against about $0.75 to inject, and Texas drafted its first permits this month to discharge treated produced water into the Pecos watershed.\n\nFull edition: watercapitalwire.com\n\n#Water #ProducedWater #DataCenters #Permian #Texas"
+ },
+ "social_slots": {
+  "afternoon": {
+   "kicker": "Afternoon: the capital",
+   "format": "versus",
+   "headline": "Kentucky American asked $17.7M a year. It got $8.1M.",
+   "versus": {
+    "title": "Kentucky American Water rate case, added revenue a year",
+    "a": {
+     "label": "Requested May 15",
+     "value": "$17.68M",
+     "n": 17.68
+    },
+    "b": {
+     "label": "Granted Dec 21",
+     "value": "$8.12M",
+     "n": 8.12
+    },
+    "note": "Return on equity set at 9.75%; surcharge denied. Cal Am won $24M for 2027."
+   },
+   "points": [
+    "ROE 9.75% on $735M rate base",
+    "Average bill up $4.92 a month",
+    "Cal Am: +$24M in 2027 at 10.20%"
+   ],
+   "watch": "Cal Am rates on Jan 1; merger close by end of Q1.",
+   "caption": "Kentucky regulators gave American Water's Kentucky unit $8.12 million a year, less than half the $17.68 million it sought. The order came December 21; American Water disclosed it in an 8-K.\n\nThe average home bill rises $4.92 a month. In California, Cal Am won $24 million for 2027 at a 10.20% return on equity. General information, not investment advice.\n\nIn today's edition: watercapitalwire.com\n\n#Water #WaterUtilities #RateCase #Kentucky #Infrastructure"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "question",
+   "headline": "Barcelona freezes new data center licences",
+   "question": {
+    "ask": "Should cities pause data center permits until siting rules exist?",
+    "a": "Yes, write the rules, then permit",
+    "b": "No, write rules while permits flow",
+    "fact": "Barcelona froze new data center licences for up to a year from Dec 18."
+   },
+   "points": [
+    "Freeze of up to one year from Dec 18",
+    "Spain caps water at 0.1 L per kWh",
+    "India: cooling water up 139% by 2030"
+   ],
+   "watch": "Barcelona's special plan and Catalonia's strategic list.",
+   "caption": "Data center developers in Barcelona face a freeze of up to a year on new licences while the city writes rules on location, size and power. Smart Water Magazine reported the suspension took effect December 18.\n\nSpain already limits new centers of 10 MW or more to 0.1 litres of water per kWh, and a TERI and Grundfos study says India's data centers will need 139% more cooling water by 2030.\n\nMore: watercapitalwire.com\n\n#Water #DataCenters #Spain #India #WaterSecurity\n\nShould cities pause data center permits until siting rules exist? A or B?"
+  }
+ },
+ "place": {
+  "week_of": "Week of December 21",
+  "name": "Pont du Gard",
+  "location": "Vers Pont du Gard, near Nîmes, France",
+  "art": "pont-du-gard.svg",
+  "art_alt": "Illustration of the Pont du Gard: three tiers of honey colored stone arches spanning a blue river between green hills under a clear sky, with a small sailboat",
+  "headline": "The Roman bridge that carried a city's water 50 km by gravity",
+  "body": [
+   "The Pont du Gard is the bridge section of a Roman aqueduct built around 50 AD that ran about 50 km from a spring near Uzès to Nîmes. Its three tiers of arches rise 48.77 meters above the Gardon river, with six arches on the lowest level, eleven on the second and originally 47 on the top, and its largest arch spans 25 meters. Nearly 1,000 men built it in about five years, the site operator says.",
+   "The aqueduct fell an average of only 25 centimeters per kilometer and carried 30,000 to 40,000 cubic meters of water a day by gravity alone. It supplied Nîmes for five centuries. The stone came from the Estel quarry 600 meters downstream, and the bridge weighs about 50,000 tonnes."
+  ],
+  "facts": [
+   {
+    "v": "48.77 m",
+    "l": "Height above the Gardon"
+   },
+   {
+    "v": "25 cm/km",
+    "l": "Average fall of the aqueduct"
+   },
+   {
+    "v": "30,000 to 40,000 m³",
+    "l": "Water carried a day"
+   }
+  ],
+  "visit": "The site is open every day from 8 a.m. to midnight; parking is €9 a car. From November to February the museum and cinema close and the ticket office runs 9 a.m. to 5 p.m. Shuttle buses run from Nîmes and Avignon.",
+  "why": "A gravity line with a fall this shallow served a city for five centuries; modern utilities still design long transfers around the same rule of keeping pumping to a minimum.",
+  "sources": [
+   {
+    "name": "Pont du Gard site, The monument",
+    "url": "https://pontdugard.fr/en/discover/monument"
+   },
+   {
+    "name": "Pont du Gard site, Practical information",
+    "url": "https://pontdugard.fr/en/getting-here"
+   }
+  ]
+ }
+}
