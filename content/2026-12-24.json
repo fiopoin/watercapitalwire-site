@@ -1,0 +1,1079 @@
+{
+ "date": "2026-12-24",
+ "date_long": "Thursday, December 24, 2026",
+ "edition": 35,
+ "lead": {
+  "kicker": "Argentina",
+  "stages": [
+   "source",
+   "treat",
+   "use",
+   "discharge"
+  ],
+  "headline": "Argentina sells 90% of Buenos Aires water utility AySA for $340 million, with a $2 billion works plan to 2031",
+  "dek": "A consortium of Rowing, Brazil's Arcos, Dutch fund PHX and Transclor took control on December 22 under a 30 year concession. It must lift water coverage to 75.3% and sewer coverage to 63.9% by 2031 in a utility that supplies 10.7 million people.",
+  "body": [
+   "Argentina's government completed the sale of 90% of Agua y Saneamientos Argentinos (AySA), which supplies drinking water to 10.7 million people and sewer service to 9.1 million in the Buenos Aires metropolitan area, on December 22, Economy Minister Luis Caputo announced. The winning consortium of construction firm Rowing, Brazil's Arcos Saneamento e Participações, Dutch fund PHX Aqua and chemical supplier Transclor paid $340.2 million, against $285 million offered by a group led by Roggio. Arcos belongs to Grupo Equipav, the controlling shareholder of Brazilian water and sanitation platform Aegea, BNamericas reported. Employees hold the remaining 10%. The company becomes Compañía Aguas del Plata (CAPSA), with Emilio Basavilbaso as chairman and Maximiliano Kassai as chief executive.",
+   "The concession runs 30 years, with one possible 10 year extension, in five year cycles. The first plan, for 2027 to 2031, totals 2.89 trillion pesos at December 2025 values, which the ministry puts at more than $2 billion: about 1.13 trillion for works and 1.15 trillion for maintenance, with the rest for improvements and operations. The operator must reach 75.3% drinking water coverage and 63.9% sewer coverage by the end of 2031, and at least 90% and 75% by the end of the concession. First cycle works include the first section of the Río Subterráneo Sur with its pumping station, a new module at the Manuel Belgrano treatment plant and the refurbishment of six wastewater plants.",
+   "The state remains grantor and enforcement authority. Regulator ERAS and planning agency APLA oversee the contract, and an independent technical auditor must certify investments, Perfil reported. The first tariff cycle is meant to hold rates steady in real terms, with no increases above inflation except where the contract allows, though the government has cut the zonal categories used to set bills from eleven to five, which could raise bills for more than half of users. The sale closed after two postponements, as the Treasury gathers dollars for about $4.4 billion of bond payments due in early January; the proceeds cover about 8% of that."
+  ],
+  "pipe": {
+   "source": "First cycle works include the first section of the Río Subterráneo Sur and its pumping station.",
+   "treat": "A new module at the Manuel Belgrano drinking water plant is required in the first cycle.",
+   "use": "Drinking water coverage must reach 75.3% by the end of 2031 and at least 90% by the end of the concession.",
+   "reuse": "The first cycle's named works are supply and sewage plants; none is a reuse project.",
+   "discharge": "Six wastewater plants, including Escobar and Hurlingham, get refurbished; sewer coverage must reach 63.9% by 2031."
+  },
+  "use": [
+   {
+    "who": "Water contractors and equipment makers",
+    "text": "A 2.89 trillion peso works plan to 2031 includes 500 km of new water mains and 125 km of sewers."
+   },
+   {
+    "who": "Infrastructure investors",
+    "text": "Returns rest on five year tariff cycles; the first is set to hold rates flat in real terms."
+   },
+   {
+    "who": "Treatment chemical suppliers",
+    "text": "Transclor, which sells polyaluminium chloride for water treatment, now co owns its customer."
+   },
+   {
+    "who": "Buenos Aires customers",
+    "text": "A new tariff scheme from February is expected to raise the average bill 11.4%."
+   }
+  ],
+  "sources": [
+   {
+    "name": "BNamericas, Dec 23, 2026",
+    "url": "https://www.bnamericas.com/en/news/argentinas-aysa-water-utility-enters-private-hands-with-us2bn-plan"
+   },
+   {
+    "name": "Perfil, Dec 23, 2026",
+    "url": "https://www.perfil.com/economia/tras-dos-postergaciones-el-gobierno-cerro-la-privatizacion-de-aysa-por-us-340-millones-aHFck8k50HUb"
+   },
+   {
+    "name": "Hoy Día Córdoba, Dec 23, 2026",
+    "url": "https://hoydia.com.ar/economia/completan-la-privatizacion-de-aysa-con-una-oferta-de-us340-millones/"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "AySA was created in 2006, under President Néstor Kirchner, after the state ended its concession with Aguas Argentinas. The Ley Bases passed in 2024 allowed its sale, and Decree 494/2025 started the process in July 2025. The contract terms were published in May 2026. Two groups bid: the Rowing consortium offered $340.2 million in October, against $285 million from the Roggio group, and the award became official on October 22 through Economy Ministry Resolution 1818/2026. Signing was postponed twice before a shareholder meeting on the afternoon of December 22 handed over control."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "The government says AySA received more than $13.4 billion in Treasury transfers between 2006 and 2023. A study by economist Santiago Urbiztondo for the FIEL foundation, reported on December 14, valued the transaction at $448 million against $540 million of regulatory assets recognized by the regulator, 17% lower, and argued that the planned investment is too small to raise coverage much. El Cronista put water coverage at about 75% today, close to the 75.3% target for 2031. The works plan includes renewing 500 km of water mains and 125 km of sewers and installing meters."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "Customers face a new tariff scheme from February that the company expects to raise the average bill 11.4% and its revenue 7.3%, with all of that revenue gain going to widen the social tariff. About 120,000 users receive it now, and the company counts about 400,000 users who do not pay. The ban on cutting off service for non payment has been lifted. On the owner side, Rowing, Arcos, PHX Aqua and Transclor carry the investment obligation; Arcos ties the deal to Grupo Equipav, which controls Brazil's Aegea. For the Treasury, the $340.2 million covers about 8% of January's payments to private bondholders."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "The new tariff scheme starts in February 2027. ERAS must verify each year that the concessionaire meets its obligations, and an independent technical auditor certifies the investments. The first five year cycle ends in 2031, when the 75.3% and 63.9% coverage targets are tested. The contract provides for fines and, for serious and repeated breaches, loss of the concession."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "El Cronista, Dec 22, 2026",
+     "url": "https://www.cronista.com/economia-politica/aysa-volvio-a-manos-privadas-y-caputo-sumo-dolares-como-es-el-plan-de-inversion-de-la-empresa/"
+    },
+    {
+     "name": "Perfil, FIEL study on AySA value, Dec 14, 2026",
+     "url": "https://www.perfil.com/economia/aysa-habria-sido-adjudicada-a-un-valor-17-inferior-al-de-sus-activos-regulatorios-segun-fiel-axdVN6h4kRU9"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "sector": "Capital",
+   "region": "Tunisia",
+   "headline": "Tunisia asks parliament to approve €213.5 million of water loans as Greater Tunis project costs climb",
+   "text": "Economy Minister Samir Abdelhafidh presented seven financing packages worth €213.5 million, about 726 million dinars, to parliament on December 23, Nessma reported. Five top up loans whose original amounts were 95% to 100% drawn; the program to secure Greater Tunis drinking water rose from €76 million to €136 million, and the European Investment Bank and the French development agency AFD are covering the increase with €30 million each. The one new loan is €111.5 million from the African Development Bank to national utility SONEDE, backed by a €30 million EU grant, to renew 138 km of pipe, fit 120,000 smart meters and add 17 MW of solar.",
+   "why": "The minister blamed higher prices for iron, reinforced concrete and ductile iron pipe. Lenders chose to top up on the original terms rather than let work stop: repayment over 20 to 30 years, up to seven years of grace and margins of no more than 0.8% over the reference rate.",
+   "sources": [
+    {
+     "name": "Nessma, Dec 23, 2026",
+     "url": "https://www.nessma.tv/en/tunisia/actu/water-project-financing-eur-2135-million-mobilized/612508"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The Greater Tunis program includes a new treatment plant at Bejaoua, pipelines, pumping stations and reservoirs. On April 28, 2025 the EIB signed €30 million more for it, €22 million to SONEDE and €8 million to the state, co financed equally with AFD. On September 24, 2026 Smart Water Magazine reported that the African Development Bank had signed €111.5 million for SONEDE's Greater Tunis network in Tunis, alongside $110 million for the Groupe Chimique Tunisien. The December 23 bills bring both the top ups and the new AfDB loan before parliament."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The Greater Tunis program grew from €76 million to €136 million. The north to Sahel transfer, which also serves Cap Bon and Sfax, rose from €60 million to €72 million; its works are 73% done and the Belli pumping station 95% complete. The AfDB network project costs €151.1 million in total and aims to raise supply network efficiency from 86% to 95% and distribution from 77% to 82%, saving about 29 million cubic meters a year. Tunisia's external water financing spans 32 packages worth 6.422 billion dinars, 63% disbursed; SONEDE's share is 2.417 billion dinars, nearly 77% disbursed."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "SONEDE carries the guaranteed loans and serves nearly 2.9 million people in Greater Tunis, by the AfDB's count. About 3.7 million people in Nabeul, Sousse, Monastir, Mahdia and Sfax depend on the north to Sahel transfer and the El Kalaa Kebira treatment complex. The EIB projects Greater Tunis demand rising 50% by 2040. Suppliers of pipe, meters and solar equipment are in line for the AfDB scope."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The Belli pumping station is due in the second quarter of 2027 and El Kalaa Kebira treatment in the fourth quarter. The Saida dam is more than 92% complete; its €30 million Islamic Development Bank top up runs to late 2028, with the full system expected in late 2028 or early 2029. SONEDE's emergency program for summer 2027 costs about 55.7 million dinars, not counting the 570 litre a second Sidi Abdelhamid desalination plant."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Nessma, Dec 23, 2026",
+      "url": "https://www.nessma.tv/en/tunisia/actu/water-project-financing-eur-2135-million-mobilized/612508"
+     },
+     {
+      "name": "Smart Water Magazine, AfDB loans to Tunisia, Sep 24, 2026",
+      "url": "https://smartwatermagazine.com/news/smart-water-magazine/tunisia-secures-e111-million-afdb-loan-to-upgrade-drinking-water-network"
+     },
+     {
+      "name": "European Investment Bank, Apr 28, 2025",
+      "url": "https://www.eib.org/en/press/all/2025-194-bei-monde-renforce-son-appui-au-secteur-de-l-eau-et-de-l-assainissement-en-tunisie-avec-le-soutien-de-l-ue"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "sector": "Regulation",
+   "region": "England, UK",
+   "headline": "England will prosecute Wessex Water, the first case from its criminal inquiry into 2,200 sewage works",
+   "text": "The Environment Agency said on December 22 it will prosecute Wessex Water Services for alleged discharges and breaches of its environmental permit. It is the first decision from the agency's largest criminal investigation, which covers more than 2,200 wastewater treatment works run by 10 companies and has analysed about 2 billion pieces of data. Interviews under caution are under way, and decisions on the other companies will follow over the coming months; the agency said the order carries no significance.",
+   "why": "Wessex is wholly owned by Malaysia's YTL Power and brings in about a fifth of its revenue, The Edge reported. Criminal fines are unlimited; the agency has secured more than £175 million in fines from 77 prosecutions of water companies since 2015.",
+   "sources": [
+    {
+     "name": "Environment Agency, Dec 22, 2026",
+     "url": "https://www.gov.uk/government/news/environment-agency-to-prosecute-wessex-water-as-largest-ever-sewage-investigation-enters-final-phase"
+    },
+    {
+     "name": "Smart Water Magazine, Dec 23, 2026",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/englands-environment-agency-will-prosecute-wessex-water-in-its-investigation-of-more-than-2200-wastewater-plants"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The Environment Agency and Ofwat opened separate investigations on November 18, 2021, after new checks led several companies to admit that many works might not comply with their permits, and required flow monitors at more than 2,000 works. Investigators visited 114 indicator sites, about 10 per company. The inquiry produced one earlier conviction: in May 2024 Anglian Water was convicted of failing to provide records the agency had requested. In July 2026 the agency announced criminal proceedings against Southern Water and former employees, including its former chief executive."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Of the more than £175 million in fines since 2015, more than £24 million has been imposed since July 2024. Three weeks before this decision Wessex was fined £1 million after a sewer blocked by fat, oil and grease killed more than 500 fish at Three Brooks Nature Reserve; in November 2024 it was fined £500,000 for offences at two sites. Ofwat closed its own case in December 2025 with an £11 million enforcement package paid by the company and its shareholders, not customers. The agency carried out more than 10,000 inspections in the past year, leading to about 3,000 demands for improvement."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "YTL Power owns 100% of Wessex, which supplies drinking water and wastewater services in southwest England and is the group's second largest revenue contributor. The nine other water and sewerage companies in England face decisions in turn. The agency's civil penalties have had no upper limit since December 2023, while Ofwat's remain capped at 10% of annual turnover."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The agency has applied to a court to lay charges; Wessex has not yet been summoned or entered a plea, The Edge reported, citing The Guardian. Fines can follow only a guilty plea or a conviction after trial. Decisions on the other companies are due over the coming months, under a government ten year plan that targets cleaner rivers and seas by 2036."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Environment Agency, Dec 22, 2026",
+      "url": "https://www.gov.uk/government/news/environment-agency-to-prosecute-wessex-water-as-largest-ever-sewage-investigation-enters-final-phase"
+     },
+     {
+      "name": "Smart Water Magazine, Dec 23, 2026",
+      "url": "https://smartwatermagazine.com/news/smart-water-magazine/englands-environment-agency-will-prosecute-wessex-water-in-its-investigation-of-more-than-2200-wastewater-plants"
+     },
+     {
+      "name": "Environment Agency blog, Dec 22, 2026",
+      "url": "https://environmentagency.blog.gov.uk/2026/12/22/environment-agency-investigation-into-sewage-treatment-works-moves-into-final-phase/"
+     },
+     {
+      "name": "The Edge via KLSE Screener, Dec 24, 2026",
+      "url": "https://www.klsescreener.com/v2/news/view/1845286/YTL_s_utility_in_England_faces_prosecution_over_alleged_illegal_sewage_discharges_report"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cyber",
+   "sector": "Security",
+   "region": "United States",
+   "headline": "Congress authorizes $50 million for water cyber circuit riders as Dragos ties new malware to July attacks",
+   "text": "The farm bill the Senate passed on December 18 creates a USDA cybersecurity circuit rider program for water utilities, authorized at $50 million over five fiscal years, and the water resources bill passed on December 19 directs EPA to help utilities join WaterISAC and offset membership costs, Cybersecurity Dive reported. Both went to the president in mid December and still need appropriations. Separately, Dragos said its newly identified TURNTAG malware altered values on about 97% of more than 300 Rockwell CompactLogix controllers it targeted from July 28 to 31 at water, wastewater, oil and gas and manufacturing sites.",
+   "why": "TURNTAG needs no exploit and no credentials and could reach only controllers exposed to the internet; tampered units kept running until the process changed. Dragos advises utilities to list their CompactLogix and ControlLogix controllers and confirm which can be reached from outside.",
+   "sources": [
+    {
+     "name": "Cybersecurity Dive, Dec 23, 2026",
+     "url": "https://www.cybersecuritydive.com/news/water-cybersecurity-congress-legislation-usda-epa-waterisac/886717/"
+    },
+    {
+     "name": "Smart Water Magazine, Dec 23, 2026",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/dragos-identifies-simple-malware-that-interfered-with-over-300-controllers-at-water-and-industrial-sites"
+    }
+   ]
+  },
+  {
+   "id": "okinawa",
+   "sector": "Contaminants",
+   "region": "Okinawa, Japan",
+   "headline": "Researchers estimate at least 1.8 million people drank PFAS tainted water from a plant near Kadena between 1976 and 2021",
+   "text": "A report dated December 16 from researchers at Brown University, written with Tufts University, estimates that at least 1.08 million local residents and 725,000 US military personnel, dependents and State Department civilians were exposed through drinking water from a treatment plant in Chatan, near the US Air Force's Kadena base, Jiji Press reported on December 23. The count covers only that one plant, and the authors say the true toll is almost certainly higher.",
+   "why": "The estimate measures how many people drank the water over 45 years, not how much PFAS they took in; the coverage available reports no concentrations and no response from Tokyo or Washington.",
+   "sources": [
+    {
+     "name": "Jiji Press via Nippon.com, Dec 24, 2026",
+     "url": "https://nippon.com/en/articles/-/59465"
+    }
+   ]
+  },
+  {
+   "id": "texas",
+   "sector": "Technology",
+   "region": "Caldwell County, Texas, US",
+   "headline": "Four data centers planned near Austin could need 25 million gallons a day to power them, a HARC estimate finds",
+   "text": "Four projects in drought prone Caldwell County, southeast of Austin, report 135,600 gallons a day for operations, about 8% of Lockhart's average daily demand, The Texas Tribune reported on December 21. The Houston Advanced Research Center estimates that generating their power could take about 25 million gallons a day, roughly 15 times Lockhart's use, assuming 80% capacity on the grid. Tract's 3,000 acre campus near Uhland, planned above 4 gigawatts, accounts for up to 16.8 million gallons of that.",
+   "why": "Most of the water sits at the power plant, outside what developers report, and only 30% of Texas data centers answered a state survey. Data centers' share of Texas water demand could rise from 1% in 2025 to as much as 9% by 2040.",
+   "sources": [
+    {
+     "name": "The Texas Tribune via Inside Climate News, Dec 21, 2026",
+     "url": "https://insideclimatenews.org/news/21122026/data-centers-are-coming-to-a-drought-prone-texas-county-how-much-water-will-they-need/"
+    }
+   ]
+  }
+ ],
+ "spotlight": {
+  "company": {
+   "week_of": "Week of December 21",
+   "name": "Acwa Power",
+   "headline": "Acwa Power runs 6.9 million cubic meters a day of desalination and keeps adding Gulf water plants",
+   "figs": [
+    {
+     "v": "9.7M m³/day",
+     "l": "Desalination portfolio, Sep 30"
+    },
+    {
+     "v": "SAR 1.29B",
+     "l": "Nine month net profit, up 0.6%"
+    }
+   ],
+   "body": "Saudi listed Acwa Power develops and runs power, desalination and green hydrogen plants, with 112 assets in 16 countries at the end of September. Its desalination portfolio reached 9.7 million cubic meters a day, 6.9 million of it operating and 2 million under construction, after adding about 1.2 million in nine months, including the 600,000 cubic meter Rabigh 4 plant in March. Third quarter net profit rose 71% to SAR 635 million, while nine month profit was flat at SAR 1.29 billion and adjusted profit fell 16%. On December 20 it closed $500 million of 28 year debt for the 410,000 cubic meter Hamriyah plant in Sharjah, built with Sewa and Itochu, and it has signed to add about 273,000 cubic meters a day at Hassyan in Dubai.",
+   "sources": [
+    {
+     "name": "Saudi Gulf Projects, Nov 6, 2026",
+     "url": "https://www.saudigulfprojects.com/2026/11/acwa-q3-2026-results-net-profit-71-percent-169-million/"
+    },
+    {
+     "name": "The National, Dec 20, 2026",
+     "url": "https://thenationalnews.com/business/energy/2026/12/20/financing-complete-for-500m-seawater-desalination-plant-in-sharjah"
+    },
+    {
+     "name": "IntelliNews, Dec 20, 2026",
+     "url": "https://intellinews.com/saudi-arabias-acwa-power-closes-500mn-financing-for-sharjah-desalination-plant"
+    }
+   ]
+  },
+  "leader": {
+   "week_of": "Week of December 21",
+   "name": "Christopher Franklin",
+   "role": "Chairman and chief executive, Essential Utilities",
+   "figs": [
+    {
+     "v": "0.305",
+     "l": "American Water shares per Essential share in the merger"
+    },
+    {
+     "v": "5 of 10",
+     "l": "State commission approvals in hand"
+    }
+   ],
+   "body": "Franklin has been chief executive of Essential Utilities since July 2015 and chairman since December 2017, after about 30 years at the company in public affairs, customer service and operations and a term as president and chief operating officer. He holds a bachelor's degree from West Chester University and an MBA from Villanova, sits on the board of CenterPoint Energy and is a past chairman of the National Association of Water Companies. His task now is closing the all stock merger with American Water announced October 27, 2025. Essential holders receive 0.305 American Water shares each and would own about 31% of a company with more than 4.7 million water and wastewater connections and more than 740,000 gas connections. Kentucky, Ohio, Virginia, Illinois and, on December 17, New Jersey have approved; settlements await approval in Pennsylvania, North Carolina and Texas, and California and Indiana are pending. The target is the end of the first quarter of 2027. At closing Franklin becomes executive vice chair of the combined board and sponsor of the integration.",
+   "sources": [
+    {
+     "name": "Essential Utilities, Christopher H. Franklin biography",
+     "url": "https://aquaamerica.gcs-web.com/node/6981"
+    },
+    {
+     "name": "American Water and Essential merger release, Oct 27, 2025",
+     "url": "https://newsroom.amwater.com/2025-10-27-American-Water-and-Essential-Utilities-to-Merge-as-a-Leading-Regulated-U-S-Water-and-Wastewater-Utility?asPDF=1"
+    },
+    {
+     "name": "ROI-NJ, Dec 22, 2026",
+     "url": "https://www.roi-nj.com/2026/12/22/industry/energy-utilities/proposed-merger-of-american-water-and-essential-utilities-gets-ok-from-new-jersey-board-of-public-utilities/"
+    },
+    {
+     "name": "Smart Water Magazine, Oct 29, 2026",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/american-water-holds-q1-2027-target-for-essential-merger-after-state-settlements"
+    }
+   ]
+  },
+  "supplier": {
+   "week_of": "Week of December 21",
+   "name": "Aquafortus Technologies",
+   "kicker": "Non-thermal desalination for hypersaline brine",
+   "headline": "Aquafortus wants to turn the Permian's saltiest water into a product, starting with 500 barrel a day units",
+   "figs": [
+    {
+     "v": "$17M",
+     "l": "Series B on Dec 9; up to $25M at final close"
+    },
+    {
+     "v": "20,000",
+     "l": "Barrels a day, first full facility, planned 2027"
+    }
+   ],
+   "body": [
+    "Aquafortus Technologies, which announced its funding from Houston, sells ABX, a non-thermal process that recovers fresh water from hypersaline industrial wastewater and oil and gas produced water. It runs at ambient temperature with proprietary solvents the company describes as non-toxic and non-flammable, and it concentrates the leftover brine, which may allow recovery of lithium, iodine and other minerals. The chief executive is Hoshang Subawalla.",
+    "On December 9 it raised a $17 million Series B co-led by Icehouse Ventures and DCVC, with HAL Labs and K1W1, and expects a final close in January 2027 that could take the round to $25 million. The money pays for 500 barrel a day mobile units at Permian customer sites, a first 20,000 barrel a day facility for an unnamed global energy supermajor planned for 2027, and larger engineering, field and commercial teams. It also targets mining, power and cooling tower blowdown.",
+    "The company says ABX uses far less energy than thermal evaporation but has not published energy figures, recovery rates or pilot results. Aquafortus told The Texas Tribune it is in talks with several data center developers. It was named to the 2026 Global Cleantech 100."
+   ],
+   "why": "Hypersaline brine is where reverse osmosis stops and evaporators get expensive. If the first Permian units publish energy and recovery data, buyers can compare them with the $2 to $3 a barrel the Tribune cites for treatment today.",
+   "sources": [
+    {
+     "name": "Aquafortus release, Dec 9, 2026",
+     "url": "https://www.prnewswire.com/news-releases/aquafortus-raises-17-million-series-b-to-turn-the-hardest-industrial-brines-into-new-water-starting-in-the-permian-302961432.html"
+    },
+    {
+     "name": "The Texas Tribune, Dec 22, 2026",
+     "url": "https://texastribune.org/2026/12/22/texas-water-data-centers-permian-basin-waste-water"
+    }
+   ]
+  },
+  "innovation": {
+   "week_of": "Week of December 21",
+   "name": "University of Arizona",
+   "headline": "Arizona leads a $5.1 million NSF consortium to recover water and minerals for mines, fabs and data centers",
+   "figs": [
+    {
+     "v": "$5.1M",
+     "l": "NSF funding for the first year"
+    },
+    {
+     "v": "30+",
+     "l": "Members from industry, utilities and universities"
+    }
+   ],
+   "body": "The University of Arizona leads ARROWS, short for Autonomous Resource Recovery Systems for Water Resilience and Critical Mineral Security in the Colorado River Basin, with $5.1 million from the National Science Foundation for one year. Principal investigator Andrea Achilli and co principal investigator Kerri Hickenbottom, both in chemical and environmental engineering, aim to combine advanced treatment, resource recovery and autonomous operation into one set of technologies that produces high quality water and extracts critical minerals with low energy use. The target users are mining, semiconductor and data center operators in the Southwest. Members include Google, Bechtel, Intel, EPRI, Resolution Copper, Florence Copper and Nevada Lithium; utilities such as Salt River Project, Phoenix Water Services and Tucson Water; and suppliers including Hydranautics, ZwitterCo and In-Situ. The award was one of six southwestern projects sharing $31 million from NSF. The first year goes to workshops that set industry priorities; no pilot plant or performance data has been published yet.",
+   "sources": [
+    {
+     "name": "Arizona Technology Council, Dec 16, 2026",
+     "url": "https://www.aztechcouncil.org/u-of-a-led-consortium-to-develop-sustainable-water-tech-for-industrial-success-in-the-southwest/"
+    },
+    {
+     "name": "ByteWire News, Dec 22, 2026",
+     "url": "https://bytewire.news/university-arizona-researcher-leads-5-federal-consortium-water-treatment/"
+    }
+   ]
+  },
+  "investor": {
+   "week_of": "Week of December 14",
+   "name": "CPP Investments",
+   "headline": "Canada's pension fund is the largest owner of Anglian Water, and has told regulators the returns are too thin",
+   "figs": [
+    {
+     "v": "32.9%",
+     "l": "Stake in Anglian Water Group"
+    },
+    {
+     "v": "C$866.2B",
+     "l": "Net assets, Sep 30, 2026"
+    }
+   ],
+   "body": "CPP Investments manages the Canada Pension Plan fund, which had net assets of C$866.2 billion at September 30 after a 0.5% loss in its fiscal second quarter. It has been the largest shareholder in Anglian Water since 2006 and holds 32.9% of the group, alongside IFM, the Abu Dhabi Investment Authority, Ontario Teachers' and a Dalmore and GLIL vehicle. In April 2025 its head of infrastructure, James Bryce, told the Competition and Markets Authority that Anglian's 2025 to 2030 settlement fell some way short of an attractive investment proposition: the allowed return on regulated equity was 5.10% nominal, existing investors were forgoing £1.5 billion of dividends, and Anglian had to raise £306 million of new equity. CPP said its continued support depended on returns. England's December 17 plan adds hard debt limits and payout curbs to that calculation.",
+   "sources": [
+    {
+     "name": "Anglian Water Group, ownership page",
+     "url": "https://www.anglianwatergroup.co.uk/about-us"
+    },
+    {
+     "name": "CPP Investments letter to the CMA, Apr 22, 2025",
+     "url": "https://assets.publishing.service.gov.uk/media/681317c40a8696a367e727d5/CPP_Investment.pdf"
+    },
+    {
+     "name": "The Canadian Press via CP24, Nov 10, 2026",
+     "url": "https://www.cp24.com/news/money/2026/11/10/cpp-investments-posts-05-loss-for-q2-weighed-down-by-fixed-income-losses/"
+    }
+   ]
+  }
+ },
+ "capital": {
+  "intro": "Argentina closed the $340.2 million sale of 90% of AySA, the Buenos Aires water utility, to a group including Brazil's Arcos, with more than $2 billion of works due by 2031. Tunisia sent €213.5 million of water loans from the EIB, AFD, AfDB and IsDB to parliament.",
+  "intro_source": {
+   "name": "BNamericas, Dec 23, 2026",
+   "url": "https://www.bnamericas.com/en/news/argentinas-aysa-water-utility-enters-private-hands-with-us2bn-plan"
+  },
+  "deals": [
+   {
+    "date": "Dec 23, 2026",
+    "deal": "Seven loan packages sent to parliament: EIB, AFD and IsDB top ups to finish Greater Tunis, north to Sahel and dam projects, plus a new AfDB loan for the Greater Tunis network",
+    "who": "Tunisia and SONEDE; EIB, AFD, AfDB, IsDB",
+    "value": "€213.5M",
+    "source": {
+     "name": "Nessma",
+     "url": "https://www.nessma.tv/en/tunisia/actu/water-project-financing-eur-2135-million-mobilized/612508"
+    }
+   },
+   {
+    "date": "Dec 22, 2026",
+    "deal": "Sale of 90% of AySA, the Buenos Aires water and sewer utility, under a 30 year concession with a mandatory 2027 to 2031 works plan of 2.89 trillion pesos",
+    "who": "Rowing, Arcos (Grupo Equipav), PHX Aqua, Transclor; Argentina's government",
+    "value": "$340.2M for 90%; plan over $2B",
+    "source": {
+     "name": "BNamericas",
+     "url": "https://www.bnamericas.com/en/news/argentinas-aysa-water-utility-enters-private-hands-with-us2bn-plan"
+    }
+   },
+   {
+    "date": "Dec 21, 2026",
+    "deal": "Creditor consent request to draw an initial £600 million from a super senior facility enlarged to as much as £5.4 billion, plus £160 million in January",
+    "who": "Thames Water Utilities and its creditors",
+    "value": "£600M initial draw; vote closes Jan 7",
+    "source": {
+     "name": "Water Magazine",
+     "url": "https://www.watermagazine.co.uk/2026/12/22/thames-water-seeks-further-creditor-approval-to-access-600m-funding/"
+    }
+   },
+   {
+    "date": "Dec 21, 2026",
+    "deal": "Four memorandums for renewable powered seawater desalination at Ataqa (1 million m³ a day) and Port Said (900,000), a local membrane factory and an O&M venture",
+    "who": "Scatec, Veolia, NanoH2O, Arab Contractors; Egypt's NUCA",
+    "value": "About $2B (estimated, MoU stage)",
+    "source": {
+     "name": "Ahram Online",
+     "url": "https://english.ahram.org.eg/NewsContentP/1/586433/Egypt/Egypt-signs-deals-worth--bln-for-renewablepowered-.aspx"
+    }
+   },
+   {
+    "date": "Dec 20, 2026",
+    "deal": "Financial close on debt for the Hamriyah seawater desalination plant, 410,000 m³ a day, Sharjah's first independent water project",
+    "who": "Acwa Power, Sewa, Itochu; ten lenders including Saudi Exim and Standard Chartered",
+    "value": "$500M of 28 year debt",
+    "source": {
+     "name": "The National",
+     "url": "https://thenationalnews.com/business/energy/2026/12/20/financing-complete-for-500m-seawater-desalination-plant-in-sharjah"
+    }
+   },
+   {
+    "date": "Dec 18, 2026",
+    "deal": "Eight year contract to modernize and run the Lys drinking water plant, 100,000 m³ a day, for nearly 900,000 people in northern France",
+    "who": "Veolia; SMAEL (Lys water supply syndicate)",
+    "value": "€120M (nearly €60M of investment)",
+    "source": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/doc/veolia-and-smael-strengthen-water-security-for-people-in-the-hauts-de-france-region-with-cutting-edge-technologies-0001"
+    }
+   },
+   {
+    "date": "Dec 17, 2026",
+    "deal": "Concessional loan for 1,790 km of water mains and 65,000 metered connections in eight Bangladeshi towns",
+    "who": "Asian Development Bank; Government of Bangladesh",
+    "value": "$150M",
+    "source": {
+     "name": "The Business Standard",
+     "url": "https://www.tbsnews.net/economy/adb-bangladesh-sign-795m-loans-improve-education-agriculture-water-and-rail-services-1635836"
+    }
+   },
+   {
+    "date": "Dec 17, 2026",
+    "deal": "Purchase of FCC's 51% of Aqualia, Spanish water operator serving about 45 million people in 19 countries",
+    "who": "IFM Investors fund (already owns 49%); seller FCC Group",
+    "value": "€2.9B (values Aqualia at about €5.7B)",
+    "source": {
+     "name": "IFM Investors",
+     "url": "https://www.ifminvestors.com/news-and-insights/media-centre/ifm-investors-announces-the-acquisition-of-fccs-51-stake-in-aqualia-for-2.9-billion-securing-full-ownership-for-an-ifm-managed-fund"
+    }
+   }
+  ],
+  "firm": {
+   "name": "IFM Investors",
+   "type": "Infrastructure manager founded by not for profit pension funds",
+   "base": "Australia, with 18 offices worldwide",
+   "headline": "IFM spent eight years as Aqualia's minority partner; now it is buying the rest for €2.9 billion",
+   "figs": [
+    {
+     "v": "€181.37B",
+     "l": "Assets under management, Sep 30, 2026"
+    },
+    {
+     "v": "19.8%",
+     "l": "IFM fund's stake in Anglian Water Group"
+    }
+   ],
+   "body": "IFM Investors was set up by Australian not for profit pension funds and manages €181.37 billion for more than 900 institutional investors from 18 offices in Australia, Europe, North America and Asia. Water has been part of its infrastructure book for two decades: it backed Wyuna Water in Australia in 2003 and Anglian Water in England in 2006, where an IFM advised fund holds 19.8% today. In 2018 it paid €1,024 million for 49% of FCC's water arm, Aqualia, its first continental European water deal. On December 17 an IFM fund agreed to buy FCC's remaining 51% for €2.9 billion, valuing Aqualia at about €5.7 billion, with closing expected in the first half of 2027. IFM funds hold more than €19 billion of investments headquartered in Spain, including Naturgy and Aleatica.",
+   "sources": [
+    {
+     "name": "IFM Investors news release, Dec 17, 2026",
+     "url": "https://www.ifminvestors.com/news-and-insights/media-centre/ifm-investors-announces-the-acquisition-of-fccs-51-stake-in-aqualia-for-2.9-billion-securing-full-ownership-for-an-ifm-managed-fund"
+    },
+    {
+     "name": "IFM Investors news release, Mar 19, 2018",
+     "url": "https://www.ifminvestors.com/news-and-insights/media-centre/ifm-investors-to-invest-in-fcc-aqualia-with-49-stake/"
+    },
+    {
+     "name": "Anglian Water Group, ownership page",
+     "url": "https://www.anglianwatergroup.co.uk/about-us"
+    },
+    {
+     "name": "IFM Investors letter to the CMA, Jan 17, 2021",
+     "url": "https://assets.publishing.service.gov.uk/media/60095247e90e073ecaca4825/IFM_Investors.pdf"
+    }
+   ]
+  }
+ },
+ "watchlist": [
+  {
+   "ticker": "XYL",
+   "name": "Xylem",
+   "seg": "Pumps, treatment, metering",
+   "note": "Air Selangor adds its acoustic leak sensors"
+  },
+  {
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "seg": "Treatment chemistry",
+   "note": "High-Tech water for fabs and data centers"
+  },
+  {
+   "ticker": "VIE (Paris)",
+   "name": "Veolia",
+   "seg": "Utilities and water technology",
+   "note": "Egypt desalination MoUs with Scatec, Dec 21"
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto",
+   "seg": "Water quality and testing",
+   "note": "Dividend up 15% to $0.15 a quarter"
+  },
+  {
+   "ticker": "AWK",
+   "name": "American Water Works",
+   "seg": "Regulated utility",
+   "note": "Cal Am +$24M, Kentucky +$8.1M rate orders"
+  },
+  {
+   "ticker": "WTRG",
+   "name": "Essential Utilities",
+   "seg": "Regulated utility",
+   "note": "Merger: PA, NC, TX, CA and IN still pending"
+  },
+  {
+   "ticker": "HTO",
+   "name": "H2O America",
+   "seg": "Regulated utility",
+   "note": "Texas expansion through Quadvest"
+  },
+  {
+   "ticker": "CWT",
+   "name": "Watermark Utilities",
+   "seg": "Regulated utility",
+   "note": "Closed Nexus Nevada and Oregon systems Dec 1"
+  },
+  {
+   "ticker": "PNR",
+   "name": "Pentair",
+   "seg": "Residential and commercial",
+   "note": "Pool and water treatment"
+  },
+  {
+   "ticker": "WTS",
+   "name": "Watts Water",
+   "seg": "Building water systems",
+   "note": "Flow control inside buildings"
+  },
+  {
+   "ticker": "BMI",
+   "name": "Badger Meter",
+   "seg": "Smart metering",
+   "note": "Utility metering and software"
+  },
+  {
+   "ticker": "MWA",
+   "name": "Mueller Water Products",
+   "seg": "Valves, hydrants, pipe",
+   "note": "Aging network replacement"
+  },
+  {
+   "ticker": "ERII",
+   "name": "Energy Recovery",
+   "seg": "Desalination energy recovery",
+   "note": "Saudi plant due 2027; backlog over $60M"
+  },
+  {
+   "ticker": "6370 (Tokyo)",
+   "name": "Kurita Water",
+   "seg": "Chemistry and services",
+   "note": "H1 orders up 82%; US chip project losses"
+  },
+  {
+   "ticker": "PHO, CGW, FIW",
+   "name": "Water ETFs",
+   "seg": "Funds",
+   "note": "PHO up 4.8% in November as the S&P 500 fell 3%"
+  }
+ ],
+ "atlas": {
+  "stress": {
+   "title": "A quarter of humanity lives in extremely water stressed countries",
+   "intro": "Twenty five countries, home to one quarter of the world's population, use more than 80% of their renewable water supply every year. Even a short drought puts them at risk of running out.",
+   "regions": [
+    {
+     "name": "Middle East and North Africa",
+     "pct": 83,
+     "note": "Rises to 100% by 2050"
+    },
+    {
+     "name": "South Asia",
+     "pct": 74,
+     "note": "India carries most of the exposure"
+    }
+   ],
+   "regions_label": "Share of population exposed to extremely high water stress",
+   "facts": [
+    {
+     "v": "4 billion",
+     "l": "People facing high water stress at least one month a year"
+    },
+    {
+     "v": "$70T",
+     "l": "GDP exposed to high water stress by 2050, 31% of the world total"
+    },
+    {
+     "v": "60%",
+     "l": "Irrigated agriculture facing extremely high water stress"
+    }
+   ],
+   "hotspots": "Most stressed: Bahrain, Cyprus, Kuwait, Lebanon, Oman and Qatar. India, Mexico, Egypt and Turkey hold over half of the GDP exposed by 2050.",
+   "sources": [
+    {
+     "name": "WRI Aqueduct",
+     "url": "https://www.wri.org/insights/highest-water-stressed-countries"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/world-resources-institute-wri/25-countries-housing-one-quarter-population-face-extremely-high"
+    }
+   ]
+  },
+  "demand": {
+   "title": "Demand keeps climbing as the world adds two billion people",
+   "intro": "Global water demand has more than doubled since 1960 and has grown by just under 1% a year since the 1980s. The UN expects the population to rise from 8.2 billion in 2024 to a peak of about 10.3 billion in the mid 2080s.",
+   "pop": [
+    {
+     "y": "2024",
+     "v": 8.2
+    },
+    {
+     "y": "Mid 2080s peak",
+     "v": 10.3
+    },
+    {
+     "y": "2100",
+     "v": 10.2
+    }
+   ],
+   "facts": [
+    {
+     "v": "+20 to 25%",
+     "l": "Global water demand growth by 2050"
+    },
+    {
+     "v": "+163%",
+     "l": "Sub-Saharan Africa demand growth by 2050"
+    },
+    {
+     "v": "40%",
+     "l": "Shortfall of freshwater supply against demand by 2030 under current trends"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UN World Population Prospects 2024",
+     "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "World Economic Forum",
+     "url": "https://www.weforum.org/stories/2023/08/countries-extremely-high-water-stress/"
+    },
+    {
+     "name": "UN concept paper citing UN WWDR 2024",
+     "url": "https://sdgs.un.org/sites/default/files/2026-09/26-01371%20ATT%20Concept%20Paper%20UNWC_IDB.pdf"
+    },
+    {
+     "name": "Global Commission on the Economics of Water via WEF",
+     "url": "https://www.weforum.org/stories/2023/03/global-freshwater-demand-will-exceed-supply-40-by-2030-experts-warn/"
+    }
+   ]
+  },
+  "infra": {
+   "title": "The pipes are the biggest bill",
+   "items": [
+    {
+     "v": "$625B",
+     "l": "US drinking water needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's 7th DWINSA",
+      "url": "https://www.pew.org/en/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "$630.1B",
+     "l": "US wastewater and stormwater needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's Clean Watersheds Needs Survey",
+      "url": "https://www.pew.org/pl/research-and-analysis/articles/2024/09/05/water-system-upgrades-could-require-more-than-$1-trillion-over-next-20-years"
+     }
+    },
+    {
+     "v": "9.2M",
+     "l": "Lead service lines still in US systems",
+     "s": {
+      "name": "Pew",
+      "url": "https://www.pew.org/ru/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "324B m³",
+     "l": "Freshwater the world loses every year, enough for 280 million people",
+     "s": {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/11/04/world-annual-fresh-water-losses-could-supply-280-million-people"
+     }
+    }
+   ],
+   "note": "Distribution and transmission pipe is the largest single piece of the US drinking water need."
+  },
+  "sectors": [
+   {
+    "name": "Data centers",
+    "fig": "Up to 12%",
+    "l": "Share of US electricity data centers could use by 2028",
+    "line": "Direct cooling water was about 17 billion gallons in 2023; the water behind their power is about 12 times larger.",
+    "s": {
+     "name": "Lawrence Berkeley National Laboratory via Latitude Media",
+     "url": "https://www.latitudemedia.com/news/data-centers-hidden-water-footprint-is-linked-to-the-grid/"
+    }
+   },
+   {
+    "name": "Semiconductors",
+    "fig": "+63%",
+    "l": "Ecolab High-Tech organic growth, Q3",
+    "line": "Ultrapure water and water circularity are now strategic inputs for every new fab.",
+    "s": {
+     "name": "Quartr",
+     "url": "https://quartr.com/events/ecolab-ecl-q3-2026_3eHQ1294"
+    }
+   },
+   {
+    "name": "PFAS destruction",
+    "fig": "$2.65B",
+    "l": "Projected PFAS treatment market by 2030",
+    "line": "The market moves from capturing PFAS to destroying them, led by UV, plasma and supercritical oxidation.",
+    "s": {
+     "name": "Cleantech Group",
+     "url": "https://cleantech.com/release/pfas-destruction-technologies-see-surge-in-innovation-and-investment/"
+    }
+   },
+   {
+    "name": "Desalination and reuse",
+    "fig": "+40%",
+    "l": "Growth in global desalination capacity, 2020 to 2025",
+    "line": "Seawater and reuse now supply cities from the Gulf to Baja California.",
+    "s": {
+     "name": "Aquatech, citing IDRA",
+     "url": "https://www.aquatechtrade.com/news/desalination/energy-efficient-desalination-continues-to-drive-water-security-strategies"
+    }
+   }
+  ],
+  "security": [
+   {
+    "headline": "The UN says the world has entered water bankruptcy",
+    "text": "A UN University report in January argued that groundwater depletion, overallocation and pollution have pushed many basins past the point of recovery, and that \"crisis\" no longer describes it.",
+    "s": {
+     "name": "UN University",
+     "url": "https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy"
+    }
+   },
+   {
+    "headline": "The US and Mexico set Colorado River rules for 2027 and 2028",
+    "text": "The two countries signed a formal agreement in September on new operating guidelines for the river that supplies seven US states and northern Mexico.",
+    "s": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/hub/bucket/HomeLatestHeadlines?page=10"
+    }
+   },
+   {
+    "headline": "The Gulf runs on desalination",
+    "text": "The Middle East and North Africa host over 40% of global desalination capacity, and the Gulf Cooperation Council countries alone hold 33%.",
+    "s": {
+     "name": "IEA",
+     "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination"
+    }
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 8 to 11",
+   "year": "2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Houston Marriott Sugar Land, Texas",
+   "url": "https://producedwatersociety.com/annual-events/",
+   "pws": true,
+   "start": "2027-02-08"
+  },
+  {
+   "when": "Mar 9 to 12",
+   "year": "2027",
+   "name": "Aquatech Amsterdam",
+   "where": "RAI Amsterdam, Netherlands",
+   "url": "https://www.aquatechtrade.com/amsterdam"
+  },
+  {
+   "when": "Mar 22",
+   "year": "2027",
+   "name": "World Water Day",
+   "where": "Worldwide",
+   "url": "https://www.unwater.org/"
+  },
+  {
+   "when": "Apr 6 to 8",
+   "year": "2027",
+   "name": "IWA Global Utilities Summit",
+   "where": "Hong Kong",
+   "url": "https://www.iwa-network.org/events/iwa-global-utilities-summit"
+  },
+  {
+   "when": "Apr 11 to 15",
+   "year": "2027",
+   "name": "Produced Water Society, Middle East Edition",
+   "where": "Ad'darah, Dammam, Saudi Arabia",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Apr 19 to 21",
+   "year": "2027",
+   "name": "Produced Water Society 4th Annual African Conference",
+   "where": "Eko Hotel, Lagos, Nigeria",
+   "url": "https://producedwatersociety.com/4th-annual-african-conference/",
+   "pws": true
+  },
+  {
+   "when": "May 24 to 26",
+   "year": "2027",
+   "name": "Global Water Summit",
+   "where": "Prague Hilton Atrium, Czech Republic",
+   "url": "https://www.watermeetsmoney.com/venue"
+  },
+  {
+   "when": "Jun 1 to 2",
+   "year": "2027",
+   "name": "Produced Water Society, UK Edition",
+   "where": "Ardoe House Hotel and Spa, Aberdeen, Scotland",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Jun 13 to 16",
+   "year": "2027",
+   "name": "AWWA ACE27",
+   "where": "San Diego Convention Center, California",
+   "url": "https://ace.awwa.org/"
+  },
+  {
+   "when": "Aug 3 to 5",
+   "year": "2027",
+   "name": "Produced Water Society, Permian Basin",
+   "where": "Bush Convention Center, Midland, Texas",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late August",
+   "year": "2027",
+   "name": "World Water Week",
+   "where": "Stockholm; theme: water for human and planetary health",
+   "url": "https://siwi.org/news/world-water-week-2026-what-five-days-in-stockholm-told-us-about-the-future-of-water"
+  },
+  {
+   "when": "Sep 16 to 17",
+   "year": "2027",
+   "name": "Produced Water Society, Argentina Edition",
+   "where": "Neuquén and Buenos Aires, Argentina",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Sep 25 to 29",
+   "year": "2027",
+   "name": "WEFTEC, WEF centennial",
+   "where": "McCormick Place, Chicago",
+   "url": "https://www.weftec.org"
+  },
+  {
+   "when": "Oct 4 to 8",
+   "year": "2027",
+   "name": "IWRA XX World Water Congress",
+   "where": "Istanbul, Türkiye",
+   "url": "https://www.iwra.org/iwra-xx-world-water-congress-2027"
+  },
+  {
+   "when": "November",
+   "year": "2027",
+   "name": "Produced Water Society, Asia Edition",
+   "where": "Host country and venue to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late Nov or Dec",
+   "year": "2027",
+   "name": "Produced Water Society, UAE Edition",
+   "where": "City, venue and dates to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the wire",
+  "format": "versus",
+  "headline": "Argentina sells Buenos Aires water for $340.2M",
+  "versus": {
+   "title": "Bids for 90% of AySA, the Buenos Aires water utility",
+   "a": {
+    "label": "Rowing, Arcos, PHX, Transclor",
+    "value": "$340.2M",
+    "n": 340.2
+   },
+   "b": {
+    "label": "Roggio group",
+    "value": "$285M",
+    "n": 285
+   },
+   "note": "The winners also owe a works plan worth more than $2 billion from 2027 to 2031."
+  },
+  "points": [
+   "10.7M people get its drinking water",
+   "30 year concession, 5 year cycles",
+   "Water coverage target 75.3% by 2031"
+  ],
+  "watch": "New tariffs in February; first cycle ends 2031.",
+  "caption": "A private group paid $340.2 million for 90% of AySA, the utility that supplies 10.7 million people in Buenos Aires, and owes more than $2 billion of works by 2031. Argentina's economy ministry closed the sale on December 22.\n\nThe winners, Rowing, Brazil's Arcos, Dutch fund PHX and Transclor, outbid a Roggio group offering $285 million. Arcos belongs to the group that controls Brazil's Aegea.\n\nFull edition: watercapitalwire.com\n\n#Water #WaterUtilities #Privatization #Argentina #Infrastructure"
+ },
+ "social_slots": {
+  "afternoon": {
+   "kicker": "Afternoon: the capital",
+   "format": "number",
+   "headline": "Tunisia seeks €213.5M to finish its water projects",
+   "stat": {
+    "value": "€213.5M",
+    "label": "Seven water loans Tunisia sent to parliament on December 23, most to finish projects whose costs rose."
+   },
+   "points": [
+    "Greater Tunis program: €76M to €136M",
+    "AfDB: €111.5M for network and meters",
+    "Lenders: EIB, AFD, AfDB, IsDB"
+   ],
+   "watch": "Parliament's vote, then Belli pumping station in Q2 2027.",
+   "caption": "Tunisia needs €213.5 million more to finish water works in Greater Tunis and the Sahel after pipe and concrete prices climbed. Economy Minister Samir Abdelhafidh put seven loans to parliament on December 23, Nessma reported.\n\nThe Greater Tunis program rose from €76 million to €136 million. The one new loan, €111.5 million from the African Development Bank, renews 138 km of pipe and adds 120,000 smart meters. General information, not investment advice.\n\nIn today's edition: watercapitalwire.com\n\n#Water #Tunisia #DevelopmentFinance #AfDB #Infrastructure"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "timeline",
+   "headline": "England will prosecute YTL's Wessex Water",
+   "timeline": [
+    {
+     "when": "Nov 2021",
+     "what": "EA and Ofwat open sewage works investigations"
+    },
+    {
+     "when": "Nov 2024",
+     "what": "Wessex fined £500,000 for two sites"
+    },
+    {
+     "when": "Dec 2025",
+     "what": "Ofwat closes its case with £11M package"
+    },
+    {
+     "when": "Dec 22",
+     "what": "EA to prosecute; nine firms await decisions"
+    }
+   ],
+   "points": [
+    "2,200+ treatment works investigated",
+    "£175M+ in fines from 77 cases since 2015",
+    "Wessex: about a fifth of YTL Power revenue"
+   ],
+   "watch": "Court summons and plea; decisions on nine other firms.",
+   "caption": "YTL Power's Wessex Water, about a fifth of the Malaysian group's revenue, faces prosecution in England over alleged sewage permit breaches. The Environment Agency announced the decision on December 22.\n\nIt is the first case from an investigation into more than 2,200 treatment works at 10 companies; decisions on the other nine follow in the coming months. Criminal fines have no upper limit.\n\nMore: watercapitalwire.com\n\n#Water #Wastewater #England #YTL #Regulation"
+  }
+ },
+ "place": {
+  "week_of": "Week of December 21",
+  "name": "Pont du Gard",
+  "location": "Vers Pont du Gard, near Nîmes, France",
+  "art": "pont-du-gard.svg",
+  "art_alt": "Illustration of the Pont du Gard: three tiers of honey colored stone arches spanning a blue river between green hills under a clear sky, with a small sailboat",
+  "headline": "The Roman bridge that carried a city's water 50 km by gravity",
+  "body": [
+   "The Pont du Gard is the bridge section of a Roman aqueduct built around 50 AD that ran about 50 km from a spring near Uzès to Nîmes. Its three tiers of arches rise 48.77 meters above the Gardon river, with six arches on the lowest level, eleven on the second and originally 47 on the top, and its largest arch spans 25 meters. Nearly 1,000 men built it in about five years, the site operator says.",
+   "The aqueduct fell an average of only 25 centimeters per kilometer and carried 30,000 to 40,000 cubic meters of water a day by gravity alone. It supplied Nîmes for five centuries. The stone came from the Estel quarry 600 meters downstream, and the bridge weighs about 50,000 tonnes."
+  ],
+  "facts": [
+   {
+    "v": "48.77 m",
+    "l": "Height above the Gardon"
+   },
+   {
+    "v": "25 cm/km",
+    "l": "Average fall of the aqueduct"
+   },
+   {
+    "v": "30,000 to 40,000 m³",
+    "l": "Water carried a day"
+   }
+  ],
+  "visit": "The site is open every day from 8 a.m. to midnight; parking is €9 a car. From November to February the museum and cinema close and the ticket office runs 9 a.m. to 5 p.m. Shuttle buses run from Nîmes and Avignon.",
+  "why": "A gravity line with a fall this shallow served a city for five centuries; modern utilities still design long transfers around the same rule of keeping pumping to a minimum.",
+  "sources": [
+   {
+    "name": "Pont du Gard site, The monument",
+    "url": "https://pontdugard.fr/en/discover/monument"
+   },
+   {
+    "name": "Pont du Gard site, Practical information",
+    "url": "https://pontdugard.fr/en/getting-here"
+   }
+  ]
+ }
+}
