@@ -3,12 +3,11 @@
 > A free daily read on the business of water for managers, investors and operators: capital, companies, technology, infrastructure and water security, with every fact sourced and dated. Each edition has a lead story traced through the water cycle (source, treatment, use, reuse, discharge), briefs across the water economy, weekly spotlights on a company, a leader, a supplier, an innovation and an investor, a capital desk of deals and firms, a water atlas on stress, demand, infrastructure, emerging sectors and security, a watchlist of water equities, a project calculator and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Argentina sells 90% of Buenos Aires water utility AySA for $340 million, with a $2 billion works plan to 2031](https://watercapitalwire.com/): Thursday, December 24, 2026. A private group paid $340.2 million for 90% of AySA, the utility that supplies 10.7 million people in Buenos Aires, and owes more than $2 billion of works by 2031. Argentina's economy ministry closed the sale on December 22.
-- [Capital: Tunisia asks parliament to approve €213.5 million of water loans as Greater Tunis project costs climb](https://watercapitalwire.com/news/2026-12-24/tunisia-asks-parliament-to-approve-213-5-million-of-water-loans-as.html)
-- [Regulation: England will prosecute Wessex Water, the first case from its criminal inquiry into 2,200 sewage works](https://watercapitalwire.com/news/2026-12-24/england-will-prosecute-wessex-water-the-first-case-from-its-criminal.html)
-- [Security: Congress authorizes $50 million for water cyber circuit riders as Dragos ties new malware to July attacks](https://watercapitalwire.com/news/2026-12-24/congress-authorizes-50-million-for-water-cyber-circuit-riders-as-dragos.html)
-- [Contaminants: Researchers estimate at least 1.8 million people drank PFAS tainted water from a plant near Kadena between 1976 and 2021](https://watercapitalwire.com/news/2026-12-24/researchers-estimate-at-least-1-8-million-people-drank-pfas-tainted.html)
-- [Technology: Four data centers planned near Austin could need 25 million gallons a day to power them, a HARC estimate finds](https://watercapitalwire.com/news/2026-12-24/four-data-centers-planned-near-austin-could-need-25-million-gallons-a.html)
+- [Army Corps moves $762 million of water project money to Florida's Everglades reservoir](https://watercapitalwire.com/): Friday, December 25, 2026. Flood and river projects in Colorado, California, New Mexico and New Jersey lose about $630 million as the Army Corps moves $762 million to Florida's Everglades reservoir. Lawmakers were told on December 21, Politico and The Hill reported.
+- [Capital: EIB lends €150 million toward a €332 million overhaul of Thessaloniki's water and sewer networks](https://watercapitalwire.com/news/2026-12-25/eib-lends-150-million-toward-a-332-million-overhaul-of-thessaloniki-s.html)
+- [Security: Bangladesh invites India to talks on a new Ganges treaty after the 30 year pact expired on December 12](https://watercapitalwire.com/news/2026-12-25/bangladesh-invites-india-to-talks-on-a-new-ganges-treaty-after-the-30.html)
+- [Regulation: New York proposes 4 ppt limits for PFOA and PFOS, then vetoes a bill that set the same numbers](https://watercapitalwire.com/news/2026-12-25/new-york-proposes-4-ppt-limits-for-pfoa-and-pfos-then-vetoes-a-bill.html)
+- [Technology: New York pauses permits for the largest data centers while a state review studies their water and power use](https://watercapitalwire.com/news/2026-12-25/new-york-pauses-permits-for-the-largest-data-centers-while-a-state.html)
 
 ## About
 - [How we work](https://watercapitalwire.com/method.html)
@@ -17,6 +16,7 @@
 - [Sitemap](https://watercapitalwire.com/sitemap.xml)
 
 ## Recent editions
+- [Friday, December 25, 2026: Army Corps moves $762 million of water project money to Florida's Everglades reservoir](https://watercapitalwire.com/archive/2026-12-25.html)
 - [Thursday, December 24, 2026: Argentina sells 90% of Buenos Aires water utility AySA for $340 million, with a $2 billion works plan to 2031](https://watercapitalwire.com/archive/2026-12-24.html)
 - [Wednesday, December 23, 2026: Permian drillers pitch treated wastewater to data centers as Texas disposal room runs short](https://watercapitalwire.com/archive/2026-12-23.html)
 - [Tuesday, December 22, 2026: Congress sends the water bill to the president with $30.5 billion of state loan fund authority](https://watercapitalwire.com/archive/2026-12-22.html)
@@ -46,4 +46,3 @@
 - [November 28, 2026: A Thanksgiving storm cut power at WSSC Water's main plant, its third conservation alert of 2026](https://watercapitalwire.com/archive/2026-11-28.html)
 - [November 27, 2026: Federal money for Colorado River water conservation fell by more than 70%, a new report finds](https://watercapitalwire.com/archive/2026-11-27.html)
 - [November 26, 2026: Ninth Circuit says California owed water rights holders a hearing before its 2021 drought cutoffs](https://watercapitalwire.com/archive/2026-11-26.html)
-- [November 25, 2026: Enverus says about 90% of AI's water footprint is consumed at the power plant, not the data center](https://watercapitalwire.com/archive/2026-11-25.html)
