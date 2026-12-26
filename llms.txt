@@ -3,11 +3,11 @@
 > A free daily read on the business of water for managers, investors and operators: capital, companies, technology, infrastructure and water security, with every fact sourced and dated. Each edition has a lead story traced through the water cycle (source, treatment, use, reuse, discharge), briefs across the water economy, weekly spotlights on a company, a leader, a supplier, an innovation and an investor, a capital desk of deals and firms, a water atlas on stress, demand, infrastructure, emerging sectors and security, a watchlist of water equities, a project calculator and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Army Corps moves $762 million of water project money to Florida's Everglades reservoir](https://watercapitalwire.com/): Friday, December 25, 2026. Flood and river projects in Colorado, California, New Mexico and New Jersey lose about $630 million as the Army Corps moves $762 million to Florida's Everglades reservoir. Lawmakers were told on December 21, Politico and The Hill reported.
-- [Capital: EIB lends €150 million toward a €332 million overhaul of Thessaloniki's water and sewer networks](https://watercapitalwire.com/news/2026-12-25/eib-lends-150-million-toward-a-332-million-overhaul-of-thessaloniki-s.html)
-- [Security: Bangladesh invites India to talks on a new Ganges treaty after the 30 year pact expired on December 12](https://watercapitalwire.com/news/2026-12-25/bangladesh-invites-india-to-talks-on-a-new-ganges-treaty-after-the-30.html)
-- [Regulation: New York proposes 4 ppt limits for PFOA and PFOS, then vetoes a bill that set the same numbers](https://watercapitalwire.com/news/2026-12-25/new-york-proposes-4-ppt-limits-for-pfoa-and-pfos-then-vetoes-a-bill.html)
-- [Technology: New York pauses permits for the largest data centers while a state review studies their water and power use](https://watercapitalwire.com/news/2026-12-25/new-york-pauses-permits-for-the-largest-data-centers-while-a-state.html)
+- [Memphis restarts a plant to recycle up to 10 million gallons a day of wastewater for the Colossus data center](https://watercapitalwire.com/): Saturday, December 26, 2026. Up to 10 million gallons a day of Memphis wastewater will cool the Colossus data center instead of aquifer water, as work restarts. Construction resumed December 21, WSMV and Action News 5 reported.
+- [Capital: Ghana approves €323.89 million from the EIB, the EU and a Dutch lender to bring White Volta water to Tamale](https://watercapitalwire.com/news/2026-12-26/ghana-approves-323-89-million-from-the-eib-the-eu-and-a-dutch-lender-to.html)
+- [Innovation: Abu Dhabi sets aside AED 1 billion over four years for water innovation and signs six deals, including with Xylem](https://watercapitalwire.com/news/2026-12-26/abu-dhabi-sets-aside-aed-1-billion-over-four-years-for-water-innovation.html)
+- [Utilities: Medford's water board sues the city after the council replaced four of its five members with councilors](https://watercapitalwire.com/news/2026-12-26/medford-s-water-board-sues-the-city-after-the-council-replaced-four-of.html)
+- [Drought: Droughts left lasting changes in river life after 17% of events in England's chalk streams, an EA study finds](https://watercapitalwire.com/news/2026-12-26/droughts-left-lasting-changes-in-river-life-after-17-percent-of-events.html)
 
 ## About
 - [How we work](https://watercapitalwire.com/method.html)
@@ -16,6 +16,7 @@
 - [Sitemap](https://watercapitalwire.com/sitemap.xml)
 
 ## Recent editions
+- [Saturday, December 26, 2026: Memphis restarts a plant to recycle up to 10 million gallons a day of wastewater for the Colossus data center](https://watercapitalwire.com/archive/2026-12-26.html)
 - [Friday, December 25, 2026: Army Corps moves $762 million of water project money to Florida's Everglades reservoir](https://watercapitalwire.com/archive/2026-12-25.html)
 - [Thursday, December 24, 2026: Argentina sells 90% of Buenos Aires water utility AySA for $340 million, with a $2 billion works plan to 2031](https://watercapitalwire.com/archive/2026-12-24.html)
 - [Wednesday, December 23, 2026: Permian drillers pitch treated wastewater to data centers as Texas disposal room runs short](https://watercapitalwire.com/archive/2026-12-23.html)
@@ -45,4 +46,3 @@
 - [November 29, 2026: Folsom Dam's flood upgrade near Sacramento could stop in January without new federal money](https://watercapitalwire.com/archive/2026-11-29.html)
 - [November 28, 2026: A Thanksgiving storm cut power at WSSC Water's main plant, its third conservation alert of 2026](https://watercapitalwire.com/archive/2026-11-28.html)
 - [November 27, 2026: Federal money for Colorado River water conservation fell by more than 70%, a new report finds](https://watercapitalwire.com/archive/2026-11-27.html)
-- [November 26, 2026: Ninth Circuit says California owed water rights holders a hearing before its 2021 drought cutoffs](https://watercapitalwire.com/archive/2026-11-26.html)

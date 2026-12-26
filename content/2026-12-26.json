@@ -1,0 +1,1037 @@
+{
+ "date": "2026-12-26",
+ "date_long": "Saturday, December 26, 2026",
+ "edition": 37,
+ "lead": {
+  "kicker": "Data centers and reuse",
+  "stages": [
+   "source",
+   "treat",
+   "use",
+   "reuse"
+  ],
+  "headline": "Memphis restarts a plant to recycle up to 10 million gallons a day of wastewater for the Colossus data center",
+  "dek": "Construction resumed December 21 after an eight month pause. SpaceXSI, which runs the Grok AI models and the Colossus supercomputers, says the plant will save 3.64 billion gallons of Memphis drinking water a year. Local advocates expect it to take about two years.",
+  "body": [
+   "Crews are back at the site of a greywater recycling plant in Southwest Memphis, near Boxtown, after construction resumed on December 21, WSMV reported. The plant will take treated effluent from the city's wastewater treatment plant and send it to the Colossus I data center and other large industrial users. Mayor Paul Young said it will recycle up to 10 million gallons a day. SpaceXSI, which manages the Grok models and the Colossus facilities, projects it will preserve 3.64 billion gallons of Memphis drinking water each year. Young said a Tennessee Valley Authority facility that uses 6 million gallons would also draw from it, Action News 5 reported.",
+   "Construction began in October 2025 and stopped in April 2026, when the company shifted resources to its Colossus 2 expansion. In June, after a meeting with the mayor and Memphis Light, Gas and Water, xAI committed to restart by the first quarter of 2027 and described an $80 million plant of up to 13 million gallons a day. MLGW chief executive Doug McGowen said then that a new design team had to be assembled because the original engineers were no longer involved, WWD reported. The restart arrives ahead of that deadline. Crews are now preparing the foundation.",
+   "The point of the plant is to take industrial cooling off the Memphis Sand Aquifer, the city's drinking water source, which Protect Our Aquifer says is pumped faster than it refills. Sarah Houston, the group's executive director, said she feels cautious optimism after a year and a half of stops and starts, and expects completion in about two years. She also wants Memphis residents hired for the work. Officials say heating and plumbing upgrades the company promised at four Memphis schools last year saw some work but no progress since."
+  ],
+  "pipe": {
+   "source": "Treated effluent from the city's wastewater plant, which cleans about 40 million gallons a day, replaces aquifer water.",
+   "treat": "A new plant near Boxtown polishes the effluent for cooling; crews are preparing the foundation now.",
+   "use": "Cooling for Colossus I, about 3 million gallons a day in March, plus a TVA facility that uses 6 million gallons.",
+   "reuse": "Up to 10 million gallons a day recycled, or 3.64 billion gallons a year by SpaceXSI's estimate.",
+   "discharge": "Cooling towers evaporate about 85% of the heat carrying water, Governing reported in March."
+  },
+  "use": [
+   {
+    "who": "Data center developers",
+    "text": "Municipal effluent is becoming the standard answer on water; Memphis shows how long the plant can lag the servers."
+   },
+   {
+    "who": "Water utilities",
+    "text": "Selling treated effluent to industry can protect aquifer supply, but MLGW had to rebuild a design team mid project."
+   },
+   {
+    "who": "Treatment and engineering firms",
+    "text": "The redesign reopens engineering and equipment work on a plant first launched in October 2025."
+   },
+   {
+    "who": "City officials and residents",
+    "text": "One dated commitment slipped once already; advocates asked in June for enforceable deadlines."
+   }
+  ],
+  "sources": [
+   {
+    "name": "WSMV, Dec 22, 2026",
+    "url": "https://www.wsmv.com/2026/12/22/work-resumes-spacexsis-graywater-recycling-plant-southwest-memphis/"
+   },
+   {
+    "name": "Action News 5, Dec 22, 2026",
+    "url": "https://actionnews5.com/2026/12/23/construction-resumes-xai-greywater-recycling-plant-southwest-memphis"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "The recycling plant was conceived to cut the Colossus data center's draws on the Memphis Sand Aquifer. Construction began in October 2025, with completion expected by the end of 2026, Governing reported in March. By then the target was already uncertain. Work stopped in April 2026 as the company moved resources to Colossus 2. On June 24, after a meeting with Mayor Paul Young and MLGW, xAI committed to restart by the first quarter of 2027. MLGW's Doug McGowen warned that the job could not resume at once because the original engineering team had left. Crews returned on December 21."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "In June the plant was described as an $80 million project treating up to 13 million gallons a day. The mayor now says up to 10 million gallons a day, and SpaceXSI's figure of 3.64 billion gallons a year matches that daily rate over a full year. In March the Colossus cooling loop needed about 3 million gallons a day, so the plant is sized for more than the data center alone; the mayor named a TVA facility that uses 6 million gallons as a second customer. The city's treatment plant cleans about 40 million gallons a day, so a recycling plant running at 10 million would take about a quarter of that flow."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "SpaceXSI depends on the plant for a cooling supply that does not compete with drinking water, and its standing in Memphis rests partly on delivering it. MLGW and the other users of the Memphis Sand Aquifer gain if industrial pumping falls. TVA would get recycled water for its facility. Residents of Boxtown and Southwest Memphis host the plant, and Protect Our Aquifer is pressing for local hiring and dated commitments, including the stalled upgrades at four schools."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "Houston expects the plant to take about two years, which points to late 2028. City officials said in June they expected a formal construction timeline at a city council discussion; no dated schedule has been published with the restart. The next markers are foundation work this winter and any council update on the timeline and cost."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "WWD, Jun 24, 2026",
+     "url": "https://www.wwdmag.com/wastewater-treatment/news/55386236/xai-commits-to-restarting-memphis-wastewater-recycling-project-in-2027"
+    },
+    {
+     "name": "Governing, Mar 16, 2026",
+     "url": "https://www.governing.com/resilience/wastewater-will-cool-this-memphis-data-center"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "sector": "Capital",
+   "region": "Ghana",
+   "headline": "Ghana approves €323.89 million from the EIB, the EU and a Dutch lender to bring White Volta water to Tamale",
+   "text": "Ghana's Parliament approved on December 8 a €323.89 million package for water and sanitation in the north: a €225 million European Investment Bank loan, €68.19 million of EU grants and €30.7 million from Invest International of the Netherlands, Smart Water Magazine reported on December 14. It pays for a treatment plant of 135,000 cubic meters a day drawing on the White Volta at Yapei, about 130 km of mains to Tamale and Damongo, metering and leak detection, and three fecal sludge plants in Yendi, Wa and Bolgatanga.",
+   "why": "The EIB expects better drinking water for about 1.35 million people in Greater Tamale and 105,000 in Damongo, with 4,300 household connections. The first water disbursement waits on environmental and social assessments and permits, and about 2,700 people and businesses face temporary displacement along the pipeline. The program runs to 2030.",
+   "sources": [
+    {
+     "name": "Smart Water Magazine, Dec 14, 2026",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/ghanas-parliament-approves-e323-89m-from-the-eib-eu-and-invest-international-for-northern-water-and-sanitation"
+    },
+    {
+     "name": "Parliament of Ghana, Dec 8, 2026 sitting",
+     "url": "https://www.parliament.gh/epanel/docs/pb/19TH%20SITTING%208TH%20DECEMBER%202026.pdf"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Tamale's main supply, the Dalun treatment plant, runs on pumps installed in 1972, and the population it serves has grown from under 100,000 to more than 1.4 million, Ghana Water's regional chief manager said in September 2025. Finance Minister Cassiel Ato Forson announced the package in October 2026 after meeting EIB Vice President Ambroise Fayolle at the IMF and World Bank meetings in Bangkok. The EIB board approved the operation on October 21, and Parliament approved the financing agreement on December 8 under Article 181 of the Constitution."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "In September 2025 Dalun supplied 35,000 cubic meters a day against the 90,000 the regional manager said the area needs. The new plant is designed for 135,000 cubic meters a day, almost four times Dalun's output then. Of the €323.89 million, €225 million is EIB credit and €98.89 million is grant money, so grants cover a little under a third. The EIB put the total project cost at about €324 million in October. The bank expects the water works to serve up to 1.5 million people with 4,300 new household connections, alongside about 130 km of transmission mains."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Households in Greater Tamale and Damongo, who have lived with rationing, are the main beneficiaries. Ghana Water Limited hosts the project management unit for the water works and will run a larger network with new metering and pressure management. The Ministry of Local Government runs the sanitation plants with the three municipalities. Contractors for intake, treatment, pipe and pumping work have a 2026 to 2030 program to bid on, and Ghana's public debt grows by the €225 million loan."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The 2020 Environmental Protection Authority permit is under revision and the 2026 impact assessment was still under review in October; the EIB's first water disbursement depends on both. Separate assessments for the three sludge sites are underway. A resettlement policy framework will govern compensation along the pipeline corridor."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Smart Water Magazine, Oct 19, 2026",
+      "url": "https://smartwatermagazine.com/news/newsroom/ghana-lines-up-e323m-for-northern-water-and-sanitation"
+     },
+     {
+      "name": "MyJoyOnline, Sep 19, 2025",
+      "url": "https://www.myjoyonline.com/water-crisis-looms-in-northern-region-as-50-year-old-pumps-struggle-to-meet-demand/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "sector": "Innovation",
+   "region": "United Arab Emirates",
+   "headline": "Abu Dhabi sets aside AED 1 billion over four years for water innovation and signs six deals, including with Xylem",
+   "text": "Abu Dhabi's Department of Energy said on December 21 it will allocate AED 1 billion over four years to support innovation in the sector through its regulatory framework, announced at the first Abu Dhabi Water and Power Week, held alongside the UN Water Conference. It opened an Abu Dhabi Water Innovation Centre built on more than 60 pilot projects in desalination efficiency, water loss reduction and farm water use, and signed six agreements, including with Xylem, ADNOC, Khalifa University and UAE University.",
+   "why": "The regulator will give its water emergency simulator free to governments and utilities worldwide and is working with Harvard SEAS on an open source platform to study water and energy use in data centers. A Global Water Action Alliance launched with more than 100 founding members from 25 countries. The next edition of the week is in May 2027.",
+   "sources": [
+    {
+     "name": "Abu Dhabi Media Office, Dec 21, 2026",
+     "url": "https://www.mediaoffice.abudhabi/en/energy/abu-dhabi-advances-water-security-as-inaugural-abu-dhabi-water-and-power-week-adwpw-mobilises-aed1bn-to-support-sector-innovation-worldwide/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Abu Dhabi co-hosted the UN Water Conference with Senegal from December 8 to 10, only the third UN water conference since 1977. In January 2026 the Abu Dhabi Fund for Development launched the Abu Dhabi Global Water Platform, aiming to mobilize $2 billion by 2030. During the conference week the fund signed agreements with the AIIB, the International Desalination and Reuse Association and SWIM, and committed $61.5 million to a $197.5 million dam in Mauritius. The Department of Energy's AED 1 billion innovation allocation, announced December 21, is the domestic counterpart."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The UAE announced a $43.2 billion water package on December 8 with no breakdown or timeframe, Smart Water Magazine reported; it noted the figures announced that week are not additive. The fund has committed $1 billion of the platform's $2 billion target and seeks the rest from partners. Against those numbers, AED 1 billion over four years is small, but it is aimed at pilots inside the emirate's own regulated system, where more than 60 are already running. The UN estimates that meeting the global drinking water and sanitation goal needs about $1 trillion a year."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Technology vendors that win pilot slots gain a reference customer in a regulated market; Xylem is the one listed company named among the six agreements. Desalination operators and suppliers are exposed to the efficiency focus, and farms to the push on agricultural water use. Data center operators in the Gulf will be measured by whatever the Harvard platform produces."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The department has not published how the AED 1 billion will be awarded or the first recipients. The Global Water Action Alliance has a proposed roadmap with targets through 2035. The next Abu Dhabi Water and Power Week is set for May 2027, and the next UN water conference is in Dushanbe in 2028."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Global Project Leader, Dec 14, 2026",
+      "url": "https://www.globalprojectleader.co.uk/2026/12/adfd-advances-us2bn-global-water-investment-programme-with-new-infrastructure-financing-and-delivery-partnerships"
+     },
+     {
+      "name": "Smart Water Magazine, Dec 11, 2026",
+      "url": "https://smartwatermagazine.com/news/smart-water-magazine/the-uaes-us43-2bn-leads-the-un-water-conference-pledges-in-abu-dhabi-but-has-no-breakdown"
+     }
+    ]
+   }
+  },
+  {
+   "id": "medford",
+   "sector": "Utilities",
+   "region": "Oregon, US",
+   "headline": "Medford's water board sues the city after the council replaced four of its five members with councilors",
+   "text": "The Medford Water Commission sued the city and four councilors on December 23, a week after the City Council removed four of the board's five members and appointed sitting councilors in their place, Jefferson Public Radio reported. The suit says the removals broke the city charter and the Oregon Constitution, asks a judge to rule that councilors cannot serve on the board, and says the council gave inadequate notice under the public meetings law.",
+   "why": "Control of the utility and its rates is at stake. Earlier in December the commission approved wholesale rate increases for its partner cities of 23.4% in 2027 and 14.7% in 2028. The board had voted in advance to sue if the council took adverse action, after a dispute over budget transparency that began in August.",
+   "sources": [
+    {
+     "name": "Jefferson Public Radio, Dec 23, 2026",
+     "url": "https://www.ijpr.org/politics-government/2026-12-23/medford-water-board-sues-city-after-ousting-of-most-members"
+    }
+   ]
+  },
+  {
+   "id": "chalk",
+   "sector": "Drought",
+   "region": "England",
+   "headline": "Droughts left lasting changes in river life after 17% of events in England's chalk streams, an EA study finds",
+   "text": "An Environment Agency report with Nottingham Trent University, published in December, analyzed 2,240 monitoring sites from 1990 to 2022 and found 1,653 drought periods at 359 chalk stream sites, lasting 3 to 50 months and 13 months on average. Invertebrate communities recovered after 83% of droughts, taking 19 months on average and more than 10 years in some cases. The other 17% left persistent change, and 47% of sites saw at least one drought related shift.",
+   "why": "Chalk streams are fed by groundwater that water companies in southern and eastern England also draw for supply, and the report looks at drought together with human pressures on the rivers. Evidence that recovery can take years bears on how abstraction and discharges are handled in dry spells.",
+   "sources": [
+    {
+     "name": "Water Magazine, Dec 23, 2026",
+     "url": "https://www.watermagazine.co.uk/2026/12/23/drought-and-human-pressures-increase-biodiversity-losses-in-chalk-streams-study-finds/"
+    },
+    {
+     "name": "Environment Agency report, Dec 2026",
+     "url": "https://www.gov.uk/government/publications/effects-of-drought-and-human-pressures-on-chalk-stream-biodiversity"
+    }
+   ]
+  }
+ ],
+ "spotlight": {
+  "company": {
+   "week_of": "Week of December 21",
+   "name": "Acwa Power",
+   "headline": "Acwa Power runs 6.9 million cubic meters a day of desalination and keeps adding Gulf water plants",
+   "figs": [
+    {
+     "v": "9.7M m³/day",
+     "l": "Desalination portfolio, Sep 30"
+    },
+    {
+     "v": "SAR 1.29B",
+     "l": "Nine month net profit, up 0.6%"
+    }
+   ],
+   "body": "Saudi listed Acwa Power develops and runs power, desalination and green hydrogen plants, with 112 assets in 16 countries at the end of September. Its desalination portfolio reached 9.7 million cubic meters a day, 6.9 million of it operating and 2 million under construction, after adding about 1.2 million in nine months, including the 600,000 cubic meter Rabigh 4 plant in March. Third quarter net profit rose 71% to SAR 635 million, while nine month profit was flat at SAR 1.29 billion and adjusted profit fell 16%. On December 20 it closed $500 million of 28 year debt for the 410,000 cubic meter Hamriyah plant in Sharjah, built with Sewa and Itochu, and it has signed to add about 273,000 cubic meters a day at Hassyan in Dubai.",
+   "sources": [
+    {
+     "name": "Saudi Gulf Projects, Nov 6, 2026",
+     "url": "https://www.saudigulfprojects.com/2026/11/acwa-q3-2026-results-net-profit-71-percent-169-million/"
+    },
+    {
+     "name": "The National, Dec 20, 2026",
+     "url": "https://thenationalnews.com/business/energy/2026/12/20/financing-complete-for-500m-seawater-desalination-plant-in-sharjah"
+    },
+    {
+     "name": "IntelliNews, Dec 20, 2026",
+     "url": "https://intellinews.com/saudi-arabias-acwa-power-closes-500mn-financing-for-sharjah-desalination-plant"
+    }
+   ]
+  },
+  "leader": {
+   "week_of": "Week of December 21",
+   "name": "Christopher Franklin",
+   "role": "Chairman and chief executive, Essential Utilities",
+   "figs": [
+    {
+     "v": "0.305",
+     "l": "American Water shares per Essential share in the merger"
+    },
+    {
+     "v": "5 of 10",
+     "l": "State commission approvals in hand"
+    }
+   ],
+   "body": "Franklin has been chief executive of Essential Utilities since July 2015 and chairman since December 2017, after about 30 years at the company in public affairs, customer service and operations and a term as president and chief operating officer. He holds a bachelor's degree from West Chester University and an MBA from Villanova, sits on the board of CenterPoint Energy and is a past chairman of the National Association of Water Companies. His task now is closing the all stock merger with American Water announced October 27, 2025. Essential holders receive 0.305 American Water shares each and would own about 31% of a company with more than 4.7 million water and wastewater connections and more than 740,000 gas connections. Kentucky, Ohio, Virginia, Illinois and, on December 17, New Jersey have approved; settlements await approval in Pennsylvania, North Carolina and Texas, and California and Indiana are pending. The target is the end of the first quarter of 2027. At closing Franklin becomes executive vice chair of the combined board and sponsor of the integration.",
+   "sources": [
+    {
+     "name": "Essential Utilities, Christopher H. Franklin biography",
+     "url": "https://aquaamerica.gcs-web.com/node/6981"
+    },
+    {
+     "name": "American Water and Essential merger release, Oct 27, 2025",
+     "url": "https://newsroom.amwater.com/2025-10-27-American-Water-and-Essential-Utilities-to-Merge-as-a-Leading-Regulated-U-S-Water-and-Wastewater-Utility?asPDF=1"
+    },
+    {
+     "name": "ROI-NJ, Dec 22, 2026",
+     "url": "https://www.roi-nj.com/2026/12/22/industry/energy-utilities/proposed-merger-of-american-water-and-essential-utilities-gets-ok-from-new-jersey-board-of-public-utilities/"
+    },
+    {
+     "name": "Smart Water Magazine, Oct 29, 2026",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/american-water-holds-q1-2027-target-for-essential-merger-after-state-settlements"
+    }
+   ]
+  },
+  "supplier": {
+   "week_of": "Week of December 21",
+   "name": "Aquafortus Technologies",
+   "kicker": "Non-thermal desalination for hypersaline brine",
+   "headline": "Aquafortus wants to turn the Permian's saltiest water into a product, starting with 500 barrel a day units",
+   "figs": [
+    {
+     "v": "$17M",
+     "l": "Series B on Dec 9; up to $25M at final close"
+    },
+    {
+     "v": "20,000",
+     "l": "Barrels a day, first full facility, planned 2027"
+    }
+   ],
+   "body": [
+    "Aquafortus Technologies, which announced its funding from Houston, sells ABX, a non-thermal process that recovers fresh water from hypersaline industrial wastewater and oil and gas produced water. It runs at ambient temperature with proprietary solvents the company describes as non-toxic and non-flammable, and it concentrates the leftover brine, which may allow recovery of lithium, iodine and other minerals. The chief executive is Hoshang Subawalla.",
+    "On December 9 it raised a $17 million Series B co-led by Icehouse Ventures and DCVC, with HAL Labs and K1W1, and expects a final close in January 2027 that could take the round to $25 million. The money pays for 500 barrel a day mobile units at Permian customer sites, a first 20,000 barrel a day facility for an unnamed global energy supermajor planned for 2027, and larger engineering, field and commercial teams. It also targets mining, power and cooling tower blowdown.",
+    "The company says ABX uses far less energy than thermal evaporation but has not published energy figures, recovery rates or pilot results. Aquafortus told The Texas Tribune it is in talks with several data center developers. It was named to the 2026 Global Cleantech 100."
+   ],
+   "why": "Hypersaline brine is where reverse osmosis stops and evaporators get expensive. If the first Permian units publish energy and recovery data, buyers can compare them with the $2 to $3 a barrel the Tribune cites for treatment today.",
+   "sources": [
+    {
+     "name": "Aquafortus release, Dec 9, 2026",
+     "url": "https://www.prnewswire.com/news-releases/aquafortus-raises-17-million-series-b-to-turn-the-hardest-industrial-brines-into-new-water-starting-in-the-permian-302961432.html"
+    },
+    {
+     "name": "The Texas Tribune, Dec 22, 2026",
+     "url": "https://texastribune.org/2026/12/22/texas-water-data-centers-permian-basin-waste-water"
+    }
+   ]
+  },
+  "innovation": {
+   "week_of": "Week of December 21",
+   "name": "University of Arizona",
+   "headline": "Arizona leads a $5.1 million NSF consortium to recover water and minerals for mines, fabs and data centers",
+   "figs": [
+    {
+     "v": "$5.1M",
+     "l": "NSF funding for the first year"
+    },
+    {
+     "v": "30+",
+     "l": "Members from industry, utilities and universities"
+    }
+   ],
+   "body": "The University of Arizona leads ARROWS, short for Autonomous Resource Recovery Systems for Water Resilience and Critical Mineral Security in the Colorado River Basin, with $5.1 million from the National Science Foundation for one year. Principal investigator Andrea Achilli and co principal investigator Kerri Hickenbottom, both in chemical and environmental engineering, aim to combine advanced treatment, resource recovery and autonomous operation into one set of technologies that produces high quality water and extracts critical minerals with low energy use. The target users are mining, semiconductor and data center operators in the Southwest. Members include Google, Bechtel, Intel, EPRI, Resolution Copper, Florence Copper and Nevada Lithium; utilities such as Salt River Project, Phoenix Water Services and Tucson Water; and suppliers including Hydranautics, ZwitterCo and In-Situ. The award was one of six southwestern projects sharing $31 million from NSF. The first year goes to workshops that set industry priorities; no pilot plant or performance data has been published yet.",
+   "sources": [
+    {
+     "name": "Arizona Technology Council, Dec 16, 2026",
+     "url": "https://www.aztechcouncil.org/u-of-a-led-consortium-to-develop-sustainable-water-tech-for-industrial-success-in-the-southwest/"
+    },
+    {
+     "name": "ByteWire News, Dec 22, 2026",
+     "url": "https://bytewire.news/university-arizona-researcher-leads-5-federal-consortium-water-treatment/"
+    }
+   ]
+  },
+  "investor": {
+   "week_of": "Week of December 21",
+   "name": "Norfund",
+   "headline": "Norway's development investor joins a $100 million plus equity platform for India's municipal water plants",
+   "figs": [
+    {
+     "v": "NOK 45.5B",
+     "l": "Portfolio at the start of 2026"
+    },
+    {
+     "v": "800 MLD",
+     "l": "Capacity target of the India water platform"
+    }
+   ],
+   "body": "Norfund is Norway's state owned investor in developing countries, with a portfolio of NOK 45.5 billion at the start of 2026, about 70% of it in Africa, 15% in Latin America, 10% in Asia and 5% in Ukraine. It invests under three mandates: development, a Climate Investment Fund and a Ukraine fund. On December 9, at the UN Water Conference in Abu Dhabi, it joined WaterEquity, the IFC and Indian treatment company VA Tech WABAG in launching a platform that will put more than $100 million of equity into municipal water public private partnerships in India. The platform targets up to 800 million liters a day of capacity over five years and expects to enable projects worth more than $700 million, with WABAG as builder and operator. Individual commitments were not disclosed.",
+   "sources": [
+    {
+     "name": "Norfund, Jan 26, 2026",
+     "url": "https://www.norfund.no/norfund-against-the-tide-with-record-investments-in-2025/"
+    },
+    {
+     "name": "WaterEquity, WABAG, IFC and Norfund release, Dec 9, 2026",
+     "url": "https://www.newswire.com/newsroom/en/banking-and-financial-services/waterequity-wabag-ifc-and-norfund-formally-launch-a-100m-water-platform-to-1551110"
+    }
+   ]
+  }
+ },
+ "capital": {
+  "intro": "Ghana's Parliament approved €323.89 million from the EIB, the EU and Invest International for water and sanitation in the north, and Abu Dhabi's energy regulator set aside AED 1 billion over four years for water innovation. Meridiam, co-owner of Suez and lead investor in Jordan's Red Sea carrier, is the firm in focus.",
+  "intro_source": {
+   "name": "Smart Water Magazine, Dec 14, 2026",
+   "url": "https://smartwatermagazine.com/news/smart-water-magazine/ghanas-parliament-approves-e323-89m-from-the-eib-eu-and-invest-international-for-northern-water-and-sanitation"
+  },
+  "deals": [
+   {
+    "date": "Dec 23, 2026",
+    "deal": "Seven loan packages sent to parliament: EIB, AFD and IsDB top ups to finish Greater Tunis, north to Sahel and dam projects, plus a new AfDB loan for the Greater Tunis network",
+    "who": "Tunisia and SONEDE; EIB, AFD, AfDB, IsDB",
+    "value": "€213.5M",
+    "source": {
+     "name": "Nessma",
+     "url": "https://www.nessma.tv/en/tunisia/actu/water-project-financing-eur-2135-million-mobilized/612508"
+    }
+   },
+   {
+    "date": "Dec 22, 2026",
+    "deal": "Sale of 90% of AySA, the Buenos Aires water and sewer utility, under a 30 year concession with a mandatory 2027 to 2031 works plan of 2.89 trillion pesos",
+    "who": "Rowing, Arcos (Grupo Equipav), PHX Aqua, Transclor; Argentina's government",
+    "value": "$340.2M for 90%; plan over $2B",
+    "source": {
+     "name": "BNamericas",
+     "url": "https://www.bnamericas.com/en/news/argentinas-aysa-water-utility-enters-private-hands-with-us2bn-plan"
+    }
+   },
+   {
+    "date": "Dec 21, 2026",
+    "deal": "Reprogramming of Corps water project funds to the Everglades Agricultural Area Reservoir, cutting flood and river work in Colorado, California, New Mexico and New Jersey",
+    "who": "US Army Corps of Engineers",
+    "value": "$762M",
+    "source": {
+     "name": "Politico via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-diverting-dollars-everglades-florida-012400699.html"
+    }
+   },
+   {
+    "date": "Dec 21, 2026",
+    "deal": "Loan toward a €332 million 2027 to 2031 program for water and sewer networks, meters and digital monitoring in Thessaloniki and Chalkidiki",
+    "who": "European Investment Bank; EYATH",
+    "value": "€150M",
+    "source": {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/the-european-investment-bank-lends-e150-million-to-modernise-thessalonikis-water-and-wastewater-networks"
+    }
+   },
+   {
+    "date": "Dec 21, 2026",
+    "deal": "Creditor consent request to draw an initial £600 million from a super senior facility enlarged to as much as £5.4 billion, plus £160 million in January",
+    "who": "Thames Water Utilities and its creditors",
+    "value": "£600M initial draw; vote closes Jan 7",
+    "source": {
+     "name": "Water Magazine",
+     "url": "https://www.watermagazine.co.uk/2026/12/22/thames-water-seeks-further-creditor-approval-to-access-600m-funding/"
+    }
+   },
+   {
+    "date": "Dec 21, 2026",
+    "deal": "Four memorandums for renewable powered seawater desalination at Ataqa (1 million m³ a day) and Port Said (900,000), a local membrane factory and an O&M venture",
+    "who": "Scatec, Veolia, NanoH2O, Arab Contractors; Egypt's NUCA",
+    "value": "About $2B (estimated, MoU stage)",
+    "source": {
+     "name": "Ahram Online",
+     "url": "https://english.ahram.org.eg/NewsContentP/1/586433/Egypt/Egypt-signs-deals-worth--bln-for-renewablepowered-.aspx"
+    }
+   },
+   {
+    "date": "Dec 20, 2026",
+    "deal": "Financial close on debt for the Hamriyah seawater desalination plant, 410,000 m³ a day, Sharjah's first independent water project",
+    "who": "Acwa Power, Sewa, Itochu; ten lenders including Saudi Exim and Standard Chartered",
+    "value": "$500M of 28 year debt",
+    "source": {
+     "name": "The National",
+     "url": "https://thenationalnews.com/business/energy/2026/12/20/financing-complete-for-500m-seawater-desalination-plant-in-sharjah"
+    }
+   },
+   {
+    "date": "Dec 18, 2026",
+    "deal": "Eight year contract to modernize and run the Lys drinking water plant, 100,000 m³ a day, for nearly 900,000 people in northern France",
+    "who": "Veolia; SMAEL (Lys water supply syndicate)",
+    "value": "€120M (nearly €60M of investment)",
+    "source": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/doc/veolia-and-smael-strengthen-water-security-for-people-in-the-hauts-de-france-region-with-cutting-edge-technologies-0001"
+    }
+   }
+  ],
+  "firm": {
+   "name": "Meridiam",
+   "type": "Long term infrastructure investor and asset manager",
+   "base": "Paris, with 10 offices including Amman and Washington",
+   "headline": "Meridiam co-owns Suez and leads the equity behind Jordan's $6 billion Red Sea water carrier",
+   "figs": [
+    {
+     "v": "c. €24B",
+     "l": "Assets under management, Dec 2025"
+    },
+    {
+     "v": "46M",
+     "l": "People served with drinking water"
+    }
+   ],
+   "body": "Meridiam manages about €24 billion, has invested about €100 billion since it began and counts more than 130 projects in 58 countries, from 10 offices including Paris, Amman and Washington. Its largest water move came on January 31, 2022, when it closed the purchase of the new Suez from Veolia with GIP, each holding 40%, and Caisse des Dépôts and CNP Assurances holding 20%; the business had nearly €7 billion of revenue and about 35,000 staff. Meridiam now leads the owners of the National Carrier Project Company with Suez International and Jordan's Social Security Investment Fund. On November 26 the company secured more than $6 billion of financing, including a $375 million IFC loan and $295 million from the Green Climate Fund, to desalinate Red Sea water at Aqaba and pump about 300 million cubic meters a year up a 438 km pipeline to Amman under a 30 year concession.",
+   "sources": [
+    {
+     "name": "Meridiam, Meridiam in numbers",
+     "url": "https://www.meridiam.com/our-impact/meridiam-in-numbers/?lang=ar"
+    },
+    {
+     "name": "Veolia, Feb 1, 2022",
+     "url": "https://www.veolia.com/fr/nos-medias/newsroom/communiques-presse/veolia-annonce-finalisation-cession-du-nouveau-suez-au.md"
+    },
+    {
+     "name": "IFC, Nov 26, 2026",
+     "url": "https://www.ifc.org/en/pressroom/2026/global-financing-coalition-finances-a-water-project-worth-over-6-billion-to-transf"
+    },
+    {
+     "name": "MEED, Nov 11, 2025",
+     "url": "https://www.meed.com/jordans-6bn-water-project-nears-financial-close"
+    }
+   ]
+  }
+ },
+ "watchlist": [
+  {
+   "ticker": "XYL",
+   "name": "Xylem",
+   "seg": "Pumps, treatment, metering",
+   "note": "Signs MoU with Abu Dhabi's energy regulator, Dec 21"
+  },
+  {
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "seg": "Treatment chemistry",
+   "note": "High-Tech water for fabs and data centers"
+  },
+  {
+   "ticker": "VIE (Paris)",
+   "name": "Veolia",
+   "seg": "Utilities and water technology",
+   "note": "Egypt desalination MoUs with Scatec, Dec 21"
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto",
+   "seg": "Water quality and testing",
+   "note": "Dividend up 15% to $0.15 a quarter"
+  },
+  {
+   "ticker": "AWK",
+   "name": "American Water Works",
+   "seg": "Regulated utility",
+   "note": "Cal Am +$24M, Kentucky +$8.1M rate orders"
+  },
+  {
+   "ticker": "WTRG",
+   "name": "Essential Utilities",
+   "seg": "Regulated utility",
+   "note": "Merger: PA, NC, TX, CA and IN still pending"
+  },
+  {
+   "ticker": "HTO",
+   "name": "H2O America",
+   "seg": "Regulated utility",
+   "note": "Texas expansion through Quadvest"
+  },
+  {
+   "ticker": "CWT",
+   "name": "Watermark Utilities",
+   "seg": "Regulated utility",
+   "note": "Closed Nexus Nevada and Oregon systems Dec 1"
+  },
+  {
+   "ticker": "PNR",
+   "name": "Pentair",
+   "seg": "Residential and commercial",
+   "note": "Pool and water treatment"
+  },
+  {
+   "ticker": "WTS",
+   "name": "Watts Water",
+   "seg": "Building water systems",
+   "note": "Flow control inside buildings"
+  },
+  {
+   "ticker": "BMI",
+   "name": "Badger Meter",
+   "seg": "Smart metering",
+   "note": "Utility metering and software"
+  },
+  {
+   "ticker": "MWA",
+   "name": "Mueller Water Products",
+   "seg": "Valves, hydrants, pipe",
+   "note": "Aging network replacement"
+  },
+  {
+   "ticker": "ERII",
+   "name": "Energy Recovery",
+   "seg": "Desalination energy recovery",
+   "note": "Saudi plant due 2027; backlog over $60M"
+  },
+  {
+   "ticker": "6370 (Tokyo)",
+   "name": "Kurita Water",
+   "seg": "Chemistry and services",
+   "note": "H1 orders up 82%; US chip project losses"
+  },
+  {
+   "ticker": "PHO, CGW, FIW",
+   "name": "Water ETFs",
+   "seg": "Funds",
+   "note": "PHO up 4.8% in November as the S&P 500 fell 3%"
+  }
+ ],
+ "atlas": {
+  "stress": {
+   "title": "A quarter of humanity lives in extremely water stressed countries",
+   "intro": "Twenty five countries, home to one quarter of the world's population, use more than 80% of their renewable water supply every year. Even a short drought puts them at risk of running out.",
+   "regions": [
+    {
+     "name": "Middle East and North Africa",
+     "pct": 83,
+     "note": "Rises to 100% by 2050"
+    },
+    {
+     "name": "South Asia",
+     "pct": 74,
+     "note": "India carries most of the exposure"
+    }
+   ],
+   "regions_label": "Share of population exposed to extremely high water stress",
+   "facts": [
+    {
+     "v": "4 billion",
+     "l": "People facing high water stress at least one month a year"
+    },
+    {
+     "v": "$70T",
+     "l": "GDP exposed to high water stress by 2050, 31% of the world total"
+    },
+    {
+     "v": "60%",
+     "l": "Irrigated agriculture facing extremely high water stress"
+    }
+   ],
+   "hotspots": "Most stressed: Bahrain, Cyprus, Kuwait, Lebanon, Oman and Qatar. India, Mexico, Egypt and Turkey hold over half of the GDP exposed by 2050.",
+   "sources": [
+    {
+     "name": "WRI Aqueduct",
+     "url": "https://www.wri.org/insights/highest-water-stressed-countries"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/world-resources-institute-wri/25-countries-housing-one-quarter-population-face-extremely-high"
+    }
+   ]
+  },
+  "demand": {
+   "title": "Demand keeps climbing as the world adds two billion people",
+   "intro": "Global water demand has more than doubled since 1960 and has grown by just under 1% a year since the 1980s. The UN expects the population to rise from 8.2 billion in 2024 to a peak of about 10.3 billion in the mid 2080s.",
+   "pop": [
+    {
+     "y": "2024",
+     "v": 8.2
+    },
+    {
+     "y": "Mid 2080s peak",
+     "v": 10.3
+    },
+    {
+     "y": "2100",
+     "v": 10.2
+    }
+   ],
+   "facts": [
+    {
+     "v": "+20 to 25%",
+     "l": "Global water demand growth by 2050"
+    },
+    {
+     "v": "+163%",
+     "l": "Sub-Saharan Africa demand growth by 2050"
+    },
+    {
+     "v": "40%",
+     "l": "Shortfall of freshwater supply against demand by 2030 under current trends"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UN World Population Prospects 2024",
+     "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "World Economic Forum",
+     "url": "https://www.weforum.org/stories/2023/08/countries-extremely-high-water-stress/"
+    },
+    {
+     "name": "UN concept paper citing UN WWDR 2024",
+     "url": "https://sdgs.un.org/sites/default/files/2026-09/26-01371%20ATT%20Concept%20Paper%20UNWC_IDB.pdf"
+    },
+    {
+     "name": "Global Commission on the Economics of Water via WEF",
+     "url": "https://www.weforum.org/stories/2023/03/global-freshwater-demand-will-exceed-supply-40-by-2030-experts-warn/"
+    }
+   ]
+  },
+  "infra": {
+   "title": "The pipes are the biggest bill",
+   "items": [
+    {
+     "v": "$625B",
+     "l": "US drinking water needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's 7th DWINSA",
+      "url": "https://www.pew.org/en/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "$630.1B",
+     "l": "US wastewater and stormwater needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's Clean Watersheds Needs Survey",
+      "url": "https://www.pew.org/pl/research-and-analysis/articles/2024/09/05/water-system-upgrades-could-require-more-than-$1-trillion-over-next-20-years"
+     }
+    },
+    {
+     "v": "9.2M",
+     "l": "Lead service lines still in US systems",
+     "s": {
+      "name": "Pew",
+      "url": "https://www.pew.org/ru/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "324B m³",
+     "l": "Freshwater the world loses every year, enough for 280 million people",
+     "s": {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/11/04/world-annual-fresh-water-losses-could-supply-280-million-people"
+     }
+    }
+   ],
+   "note": "Distribution and transmission pipe is the largest single piece of the US drinking water need."
+  },
+  "sectors": [
+   {
+    "name": "Data centers",
+    "fig": "Up to 12%",
+    "l": "Share of US electricity data centers could use by 2028",
+    "line": "Direct cooling water was about 17 billion gallons in 2023; the water behind their power is about 12 times larger.",
+    "s": {
+     "name": "Lawrence Berkeley National Laboratory via Latitude Media",
+     "url": "https://www.latitudemedia.com/news/data-centers-hidden-water-footprint-is-linked-to-the-grid/"
+    }
+   },
+   {
+    "name": "Semiconductors",
+    "fig": "+63%",
+    "l": "Ecolab High-Tech organic growth, Q3",
+    "line": "Ultrapure water and water circularity are now strategic inputs for every new fab.",
+    "s": {
+     "name": "Quartr",
+     "url": "https://quartr.com/events/ecolab-ecl-q3-2026_3eHQ1294"
+    }
+   },
+   {
+    "name": "PFAS destruction",
+    "fig": "$2.65B",
+    "l": "Projected PFAS treatment market by 2030",
+    "line": "The market moves from capturing PFAS to destroying them, led by UV, plasma and supercritical oxidation.",
+    "s": {
+     "name": "Cleantech Group",
+     "url": "https://cleantech.com/release/pfas-destruction-technologies-see-surge-in-innovation-and-investment/"
+    }
+   },
+   {
+    "name": "Desalination and reuse",
+    "fig": "+40%",
+    "l": "Growth in global desalination capacity, 2020 to 2025",
+    "line": "Seawater and reuse now supply cities from the Gulf to Baja California.",
+    "s": {
+     "name": "Aquatech, citing IDRA",
+     "url": "https://www.aquatechtrade.com/news/desalination/energy-efficient-desalination-continues-to-drive-water-security-strategies"
+    }
+   }
+  ],
+  "security": [
+   {
+    "headline": "The UN says the world has entered water bankruptcy",
+    "text": "A UN University report in January argued that groundwater depletion, overallocation and pollution have pushed many basins past the point of recovery, and that \"crisis\" no longer describes it.",
+    "s": {
+     "name": "UN University",
+     "url": "https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy"
+    }
+   },
+   {
+    "headline": "The US and Mexico set Colorado River rules for 2027 and 2028",
+    "text": "The two countries signed a formal agreement in September on new operating guidelines for the river that supplies seven US states and northern Mexico.",
+    "s": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/hub/bucket/HomeLatestHeadlines?page=10"
+    }
+   },
+   {
+    "headline": "The Gulf runs on desalination",
+    "text": "The Middle East and North Africa host over 40% of global desalination capacity, and the Gulf Cooperation Council countries alone hold 33%.",
+    "s": {
+     "name": "IEA",
+     "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination"
+    }
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 8 to 11",
+   "year": "2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Houston Marriott Sugar Land, Texas",
+   "url": "https://producedwatersociety.com/annual-events/",
+   "pws": true,
+   "start": "2027-02-08"
+  },
+  {
+   "when": "Mar 9 to 12",
+   "year": "2027",
+   "name": "Aquatech Amsterdam",
+   "where": "RAI Amsterdam, Netherlands",
+   "url": "https://www.aquatechtrade.com/amsterdam"
+  },
+  {
+   "when": "Mar 22",
+   "year": "2027",
+   "name": "World Water Day",
+   "where": "Worldwide",
+   "url": "https://www.unwater.org/"
+  },
+  {
+   "when": "Apr 6 to 8",
+   "year": "2027",
+   "name": "IWA Global Utilities Summit",
+   "where": "Hong Kong",
+   "url": "https://www.iwa-network.org/events/iwa-global-utilities-summit"
+  },
+  {
+   "when": "Apr 11 to 15",
+   "year": "2027",
+   "name": "Produced Water Society, Middle East Edition",
+   "where": "Ad'darah, Dammam, Saudi Arabia",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Apr 19 to 21",
+   "year": "2027",
+   "name": "Produced Water Society 4th Annual African Conference",
+   "where": "Eko Hotel, Lagos, Nigeria",
+   "url": "https://producedwatersociety.com/4th-annual-african-conference/",
+   "pws": true
+  },
+  {
+   "when": "May 24 to 26",
+   "year": "2027",
+   "name": "Global Water Summit",
+   "where": "Prague Hilton Atrium, Czech Republic",
+   "url": "https://www.watermeetsmoney.com/venue"
+  },
+  {
+   "when": "Jun 1 to 2",
+   "year": "2027",
+   "name": "Produced Water Society, UK Edition",
+   "where": "Ardoe House Hotel and Spa, Aberdeen, Scotland",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Jun 13 to 16",
+   "year": "2027",
+   "name": "AWWA ACE27",
+   "where": "San Diego Convention Center, California",
+   "url": "https://ace.awwa.org/"
+  },
+  {
+   "when": "Aug 3 to 5",
+   "year": "2027",
+   "name": "Produced Water Society, Permian Basin",
+   "where": "Bush Convention Center, Midland, Texas",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late August",
+   "year": "2027",
+   "name": "World Water Week",
+   "where": "Stockholm; theme: water for human and planetary health",
+   "url": "https://siwi.org/news/world-water-week-2026-what-five-days-in-stockholm-told-us-about-the-future-of-water"
+  },
+  {
+   "when": "Sep 16 to 17",
+   "year": "2027",
+   "name": "Produced Water Society, Argentina Edition",
+   "where": "Neuquén and Buenos Aires, Argentina",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Sep 25 to 29",
+   "year": "2027",
+   "name": "WEFTEC, WEF centennial",
+   "where": "McCormick Place, Chicago",
+   "url": "https://www.weftec.org"
+  },
+  {
+   "when": "Oct 4 to 8",
+   "year": "2027",
+   "name": "IWRA XX World Water Congress",
+   "where": "Istanbul, Türkiye",
+   "url": "https://www.iwra.org/iwra-xx-world-water-congress-2027"
+  },
+  {
+   "when": "November",
+   "year": "2027",
+   "name": "Produced Water Society, Asia Edition",
+   "where": "Host country and venue to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late Nov or Dec",
+   "year": "2027",
+   "name": "Produced Water Society, UAE Edition",
+   "where": "City, venue and dates to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the wire",
+  "format": "timeline",
+  "headline": "Memphis restarts the Colossus water recycling plant",
+  "timeline": [
+   {
+    "when": "Oct 2025",
+    "what": "Construction starts on the recycling plant"
+   },
+   {
+    "when": "Apr 2026",
+    "what": "Work paused for the Colossus 2 build"
+   },
+   {
+    "when": "Jun 2026",
+    "what": "xAI commits to restart by Q1 2027"
+   },
+   {
+    "when": "Dec 21",
+    "what": "Crews back on site, foundation work begins"
+   }
+  ],
+  "points": [
+   "Up to 10M gallons a day recycled",
+   "3.64B gallons of drinking water saved",
+   "About two years to finish"
+  ],
+  "watch": "A dated construction schedule for the plant.",
+  "caption": "Up to 10 million gallons a day of Memphis wastewater will cool the Colossus data center instead of aquifer water, as work restarts. Construction resumed December 21, WSMV and Action News 5 reported.\n\nThe plant stalled for eight months while the company built Colossus 2. SpaceXSI says it will save 3.64 billion gallons of drinking water a year; advocates expect about two years to finish.\n\nFull edition: watercapitalwire.com\n\n#Water #DataCenters #WaterReuse #Memphis #AI"
+ },
+ "social_slots": {
+  "afternoon": {
+   "kicker": "Afternoon: the capital",
+   "format": "number",
+   "headline": "Ghana funds a new water source for Tamale",
+   "stat": {
+    "value": "€323.89M",
+    "label": "EIB loan plus EU and Dutch grants that Ghana's Parliament approved on December 8 for water and sanitation in the north."
+   },
+   "points": [
+    "€225M EIB loan, €98.89M in grants",
+    "135,000 m³ a day plant at Yapei",
+    "130 km of mains to Tamale"
+   ],
+   "watch": "First disbursement waits on permits.",
+   "caption": "About 1.35 million people in Greater Tamale get a new water source from a €323.89 million package of EIB debt and EU and Dutch grants. Ghana's Parliament approved it on December 8, Smart Water Magazine reported.\n\nA 135,000 cubic meter a day plant on the White Volta adds to a 1972 era system that met well under half of demand. Works run to 2030.\n\nMore: watercapitalwire.com\n\n#Water #Ghana #EIB #Infrastructure #DevelopmentFinance"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "question",
+   "headline": "Abu Dhabi puts AED 1B into water innovation",
+   "question": {
+    "ask": "What would ease Gulf water stress faster?",
+    "a": "More efficient desalination",
+    "b": "Cutting leaks and farm water use",
+    "fact": "Abu Dhabi: AED 1B over four years, 60+ water pilots."
+   },
+   "points": [
+    "AED 1B over four years",
+    "60+ pilots: desal, leaks, farms",
+    "Six deals, including Xylem"
+   ],
+   "watch": "How the AED 1B is awarded; next week in May 2027.",
+   "caption": "Abu Dhabi's energy regulator will put AED 1 billion over four years into water innovation, with more than 60 pilots on desalination, leaks and farm use. The Department of Energy announced it on December 21.\n\nIt signed six agreements, including with Xylem and ADNOC, and will share its water emergency simulator free with utilities worldwide.\n\nWhat would ease Gulf water stress faster? A: more efficient desalination. B: cutting leaks and farm water use. A or B?\n\n#Water #AbuDhabi #Desalination #WaterSecurity #Innovation"
+  }
+ },
+ "place": {
+  "week_of": "Week of December 21",
+  "name": "Pont du Gard",
+  "location": "Vers Pont du Gard, near Nîmes, France",
+  "art": "pont-du-gard.svg",
+  "art_alt": "Illustration of the Pont du Gard: three tiers of honey colored stone arches spanning a blue river between green hills under a clear sky, with a small sailboat",
+  "headline": "The Roman bridge that carried a city's water 50 km by gravity",
+  "body": [
+   "The Pont du Gard is the bridge section of a Roman aqueduct built around 50 AD that ran about 50 km from a spring near Uzès to Nîmes. Its three tiers of arches rise 48.77 meters above the Gardon river, with six arches on the lowest level, eleven on the second and originally 47 on the top, and its largest arch spans 25 meters. Nearly 1,000 men built it in about five years, the site operator says.",
+   "The aqueduct fell an average of only 25 centimeters per kilometer and carried 30,000 to 40,000 cubic meters of water a day by gravity alone. It supplied Nîmes for five centuries. The stone came from the Estel quarry 600 meters downstream, and the bridge weighs about 50,000 tonnes."
+  ],
+  "facts": [
+   {
+    "v": "48.77 m",
+    "l": "Height above the Gardon"
+   },
+   {
+    "v": "25 cm/km",
+    "l": "Average fall of the aqueduct"
+   },
+   {
+    "v": "30,000 to 40,000 m³",
+    "l": "Water carried a day"
+   }
+  ],
+  "visit": "The site is open every day from 8 a.m. to midnight; parking is €9 a car. From November to February the museum and cinema close and the ticket office runs 9 a.m. to 5 p.m. Shuttle buses run from Nîmes and Avignon.",
+  "why": "A gravity line with a fall this shallow served a city for five centuries; modern utilities still design long transfers around the same rule of keeping pumping to a minimum.",
+  "sources": [
+   {
+    "name": "Pont du Gard site, The monument",
+    "url": "https://pontdugard.fr/en/discover/monument"
+   },
+   {
+    "name": "Pont du Gard site, Practical information",
+    "url": "https://pontdugard.fr/en/getting-here"
+   }
+  ]
+ }
+}
