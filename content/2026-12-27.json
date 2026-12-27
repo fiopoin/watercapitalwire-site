@@ -1,0 +1,1108 @@
+{
+ "date": "2026-12-27",
+ "date_long": "Sunday, December 27, 2026",
+ "edition": 38,
+ "lead": {
+  "kicker": "Mining",
+  "stages": [
+   "source",
+   "treat",
+   "use",
+   "discharge"
+  ],
+  "headline": "Chile keeps Anglo American's Los Bronces copper mine shut with no end date after spills into the Mapocho",
+  "dek": "Mining regulator Sernageomin halted production on December 23 because the risk at the Pérez Caldera tailings dam has not been eliminated. Anglo American expects at least 15 more business days of downtime, and its chief executive appeared before prosecutors.",
+  "body": [
+   "Sernageomin, Chile's mining safety regulator, ordered on December 23 a temporary closure of the productive side of Los Bronces: extraction, processing and other unit operations stop, while water management and emergency control work continue. The agency said Anglo American had stopped pouring solutions into the Pérez Caldera tailings dam but had not fully met its other obligations, so the risk had not been eliminated. The order has no end date; it holds until the required safety measures are in place.",
+   "Anglo American said on December 24 it expects production to stay suspended for 15 more business days, longer if repairs to the water system take more time, FinancialMarkets.com reported. The company blames snowmelt after record snowfall that overflowed its reservoirs and says the thaw continues. The mine was already under a 10 day halt from December 19, imposed by the environmental regulator after a further discharge at the cathode plant. Mining Minister Daniel Mas said the company had not fully met four corrective measures by the December 22 deadline.",
+   "Legal pressure is rising as well. The State Defense Council filed a criminal complaint against company executives, and chief executive Duncan Wanblad appeared before prosecutors on December 23, AP reported. The Mapocho, about 110 km long, supplies drinking water to about half a million people and irrigates about 30,000 hectares of farmland, and several drinking water plants were shut as a precaution. Anglo American's shares fell nearly 6% in London over the week."
+  ],
+  "pipe": {
+   "source": "Anglo blames snowmelt after record snowfall; it says the thaw continues.",
+   "treat": "Several drinking water plants were shut as a precaution after the spills.",
+   "use": "The Mapocho supplies about 500,000 people and irrigates about 30,000 hectares.",
+   "reuse": "Anglo stopped pouring solutions into the Pérez Caldera tailings dam, the regulator said.",
+   "discharge": "At least three major discharges of metal laden water since November 25."
+  },
+  "use": [
+   {
+    "who": "Copper buyers",
+    "text": "Output stops for at least 15 more business days at a mine that made 42,500 tonnes in Q4 2025."
+   },
+   {
+    "who": "Mine operators",
+    "text": "The regulator ties the restart to a working water system, not a date. Size storage for a record thaw."
+   },
+   {
+    "who": "Utilities downstream of mines",
+    "text": "Keep a second source ready: plants on the Mapocho were shut as a precaution."
+   },
+   {
+    "who": "Investors",
+    "text": "A criminal complaint, an open environmental case and an open ended order add legal risk to output risk."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sernageomin, Dec 24, 2026",
+    "url": "https://www.sernageomin.cl/sernageomin-dispone-clausura-temporal-de-la-funcion-productiva-de-los-bronces-tras-incumplimientos-de-anglo-american/"
+   },
+   {
+    "name": "FinancialMarkets.com, Dec 24, 2026",
+    "url": "https://www.financialmarkets.com/article/anglo-americans-chilean-copper-mine-will-stay-shut-another-three-weeks-the-regul"
+   },
+   {
+    "name": "AP via ABC News, Dec 24, 2026",
+    "url": "https://abcnews.com/Business/wireStory/british-copper-mine-chile-major-toxic-spill-remain-139171994"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "The first discharge was detected on November 25, when an electrical failure stopped the pumps that hold the mine's acidic solution, Emol reported. Two more major discharges followed; the latest, at the cathode plant, led the environmental regulator to impose a 10 day suspension from December 19. The government then set four corrective measures with a deadline of Tuesday, December 22, which the mining minister said were not fully met. Sernageomin acted the next day under Article 32 of Law 19,880, which allows immediate provisional measures in urgent cases. On December 21 its inspectors flew drones over the Las Tórtolas tailings dam after public claims of a possible collapse and found no evidence to support them."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "Los Bronces produced 42,500 tonnes of copper in the fourth quarter of 2025, up 10% from a year earlier, Mining Weekly reported on February 5. Anglo American owns 50.1% of the mine. On the same day the company cut its 2026 Chile guidance to 390,000 to 420,000 tonnes from 440,000 to 470,000, after group copper output of 695,000 tonnes in 2025. Investors have marked the risk: the shares rose about 1.4% to 3,201 pence in early trading on December 24, after falling nearly 6% over the week."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "Anglo American carries the lost output, the cost of the water works and the legal cases: the State Defense Council's criminal complaint against executives and the environmental regulator's case, which can end in fines, closure or loss of the environmental permit. The minority owners of the mine's holding company share the output loss through their 49.9%. Farmers on about 30,000 irrigated hectares and the drinking water plants that draw on the Mapocho depend on how fast the discharges stop."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "Sernageomin's order runs until the required safety measures are in place, with no set end date; Anglo expects at least 15 business days from December 24. The technical validation of the Las Tórtolas inspection is still under way, and prosecutors continue their inquiry after Wanblad's appearance. Anglo published its 2025 production report on February 5, 2026; the next one will show what the shutdown cost."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Mining Weekly, Feb 5, 2026",
+     "url": "https://www.miningweekly.com/article/anglo-lowers-2026-copper-production-guidance-following-lower-2025-output-2026-02-05"
+    },
+    {
+     "name": "Anglo American production report, Feb 5, 2026",
+     "url": "https://www.angloamerican.com/media/press-releases/2026/05-02-2026"
+    },
+    {
+     "name": "Emol, Dec 15, 2026",
+     "url": "https://www.emol.com/noticias/Nacional/2026/12/15/1219940/los-bronces-contaminacion-mapocho.html"
+    },
+    {
+     "name": "Sernageomin, Dec 24, 2026",
+     "url": "https://www.sernageomin.cl/sernageomin-dispone-clausura-temporal-de-la-funcion-productiva-de-los-bronces-tras-incumplimientos-de-anglo-american/"
+    },
+    {
+     "name": "FinancialMarkets.com, Dec 24, 2026",
+     "url": "https://www.financialmarkets.com/article/anglo-americans-chilean-copper-mine-will-stay-shut-another-three-weeks-the-regul"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "sector": "Capital",
+   "region": "Morocco",
+   "headline": "Morocco's Watec rises 10.2% on its Casablanca debut after orders hit 44.8 times the shares on offer",
+   "text": "Watec, which designs and builds desalination, treatment and reuse plants, began trading on December 24 and closed its first session at 281 dirhams, 10.2% above the 255 dirham offer price, TelQuel reported. The offer of 3,069,402 shares, worth up to 782.7 million dirhams (about $76 million), drew 35.08 billion dirhams of orders from 40,902 subscribers, the highest oversubscription on the exchange this year. Individuals received 62.5% of the shares and institutions 30.7%.",
+   "why": "Only 288.7 million dirhams is new money for the company: about 120 million for industrial development, 120 million for working capital and 50 million for international expansion; the rest goes to selling shareholders. Watec's revenue rose from about 226 million dirhams in 2023 to about 503 million in 2025, and 56% of its 684.2 million dirham backlog at September 30 was for ONEE, the national water and power office.",
+   "sources": [
+    {
+     "name": "TelQuel, Dec 24, 2026",
+     "url": "https://telquel.ma/instant-t/2026/12/24/bourse-watec-gagne-plus-de-10-pour-son-premier-jour-de-cotation_2024618"
+    },
+    {
+     "name": "La Nouvelle Tribune, Dec 24, 2026",
+     "url": "https://lnt.ma/bourse-de-casablanca-lipo-de-watec-sursouscrite-448-fois/"
+    },
+    {
+     "name": "The Rio Times, Dec 2026",
+     "url": "https://www.riotimesonline.com/watec-ipo-casablanca-bourse-opens-december-2026"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Morocco's market regulator, the AMMC, approved the prospectus on December 7. Subscriptions ran from December 15 to 18, and the shares listed on December 24 in the main market. The listing comes as Morocco builds out desalination: the Finance Bill 2027 note targets more than 1.8 billion cubic meters a year of desalinated seawater by 2031, close to 60% of drinking water needs, The Rio Times reported, citing Hespress and Le360."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Orders of 35.08 billion dirhams were 44.8 times the 782.7 million dirhams on offer, so each subscriber received about 2.23% of what it asked for. Institutions placed 47.8% of the demand but got 30.7% of the shares; individuals placed 44% and got 62.5%. First day trading reached 637,064 shares worth 176.3 million dirhams in 4,416 trades, and the stock closed at 274 dirhams on December 25. Morocco has 17 desalination plants with 410 million cubic meters a year of capacity, and four under construction will add 447 million. Watec's own revenue more than doubled in two years, from about 226 million dirhams in 2023 to about 503 million in 2025, and its backlog stood at 684.2 million dirhams on September 30."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "ONEE accounts for 56% of Watec's unfinished work and RAMSA, the Agadir utility, for 25%, so the company's revenue rides on public contracts and their payment schedules. With 54.5% of the shares now floating, 40,318 individual subscribers took part in a stock tied to that public program, and 512 foreign investors from 61 countries subscribed. Rivals bidding for the 11 scheduled plants now face a listed local builder with fresh capital."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Watec plans to spend about 120 million dirhams of the proceeds on industrial capacity and 50 million on expansion abroad. A second wave of renewable powered desalination plants, in Oriental, Souss-Massa, Tangier, Guelmim-Tan-Tan and Rabat, is planned for 2029 and 2030, and the government has not published how the 11 scheduled projects will be financed."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Morocco World News, Dec 2026",
+      "url": "https://www.moroccoworldnews.com/2026/12/350229/moroccos-watec-secures-ammc-approval-for-77-million-ipo/"
+     },
+     {
+      "name": "The Rio Times, Dec 16, 2026",
+      "url": "https://www.riotimesonline.com/morocco-desalination-target-1-8-billion-2031"
+     },
+     {
+      "name": "TelQuel, Dec 24, 2026",
+      "url": "https://telquel.ma/instant-t/2026/12/24/bourse-watec-gagne-plus-de-10-pour-son-premier-jour-de-cotation_2024618"
+     },
+     {
+      "name": "La Nouvelle Tribune, Dec 24, 2026",
+      "url": "https://lnt.ma/bourse-de-casablanca-lipo-de-watec-sursouscrite-448-fois/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "sector": "Utilities",
+   "region": "Saudi Arabia",
+   "headline": "Alkhorayef wins a SAR 300 million, five year contract to run Dammam's water and sewer networks",
+   "text": "National Water Company awarded Alkhorayef Water and Power Technologies a 60 month contract to operate and maintain the water and wastewater networks of Dammam, worth SAR 299,999,500 (about $80 million) before VAT, according to the company's December 24 filing reported by Argaam. The contract is awarded but not yet signed. The company expects the financial impact from the second quarter of 2027 and says no related parties are involved.",
+   "why": "It extends a run of NWC network work: in February 2024 Alkhorayef signed SAR 285.3 million of operation and maintenance contracts in Makkah, Taif and Dammam, with the Dammam part running 36 months, and in July 2026 it won a SAR 101.3 million, three year contract in Al Khobar. The award lands as the environment ministry launched its Year of Water 2027 campaign on December 26.",
+   "sources": [
+    {
+     "name": "Argaam, Dec 24, 2026",
+     "url": "https://www.argaam.com/en/article/articledetail/id/1963530"
+    },
+    {
+     "name": "Saudi Gulf Projects, Dec 25, 2026",
+     "url": "https://www.saudigulfprojects.com/2026/12/alkhorayef-dammam-water-wastewater-networks-om-contract-80-million-national-water-company/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The National Water Company contracts out the operation of city networks, and Alkhorayef has been one of its regular contractors. In February 2024 it signed operation and maintenance contracts in Makkah, Taif and Dammam worth SAR 285.3 million combined, with the Dammam water and wastewater part set at 36 months, Saudi Gulf Projects reported. In July 2026 it added a SAR 101.3 million, three year contract for Al Khobar, next to Dammam. The December 24 award renews and lengthens its role in Dammam."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The new contract works out to about SAR 5 million a month over 60 months. It is larger than the whole February 2024 three city package of SAR 285.3 million and almost three times the July 2026 Al Khobar award, though it also runs longer: five years against three. The financial impact starts in the second quarter of 2027, so it does not touch 2026 results. Alkhorayef's July 2026 Al Khobar award shows the going rate for a neighboring city over a shorter term: about SAR 2.8 million a month over 36 months."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "For Alkhorayef, listed on the Saudi Exchange as 2081, the award adds multi year service revenue from mid 2027. For NWC, a five year term with one operator puts Dammam's network performance in that contractor's hands. The contract still has to be signed; Alkhorayef says it will announce material developments once all parties sign."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Signing, which the company will disclose; first revenue in the second quarter of 2027; and a year of attention on water use. The environment ministry launched the identity of Saudi Arabia's Year of Water 2027 on December 26 under the slogan \"Life Flows Through Water,\" and Riyadh hosts the 11th World Water Forum in March 2027. Ministry spokesperson Saleh Bindakhil framed conservation as a national responsibility tied to water and food security, which keeps network losses and service quality in view for the operators that run city systems."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Saudi Press Agency, Dec 26, 2026",
+      "url": "https://www.spa.gov.sa/en/N2765276"
+     },
+     {
+      "name": "11th World Water Forum",
+      "url": "https://worldwaterforum.org/about/"
+     },
+     {
+      "name": "Argaam, Dec 24, 2026",
+      "url": "https://www.argaam.com/en/article/articledetail/id/1963530"
+     },
+     {
+      "name": "Saudi Gulf Projects, Dec 25, 2026",
+      "url": "https://www.saudigulfprojects.com/2026/12/alkhorayef-dammam-water-wastewater-networks-om-contract-80-million-national-water-company/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jjm",
+   "sector": "Utilities",
+   "region": "India",
+   "headline": "India says 82.73% of rural homes now have tap water, with its Rs 8.69 lakh crore mission running to 2028",
+   "text": "Tap connections under the Jal Jeevan Mission rose from 3.24 crore rural households, 16.72%, at launch in August 2019 to 16.01 crore of 19.35 crore, or 82.73%, the Jal Shakti ministry said in its 2026 year end review, Daily Excelsior reported on December 26. The Union Cabinet extended the mission in March to December 2028 with an outlay of Rs 8.69 lakh crore, including Rs 3.59 lakh crore of central assistance.",
+   "why": "That leaves about 3.34 crore rural households to connect in two years. Under Namami Gange, 391 of 541 sanctioned projects are complete and sewage treatment capacity stands at 4,395 million liters a day, with 3,140 in use. Two water sharing pacts in 2026 settled the Sone river dispute between Bihar and Jharkhand and the Kishau dam on the Tons, estimated at Rs 15,624 crore.",
+   "sources": [
+    {
+     "name": "Daily Excelsior, Dec 26, 2026",
+     "url": "https://www.dailyexcelsior.com/jjm-extension-ganga-projects-water-sharing-pacts-mark-jal-shakti-ministrys-2026/"
+    }
+   ]
+  },
+  {
+   "id": "colorado",
+   "sector": "Drought",
+   "region": "Colorado River, US",
+   "headline": "With Colorado River rules expiring in 2028 and talks stuck, cities and tribes line up their own supply",
+   "text": "Six of the seven state negotiators attended the Colorado River Water Users Association conference in Las Vegas in mid December and left without a deal, KUNC reported on December 26. The federal plan released this summer, which makes big cuts to Arizona, California and Nevada, runs only through 2028, and two of those states are suing to block it. The Fort Yuma Quechan Tribe has federal money to design an 8,000 acre foot reservoir, and Phoenix and Tucson set up the Secure Water Arizona Program to share water.",
+   "why": "About 40 million people rely on the river. The Metropolitan Water District of Southern California, which serves about 19 million, will make most of California's cutbacks and can do so for roughly the next two years. Cave Creek, Arizona, gets about 95% of its water from the river for about 4,500 customers, the kind of small utility with the fewest alternatives.",
+   "sources": [
+    {
+     "name": "KUNC, Dec 26, 2026",
+     "url": "https://www.kunc.org/regional-news/2026-12-26/colorado-river-talks-are-stuck-water-users-on-the-ground-are-staying-busy"
+    }
+   ]
+  },
+  {
+   "id": "byohm",
+   "sector": "Innovation",
+   "region": "United Kingdom",
+   "headline": "BYOHM raises £5 million to make wastewater treatment produce power, with three UK utilities as partners",
+   "text": "BYOHM closed a £5 million (€5.98 million) Series A led by TSP Ventures and a private family office, with Midlands Mindforge and Green Angel Ventures, EU-Startups reported on December 17. Its bioelectrochemical system uses microbes that break down organic waste and release electrons; the company says it targets up to ten times more energy out than in and up to 90% lower operating costs. It has tested more than 600 prototypes, holds five granted or pending patents and has signed its first commercial contract.",
+   "why": "Partners include Severn Trent, United Utilities and Anglian Water, and Ofwat and Innovate UK provided support. BYOHM puts UK wastewater treatment at 2% to 3% of National Grid electricity use. The energy and cost figures are the company's own and still need performance data at scale.",
+   "sources": [
+    {
+     "name": "EU-Startups, Dec 17, 2026",
+     "url": "https://www.eu-startups.com/2026/12/coventry-based-byohm-raises-e5-98-million-to-turn-wastewater-treatment-into-a-source-of-energy/"
+    },
+    {
+     "name": "FinSMEs, Dec 2026",
+     "url": "https://www.finsmes.com/2026/12/byohm-raises-5m-in-series-a-funding.html"
+    }
+   ]
+  }
+ ],
+ "spotlight": {
+  "company": {
+   "week_of": "Week of December 21",
+   "name": "Acwa Power",
+   "headline": "Acwa Power runs 6.9 million cubic meters a day of desalination and keeps adding Gulf water plants",
+   "figs": [
+    {
+     "v": "9.7M m³/day",
+     "l": "Desalination portfolio, Sep 30"
+    },
+    {
+     "v": "SAR 1.29B",
+     "l": "Nine month net profit, up 0.6%"
+    }
+   ],
+   "body": "Saudi listed Acwa Power develops and runs power, desalination and green hydrogen plants, with 112 assets in 16 countries at the end of September. Its desalination portfolio reached 9.7 million cubic meters a day, 6.9 million of it operating and 2 million under construction, after adding about 1.2 million in nine months, including the 600,000 cubic meter Rabigh 4 plant in March. Third quarter net profit rose 71% to SAR 635 million, while nine month profit was flat at SAR 1.29 billion and adjusted profit fell 16%. On December 20 it closed $500 million of 28 year debt for the 410,000 cubic meter Hamriyah plant in Sharjah, built with Sewa and Itochu, and it has signed to add about 273,000 cubic meters a day at Hassyan in Dubai.",
+   "sources": [
+    {
+     "name": "Saudi Gulf Projects, Nov 6, 2026",
+     "url": "https://www.saudigulfprojects.com/2026/11/acwa-q3-2026-results-net-profit-71-percent-169-million/"
+    },
+    {
+     "name": "The National, Dec 20, 2026",
+     "url": "https://thenationalnews.com/business/energy/2026/12/20/financing-complete-for-500m-seawater-desalination-plant-in-sharjah"
+    },
+    {
+     "name": "IntelliNews, Dec 20, 2026",
+     "url": "https://intellinews.com/saudi-arabias-acwa-power-closes-500mn-financing-for-sharjah-desalination-plant"
+    }
+   ]
+  },
+  "leader": {
+   "week_of": "Week of December 21",
+   "name": "Christopher Franklin",
+   "role": "Chairman and chief executive, Essential Utilities",
+   "figs": [
+    {
+     "v": "0.305",
+     "l": "American Water shares per Essential share in the merger"
+    },
+    {
+     "v": "5 of 10",
+     "l": "State commission approvals in hand"
+    }
+   ],
+   "body": "Franklin has been chief executive of Essential Utilities since July 2015 and chairman since December 2017, after about 30 years at the company in public affairs, customer service and operations and a term as president and chief operating officer. He holds a bachelor's degree from West Chester University and an MBA from Villanova, sits on the board of CenterPoint Energy and is a past chairman of the National Association of Water Companies. His task now is closing the all stock merger with American Water announced October 27, 2025. Essential holders receive 0.305 American Water shares each and would own about 31% of a company with more than 4.7 million water and wastewater connections and more than 740,000 gas connections. Kentucky, Ohio, Virginia, Illinois and, on December 17, New Jersey have approved; settlements await approval in Pennsylvania, North Carolina and Texas, and California and Indiana are pending. The target is the end of the first quarter of 2027. At closing Franklin becomes executive vice chair of the combined board and sponsor of the integration.",
+   "sources": [
+    {
+     "name": "Essential Utilities, Christopher H. Franklin biography",
+     "url": "https://aquaamerica.gcs-web.com/node/6981"
+    },
+    {
+     "name": "American Water and Essential merger release, Oct 27, 2025",
+     "url": "https://newsroom.amwater.com/2025-10-27-American-Water-and-Essential-Utilities-to-Merge-as-a-Leading-Regulated-U-S-Water-and-Wastewater-Utility?asPDF=1"
+    },
+    {
+     "name": "ROI-NJ, Dec 22, 2026",
+     "url": "https://www.roi-nj.com/2026/12/22/industry/energy-utilities/proposed-merger-of-american-water-and-essential-utilities-gets-ok-from-new-jersey-board-of-public-utilities/"
+    },
+    {
+     "name": "Smart Water Magazine, Oct 29, 2026",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/american-water-holds-q1-2027-target-for-essential-merger-after-state-settlements"
+    }
+   ]
+  },
+  "supplier": {
+   "week_of": "Week of December 21",
+   "name": "Aquafortus Technologies",
+   "kicker": "Non-thermal desalination for hypersaline brine",
+   "headline": "Aquafortus wants to turn the Permian's saltiest water into a product, starting with 500 barrel a day units",
+   "figs": [
+    {
+     "v": "$17M",
+     "l": "Series B on Dec 9; up to $25M at final close"
+    },
+    {
+     "v": "20,000",
+     "l": "Barrels a day, first full facility, planned 2027"
+    }
+   ],
+   "body": [
+    "Aquafortus Technologies, which announced its funding from Houston, sells ABX, a non-thermal process that recovers fresh water from hypersaline industrial wastewater and oil and gas produced water. It runs at ambient temperature with proprietary solvents the company describes as non-toxic and non-flammable, and it concentrates the leftover brine, which may allow recovery of lithium, iodine and other minerals. The chief executive is Hoshang Subawalla.",
+    "On December 9 it raised a $17 million Series B co-led by Icehouse Ventures and DCVC, with HAL Labs and K1W1, and expects a final close in January 2027 that could take the round to $25 million. The money pays for 500 barrel a day mobile units at Permian customer sites, a first 20,000 barrel a day facility for an unnamed global energy supermajor planned for 2027, and larger engineering, field and commercial teams. It also targets mining, power and cooling tower blowdown.",
+    "The company says ABX uses far less energy than thermal evaporation but has not published energy figures, recovery rates or pilot results. Aquafortus told The Texas Tribune it is in talks with several data center developers. It was named to the 2026 Global Cleantech 100."
+   ],
+   "why": "Hypersaline brine is where reverse osmosis stops and evaporators get expensive. If the first Permian units publish energy and recovery data, buyers can compare them with the $2 to $3 a barrel the Tribune cites for treatment today.",
+   "sources": [
+    {
+     "name": "Aquafortus release, Dec 9, 2026",
+     "url": "https://www.prnewswire.com/news-releases/aquafortus-raises-17-million-series-b-to-turn-the-hardest-industrial-brines-into-new-water-starting-in-the-permian-302961432.html"
+    },
+    {
+     "name": "The Texas Tribune, Dec 22, 2026",
+     "url": "https://texastribune.org/2026/12/22/texas-water-data-centers-permian-basin-waste-water"
+    }
+   ]
+  },
+  "innovation": {
+   "week_of": "Week of December 21",
+   "name": "University of Arizona",
+   "headline": "Arizona leads a $5.1 million NSF consortium to recover water and minerals for mines, fabs and data centers",
+   "figs": [
+    {
+     "v": "$5.1M",
+     "l": "NSF funding for the first year"
+    },
+    {
+     "v": "30+",
+     "l": "Members from industry, utilities and universities"
+    }
+   ],
+   "body": "The University of Arizona leads ARROWS, short for Autonomous Resource Recovery Systems for Water Resilience and Critical Mineral Security in the Colorado River Basin, with $5.1 million from the National Science Foundation for one year. Principal investigator Andrea Achilli and co principal investigator Kerri Hickenbottom, both in chemical and environmental engineering, aim to combine advanced treatment, resource recovery and autonomous operation into one set of technologies that produces high quality water and extracts critical minerals with low energy use. The target users are mining, semiconductor and data center operators in the Southwest. Members include Google, Bechtel, Intel, EPRI, Resolution Copper, Florence Copper and Nevada Lithium; utilities such as Salt River Project, Phoenix Water Services and Tucson Water; and suppliers including Hydranautics, ZwitterCo and In-Situ. The award was one of six southwestern projects sharing $31 million from NSF. The first year goes to workshops that set industry priorities; no pilot plant or performance data has been published yet.",
+   "sources": [
+    {
+     "name": "Arizona Technology Council, Dec 16, 2026",
+     "url": "https://www.aztechcouncil.org/u-of-a-led-consortium-to-develop-sustainable-water-tech-for-industrial-success-in-the-southwest/"
+    },
+    {
+     "name": "ByteWire News, Dec 22, 2026",
+     "url": "https://bytewire.news/university-arizona-researcher-leads-5-federal-consortium-water-treatment/"
+    }
+   ]
+  },
+  "investor": {
+   "week_of": "Week of December 21",
+   "name": "Norfund",
+   "headline": "Norway's development investor joins a $100 million plus equity platform for India's municipal water plants",
+   "figs": [
+    {
+     "v": "NOK 45.5B",
+     "l": "Portfolio at the start of 2026"
+    },
+    {
+     "v": "800 MLD",
+     "l": "Capacity target of the India water platform"
+    }
+   ],
+   "body": "Norfund is Norway's state owned investor in developing countries, with a portfolio of NOK 45.5 billion at the start of 2026, about 70% of it in Africa, 15% in Latin America, 10% in Asia and 5% in Ukraine. It invests under three mandates: development, a Climate Investment Fund and a Ukraine fund. On December 9, at the UN Water Conference in Abu Dhabi, it joined WaterEquity, the IFC and Indian treatment company VA Tech WABAG in launching a platform that will put more than $100 million of equity into municipal water public private partnerships in India. The platform targets up to 800 million liters a day of capacity over five years and expects to enable projects worth more than $700 million, with WABAG as builder and operator. Individual commitments were not disclosed.",
+   "sources": [
+    {
+     "name": "Norfund, Jan 26, 2026",
+     "url": "https://www.norfund.no/norfund-against-the-tide-with-record-investments-in-2025/"
+    },
+    {
+     "name": "WaterEquity, WABAG, IFC and Norfund release, Dec 9, 2026",
+     "url": "https://www.newswire.com/newsroom/en/banking-and-financial-services/waterequity-wabag-ifc-and-norfund-formally-launch-a-100m-water-platform-to-1551110"
+    }
+   ]
+  }
+ },
+ "capital": {
+  "intro": "Watec rose 10.2% on its Casablanca debut after orders reached 44.8 times its offer, and Alkhorayef won a SAR 300 million, five year contract to run Dammam's water and sewer networks. Meridiam, co-owner of Suez and lead investor in Jordan's Red Sea carrier, is the firm in focus.",
+  "intro_source": {
+   "name": "TelQuel, Dec 24, 2026",
+   "url": "https://telquel.ma/instant-t/2026/12/24/bourse-watec-gagne-plus-de-10-pour-son-premier-jour-de-cotation_2024618"
+  },
+  "deals": [
+   {
+    "date": "Dec 24, 2026",
+    "deal": "Casablanca listing of Watec, desalination and water treatment builder; first day close up 10.2% after orders of 44.8 times the offer",
+    "who": "Watec; AM Invest Morocco and founder selling part",
+    "value": "782.7M dirhams (about $76M); 288.7M new money",
+    "source": {
+     "name": "TelQuel",
+     "url": "https://telquel.ma/instant-t/2026/12/24/bourse-watec-gagne-plus-de-10-pour-son-premier-jour-de-cotation_2024618"
+    }
+   },
+   {
+    "date": "Dec 24, 2026",
+    "deal": "Five year contract to operate and maintain Dammam's water and wastewater networks (awarded, not yet signed)",
+    "who": "Alkhorayef Water and Power Technologies; National Water Company",
+    "value": "SAR 300M (about $80M)",
+    "source": {
+     "name": "Argaam",
+     "url": "https://www.argaam.com/en/article/articledetail/id/1963530"
+    }
+   },
+   {
+    "date": "Dec 23, 2026",
+    "deal": "Seven loan packages sent to parliament: EIB, AFD and IsDB top ups to finish Greater Tunis, north to Sahel and dam projects, plus a new AfDB loan for the Greater Tunis network",
+    "who": "Tunisia and SONEDE; EIB, AFD, AfDB, IsDB",
+    "value": "€213.5M",
+    "source": {
+     "name": "Nessma",
+     "url": "https://www.nessma.tv/en/tunisia/actu/water-project-financing-eur-2135-million-mobilized/612508"
+    }
+   },
+   {
+    "date": "Dec 22, 2026",
+    "deal": "Sale of 90% of AySA, the Buenos Aires water and sewer utility, under a 30 year concession with a mandatory 2027 to 2031 works plan of 2.89 trillion pesos",
+    "who": "Rowing, Arcos (Grupo Equipav), PHX Aqua, Transclor; Argentina's government",
+    "value": "$340.2M for 90%; plan over $2B",
+    "source": {
+     "name": "BNamericas",
+     "url": "https://www.bnamericas.com/en/news/argentinas-aysa-water-utility-enters-private-hands-with-us2bn-plan"
+    }
+   },
+   {
+    "date": "Dec 21, 2026",
+    "deal": "Reprogramming of Corps water project funds to the Everglades Agricultural Area Reservoir, cutting flood and river work in Colorado, California, New Mexico and New Jersey",
+    "who": "US Army Corps of Engineers",
+    "value": "$762M",
+    "source": {
+     "name": "Politico via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-diverting-dollars-everglades-florida-012400699.html"
+    }
+   },
+   {
+    "date": "Dec 21, 2026",
+    "deal": "Loan toward a €332 million 2027 to 2031 program for water and sewer networks, meters and digital monitoring in Thessaloniki and Chalkidiki",
+    "who": "European Investment Bank; EYATH",
+    "value": "€150M",
+    "source": {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/the-european-investment-bank-lends-e150-million-to-modernise-thessalonikis-water-and-wastewater-networks"
+    }
+   },
+   {
+    "date": "Dec 21, 2026",
+    "deal": "Creditor consent request to draw an initial £600 million from a super senior facility enlarged to as much as £5.4 billion, plus £160 million in January",
+    "who": "Thames Water Utilities and its creditors",
+    "value": "£600M initial draw; vote closes Jan 7",
+    "source": {
+     "name": "Water Magazine",
+     "url": "https://www.watermagazine.co.uk/2026/12/22/thames-water-seeks-further-creditor-approval-to-access-600m-funding/"
+    }
+   },
+   {
+    "date": "Dec 21, 2026",
+    "deal": "Four memorandums for renewable powered seawater desalination at Ataqa (1 million m³ a day) and Port Said (900,000), a local membrane factory and an O&M venture",
+    "who": "Scatec, Veolia, NanoH2O, Arab Contractors; Egypt's NUCA",
+    "value": "About $2B (estimated, MoU stage)",
+    "source": {
+     "name": "Ahram Online",
+     "url": "https://english.ahram.org.eg/NewsContentP/1/586433/Egypt/Egypt-signs-deals-worth--bln-for-renewablepowered-.aspx"
+    }
+   }
+  ],
+  "firm": {
+   "name": "Meridiam",
+   "type": "Long term infrastructure investor and asset manager",
+   "base": "Paris, with 10 offices including Amman and Washington",
+   "headline": "Meridiam co-owns Suez and leads the equity behind Jordan's $6 billion Red Sea water carrier",
+   "figs": [
+    {
+     "v": "c. €24B",
+     "l": "Assets under management, Dec 2025"
+    },
+    {
+     "v": "46M",
+     "l": "People served with drinking water"
+    }
+   ],
+   "body": "Meridiam manages about €24 billion, has invested about €100 billion since it began and counts more than 130 projects in 58 countries, from 10 offices including Paris, Amman and Washington. Its largest water move came on January 31, 2022, when it closed the purchase of the new Suez from Veolia with GIP, each holding 40%, and Caisse des Dépôts and CNP Assurances holding 20%; the business had nearly €7 billion of revenue and about 35,000 staff. Meridiam now leads the owners of the National Carrier Project Company with Suez International and Jordan's Social Security Investment Fund. On November 26 the company secured more than $6 billion of financing, including a $375 million IFC loan and $295 million from the Green Climate Fund, to desalinate Red Sea water at Aqaba and pump about 300 million cubic meters a year up a 438 km pipeline to Amman under a 30 year concession.",
+   "sources": [
+    {
+     "name": "Meridiam, Meridiam in numbers",
+     "url": "https://www.meridiam.com/our-impact/meridiam-in-numbers/?lang=ar"
+    },
+    {
+     "name": "Veolia, Feb 1, 2022",
+     "url": "https://www.veolia.com/fr/nos-medias/newsroom/communiques-presse/veolia-annonce-finalisation-cession-du-nouveau-suez-au.md"
+    },
+    {
+     "name": "IFC, Nov 26, 2026",
+     "url": "https://www.ifc.org/en/pressroom/2026/global-financing-coalition-finances-a-water-project-worth-over-6-billion-to-transf"
+    },
+    {
+     "name": "MEED, Nov 11, 2025",
+     "url": "https://www.meed.com/jordans-6bn-water-project-nears-financial-close"
+    }
+   ]
+  }
+ },
+ "watchlist": [
+  {
+   "ticker": "XYL",
+   "name": "Xylem",
+   "seg": "Pumps, treatment, metering",
+   "note": "Signs MoU with Abu Dhabi's energy regulator, Dec 21"
+  },
+  {
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "seg": "Treatment chemistry",
+   "note": "High-Tech water for fabs and data centers"
+  },
+  {
+   "ticker": "VIE (Paris)",
+   "name": "Veolia",
+   "seg": "Utilities and water technology",
+   "note": "Egypt desalination MoUs with Scatec, Dec 21"
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto",
+   "seg": "Water quality and testing",
+   "note": "Dividend up 15% to $0.15 a quarter"
+  },
+  {
+   "ticker": "AWK",
+   "name": "American Water Works",
+   "seg": "Regulated utility",
+   "note": "Cal Am +$24M, Kentucky +$8.1M rate orders"
+  },
+  {
+   "ticker": "WTRG",
+   "name": "Essential Utilities",
+   "seg": "Regulated utility",
+   "note": "Merger: PA, NC, TX, CA and IN still pending"
+  },
+  {
+   "ticker": "HTO",
+   "name": "H2O America",
+   "seg": "Regulated utility",
+   "note": "Texas expansion through Quadvest"
+  },
+  {
+   "ticker": "CWT",
+   "name": "Watermark Utilities",
+   "seg": "Regulated utility",
+   "note": "Closed Nexus Nevada and Oregon systems Dec 1"
+  },
+  {
+   "ticker": "PNR",
+   "name": "Pentair",
+   "seg": "Residential and commercial",
+   "note": "Pool and water treatment"
+  },
+  {
+   "ticker": "WTS",
+   "name": "Watts Water",
+   "seg": "Building water systems",
+   "note": "Flow control inside buildings"
+  },
+  {
+   "ticker": "BMI",
+   "name": "Badger Meter",
+   "seg": "Smart metering",
+   "note": "Utility metering and software"
+  },
+  {
+   "ticker": "MWA",
+   "name": "Mueller Water Products",
+   "seg": "Valves, hydrants, pipe",
+   "note": "Aging network replacement"
+  },
+  {
+   "ticker": "ERII",
+   "name": "Energy Recovery",
+   "seg": "Desalination energy recovery",
+   "note": "Saudi plant due 2027; backlog over $60M"
+  },
+  {
+   "ticker": "6370 (Tokyo)",
+   "name": "Kurita Water",
+   "seg": "Chemistry and services",
+   "note": "H1 orders up 82%; US chip project losses"
+  },
+  {
+   "ticker": "PHO, CGW, FIW",
+   "name": "Water ETFs",
+   "seg": "Funds",
+   "note": "PHO up 4.8% in November as the S&P 500 fell 3%"
+  }
+ ],
+ "atlas": {
+  "stress": {
+   "title": "A quarter of humanity lives in extremely water stressed countries",
+   "intro": "Twenty five countries, home to one quarter of the world's population, use more than 80% of their renewable water supply every year. Even a short drought puts them at risk of running out.",
+   "regions": [
+    {
+     "name": "Middle East and North Africa",
+     "pct": 83,
+     "note": "Rises to 100% by 2050"
+    },
+    {
+     "name": "South Asia",
+     "pct": 74,
+     "note": "India carries most of the exposure"
+    }
+   ],
+   "regions_label": "Share of population exposed to extremely high water stress",
+   "facts": [
+    {
+     "v": "4 billion",
+     "l": "People facing high water stress at least one month a year"
+    },
+    {
+     "v": "$70T",
+     "l": "GDP exposed to high water stress by 2050, 31% of the world total"
+    },
+    {
+     "v": "60%",
+     "l": "Irrigated agriculture facing extremely high water stress"
+    }
+   ],
+   "hotspots": "Most stressed: Bahrain, Cyprus, Kuwait, Lebanon, Oman and Qatar. India, Mexico, Egypt and Turkey hold over half of the GDP exposed by 2050.",
+   "sources": [
+    {
+     "name": "WRI Aqueduct",
+     "url": "https://www.wri.org/insights/highest-water-stressed-countries"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/world-resources-institute-wri/25-countries-housing-one-quarter-population-face-extremely-high"
+    }
+   ]
+  },
+  "demand": {
+   "title": "Demand keeps climbing as the world adds two billion people",
+   "intro": "Global water demand has more than doubled since 1960 and has grown by just under 1% a year since the 1980s. The UN expects the population to rise from 8.2 billion in 2024 to a peak of about 10.3 billion in the mid 2080s.",
+   "pop": [
+    {
+     "y": "2024",
+     "v": 8.2
+    },
+    {
+     "y": "Mid 2080s peak",
+     "v": 10.3
+    },
+    {
+     "y": "2100",
+     "v": 10.2
+    }
+   ],
+   "facts": [
+    {
+     "v": "+20 to 25%",
+     "l": "Global water demand growth by 2050"
+    },
+    {
+     "v": "+163%",
+     "l": "Sub-Saharan Africa demand growth by 2050"
+    },
+    {
+     "v": "40%",
+     "l": "Shortfall of freshwater supply against demand by 2030 under current trends"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UN World Population Prospects 2024",
+     "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "World Economic Forum",
+     "url": "https://www.weforum.org/stories/2023/08/countries-extremely-high-water-stress/"
+    },
+    {
+     "name": "UN concept paper citing UN WWDR 2024",
+     "url": "https://sdgs.un.org/sites/default/files/2026-09/26-01371%20ATT%20Concept%20Paper%20UNWC_IDB.pdf"
+    },
+    {
+     "name": "Global Commission on the Economics of Water via WEF",
+     "url": "https://www.weforum.org/stories/2023/03/global-freshwater-demand-will-exceed-supply-40-by-2030-experts-warn/"
+    }
+   ]
+  },
+  "infra": {
+   "title": "The pipes are the biggest bill",
+   "items": [
+    {
+     "v": "$625B",
+     "l": "US drinking water needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's 7th DWINSA",
+      "url": "https://www.pew.org/en/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "$630.1B",
+     "l": "US wastewater and stormwater needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's Clean Watersheds Needs Survey",
+      "url": "https://www.pew.org/pl/research-and-analysis/articles/2024/09/05/water-system-upgrades-could-require-more-than-$1-trillion-over-next-20-years"
+     }
+    },
+    {
+     "v": "9.2M",
+     "l": "Lead service lines still in US systems",
+     "s": {
+      "name": "Pew",
+      "url": "https://www.pew.org/ru/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "324B m³",
+     "l": "Freshwater the world loses every year, enough for 280 million people",
+     "s": {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/11/04/world-annual-fresh-water-losses-could-supply-280-million-people"
+     }
+    }
+   ],
+   "note": "Distribution and transmission pipe is the largest single piece of the US drinking water need."
+  },
+  "sectors": [
+   {
+    "name": "Data centers",
+    "fig": "Up to 12%",
+    "l": "Share of US electricity data centers could use by 2028",
+    "line": "Direct cooling water was about 17 billion gallons in 2023; the water behind their power is about 12 times larger.",
+    "s": {
+     "name": "Lawrence Berkeley National Laboratory via Latitude Media",
+     "url": "https://www.latitudemedia.com/news/data-centers-hidden-water-footprint-is-linked-to-the-grid/"
+    }
+   },
+   {
+    "name": "Semiconductors",
+    "fig": "+63%",
+    "l": "Ecolab High-Tech organic growth, Q3",
+    "line": "Ultrapure water and water circularity are now strategic inputs for every new fab.",
+    "s": {
+     "name": "Quartr",
+     "url": "https://quartr.com/events/ecolab-ecl-q3-2026_3eHQ1294"
+    }
+   },
+   {
+    "name": "PFAS destruction",
+    "fig": "$2.65B",
+    "l": "Projected PFAS treatment market by 2030",
+    "line": "The market moves from capturing PFAS to destroying them, led by UV, plasma and supercritical oxidation.",
+    "s": {
+     "name": "Cleantech Group",
+     "url": "https://cleantech.com/release/pfas-destruction-technologies-see-surge-in-innovation-and-investment/"
+    }
+   },
+   {
+    "name": "Desalination and reuse",
+    "fig": "+40%",
+    "l": "Growth in global desalination capacity, 2020 to 2025",
+    "line": "Seawater and reuse now supply cities from the Gulf to Baja California.",
+    "s": {
+     "name": "Aquatech, citing IDRA",
+     "url": "https://www.aquatechtrade.com/news/desalination/energy-efficient-desalination-continues-to-drive-water-security-strategies"
+    }
+   }
+  ],
+  "security": [
+   {
+    "headline": "The UN says the world has entered water bankruptcy",
+    "text": "A UN University report in January argued that groundwater depletion, overallocation and pollution have pushed many basins past the point of recovery, and that \"crisis\" no longer describes it.",
+    "s": {
+     "name": "UN University",
+     "url": "https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy"
+    }
+   },
+   {
+    "headline": "The US and Mexico set Colorado River rules for 2027 and 2028",
+    "text": "The two countries signed a formal agreement in September on new operating guidelines for the river that supplies seven US states and northern Mexico.",
+    "s": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/hub/bucket/HomeLatestHeadlines?page=10"
+    }
+   },
+   {
+    "headline": "The Gulf runs on desalination",
+    "text": "The Middle East and North Africa host over 40% of global desalination capacity, and the Gulf Cooperation Council countries alone hold 33%.",
+    "s": {
+     "name": "IEA",
+     "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination"
+    }
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 8 to 11",
+   "year": "2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Houston Marriott Sugar Land, Texas",
+   "url": "https://producedwatersociety.com/annual-events/",
+   "pws": true,
+   "start": "2027-02-08"
+  },
+  {
+   "when": "Mar 9 to 12",
+   "year": "2027",
+   "name": "Aquatech Amsterdam",
+   "where": "RAI Amsterdam, Netherlands",
+   "url": "https://www.aquatechtrade.com/amsterdam"
+  },
+  {
+   "when": "March",
+   "year": "2027",
+   "name": "11th World Water Forum",
+   "where": "Riyadh, Saudi Arabia",
+   "url": "https://worldwaterforum.org/about/"
+  },
+  {
+   "when": "Mar 22",
+   "year": "2027",
+   "name": "World Water Day",
+   "where": "Worldwide",
+   "url": "https://www.unwater.org/"
+  },
+  {
+   "when": "Apr 6 to 8",
+   "year": "2027",
+   "name": "IWA Global Utilities Summit",
+   "where": "Hong Kong",
+   "url": "https://www.iwa-network.org/events/iwa-global-utilities-summit"
+  },
+  {
+   "when": "Apr 11 to 15",
+   "year": "2027",
+   "name": "Produced Water Society, Middle East Edition",
+   "where": "Ad'darah, Dammam, Saudi Arabia",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Apr 19 to 21",
+   "year": "2027",
+   "name": "Produced Water Society 4th Annual African Conference",
+   "where": "Eko Hotel, Lagos, Nigeria",
+   "url": "https://producedwatersociety.com/4th-annual-african-conference/",
+   "pws": true
+  },
+  {
+   "when": "May 24 to 26",
+   "year": "2027",
+   "name": "Global Water Summit",
+   "where": "Prague Hilton Atrium, Czech Republic",
+   "url": "https://www.watermeetsmoney.com/venue"
+  },
+  {
+   "when": "Jun 1 to 2",
+   "year": "2027",
+   "name": "Produced Water Society, UK Edition",
+   "where": "Ardoe House Hotel and Spa, Aberdeen, Scotland",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Jun 13 to 16",
+   "year": "2027",
+   "name": "AWWA ACE27",
+   "where": "San Diego Convention Center, California",
+   "url": "https://ace.awwa.org/"
+  },
+  {
+   "when": "Aug 3 to 5",
+   "year": "2027",
+   "name": "Produced Water Society, Permian Basin",
+   "where": "Bush Convention Center, Midland, Texas",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late August",
+   "year": "2027",
+   "name": "World Water Week",
+   "where": "Stockholm; theme: water for human and planetary health",
+   "url": "https://siwi.org/news/world-water-week-2026-what-five-days-in-stockholm-told-us-about-the-future-of-water"
+  },
+  {
+   "when": "Sep 16 to 17",
+   "year": "2027",
+   "name": "Produced Water Society, Argentina Edition",
+   "where": "Neuquén and Buenos Aires, Argentina",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Sep 25 to 29",
+   "year": "2027",
+   "name": "WEFTEC, WEF centennial",
+   "where": "McCormick Place, Chicago",
+   "url": "https://www.weftec.org"
+  },
+  {
+   "when": "Oct 4 to 8",
+   "year": "2027",
+   "name": "IWRA XX World Water Congress",
+   "where": "Istanbul, Türkiye",
+   "url": "https://www.iwra.org/iwra-xx-world-water-congress-2027"
+  },
+  {
+   "when": "November",
+   "year": "2027",
+   "name": "Produced Water Society, Asia Edition",
+   "where": "Host country and venue to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late Nov or Dec",
+   "year": "2027",
+   "name": "Produced Water Society, UAE Edition",
+   "where": "City, venue and dates to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the wire",
+  "format": "question",
+  "headline": "Chile keeps Los Bronces shut, with no end date",
+  "question": {
+   "ask": "What best protects city water downstream of big mines?",
+   "a": "Tougher mine water rules and audits",
+   "b": "Backup supply for the utilities",
+   "fact": "Los Bronces shut 15+ more business days; the Mapocho serves 500,000."
+  },
+  "points": [
+   "Production halted since Dec 19",
+   "Anglo sees 15 more business days",
+   "CEO before prosecutors Dec 23"
+  ],
+  "watch": "Sernageomin's sign off on the water system.",
+  "caption": "Anglo American's Los Bronces copper mine stays shut at least 15 more business days over spills into a river serving 500,000. Chile's mining regulator ordered the halt on December 23 with no end date, Sernageomin and AP reported.\n\nThe mine made 42,500 tonnes of copper in Q4 2025. A criminal complaint targets executives.\n\nWhat best protects city water downstream of big mines? A: tougher mine water rules and audits. B: backup supply for the utilities. A or B?\n\n#Water #Mining #Copper #Chile #WaterQuality"
+ },
+ "social_slots": {
+  "afternoon": {
+   "kicker": "Afternoon: the capital",
+   "format": "versus",
+   "headline": "Watec drew 44.8x its IPO size, then rose 10.2%",
+   "versus": {
+    "title": "Watec IPO, Casablanca, million dirhams",
+    "a": {
+     "label": "Orders placed",
+     "value": "35,080M",
+     "n": 35080
+    },
+    "b": {
+     "label": "Shares on offer",
+     "value": "782.7M",
+     "n": 782.7
+    },
+    "note": "40,902 subscribers each got about 2.23% of their order. First day close 281 dirhams against a 255 offer."
+   },
+   "points": [
+    "44.8x oversubscribed, 40,902 buyers",
+    "First close 281 vs 255 dirhams",
+    "288.7M dirhams of new money"
+   ],
+   "watch": "How fast Watec turns its ONEE backlog into revenue.",
+   "caption": "Investors asked for 44.8 times the shares Morocco's Watec offered, and the desalination builder rose 10.2% on day one. It listed in Casablanca on December 24, TelQuel and La Nouvelle Tribune reported.\n\nOnly 288.7 million of the 782.7 million dirhams is new money. Morocco targets 60% of drinking water from desalination by 2031. General information, not investment advice.\n\nIn today's edition: watercapitalwire.com\n\n#Water #Desalination #Morocco #IPO #Capital"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "timeline",
+   "headline": "Alkhorayef lands a SAR 300M Dammam network deal",
+   "timeline": [
+    {
+     "when": "Feb 2024",
+     "what": "SAR 285.3M O&M in Makkah, Taif and Dammam"
+    },
+    {
+     "when": "Jul 2026",
+     "what": "SAR 101.3M Al Khobar contract, three years"
+    },
+    {
+     "when": "Dec 24",
+     "what": "SAR 300M Dammam networks, five years"
+    },
+    {
+     "when": "Q2 2027",
+     "what": "Contract starts adding to results"
+    }
+   ],
+   "points": [
+    "SAR 300M over 60 months",
+    "Water and sewer networks, Dammam",
+    "Awarded by National Water Company"
+   ],
+   "watch": "Signing, then first revenue in Q2 2027.",
+   "caption": "Dammam's water and sewer networks go to Alkhorayef under a five year, SAR 300 million (about $80 million) contract. National Water Company made the award, the company's December 24 filing showed, Argaam reported.\n\nIt is longer than the 36 month Dammam term Alkhorayef signed in 2024. Saudi Arabia launched its Year of Water 2027 campaign on December 26.\n\nFull edition: watercapitalwire.com\n\n#Water #SaudiArabia #Utilities #Wastewater #GCC"
+  }
+ },
+ "place": {
+  "week_of": "Week of December 21",
+  "name": "Pont du Gard",
+  "location": "Vers Pont du Gard, near Nîmes, France",
+  "art": "pont-du-gard.svg",
+  "art_alt": "Illustration of the Pont du Gard: three tiers of honey colored stone arches spanning a blue river between green hills under a clear sky, with a small sailboat",
+  "headline": "The Roman bridge that carried a city's water 50 km by gravity",
+  "body": [
+   "The Pont du Gard is the bridge section of a Roman aqueduct built around 50 AD that ran about 50 km from a spring near Uzès to Nîmes. Its three tiers of arches rise 48.77 meters above the Gardon river, with six arches on the lowest level, eleven on the second and originally 47 on the top, and its largest arch spans 25 meters. Nearly 1,000 men built it in about five years, the site operator says.",
+   "The aqueduct fell an average of only 25 centimeters per kilometer and carried 30,000 to 40,000 cubic meters of water a day by gravity alone. It supplied Nîmes for five centuries. The stone came from the Estel quarry 600 meters downstream, and the bridge weighs about 50,000 tonnes."
+  ],
+  "facts": [
+   {
+    "v": "48.77 m",
+    "l": "Height above the Gardon"
+   },
+   {
+    "v": "25 cm/km",
+    "l": "Average fall of the aqueduct"
+   },
+   {
+    "v": "30,000 to 40,000 m³",
+    "l": "Water carried a day"
+   }
+  ],
+  "visit": "The site is open every day from 8 a.m. to midnight; parking is €9 a car. From November to February the museum and cinema close and the ticket office runs 9 a.m. to 5 p.m. Shuttle buses run from Nîmes and Avignon.",
+  "why": "A gravity line with a fall this shallow served a city for five centuries; modern utilities still design long transfers around the same rule of keeping pumping to a minimum.",
+  "sources": [
+   {
+    "name": "Pont du Gard site, The monument",
+    "url": "https://pontdugard.fr/en/discover/monument"
+   },
+   {
+    "name": "Pont du Gard site, Practical information",
+    "url": "https://pontdugard.fr/en/getting-here"
+   }
+  ]
+ }
+}
