@@ -1,0 +1,1080 @@
+{
+ "date": "2026-12-28",
+ "date_long": "Monday, December 28, 2026",
+ "edition": 39,
+ "lead": {
+  "kicker": "Chips and water",
+  "stages": [
+   "source",
+   "treat",
+   "use"
+  ],
+  "headline": "Penang commits RM24.6 billion over 40 years to Perak water so its chip plants do not run dry",
+  "dek": "Penang's state water utility will buy at least 300 million litres a day of treated water from a new 500 million litre plant in Perak from 2032. Officials say the state's own surface water will be fully used by 2030, and chipmakers ask about water before they build.",
+  "body": [
+   "Perbadanan Bekalan Air Pulau Pinang (PBAPP), the utility owned by Bursa listed PBA Holdings, will buy treated water from 2032 to 2072 under a 40 year agreement with Prasarana Air dan Irigasi Perak, a unit of Khazanah Air Perak. PBA shareholders approved it with 97.93% of the votes, and the Perak supplier will build, finance and maintain a dedicated 500 million litre a day plant, so Penang puts in no upfront capital, state infrastructure chairman Zairil Khir Johari told the New Straits Times on December 28.",
+   "Of the RM24.6 billion, RM16.2 billion is a variable supply charge starting at RM1.70 per cubic metre, paid only for water delivered to agreed quality. The other RM8.4 billion is a capacity charge fixed at RM210 million a year with no inflation adjustment: RM3 billion for construction, RM3.6 billion of 40 year financing, RM1.5 billion for rehabilitation and RM0.3 billion of contingencies. Penang's demand is projected to rise from 865 million litres a day last year to at least 1,162 million by 2032.",
+   "The case is industrial. Penang accounts for more than 7% of global semiconductor sales, Zairil said, and chip investors ask whether water is secure for 20 to 30 years before committing to a plant. A 300 million litre a day desalination plant was ruled out at more than RM25 billion upfront. Former chief minister Lim Guan Eng backs Perak water but objects to the financial terms and says the full agreement was not disclosed, Malay Mail reported. A State Interest Clause lets Perak put its own needs first in emergencies."
+  ],
+  "pipe": {
+   "source": "Sungai Perak, which federal and state studies say can yield 1,500 MLD until 2050.",
+   "treat": "A dedicated 500 MLD plant the Perak supplier builds, finances and maintains.",
+   "use": "Industrial parks and homes in Seberang Prai Selatan and Tengah.",
+   "reuse": "Not part of the deal; Penang's own surface water is fully used by 2030.",
+   "discharge": "Desalination was ruled out partly over brine harmful to marine life."
+  },
+  "use": [
+   {
+    "who": "Chip and electronics plants",
+    "text": "Perak water starts in 2032. Until then a RM2.1 billion contingency plan, with an 80 MLD plant due by June 2027, carries growth."
+   },
+   {
+    "who": "Utility finance teams",
+    "text": "A fixed RM210 million a year with no indexation, plus a per cubic metre charge: a clear template for take or pay bulk water."
+   },
+   {
+    "who": "Penang households and firms",
+    "text": "Officials promise gradual tariff rises; Perak water would be about a quarter of supply by 2032, blended with older sources."
+   },
+   {
+    "who": "Investors",
+    "text": "PBA carries a 40 year fixed charge, funded from internal cash and a RM5 billion Islamic notes programme."
+   }
+  ],
+  "sources": [
+   {
+    "name": "New Straits Times, Dec 28, 2026",
+    "url": "https://www.nst.com.my/news/nst-special/2026/12/1607467/penangs-rm246b-water-deal-modest-tariff-increases-secure-long-term"
+   },
+   {
+    "name": "Malay Mail, Nov 21, 2026",
+    "url": "https://www.malaymail.com/news/malaysia/2026/11/21/perak-water-or-bust-pbapp-says-penang-has-run-out-of-options-after-98pc-egm-vote/244188"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "Penang's water still rests on the Sungai Muda scheme the state committed to in 1973, which today supplies more than 80% of its water, the Consumers' Association of Penang said on December 28. PBA disclosed the Perak agreement to Bursa Malaysia on July 15, conditional on shareholder approval and registration with the National Water Services Commission, The Star reported. PBAPP told the November 21 meeting that no other raw water source was left, and shareholders carried the deal. CAP gives March 31, 2032 as the date the agreement takes effect."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "Demand of 865 million litres a day last year against at least 1,162 million by 2032 is a rise of about 34%. The 300 million litre minimum would cover about 26% of that 2032 figure, in line with the quarter the state cites. The RM210 million capacity charge equals 0.16% of Penang's RM130.3 billion economy, by the state's count. Penang's average domestic tariff is 93 sen per cubic metre against a national average of RM1.12, while the Perak supply charge starts at RM1.70, so every cubic metre from Perak costs more than the average Penang household pays today."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "PBAPP pays the fixed charge for 40 years whatever volume it takes, so PBA shareholders carry the demand risk. Commercial and industrial users pay non domestic rates 15% to 20% below the national average and cross subsidize homes, which use 55.7% of daily water at 267 litres a head against a national 225. Chip and advanced packaging plants on the mainland gain a second source, but only from 2032, and a State Interest Clause lets Perak serve itself first in an emergency. Gamuda and Perak's state development corporation are developing the Northern Perak Water Supply Scheme behind the supply."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "An 80 million litre a day treatment plant under PBAPP's RM2.1 billion Water Contingency Plan 2030 is due by June 2027. Registration with the national water commission and other approvals remain conditions. PBAPP can renegotiate supply charge escalation before year 22 or exit if no agreement is reached, and any force majeure stoppage over three months triggers talks mediated by both state governments."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Star, Jul 15, 2026",
+     "url": "https://www.thestar.com.my/business/business-news/2026/07/15/pba-to-buy-treated-water-from-perak-under-rm246bil-long-term-supply-deal"
+    },
+    {
+     "name": "Penang Today, Dec 28, 2026",
+     "url": "https://penangtoday.my/business/11265/perak-water-deal-needed-to-end-penangs-reliance-on-sungai-muda-says-cap/"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "sector": "Capital",
+   "region": "Nevada, US",
+   "headline": "Watermark closes a $224 million Nexus deal and may take over Nevada's failing small water systems",
+   "text": "Watermark Utilities, formerly California Water Service Group, completed on December 1 its purchase of Nexus Water Group's Nevada and Oregon systems for about $224 million after closing adjustments, adding about 37,000 connections and about $112 million of rate base, its filing shows. In Nevada, Great Basin Water Co. serves about 17,500 water and 5,700 sewer connections in Pahrump, Spring Creek, Cold Springs and Spanish Springs and will be renamed Nevada Water Service, The Nevada Independent reported on December 28.",
+   "why": "The approved settlement bars Watermark from charging customers for the premium it paid or the deal costs, but lets it ask in a future rate case for help buying distressed small systems in Nevada. About 63% of the state's water systems serve fewer than 500 people, against 54% nationally, Bluefield Research found, and two small companies already have receivership cases open. Great Basin must file its next rate case by the end of 2027.",
+   "sources": [
+    {
+     "name": "The Nevada Independent, Dec 28, 2026",
+     "url": "https://thenevadaindependent.com/article/small-water-systems-are-the-norm-in-nevada-a-new-sale-could-shift-who-owns-them"
+    },
+    {
+     "name": "Watermark Utilities Form 8-K, Dec 1, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001035201/000110465926133362/tm2630938d1_8k.htm"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Nexus Water Group has been selling down. American Water closed a $315 million purchase of Nexus systems in eight states, about 47,000 connections, on June 1, 2026; at that point the Nevada and Oregon sale to California Water Service Group was priced at $218 million. Nevada's utility commission approved the Great Basin transfer on August 11 under terms settled with commission staff, and Oregon's commission also approved. No customers or outside groups asked to take part in the Nevada case."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Watermark paid about $224 million for about $112 million of rate base, roughly two dollars for each dollar the regulators let it earn on. That is about $6,050 per connection, against about $6,700 per connection in American Water's $315 million Nexus purchase. The Nevada piece alone is about 23,200 water and sewer connections. Watermark now serves more than 2.3 million people in seven states."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Customers in the four Nevada communities see no rate change from the sale itself, the commission says, but the settlement opens the door for them to help fund rescues elsewhere in the state. Rosemount Water Company in Reno and Shoshone Estates Water Co. in Round Mountain have receivership cases open. Watermark already buys very small systems: in July its California unit completed the purchase of Palm Mutual Water Company, about 250 residents on 63 connections near Bakersfield.",
+       "Ownership carries a price and a record. University of Wisconsin professor Manny Teodoro estimates investor owned utilities charge about 57% more than government run ones, but in the large systems he reviewed they had 43% fewer health related violations over a decade."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The rename to Nevada Water Service is due to show on bills as soon as January. The next Great Basin rate case, the first under Watermark, must be filed by the end of 2027, and that is where any acquisition costs for distressed systems would be argued. The commission says it knows of several struggling systems where a court could put Great Basin in charge."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Smart Water Magazine, Jun 2, 2026",
+      "url": "https://smartwatermagazine.com/news/smart-water-magazine/american-water-completes-315-million-acquisition-nexus-water-group-systems"
+     },
+     {
+      "name": "Cal Water, Jul 1, 2026",
+      "url": "https://www.calwater.com/latest-news/2026-0701-acquisition-of-palm-mutual-water-company-complete/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "sector": "Desalination",
+   "region": "Jordan",
+   "headline": "Jordan's $6.66 billion Red Sea water line is financed; the IMF sees the sector's bills more than double",
+   "text": "The Aqaba-Amman project will desalinate 300 million cubic metres a year of Red Sea water and pump it to Amman, about 40% of drinking water demand, from the end of 2030. Financing closed on November 26 at a total cost of $6.664 billion, with $4.5 billion of debt led by the US DFC at $750 million, the EBRD at $475 million and the EIB at $400 million, Smart Water Magazine reported on December 28. Meridiam owns 75% of the project company, Jordan's Social Security Investment Fund 15% and Suez 10%.",
+   "why": "The public water sector buys the output under a 30 year build operate transfer deal, so its bill carries the construction. IMF projections from June show sector spending, before capital works, rising from JD 466 million in 2029 to JD 1,157 million in 2031, the operating balance swinging from a JD 29 million surplus to a JD 210 million deficit, and central government advances reaching JD 323 million.",
+   "sources": [
+    {
+     "name": "Smart Water Magazine, Dec 28, 2026",
+     "url": "https://smartwatermagazine.com/news/newsroom/jordans-usd-6-7-billion-desalination-project-would-deepen-the-countrys-water-sector-deficit-imf-projects"
+    },
+    {
+     "name": "IMF Country Report No. 26/146, Jun 2026",
+     "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1jorea2026001.pdf"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Jordan has about 61 cubic metres of renewable fresh water per person a year, roughly an eighth of the 500 cubic metre line for severe scarcity, the Green Climate Fund says. The fund's board approved $295 million for the project in October 2025, when the plan totaled $6.29 billion. A World Bank assessment put the cost near $5.8 billion after the April 2026 agreement; at the November 18 groundbreaking the fund gave $6.664 billion. A regional supply agreement lapsed in late 2025, cutting 50 million cubic metres a year."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Debt of $4.5 billion covers about two thirds of the cost. The EBRD calls the deal its first public private partnership in desalination, with $475 million of senior loans plus $45 million from the ILX Fund, and Canada and Finland fund support for affordable charges. Water sales in the IMF projection rise from JD 331 million in 2029 to JD 639 million in 2031, slower than spending. Jordan has raised residential tariffs three times since late 2023, by 4.6% on average each time, and has committed to 4.6% a year until 2028."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "The Water Authority of Jordan pays for the water, and the treasury covers the gap through advances that the IMF sees more than doubling from JD 151 million in 2025 to JD 323 million in 2031. Meridiam and Suez earn their return through that tariff over 30 years. Lenders including the DFC, EBRD, EIB, IFC and AIIB depend on the same payments. Households face more tariff rises, cushioned by grants designed to lower the price."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "A financial sustainability roadmap due under the IMF program targets revenue that covers operating and maintenance costs, including build operate transfer projects, by 2032; full recovery of capital charges is not expected until 2042. Jordan must also fund System Readiness, the storage and network works needed to take 60% more water, mainly through grants. Pumping is scheduled to start by the end of 2030."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Green Climate Fund, Nov 18, 2026",
+      "url": "https://www.greenclimate.fund/about/news-and-updates/making-money-work-how-gcfs-concessional-climate-finance-contributing-unlocking-nearly-67-billion-solution-jordans-water-crisis"
+     },
+     {
+      "name": "EBRD, 2026",
+      "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-backs-landmark-water-desalination-project-in-jordan.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "veolia-wsm",
+   "sector": "Utilities",
+   "region": "Saudi Arabia",
+   "headline": "Veolia signs a three year deal to help run state owned WSM's 400 plus wells and treatment plants",
+   "text": "Veolia and Saudi Arabia's state owned Water Solutions Company (WSM) signed a three year memorandum on December 27 to cooperate on running and maintaining plants that purify groundwater and dam water, Utilities Middle East reported. The scope covers technical assessments, operation and maintenance, optimizing production assets and portable systems for emergency drinking water. No value was disclosed and no plants were named.",
+   "why": "WSM manages more than 400 wells and associated plants ranging from under 5,000 to more than 100,000 cubic metres a day. Its finance chief said it will judge the deal by operating cost per cubic metre, plant availability and water quality. It follows three Saudi agreements Veolia announced on August 31 with Acwa, Ma'aden and Khazeen.",
+   "sources": [
+    {
+     "name": "Utilities Middle East, Dec 27, 2026",
+     "url": "https://www.utilities-me.com/news/veolia-wsm-saudi-water-agreement"
+    }
+   ]
+  },
+  {
+   "id": "edwards",
+   "sector": "Drought",
+   "region": "Texas, US",
+   "headline": "San Antonio Pool pumpers must cut 35% as the Edwards Aquifer Authority plans $55 million of rights",
+   "text": "The Edwards Aquifer Authority put the San Antonio Pool into Stage 3 from December 17 after the ten day average flow at Comal Springs fell to 149 cubic feet per second, cutting annual authorized withdrawals by 35%, prorated, for every permit holder above three acre-feet a year. On December 16 the authority said it would use a $55 million state grant to buy about 3,000 to 4,000 acre-feet a year of perpetual pumping rights and license them free to suppliers, Smart Water Magazine reported.",
+   "why": "The cut applies to utilities, farms and industry in Bexar, Medina and parts of five other counties; the aquifer serves more than 2.5 million people. The grant buys rights on the existing market, with no new infrastructure, for storage and recovery projects, drought shortfalls and conservation. The state board's commitment expires April 30, 2027.",
+   "sources": [
+    {
+     "name": "Smart Water Magazine, Dec 28, 2026",
+     "url": "https://smartwatermagazine.com/news/newsroom/texass-edwards-aquifer-authority-would-license-us55m-of-groundwater-rights-free-for-storage-drought-and-conservation"
+    },
+    {
+     "name": "Edwards Aquifer Authority, Dec 2026",
+     "url": "https://www.edwardsaquifer.org/eaa-critical-period-management-permit-reductions-increase-from-stage-2-to-stage-3-for-the-san-antonio-pool/"
+    }
+   ]
+  },
+  {
+   "id": "ionexchange",
+   "sector": "Energy",
+   "region": "India",
+   "headline": "Ion Exchange wins a ₹199.2 crore Adani Power order for condensate polishing at seven power projects",
+   "text": "Ion Exchange disclosed on December 22 an order from Adani Power worth ₹199.20 crore to design, supply, erect and commission condensate polishing units for seven upcoming power projects at six locations, over about 30 to 32 months, Business News Today reported. The filing says it is not a related party contract.",
+   "why": "Condensate polishing keeps boiler feed water clean in thermal plants, a steady market as India adds coal and gas capacity. The order follows a net loss of about ₹82.8 crore in the September quarter, which the report ties mainly to higher estimated costs to finish older treatment projects.",
+   "sources": [
+    {
+     "name": "Business News Today, Dec 25, 2026",
+     "url": "https://business-news-today.com/ion-exchanges-rs-199cr-adani-power-order-tests-recovery-after-an-rs-83cr-quarterly-loss"
+    }
+   ]
+  },
+  {
+   "id": "kahramaa",
+   "sector": "Utilities",
+   "region": "Qatar",
+   "headline": "Qatar's Kahramaa cuts water losses below 11% from 28% in 2020, saving about 70 million cubic metres in 2026",
+   "text": "Kahramaa, Qatar's power and water utility, brought network water losses down from 28% in 2020 to under 11%, beating the national target of below 15%, its leak detection head told Qatar TV, The Peninsula reported on December 23. Smart meters, a Gulf standard for water saving devices in force from early 2026 and conservation rules together saved about 70 million cubic metres this year.",
+   "why": "Qatar produces 540 million gallons a day against demand of about 380 million, and storage reached 2.9 billion gallons after new reservoirs opened in 2026. The network passed about 11,000 km with 132 km added this year. A planned groundwater injection project would store water underground for emergencies.",
+   "sources": [
+    {
+     "name": "The Peninsula via MENAFN, Dec 23, 2026",
+     "url": "https://menafn.com/1112155423/Qatar-Cuts-Water-Losses-Below-11-Saves-70-Million-Cubic-Metres"
+    }
+   ]
+  }
+ ],
+ "spotlight": {
+  "company": {
+   "week_of": "Week of December 28",
+   "name": "Veolia",
+   "headline": "Veolia grew nine month revenue 2.6% to €33.3 billion while Water Technologies slipped 2.5%",
+   "figs": [
+    {
+     "v": "€33.31B",
+     "l": "Nine month revenue, +2.6%"
+    },
+    {
+     "v": "€5.40B",
+     "l": "Nine month EBITDA, +5.1%"
+    }
+   ],
+   "body": "Paris listed Veolia runs water, waste and energy services and sells treatment technology; it supplied 110 million people with drinking water and 97 million with sanitation in 2025. In the nine months to September 30, revenue rose 2.6% at constant scope and exchange rates to €33.31 billion, EBITDA rose 5.1% to €5.40 billion and the margin widened 50 basis points to 16.2%. Water Technologies revenue fell 2.5% to €3.40 billion but grew 2.6% excluding projects, and the group confirmed its 2026 guidance. It plans more than €2 billion of disposals, €570 million already signed at an average 10.4 times EBITDA. In the last week it signed Egypt desalination memorandums alongside Scatec on December 21 and a three year deal with Saudi Arabia's WSM on December 27.",
+   "sources": [
+    {
+     "name": "Veolia nine month key figures, Nov 5, 2026",
+     "url": "https://www.veolia.com/en/our-media/press-releases/nine-months-2026-key-figures.md"
+    },
+    {
+     "name": "Ahram Online, Dec 21, 2026",
+     "url": "https://english.ahram.org.eg/NewsContentP/1/586433/Egypt/Egypt-signs-deals-worth--bln-for-renewablepowered-.aspx"
+    },
+    {
+     "name": "Utilities Middle East, Dec 27, 2026",
+     "url": "https://www.utilities-me.com/news/veolia-wsm-saudi-water-agreement"
+    }
+   ]
+  },
+  "leader": {
+   "week_of": "Week of December 21",
+   "name": "Christopher Franklin",
+   "role": "Chairman and chief executive, Essential Utilities",
+   "figs": [
+    {
+     "v": "0.305",
+     "l": "American Water shares per Essential share in the merger"
+    },
+    {
+     "v": "5 of 10",
+     "l": "State commission approvals in hand"
+    }
+   ],
+   "body": "Franklin has been chief executive of Essential Utilities since July 2015 and chairman since December 2017, after about 30 years at the company in public affairs, customer service and operations and a term as president and chief operating officer. He holds a bachelor's degree from West Chester University and an MBA from Villanova, sits on the board of CenterPoint Energy and is a past chairman of the National Association of Water Companies. His task now is closing the all stock merger with American Water announced October 27, 2025. Essential holders receive 0.305 American Water shares each and would own about 31% of a company with more than 4.7 million water and wastewater connections and more than 740,000 gas connections. Kentucky, Ohio, Virginia, Illinois and, on December 17, New Jersey have approved; settlements await approval in Pennsylvania, North Carolina and Texas, and California and Indiana are pending. The target is the end of the first quarter of 2027. At closing Franklin becomes executive vice chair of the combined board and sponsor of the integration.",
+   "sources": [
+    {
+     "name": "Essential Utilities, Christopher H. Franklin biography",
+     "url": "https://aquaamerica.gcs-web.com/node/6981"
+    },
+    {
+     "name": "American Water and Essential merger release, Oct 27, 2025",
+     "url": "https://newsroom.amwater.com/2025-10-27-American-Water-and-Essential-Utilities-to-Merge-as-a-Leading-Regulated-U-S-Water-and-Wastewater-Utility?asPDF=1"
+    },
+    {
+     "name": "ROI-NJ, Dec 22, 2026",
+     "url": "https://www.roi-nj.com/2026/12/22/industry/energy-utilities/proposed-merger-of-american-water-and-essential-utilities-gets-ok-from-new-jersey-board-of-public-utilities/"
+    },
+    {
+     "name": "Smart Water Magazine, Oct 29, 2026",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/american-water-holds-q1-2027-target-for-essential-merger-after-state-settlements"
+    }
+   ]
+  },
+  "supplier": {
+   "week_of": "Week of December 21",
+   "name": "Aquafortus Technologies",
+   "kicker": "Non-thermal desalination for hypersaline brine",
+   "headline": "Aquafortus wants to turn the Permian's saltiest water into a product, starting with 500 barrel a day units",
+   "figs": [
+    {
+     "v": "$17M",
+     "l": "Series B on Dec 9; up to $25M at final close"
+    },
+    {
+     "v": "20,000",
+     "l": "Barrels a day, first full facility, planned 2027"
+    }
+   ],
+   "body": [
+    "Aquafortus Technologies, which announced its funding from Houston, sells ABX, a non-thermal process that recovers fresh water from hypersaline industrial wastewater and oil and gas produced water. It runs at ambient temperature with proprietary solvents the company describes as non-toxic and non-flammable, and it concentrates the leftover brine, which may allow recovery of lithium, iodine and other minerals. The chief executive is Hoshang Subawalla.",
+    "On December 9 it raised a $17 million Series B co-led by Icehouse Ventures and DCVC, with HAL Labs and K1W1, and expects a final close in January 2027 that could take the round to $25 million. The money pays for 500 barrel a day mobile units at Permian customer sites, a first 20,000 barrel a day facility for an unnamed global energy supermajor planned for 2027, and larger engineering, field and commercial teams. It also targets mining, power and cooling tower blowdown.",
+    "The company says ABX uses far less energy than thermal evaporation but has not published energy figures, recovery rates or pilot results. Aquafortus told The Texas Tribune it is in talks with several data center developers. It was named to the 2026 Global Cleantech 100."
+   ],
+   "why": "Hypersaline brine is where reverse osmosis stops and evaporators get expensive. If the first Permian units publish energy and recovery data, buyers can compare them with the $2 to $3 a barrel the Tribune cites for treatment today.",
+   "sources": [
+    {
+     "name": "Aquafortus release, Dec 9, 2026",
+     "url": "https://www.prnewswire.com/news-releases/aquafortus-raises-17-million-series-b-to-turn-the-hardest-industrial-brines-into-new-water-starting-in-the-permian-302961432.html"
+    },
+    {
+     "name": "The Texas Tribune, Dec 22, 2026",
+     "url": "https://texastribune.org/2026/12/22/texas-water-data-centers-permian-basin-waste-water"
+    }
+   ]
+  },
+  "innovation": {
+   "week_of": "Week of December 21",
+   "name": "University of Arizona",
+   "headline": "Arizona leads a $5.1 million NSF consortium to recover water and minerals for mines, fabs and data centers",
+   "figs": [
+    {
+     "v": "$5.1M",
+     "l": "NSF funding for the first year"
+    },
+    {
+     "v": "30+",
+     "l": "Members from industry, utilities and universities"
+    }
+   ],
+   "body": "The University of Arizona leads ARROWS, short for Autonomous Resource Recovery Systems for Water Resilience and Critical Mineral Security in the Colorado River Basin, with $5.1 million from the National Science Foundation for one year. Principal investigator Andrea Achilli and co principal investigator Kerri Hickenbottom, both in chemical and environmental engineering, aim to combine advanced treatment, resource recovery and autonomous operation into one set of technologies that produces high quality water and extracts critical minerals with low energy use. The target users are mining, semiconductor and data center operators in the Southwest. Members include Google, Bechtel, Intel, EPRI, Resolution Copper, Florence Copper and Nevada Lithium; utilities such as Salt River Project, Phoenix Water Services and Tucson Water; and suppliers including Hydranautics, ZwitterCo and In-Situ. The award was one of six southwestern projects sharing $31 million from NSF. The first year goes to workshops that set industry priorities; no pilot plant or performance data has been published yet.",
+   "sources": [
+    {
+     "name": "Arizona Technology Council, Dec 16, 2026",
+     "url": "https://www.aztechcouncil.org/u-of-a-led-consortium-to-develop-sustainable-water-tech-for-industrial-success-in-the-southwest/"
+    },
+    {
+     "name": "ByteWire News, Dec 22, 2026",
+     "url": "https://bytewire.news/university-arizona-researcher-leads-5-federal-consortium-water-treatment/"
+    }
+   ]
+  },
+  "investor": {
+   "week_of": "Week of December 21",
+   "name": "Norfund",
+   "headline": "Norway's development investor joins a $100 million plus equity platform for India's municipal water plants",
+   "figs": [
+    {
+     "v": "NOK 45.5B",
+     "l": "Portfolio at the start of 2026"
+    },
+    {
+     "v": "800 MLD",
+     "l": "Capacity target of the India water platform"
+    }
+   ],
+   "body": "Norfund is Norway's state owned investor in developing countries, with a portfolio of NOK 45.5 billion at the start of 2026, about 70% of it in Africa, 15% in Latin America, 10% in Asia and 5% in Ukraine. It invests under three mandates: development, a Climate Investment Fund and a Ukraine fund. On December 9, at the UN Water Conference in Abu Dhabi, it joined WaterEquity, the IFC and Indian treatment company VA Tech WABAG in launching a platform that will put more than $100 million of equity into municipal water public private partnerships in India. The platform targets up to 800 million liters a day of capacity over five years and expects to enable projects worth more than $700 million, with WABAG as builder and operator. Individual commitments were not disclosed.",
+   "sources": [
+    {
+     "name": "Norfund, Jan 26, 2026",
+     "url": "https://www.norfund.no/norfund-against-the-tide-with-record-investments-in-2025/"
+    },
+    {
+     "name": "WaterEquity, WABAG, IFC and Norfund release, Dec 9, 2026",
+     "url": "https://www.newswire.com/newsroom/en/banking-and-financial-services/waterequity-wabag-ifc-and-norfund-formally-launch-a-100m-water-platform-to-1551110"
+    }
+   ]
+  }
+ },
+ "capital": {
+  "intro": "Watermark closed its $224 million Nexus purchase and may absorb Nevada's failing small systems, and Jordan's $6.66 billion Red Sea water line, 75% owned by firm in focus Meridiam, faces IMF projections of a widening sector deficit. Veolia signed a three year operating deal with Saudi WSM.",
+  "intro_source": {
+   "name": "The Nevada Independent, Dec 28, 2026",
+   "url": "https://thenevadaindependent.com/article/small-water-systems-are-the-norm-in-nevada-a-new-sale-could-shift-who-owns-them"
+  },
+  "deals": [
+   {
+    "date": "Dec 27, 2026",
+    "deal": "Three year memorandum to run and maintain groundwater and dam water treatment plants, including emergency portable supply",
+    "who": "Veolia; Water Solutions Company (WSM), Saudi Arabia",
+    "value": "Not disclosed",
+    "source": {
+     "name": "Utilities Middle East",
+     "url": "https://www.utilities-me.com/news/veolia-wsm-saudi-water-agreement"
+    }
+   },
+   {
+    "date": "Dec 24, 2026",
+    "deal": "Casablanca listing of Watec, desalination and water treatment builder; first day close up 10.2% after orders of 44.8 times the offer",
+    "who": "Watec; AM Invest Morocco and founder selling part",
+    "value": "782.7M dirhams (about $76M); 288.7M new money",
+    "source": {
+     "name": "TelQuel",
+     "url": "https://telquel.ma/instant-t/2026/12/24/bourse-watec-gagne-plus-de-10-pour-son-premier-jour-de-cotation_2024618"
+    }
+   },
+   {
+    "date": "Dec 24, 2026",
+    "deal": "Five year contract to operate and maintain Dammam's water and wastewater networks (awarded, not yet signed)",
+    "who": "Alkhorayef Water and Power Technologies; National Water Company",
+    "value": "SAR 300M (about $80M)",
+    "source": {
+     "name": "Argaam",
+     "url": "https://www.argaam.com/en/article/articledetail/id/1963530"
+    }
+   },
+   {
+    "date": "Dec 23, 2026",
+    "deal": "Seven loan packages sent to parliament: EIB, AFD and IsDB top ups to finish Greater Tunis, north to Sahel and dam projects, plus a new AfDB loan for the Greater Tunis network",
+    "who": "Tunisia and SONEDE; EIB, AFD, AfDB, IsDB",
+    "value": "€213.5M",
+    "source": {
+     "name": "Nessma",
+     "url": "https://www.nessma.tv/en/tunisia/actu/water-project-financing-eur-2135-million-mobilized/612508"
+    }
+   },
+   {
+    "date": "Dec 22, 2026",
+    "deal": "Sale of 90% of AySA, the Buenos Aires water and sewer utility, under a 30 year concession with a mandatory 2027 to 2031 works plan of 2.89 trillion pesos",
+    "who": "Rowing, Arcos (Grupo Equipav), PHX Aqua, Transclor; Argentina's government",
+    "value": "$340.2M for 90%; plan over $2B",
+    "source": {
+     "name": "BNamericas",
+     "url": "https://www.bnamericas.com/en/news/argentinas-aysa-water-utility-enters-private-hands-with-us2bn-plan"
+    }
+   },
+   {
+    "date": "Dec 22, 2026",
+    "deal": "Condensate polishing units for seven upcoming power projects at six locations, over 30 to 32 months",
+    "who": "Ion Exchange (India); Adani Power",
+    "value": "₹199.2 crore",
+    "source": {
+     "name": "Business News Today",
+     "url": "https://business-news-today.com/ion-exchanges-rs-199cr-adani-power-order-tests-recovery-after-an-rs-83cr-quarterly-loss"
+    }
+   },
+   {
+    "date": "Dec 21, 2026",
+    "deal": "Reprogramming of Corps water project funds to the Everglades Agricultural Area Reservoir, cutting flood and river work in Colorado, California, New Mexico and New Jersey",
+    "who": "US Army Corps of Engineers",
+    "value": "$762M",
+    "source": {
+     "name": "Politico via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-diverting-dollars-everglades-florida-012400699.html"
+    }
+   },
+   {
+    "date": "Dec 21, 2026",
+    "deal": "Loan toward a €332 million 2027 to 2031 program for water and sewer networks, meters and digital monitoring in Thessaloniki and Chalkidiki",
+    "who": "European Investment Bank; EYATH",
+    "value": "€150M",
+    "source": {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/the-european-investment-bank-lends-e150-million-to-modernise-thessalonikis-water-and-wastewater-networks"
+    }
+   }
+  ],
+  "firm": {
+   "name": "Meridiam",
+   "type": "Long term infrastructure investor and asset manager",
+   "base": "Paris, with 10 offices including Amman and Washington",
+   "headline": "Meridiam co-owns Suez and leads the equity behind Jordan's $6 billion Red Sea water carrier",
+   "figs": [
+    {
+     "v": "c. €24B",
+     "l": "Assets under management, Dec 2025"
+    },
+    {
+     "v": "46M",
+     "l": "People served with drinking water"
+    }
+   ],
+   "body": "Meridiam manages about €24 billion, has invested about €100 billion since it began and counts more than 130 projects in 58 countries, from 10 offices including Paris, Amman and Washington. Its largest water move came on January 31, 2022, when it closed the purchase of the new Suez from Veolia with GIP, each holding 40%, and Caisse des Dépôts and CNP Assurances holding 20%; the business had nearly €7 billion of revenue and about 35,000 staff. Meridiam now leads the owners of the National Carrier Project Company with Suez International and Jordan's Social Security Investment Fund. On November 26 the company secured more than $6 billion of financing, including a $375 million IFC loan and $295 million from the Green Climate Fund, to desalinate Red Sea water at Aqaba and pump about 300 million cubic meters a year up a 438 km pipeline to Amman under a 30 year concession.",
+   "sources": [
+    {
+     "name": "Meridiam, Meridiam in numbers",
+     "url": "https://www.meridiam.com/our-impact/meridiam-in-numbers/?lang=ar"
+    },
+    {
+     "name": "Veolia, Feb 1, 2022",
+     "url": "https://www.veolia.com/fr/nos-medias/newsroom/communiques-presse/veolia-annonce-finalisation-cession-du-nouveau-suez-au.md"
+    },
+    {
+     "name": "IFC, Nov 26, 2026",
+     "url": "https://www.ifc.org/en/pressroom/2026/global-financing-coalition-finances-a-water-project-worth-over-6-billion-to-transf"
+    },
+    {
+     "name": "MEED, Nov 11, 2025",
+     "url": "https://www.meed.com/jordans-6bn-water-project-nears-financial-close"
+    }
+   ]
+  }
+ },
+ "watchlist": [
+  {
+   "ticker": "XYL",
+   "name": "Xylem",
+   "seg": "Pumps, treatment, metering",
+   "note": "Signs MoU with Abu Dhabi's energy regulator, Dec 21"
+  },
+  {
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "seg": "Treatment chemistry",
+   "note": "High-Tech water for fabs and data centers"
+  },
+  {
+   "ticker": "VIE (Paris)",
+   "name": "Veolia",
+   "seg": "Utilities and water technology",
+   "note": "Three year Saudi WSM operating deal, Dec 27"
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto",
+   "seg": "Water quality and testing",
+   "note": "Dividend up 15% to $0.15 a quarter"
+  },
+  {
+   "ticker": "AWK",
+   "name": "American Water Works",
+   "seg": "Regulated utility",
+   "note": "Cal Am +$24M, Kentucky +$8.1M rate orders"
+  },
+  {
+   "ticker": "WTRG",
+   "name": "Essential Utilities",
+   "seg": "Regulated utility",
+   "note": "Merger: PA, NC, TX, CA and IN still pending"
+  },
+  {
+   "ticker": "HTO",
+   "name": "H2O America",
+   "seg": "Regulated utility",
+   "note": "Texas expansion through Quadvest"
+  },
+  {
+   "ticker": "CWT",
+   "name": "Watermark Utilities",
+   "seg": "Regulated utility",
+   "note": "Nevada unit becomes Nevada Water Service in Jan"
+  },
+  {
+   "ticker": "PNR",
+   "name": "Pentair",
+   "seg": "Residential and commercial",
+   "note": "Pool and water treatment"
+  },
+  {
+   "ticker": "WTS",
+   "name": "Watts Water",
+   "seg": "Building water systems",
+   "note": "Flow control inside buildings"
+  },
+  {
+   "ticker": "BMI",
+   "name": "Badger Meter",
+   "seg": "Smart metering",
+   "note": "Utility metering and software"
+  },
+  {
+   "ticker": "MWA",
+   "name": "Mueller Water Products",
+   "seg": "Valves, hydrants, pipe",
+   "note": "Aging network replacement"
+  },
+  {
+   "ticker": "ERII",
+   "name": "Energy Recovery",
+   "seg": "Desalination energy recovery",
+   "note": "Saudi plant due 2027; backlog over $60M"
+  },
+  {
+   "ticker": "6370 (Tokyo)",
+   "name": "Kurita Water",
+   "seg": "Chemistry and services",
+   "note": "H1 orders up 82%; US chip project losses"
+  },
+  {
+   "ticker": "PHO, CGW, FIW",
+   "name": "Water ETFs",
+   "seg": "Funds",
+   "note": "PHO up 4.8% in November as the S&P 500 fell 3%"
+  }
+ ],
+ "atlas": {
+  "stress": {
+   "title": "A quarter of humanity lives in extremely water stressed countries",
+   "intro": "Twenty five countries, home to one quarter of the world's population, use more than 80% of their renewable water supply every year. Even a short drought puts them at risk of running out.",
+   "regions": [
+    {
+     "name": "Middle East and North Africa",
+     "pct": 83,
+     "note": "Rises to 100% by 2050"
+    },
+    {
+     "name": "South Asia",
+     "pct": 74,
+     "note": "India carries most of the exposure"
+    }
+   ],
+   "regions_label": "Share of population exposed to extremely high water stress",
+   "facts": [
+    {
+     "v": "4 billion",
+     "l": "People facing high water stress at least one month a year"
+    },
+    {
+     "v": "$70T",
+     "l": "GDP exposed to high water stress by 2050, 31% of the world total"
+    },
+    {
+     "v": "60%",
+     "l": "Irrigated agriculture facing extremely high water stress"
+    }
+   ],
+   "hotspots": "Most stressed: Bahrain, Cyprus, Kuwait, Lebanon, Oman and Qatar. India, Mexico, Egypt and Turkey hold over half of the GDP exposed by 2050.",
+   "sources": [
+    {
+     "name": "WRI Aqueduct",
+     "url": "https://www.wri.org/insights/highest-water-stressed-countries"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/world-resources-institute-wri/25-countries-housing-one-quarter-population-face-extremely-high"
+    }
+   ]
+  },
+  "demand": {
+   "title": "Demand keeps climbing as the world adds two billion people",
+   "intro": "Global water demand has more than doubled since 1960 and has grown by just under 1% a year since the 1980s. The UN expects the population to rise from 8.2 billion in 2024 to a peak of about 10.3 billion in the mid 2080s.",
+   "pop": [
+    {
+     "y": "2024",
+     "v": 8.2
+    },
+    {
+     "y": "Mid 2080s peak",
+     "v": 10.3
+    },
+    {
+     "y": "2100",
+     "v": 10.2
+    }
+   ],
+   "facts": [
+    {
+     "v": "+20 to 25%",
+     "l": "Global water demand growth by 2050"
+    },
+    {
+     "v": "+163%",
+     "l": "Sub-Saharan Africa demand growth by 2050"
+    },
+    {
+     "v": "40%",
+     "l": "Shortfall of freshwater supply against demand by 2030 under current trends"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UN World Population Prospects 2024",
+     "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "World Economic Forum",
+     "url": "https://www.weforum.org/stories/2023/08/countries-extremely-high-water-stress/"
+    },
+    {
+     "name": "UN concept paper citing UN WWDR 2024",
+     "url": "https://sdgs.un.org/sites/default/files/2026-09/26-01371%20ATT%20Concept%20Paper%20UNWC_IDB.pdf"
+    },
+    {
+     "name": "Global Commission on the Economics of Water via WEF",
+     "url": "https://www.weforum.org/stories/2023/03/global-freshwater-demand-will-exceed-supply-40-by-2030-experts-warn/"
+    }
+   ]
+  },
+  "infra": {
+   "title": "The pipes are the biggest bill",
+   "items": [
+    {
+     "v": "$625B",
+     "l": "US drinking water needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's 7th DWINSA",
+      "url": "https://www.pew.org/en/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "$630.1B",
+     "l": "US wastewater and stormwater needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's Clean Watersheds Needs Survey",
+      "url": "https://www.pew.org/pl/research-and-analysis/articles/2024/09/05/water-system-upgrades-could-require-more-than-$1-trillion-over-next-20-years"
+     }
+    },
+    {
+     "v": "9.2M",
+     "l": "Lead service lines still in US systems",
+     "s": {
+      "name": "Pew",
+      "url": "https://www.pew.org/ru/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "324B m³",
+     "l": "Freshwater the world loses every year, enough for 280 million people",
+     "s": {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/11/04/world-annual-fresh-water-losses-could-supply-280-million-people"
+     }
+    }
+   ],
+   "note": "Distribution and transmission pipe is the largest single piece of the US drinking water need."
+  },
+  "sectors": [
+   {
+    "name": "Data centers",
+    "fig": "Up to 12%",
+    "l": "Share of US electricity data centers could use by 2028",
+    "line": "Direct cooling water was about 17 billion gallons in 2023; the water behind their power is about 12 times larger.",
+    "s": {
+     "name": "Lawrence Berkeley National Laboratory via Latitude Media",
+     "url": "https://www.latitudemedia.com/news/data-centers-hidden-water-footprint-is-linked-to-the-grid/"
+    }
+   },
+   {
+    "name": "Semiconductors",
+    "fig": "+63%",
+    "l": "Ecolab High-Tech organic growth, Q3",
+    "line": "Ultrapure water and water circularity are now strategic inputs for every new fab.",
+    "s": {
+     "name": "Quartr",
+     "url": "https://quartr.com/events/ecolab-ecl-q3-2026_3eHQ1294"
+    }
+   },
+   {
+    "name": "PFAS destruction",
+    "fig": "$2.65B",
+    "l": "Projected PFAS treatment market by 2030",
+    "line": "The market moves from capturing PFAS to destroying them, led by UV, plasma and supercritical oxidation.",
+    "s": {
+     "name": "Cleantech Group",
+     "url": "https://cleantech.com/release/pfas-destruction-technologies-see-surge-in-innovation-and-investment/"
+    }
+   },
+   {
+    "name": "Desalination and reuse",
+    "fig": "+40%",
+    "l": "Growth in global desalination capacity, 2020 to 2025",
+    "line": "Seawater and reuse now supply cities from the Gulf to Baja California.",
+    "s": {
+     "name": "Aquatech, citing IDRA",
+     "url": "https://www.aquatechtrade.com/news/desalination/energy-efficient-desalination-continues-to-drive-water-security-strategies"
+    }
+   }
+  ],
+  "security": [
+   {
+    "headline": "The UN says the world has entered water bankruptcy",
+    "text": "A UN University report in January argued that groundwater depletion, overallocation and pollution have pushed many basins past the point of recovery, and that \"crisis\" no longer describes it.",
+    "s": {
+     "name": "UN University",
+     "url": "https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy"
+    }
+   },
+   {
+    "headline": "The US and Mexico set Colorado River rules for 2027 and 2028",
+    "text": "The two countries signed a formal agreement in September on new operating guidelines for the river that supplies seven US states and northern Mexico.",
+    "s": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/hub/bucket/HomeLatestHeadlines?page=10"
+    }
+   },
+   {
+    "headline": "The Gulf runs on desalination",
+    "text": "The Middle East and North Africa host over 40% of global desalination capacity, and the Gulf Cooperation Council countries alone hold 33%.",
+    "s": {
+     "name": "IEA",
+     "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination"
+    }
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 8 to 11",
+   "year": "2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Houston Marriott Sugar Land, Texas",
+   "url": "https://producedwatersociety.com/annual-events/",
+   "pws": true,
+   "start": "2027-02-08"
+  },
+  {
+   "when": "Mar 9 to 12",
+   "year": "2027",
+   "name": "Aquatech Amsterdam",
+   "where": "RAI Amsterdam, Netherlands",
+   "url": "https://www.aquatechtrade.com/amsterdam"
+  },
+  {
+   "when": "March",
+   "year": "2027",
+   "name": "11th World Water Forum",
+   "where": "Riyadh, Saudi Arabia",
+   "url": "https://worldwaterforum.org/about/"
+  },
+  {
+   "when": "Mar 22",
+   "year": "2027",
+   "name": "World Water Day",
+   "where": "Worldwide",
+   "url": "https://www.unwater.org/"
+  },
+  {
+   "when": "Apr 6 to 8",
+   "year": "2027",
+   "name": "IWA Global Utilities Summit",
+   "where": "Hong Kong",
+   "url": "https://www.iwa-network.org/events/iwa-global-utilities-summit"
+  },
+  {
+   "when": "Apr 11 to 15",
+   "year": "2027",
+   "name": "Produced Water Society, Middle East Edition",
+   "where": "Ad'darah, Dammam, Saudi Arabia",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Apr 19 to 21",
+   "year": "2027",
+   "name": "Produced Water Society 4th Annual African Conference",
+   "where": "Eko Hotel, Lagos, Nigeria",
+   "url": "https://producedwatersociety.com/4th-annual-african-conference/",
+   "pws": true
+  },
+  {
+   "when": "May 24 to 26",
+   "year": "2027",
+   "name": "Global Water Summit",
+   "where": "Prague Hilton Atrium, Czech Republic",
+   "url": "https://www.watermeetsmoney.com/venue"
+  },
+  {
+   "when": "Jun 1 to 2",
+   "year": "2027",
+   "name": "Produced Water Society, UK Edition",
+   "where": "Ardoe House Hotel and Spa, Aberdeen, Scotland",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Jun 13 to 16",
+   "year": "2027",
+   "name": "AWWA ACE27",
+   "where": "San Diego Convention Center, California",
+   "url": "https://ace.awwa.org/"
+  },
+  {
+   "when": "Aug 3 to 5",
+   "year": "2027",
+   "name": "Produced Water Society, Permian Basin",
+   "where": "Bush Convention Center, Midland, Texas",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late August",
+   "year": "2027",
+   "name": "World Water Week",
+   "where": "Stockholm; theme: water for human and planetary health",
+   "url": "https://siwi.org/news/world-water-week-2026-what-five-days-in-stockholm-told-us-about-the-future-of-water"
+  },
+  {
+   "when": "Sep 16 to 17",
+   "year": "2027",
+   "name": "Produced Water Society, Argentina Edition",
+   "where": "Neuquén and Buenos Aires, Argentina",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Sep 25 to 29",
+   "year": "2027",
+   "name": "WEFTEC, WEF centennial",
+   "where": "McCormick Place, Chicago",
+   "url": "https://www.weftec.org"
+  },
+  {
+   "when": "Oct 4 to 8",
+   "year": "2027",
+   "name": "IWRA XX World Water Congress",
+   "where": "Istanbul, Türkiye",
+   "url": "https://www.iwra.org/iwra-xx-world-water-congress-2027"
+  },
+  {
+   "when": "November",
+   "year": "2027",
+   "name": "Produced Water Society, Asia Edition",
+   "where": "Host country and venue to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late Nov or Dec",
+   "year": "2027",
+   "name": "Produced Water Society, UAE Edition",
+   "where": "City, venue and dates to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the wire",
+  "format": "number",
+  "headline": "Penang's RM24.6B bet to keep chip plants wet",
+  "stat": {
+   "value": "RM24.6B",
+   "label": "What Penang will pay Perak over 40 years for treated water to keep its chip plants supplied."
+  },
+  "points": [
+   "300 MLD minimum from 2032",
+   "Fixed RM210M a year, no indexing",
+   "Demand seen at 1,162 MLD by 2032"
+  ],
+  "watch": "Penang's 80 MLD stopgap plant, due June 2027.",
+  "caption": "Penang will pay RM24.6 billion over 40 years for Perak water to keep its chip plants supplied. State officials set out the terms to the New Straits Times on December 28.\n\nSupply starts in 2032 from a 500 million litre a day plant the Perak side builds and finances. Penang's own surface water is fully used by 2030, and chipmakers ask about water before they build.\n\n#Water #Semiconductors #Malaysia #WaterSecurity #Infrastructure"
+ },
+ "social_slots": {
+  "afternoon": {
+   "kicker": "Afternoon: the capital",
+   "format": "question",
+   "headline": "Who pays to rescue small water systems?",
+   "question": {
+    "ask": "Who should pay when a utility takes over a failing small water system?",
+    "a": "All the utility's customers share it",
+    "b": "Only that system's customers pay",
+    "fact": "Nevada lets Watermark seek those costs in a future rate case."
+   },
+   "points": [
+    "$224M Nexus deal closed Dec 1",
+    "63% of Nevada systems serve under 500",
+    "Next rate case due by end 2027"
+   ],
+   "watch": "Great Basin's 2027 rate case.",
+   "caption": "Watermark Utilities closed a $224 million deal for Nexus's Nevada and Oregon water systems, and Nevada customers could help fund rescues of failing small systems. The Nevada Independent reported the settlement terms on December 28.\n\nAbout 63% of Nevada's water systems serve fewer than 500 people. General information, not investment advice.\n\nWho should pay when a utility takes over a failing small water system? A: all the utility's customers share it. B: only that system's customers pay. A or B?\n\n#Water #Utilities #Nevada #Infrastructure #Capital"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "versus",
+   "headline": "Jordan's water bill more than doubles by 2031",
+   "versus": {
+    "title": "Jordan water sector spending, JD million (IMF)",
+    "a": {
+     "label": "2029",
+     "value": "466",
+     "n": 466
+    },
+    "b": {
+     "label": "2031",
+     "value": "1,157",
+     "n": 1157
+    },
+    "note": "Spending before capital works. The $6.66 billion Aqaba-Amman desalination line starts pumping by end 2030."
+   },
+   "points": [
+    "$6.66B cost, financing closed Nov 26",
+    "300M m³ a year, 40% of demand",
+    "Sector deficit JD 210M by 2031"
+   ],
+   "watch": "Jordan's water finance roadmap under the IMF program.",
+   "caption": "Jordan's water sector spending is set to more than double, from JD 466 million in 2029 to JD 1,157 million in 2031, once Red Sea water reaches Amman. The IMF projections and the $6.66 billion financing were reported by Smart Water Magazine on December 28.\n\nMeridiam owns 75% of the project; Suez holds 10%. Lenders include the US DFC, EBRD and EIB.\n\nFull edition: watercapitalwire.com\n\n#Water #Desalination #Jordan #MiddleEast #Infrastructure"
+  }
+ },
+ "place": {
+  "week_of": "Week of December 28",
+  "name": "Kinderdijk",
+  "location": "Alblasserwaard polder, South Holland, Netherlands",
+  "art": "kinderdijk.svg",
+  "art_alt": "Illustration of the Kinderdijk windmills: rows of dark thatched and red brick drainage mills with white sails lining both banks of a straight blue canal that runs to a flat green horizon under a blue sky",
+  "headline": "Nineteen 18th century windmills that kept a Dutch polder dry",
+  "body": [
+   "The Mill Network at Kinderdijk-Elshout has 19 drainage mills: eight round brick mills built for the Nederwaard in 1738, ten thatched octagonal smock mills, most built for the Overwaard in 1740, and one hollow post mill. They lifted water from the low polders into two holding reservoirs, which date to 1365 and 1369, and sluices released it to the river Lek when the river was low.",
+   "As the land sank, steam pumping stations took over in the 19th century; the Wisboom station switched from steam to electricity in 1924 and reopened as a visitor centre in 2011. The mills left regular service in 1950 but all still work as backups, and they were restored from 2008 to 2011. UNESCO lists the site as World Heritage."
+  ],
+  "facts": [
+   {
+    "v": "19",
+    "l": "Drainage mills on the site"
+   },
+   {
+    "v": "1738",
+    "l": "Nederwaard brick mills built"
+   },
+   {
+    "v": "1365",
+    "l": "Oldest holding reservoir"
+   }
+  ],
+  "visit": "Open 10:30 a.m. to 4 p.m. until the end of December; closed January 4 to 21, then open Friday to Sunday only until March 7. Adults €21, children 4 to 12 €9. On Windmill Day, the first Saturday of each month, the mills turn from 1 p.m. to 5 p.m.",
+  "why": "Pump low land into a holding reservoir, release to the river when it is low: the sequence these mills ran by wind is what electric pumping stations do here today.",
+  "sources": [
+   {
+    "name": "UNESCO World Heritage Centre, Mill Network at Kinderdijk-Elshout",
+    "url": "https://whc.unesco.org/en/list/818/"
+   },
+   {
+    "name": "Kinderdijk, Opening hours",
+    "url": "https://kinderdijk.nl/en/opening-hours/"
+   },
+   {
+    "name": "Kinderdijk, Tickets",
+    "url": "https://kinderdijk.nl/en/ticket-information/"
+   },
+   {
+    "name": "Kinderdijk, Windmill Day",
+    "url": "https://kinderdijk.nl/en/agenda/windmill-day/"
+   }
+  ]
+ }
+}
