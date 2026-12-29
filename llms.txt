@@ -3,13 +3,11 @@
 > A free daily read on the business of water for managers, investors and operators: capital, companies, technology, infrastructure and water security, with every fact sourced and dated. Each edition has a lead story traced through the water cycle (source, treatment, use, reuse, discharge), briefs across the water economy, weekly spotlights on a company, a leader, a supplier, an innovation and an investor, a capital desk of deals and firms, a water atlas on stress, demand, infrastructure, emerging sectors and security, a watchlist of water equities, a project calculator and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Penang commits RM24.6 billion over 40 years to Perak water so its chip plants do not run dry](https://watercapitalwire.com/): Monday, December 28, 2026. Penang will pay RM24.6 billion over 40 years for Perak water to keep its chip plants supplied. State officials set out the terms to the New Straits Times on December 28.
-- [Capital: Watermark closes a $224 million Nexus deal and may take over Nevada's failing small water systems](https://watercapitalwire.com/news/2026-12-28/watermark-closes-a-224-million-nexus-deal-and-may-take-over-nevada-s.html)
-- [Desalination: Jordan's $6.66 billion Red Sea water line is financed; the IMF sees the sector's bills more than double](https://watercapitalwire.com/news/2026-12-28/jordan-s-6-66-billion-red-sea-water-line-is-financed-the-imf-sees-the.html)
-- [Utilities: Veolia signs a three year deal to help run state owned WSM's 400 plus wells and treatment plants](https://watercapitalwire.com/news/2026-12-28/veolia-signs-a-three-year-deal-to-help-run-state-owned-wsm-s-400-plus.html)
-- [Drought: San Antonio Pool pumpers must cut 35% as the Edwards Aquifer Authority plans $55 million of rights](https://watercapitalwire.com/news/2026-12-28/san-antonio-pool-pumpers-must-cut-35-percent-as-the-edwards-aquifer.html)
-- [Energy: Ion Exchange wins a ₹199.2 crore Adani Power order for condensate polishing at seven power projects](https://watercapitalwire.com/news/2026-12-28/ion-exchange-wins-a-199-2-crore-adani-power-order-for-condensate.html)
-- [Utilities: Qatar's Kahramaa cuts water losses below 11% from 28% in 2020, saving about 70 million cubic metres in 2026](https://watercapitalwire.com/news/2026-12-28/qatar-s-kahramaa-cuts-water-losses-below-11-percent-from-28-percent-in.html)
+- [Amazon pays an East Texas water district $2 million to keep releasing Lake O' the Pines water through 2035](https://watercapitalwire.com/): Tuesday, December 29, 2026. Amazon will pay an East Texas water district $2 million for scheduled lake releases of up to 5,000 acre-feet a year through 2035. KLTV reported the terms on December 28.
+- [Capital: A Pennsylvania senator plans a bill to put sales of town water systems to private utilities to a public vote](https://watercapitalwire.com/news/2026-12-29/a-pennsylvania-senator-plans-a-bill-to-put-sales-of-town-water-systems.html)
+- [Security: India's Home Minister brokers talks on splitting the Mahanadi between Odisha and Chhattisgarh before a January 13 deadline](https://watercapitalwire.com/news/2026-12-29/india-s-home-minister-brokers-talks-on-splitting-the-mahanadi-between.html)
+- [Drought: England heads into 2027 with reservoirs 13.2 points below normal and hosepipe bans at nine water companies](https://watercapitalwire.com/news/2026-12-29/england-heads-into-2027-with-reservoirs-13-2-points-below-normal-and.html)
+- [Utilities: Johannesburg ends free basic water under Level 2 restrictions as outages persist and AfriForum sues](https://watercapitalwire.com/news/2026-12-29/johannesburg-ends-free-basic-water-under-level-2-restrictions-as.html)
 
 ## About
 - [How we work](https://watercapitalwire.com/method.html)
@@ -18,6 +16,7 @@
 - [Sitemap](https://watercapitalwire.com/sitemap.xml)
 
 ## Recent editions
+- [Tuesday, December 29, 2026: Amazon pays an East Texas water district $2 million to keep releasing Lake O' the Pines water through 2035](https://watercapitalwire.com/archive/2026-12-29.html)
 - [Monday, December 28, 2026: Penang commits RM24.6 billion over 40 years to Perak water so its chip plants do not run dry](https://watercapitalwire.com/archive/2026-12-28.html)
 - [Sunday, December 27, 2026: Chile keeps Anglo American's Los Bronces copper mine shut with no end date after spills into the Mapocho](https://watercapitalwire.com/archive/2026-12-27.html)
 - [Saturday, December 26, 2026: Memphis restarts a plant to recycle up to 10 million gallons a day of wastewater for the Colossus data center](https://watercapitalwire.com/archive/2026-12-26.html)
@@ -47,4 +46,3 @@
 - [December 2, 2026: Congress sends a Clean Water Act permitting rewrite to the president after a 249 to 176 House vote](https://watercapitalwire.com/archive/2026-12-02.html)
 - [December 1, 2026: House takes up a permitting bill that would rewrite Clean Water Act reviews for pipelines and discharges](https://watercapitalwire.com/archive/2026-12-01.html)
 - [November 30, 2026: Thames Water creditors vote December 17 on a debt delay the company says stands between it and administration](https://watercapitalwire.com/archive/2026-11-30.html)
-- [November 29, 2026: Folsom Dam's flood upgrade near Sacramento could stop in January without new federal money](https://watercapitalwire.com/archive/2026-11-29.html)

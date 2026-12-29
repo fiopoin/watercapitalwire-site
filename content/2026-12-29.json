@@ -1,0 +1,1069 @@
+{
+  "date": "2026-12-29",
+  "date_long": "Tuesday, December 29, 2026",
+  "edition": 40,
+  "lead": {
+    "kicker": "Data centers and water",
+    "stages": [
+      "source",
+      "use",
+      "discharge"
+    ],
+    "headline": "Amazon pays an East Texas water district $2 million to keep releasing Lake O' the Pines water through 2035",
+    "dek": "The Northeast Texas Municipal Water District will make scheduled releases of up to 5,000 acre-feet a year from the lake in return for a $2 million grant from Amazon Data Services. The district says it is not a water sale. Neither side has said where the data center is or where the water goes after use.",
+    "body": [
+      "Amazon Data Services will give the Northeast Texas Municipal Water District a $2 million grant under what the board agenda called a philanthropic agreement, and the district will make scheduled operational releases of up to 5,000 acre-feet a year from its conservation storage in Lake O' the Pines through December 31, 2035, the Tyler Morning Telegraph reported on December 22. KLTV reported the agreement on December 28. Of the grant, $1.1 million is due at signing and the rest comes in yearly payments through 2035.",
+      "General manager Osiris Brantley told KLTV the deal is a grant, not a water sale. He said the district has already released 45,000 acre-feet in a drought year and has not been paid for any of it. Because current releases already run above the new schedule, no extra water has to leave the lake now, and drought restrictions stay in place. About $1 million goes to water projects in the service areas of the district's seven member cities, roughly $142,000 each, with meter replacement given as an example.",
+      "What is missing matters as much as what is known. Neither report names the Amazon data center's location, and the district said it could not yet answer a resident who asked where the water goes after Amazon uses it. Amazon did not respond to KLTV. The Tyler paper put the scale in context: 5,000 acre-feet released evenly is about 6.9 cubic feet per second, against roughly 20 the lake has released this year, and it equals what Longview used in the 2011 drought of record."
+    ],
+    "pipe": {
+      "source": "Conservation storage in Lake O' the Pines, managed by the district for seven member cities.",
+      "treat": "Not disclosed; the agreement covers releases, not treatment.",
+      "use": "An Amazon Data Services operation whose location neither report names.",
+      "reuse": "Not disclosed. Amazon reports reclaimed water at 26 data centers elsewhere.",
+      "discharge": "Unanswered: the district could not yet say where the water goes after use."
+    },
+    "use": [
+      {
+        "who": "Data center developers",
+        "text": "A template: a fixed grant to the water owner for scheduled releases, framed as philanthropy rather than a priced water contract."
+      },
+      {
+        "who": "Water district boards",
+        "text": "Grants can fund meters and pipes, but residents will ask where the water goes. Settle disclosure terms before the public meeting."
+      },
+      {
+        "who": "Cities in the district",
+        "text": "About $142,000 each for local water projects, paid over time; drought restrictions still apply."
+      },
+      {
+        "who": "Investors",
+        "text": "Hyperscalers are buying water security with small, long dated deals. Watch disclosure on location, volumes and return flows."
+      }
+    ],
+    "sources": [
+      {
+        "name": "KLTV, Dec 28, 2026",
+        "url": "https://www.kltv.com/2026/12/29/amazon-data-services-agreement-calls-lake-o-pines-water-releases-through-2035/"
+      },
+      {
+        "name": "Tyler Morning Telegraph, Dec 22, 2026",
+        "url": "https://tylerpaper.com/2026/12/22/northeast-texas-water-district-to-consider-2m-amazon-grant-release-of-water/"
+      },
+      {
+        "name": "KTRE, Dec 28, 2026",
+        "url": "https://www.ktre.com/2026/12/29/amazon-data-services-agreement-calls-lake-o-pines-water-releases-through-2035/"
+      }
+    ],
+    "deep": {
+      "sections": [
+        {
+          "title": "How we got here",
+          "paras": [
+            "The proposal reached the district's board agenda in the week before Christmas, when the Tyler Morning Telegraph reported on December 22 that Amazon Data Services would fund a $2 million grant in exchange for scheduled releases from Lake O' the Pines. The paper noted that a scheduled operational release is not the same thing as a purchase of water, and that it was unclear whether the water would supply a data center or offset one elsewhere. By December 28, KLTV reported the agreement in place, with general manager Osiris Brantley stressing that 2026 had been a drought year in which the district released 45,000 acre-feet without being paid."
+          ]
+        },
+        {
+          "title": "The numbers in context",
+          "paras": [
+            "The cap of 5,000 acre-feet a year is a modest flow. Released evenly it is about 6.9 cubic feet per second, while the lake has released roughly 20 cubic feet per second this year, the Tyler paper calculated. Longview holds a contract for 20,000 acre-feet a year but uses about 4,000, and used 5,000 in the 2011 drought of record. Statewide, the picture is still blurry: only 30% of data centers answered the Texas Water Development Board's survey, and the 97 that did reported about 1.43 billion gallons a year, the Texas Tribune reported on December 17. Water experts cited by the Tribune say data centers' share of Texas water demand could rise from 1% in 2025 to as much as 9% by 2040.",
+            "Amazon says its data centers were 75% of the way to its goal of returning more water than they use by 2030 as of 2025, up from 53% in 2024, and that it withdrew 0.12 liters of water per kilowatt hour of IT load in 2025. WaterWorld reported in July that AWS uses reclaimed municipal wastewater at 26 data centers."
+          ]
+        },
+        {
+          "title": "Who is exposed",
+          "paras": [
+            "The seven member cities, Avinger, Daingerfield, Hughes Springs, Jefferson, Lone Star, Ore City and Pittsburg, gain about $142,000 each for water projects, paid over time. Downstream users and the district's own customers carry the drought risk if releases and restrictions collide in a dry year. For Amazon, the open public question is the one a resident asked at the meeting: where the water goes after use. The district could not yet say."
+          ]
+        },
+        {
+          "title": "What comes next",
+          "paras": [
+            "The district receives $1.1 million at signing and the rest in annual payments through 2035, with releases scheduled through December 31, 2035. The open questions are the location of the Amazon operation, whether the released water is withdrawn downstream, and what Amazon discloses as it counts projects toward its 2030 water goal."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Texas Tribune, Dec 17, 2026",
+          "url": "https://www.texastribune.org/2026/12/17/texas-data-center-water-use-power-closed-loop-cooling-caldwell/"
+        },
+        {
+          "name": "Amazon, Water stewardship",
+          "url": "https://sustainability.aboutamazon.com/water"
+        },
+        {
+          "name": "WaterWorld, Jul 20, 2026",
+          "url": "https://www.waterworld.com/water-reuse/news/55392005/aws-adds-water-withdrawal-reporting-to-sustainability-dashboard-as-data-center-water-use-comes-under-scrutiny"
+        }
+      ]
+    }
+  },
+  "briefs": [
+    {
+      "id": "money",
+      "sector": "Capital",
+      "region": "Pennsylvania, US",
+      "headline": "A Pennsylvania senator plans a bill to put sales of town water systems to private utilities to a public vote",
+      "text": "State Sen. Judy Schwank of Berks County plans to file a bill requiring a binding ratepayer referendum before a municipally owned water or wastewater system can be sold to a private company, The Center Square reported on December 28. A similar bill died in committee last session. The target is Act 12 of 2016, which lets buyers set a fair market value for local systems; critics say customer bills often rose afterward. The National Association of Water Companies says private regulated systems are 10 to 100 times less likely than municipal ones to have a water quality violation.",
+      "why": "The Public Utility Commission has received about 27 fair market value applications since the law passed, a consumer advocates' explainer says. A vote requirement would slow that pipeline. Lawmakers return to Harrisburg on January 5, 2027.",
+      "sources": [
+        {
+          "name": "The Center Square via PoliticsPA, Dec 28, 2026",
+          "url": "https://politicspa.com/senator-aims-to-fight-soaring-water-bills-with-referendums-on-system-takeovers/155401/"
+        }
+      ],
+      "deep": {
+        "sections": [
+          {
+            "title": "How we got here",
+            "paras": [
+              "Act 12 of 2016 changed the Public Utility Code so that a regulated utility buying a municipal water or wastewater system can pay, and seek to recover in rates, a fair market value set by appraisers rather than the system's depreciated original cost. The aim was to get rundown systems into the hands of operators that could fix them. Repeal and reform have failed since: Sen. John Kane's repeal bill did not clear committee, and Rep. Danilo Burgos's HB 1964, a one year moratorium on takeovers, cleared one House committee and died in another, The Center Square reported."
+            ]
+          },
+          {
+            "title": "The numbers in context",
+            "paras": [
+              "The Commission has received about 27 applications under the fair market value section since enactment, according to an explainer published by the National Association of State Utility Consumer Advocates. Its worked example shows why ratepayers notice: a system with a $10 million depreciated original cost and a $16 million appraised value can enter rate base at a market value ratio of 1.5 to 1.6. The explainer cites a reasonableness review ratio of 1.59 for the year ended December 31, 2025."
+            ]
+          },
+          {
+            "title": "Who is exposed",
+            "paras": [
+              "The buyers are regulated water utilities that grow by acquisition in the state, led by Pennsylvania American Water and Aqua. Their parents, American Water and Essential Utilities, are merging; New Jersey approved the deal on December 16, and a Pennsylvania settlement still needs the Commission's sign off before the planned close by the end of the first quarter of 2027, the companies said. Smaller deals keep coming: Pennsylvania American Water took over Rock Spring Water Company's 480 connections in Centre County on December 1 under a Commission directed eminent domain. Municipal sellers that count on sale proceeds would face a vote first."
+            ]
+          },
+          {
+            "title": "What comes next",
+            "paras": [
+              "Both chambers return on January 5, 2027. Schwank says she is hopeful because control of the legislature has changed, and Kane is pushing a Water Ratepayer Bill of Rights. Watch whether a referendum bill reaches a floor vote and how the Commission rules on the merger settlement."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "NASUCA, Pennsylvania Section 1329 explainer, 2026",
+            "url": "https://www.nasuca.org/wp-content/uploads/2026/03/PA-Section_1329_Explainer.pdf"
+          },
+          {
+            "name": "American Water and Essential Utilities release (SEC filing), Dec 16, 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/0000078128/000119312526499486/d165979d425.htm"
+          },
+          {
+            "name": "Pennsylvania American Water, Dec 1, 2026",
+            "url": "https://newsroom.amwater.com/2026-12-01-Pennsylvania-American-Water-Acquires-Rock-Spring-Water-Company"
+          }
+        ]
+      }
+    },
+    {
+      "id": "world",
+      "sector": "Security",
+      "region": "India",
+      "headline": "India's Home Minister brokers talks on splitting the Mahanadi between Odisha and Chhattisgarh before a January 13 deadline",
+      "text": "Home Minister Amit Shah chaired a meeting on December 28 with Jal Shakti Minister C R Patil and the chief ministers of Odisha and Chhattisgarh on sharing the Mahanadi, The NewsMill reported. Both states agreed to optimal use of the basin's water and backed the tribunal to take the matter further. The formula on the table, from a Central Water Commission technical committee, gives Odisha 60.74% of eligible surplus monsoon water and Chhattisgarh 39.26%, OdishaBytes and The CSR Journal reported.",
+      "why": "The Mahanadi Water Disputes Tribunal's extended term ends January 13, 2027. Odisha's opposition wants 1.74 million acre-feet of dry season flow guaranteed and an end to upstream barrages, so a settlement still faces tribunal scrutiny and politics at home.",
+      "sources": [
+        {
+          "name": "The NewsMill, Dec 28, 2026",
+          "url": "https://thenewsmill.com/2026/12/amit-shah-chairs-meeting-on-mahanadi-water-sharing-agreement/"
+        },
+        {
+          "name": "The CSR Journal, Dec 29, 2026",
+          "url": "https://thecsrjournal.in/amit-shah-mahanadi-water-dispute-odisha-chhattisgarh"
+        },
+        {
+          "name": "OdishaBytes, Dec 21, 2026",
+          "url": "https://odishabytes.com/odishas-interests-fully-protected-ag-confident-of-historic-mahanadi-solution-before-jan-13/amp/"
+        }
+      ],
+      "deep": {
+        "sections": [
+          {
+            "title": "How we got here",
+            "paras": [
+              "The quarrel over the Mahanadi dates to 1983, when Chhattisgarh was still part of Madhya Pradesh, Dainik Jagran reported. A central negotiation committee reported in May 2017 without a consensus. Odisha had objected in 2016 to upstream projects in Chhattisgarh, and the central government set up the tribunal in March 2018 under the Inter State River Water Disputes Act of 1956. Quorum problems, a change of chairman and the pandemic slowed it, and on April 10, 2026, after both states asked for more time, the Jal Shakti ministry extended its term by nine months to January 13, 2027, OrissaPOST reported. A meeting with Shah set for December 16 was cancelled after the Chhattisgarh Assembly was ransacked, OdishaBytes reported."
+            ]
+          },
+          {
+            "title": "The numbers in context",
+            "paras": [
+              "The Central Water Commission's expanded technical committee proposed 60.74% of eligible surplus monsoon water for Odisha and 39.26% for Chhattisgarh, with guidelines on historical flows for the non monsoon season, OdishaBytes reported on December 21. Odisha's floor for the dry months of November to May is 1.74 million acre-feet, a figure former chief minister Naveen Patnaik repeated after the December 28 meeting, The CSR Journal reported.",
+              "Odisha's Advocate General Pitambar Acharya said on December 21 that he expected a settlement before the deadline. Chhattisgarh had asked for seven days to settle issues of its own, and on December 14 both states told the tribunal, headed by Justice Bela M Trivedi, that the formula had not yet gone to their cabinets."
+            ]
+          },
+          {
+            "title": "Who is exposed",
+            "paras": [
+              "Odisha sits downstream and depends on dry season flows; Chhattisgarh has built barrages upstream. Three more basin states, Jharkhand, Maharashtra and Madhya Pradesh, were called to a December 31 meeting of chief secretaries. Campaigners from the Mahanadi Bachao Andolan said the Shah meeting produced no concrete decision."
+            ]
+          },
+          {
+            "title": "What comes next",
+            "paras": [
+              "The Union Home Secretary chairs the five state meeting on December 31. The tribunal has warned it will rule on the merits with day to day hearings if the states do not file their affidavits, and its term ends on January 13, 2027. Any agreement the two states sign still goes to the tribunal for scrutiny, The CSR Journal reported."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "Dainik Jagran English, Apr 11, 2026",
+            "url": "https://english.dainikjagranmpcg.com/states/chhattisgarh/44-year-mahanadi-water-dispute-tribunal-gets-9-month-extension-verdict-expected/article-16758"
+          },
+          {
+            "name": "OrissaPOST (PTI), Apr 11, 2026",
+            "url": "https://www.orissapost.com/centre-extends-mahanadi-water-disputes-tribunals-tenure-by-9-months/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "england-drought",
+      "sector": "Drought",
+      "region": "England, UK",
+      "headline": "England heads into 2027 with reservoirs 13.2 points below normal and hosepipe bans at nine water companies",
+      "text": "England's reservoirs held 72.7% of capacity in the week to December 24, 13.2 percentage points below average, with eight under half full and six exceptionally low, the Environment Agency reported. December rainfall so far is 66% of the long term average. Eleven agency areas remain in drought and parts supplied by Ardingly reservoir in the south east are in severe drought. Nine companies, including Thames Water, Anglian Water and South East Water, have hosepipe bans in all or part of their areas.",
+      "why": "Eight drought permits have been granted since August, with six permit and two drought order applications pending, including South East Water's, ITV reported on December 27. The National Drought Group meets on January 14; companies are told to start drought plans early.",
+      "sources": [
+        {
+          "name": "Environment Agency, dry weather and drought report, Dec 18 to 24, 2026",
+          "url": "https://www.gov.uk/government/publications/dry-weather-and-drought-in-england-2026-summary-reports/dry-weather-and-drought-in-england-18-to-24-december-2026"
+        },
+        {
+          "name": "ITV News, Dec 27, 2026",
+          "url": "https://www.itv.com/news/2026-12-27/england-faces-risk-of-water-shortages-in-2027"
+        }
+      ]
+    },
+    {
+      "id": "joburg",
+      "sector": "Utilities",
+      "region": "South Africa",
+      "headline": "Johannesburg ends free basic water under Level 2 restrictions as outages persist and AfriForum sues",
+      "text": "Johannesburg Water now charges R7.80 per kilolitre for the first six kilolitres of household water, an allocation that used to be free, under Level 2 restriction tariffs in force since December 1, IOL reported. Level 2 restrictions apply citywide since November, yet low reservoirs left Randburg, Roodepoort, Soweto and Cosmo City with weak or no supply, and some Cosmo City streets went 10 to 11 days without water.",
+      "why": "AfriForum has taken the tariffs to the High Court, arguing the utility has not shown it has authority to impose them. In Cosmo City, 77% of customers in one extension and 54% in another do not pay, a reminder that revenue, not only rain, limits repairs.",
+      "sources": [
+        {
+          "name": "IOL The Star, Dec 14, 2026",
+          "url": "https://iol.co.za/the-star/city-watch/2026-12-14-johannesburg-water-outages-persist-as-reservoirs-recover-slow/"
+        }
+      ]
+    }
+  ],
+  "spotlight": {
+    "company": {
+      "week_of": "Week of December 28",
+      "name": "Veolia",
+      "headline": "Veolia grew nine month revenue 2.6% to €33.3 billion while Water Technologies slipped 2.5%",
+      "figs": [
+        {
+          "v": "€33.31B",
+          "l": "Nine month revenue, +2.6%"
+        },
+        {
+          "v": "€5.40B",
+          "l": "Nine month EBITDA, +5.1%"
+        }
+      ],
+      "body": "Paris listed Veolia runs water, waste and energy services and sells treatment technology; it supplied 110 million people with drinking water and 97 million with sanitation in 2025. In the nine months to September 30, revenue rose 2.6% at constant scope and exchange rates to €33.31 billion, EBITDA rose 5.1% to €5.40 billion and the margin widened 50 basis points to 16.2%. Water Technologies revenue fell 2.5% to €3.40 billion but grew 2.6% excluding projects, and the group confirmed its 2026 guidance. It plans more than €2 billion of disposals, €570 million already signed at an average 10.4 times EBITDA. In the last week it signed Egypt desalination memorandums alongside Scatec on December 21 and a three year deal with Saudi Arabia's WSM on December 27.",
+      "sources": [
+        {
+          "name": "Veolia nine month key figures, Nov 5, 2026",
+          "url": "https://www.veolia.com/en/our-media/press-releases/nine-months-2026-key-figures.md"
+        },
+        {
+          "name": "Ahram Online, Dec 21, 2026",
+          "url": "https://english.ahram.org.eg/NewsContentP/1/586433/Egypt/Egypt-signs-deals-worth--bln-for-renewablepowered-.aspx"
+        },
+        {
+          "name": "Utilities Middle East, Dec 27, 2026",
+          "url": "https://www.utilities-me.com/news/veolia-wsm-saudi-water-agreement"
+        }
+      ]
+    },
+    "leader": {
+      "week_of": "Week of December 21",
+      "name": "Christopher Franklin",
+      "role": "Chairman and chief executive, Essential Utilities",
+      "figs": [
+        {
+          "v": "0.305",
+          "l": "American Water shares per Essential share in the merger"
+        },
+        {
+          "v": "5 of 10",
+          "l": "State commission approvals in hand"
+        }
+      ],
+      "body": "Franklin has been chief executive of Essential Utilities since July 2015 and chairman since December 2017, after about 30 years at the company in public affairs, customer service and operations and a term as president and chief operating officer. He holds a bachelor's degree from West Chester University and an MBA from Villanova, sits on the board of CenterPoint Energy and is a past chairman of the National Association of Water Companies. His task now is closing the all stock merger with American Water announced October 27, 2025. Essential holders receive 0.305 American Water shares each and would own about 31% of a company with more than 4.7 million water and wastewater connections and more than 740,000 gas connections. Kentucky, Ohio, Virginia, Illinois and, on December 17, New Jersey have approved; settlements await approval in Pennsylvania, North Carolina and Texas, and California and Indiana are pending. The target is the end of the first quarter of 2027. At closing Franklin becomes executive vice chair of the combined board and sponsor of the integration.",
+      "sources": [
+        {
+          "name": "Essential Utilities, Christopher H. Franklin biography",
+          "url": "https://aquaamerica.gcs-web.com/node/6981"
+        },
+        {
+          "name": "American Water and Essential merger release, Oct 27, 2025",
+          "url": "https://newsroom.amwater.com/2025-10-27-American-Water-and-Essential-Utilities-to-Merge-as-a-Leading-Regulated-U-S-Water-and-Wastewater-Utility?asPDF=1"
+        },
+        {
+          "name": "ROI-NJ, Dec 22, 2026",
+          "url": "https://www.roi-nj.com/2026/12/22/industry/energy-utilities/proposed-merger-of-american-water-and-essential-utilities-gets-ok-from-new-jersey-board-of-public-utilities/"
+        },
+        {
+          "name": "Smart Water Magazine, Oct 29, 2026",
+          "url": "https://smartwatermagazine.com/news/smart-water-magazine/american-water-holds-q1-2027-target-for-essential-merger-after-state-settlements"
+        }
+      ]
+    },
+    "supplier": {
+      "week_of": "Week of December 21",
+      "name": "Aquafortus Technologies",
+      "kicker": "Non-thermal desalination for hypersaline brine",
+      "headline": "Aquafortus wants to turn the Permian's saltiest water into a product, starting with 500 barrel a day units",
+      "figs": [
+        {
+          "v": "$17M",
+          "l": "Series B on Dec 9; up to $25M at final close"
+        },
+        {
+          "v": "20,000",
+          "l": "Barrels a day, first full facility, planned 2027"
+        }
+      ],
+      "body": [
+        "Aquafortus Technologies, which announced its funding from Houston, sells ABX, a non-thermal process that recovers fresh water from hypersaline industrial wastewater and oil and gas produced water. It runs at ambient temperature with proprietary solvents the company describes as non-toxic and non-flammable, and it concentrates the leftover brine, which may allow recovery of lithium, iodine and other minerals. The chief executive is Hoshang Subawalla.",
+        "On December 9 it raised a $17 million Series B co-led by Icehouse Ventures and DCVC, with HAL Labs and K1W1, and expects a final close in January 2027 that could take the round to $25 million. The money pays for 500 barrel a day mobile units at Permian customer sites, a first 20,000 barrel a day facility for an unnamed global energy supermajor planned for 2027, and larger engineering, field and commercial teams. It also targets mining, power and cooling tower blowdown.",
+        "The company says ABX uses far less energy than thermal evaporation but has not published energy figures, recovery rates or pilot results. Aquafortus told The Texas Tribune it is in talks with several data center developers. It was named to the 2026 Global Cleantech 100."
+      ],
+      "why": "Hypersaline brine is where reverse osmosis stops and evaporators get expensive. If the first Permian units publish energy and recovery data, buyers can compare them with the $2 to $3 a barrel the Tribune cites for treatment today.",
+      "sources": [
+        {
+          "name": "Aquafortus release, Dec 9, 2026",
+          "url": "https://www.prnewswire.com/news-releases/aquafortus-raises-17-million-series-b-to-turn-the-hardest-industrial-brines-into-new-water-starting-in-the-permian-302961432.html"
+        },
+        {
+          "name": "The Texas Tribune, Dec 22, 2026",
+          "url": "https://texastribune.org/2026/12/22/texas-water-data-centers-permian-basin-waste-water"
+        }
+      ]
+    },
+    "innovation": {
+      "week_of": "Week of December 21",
+      "name": "University of Arizona",
+      "headline": "Arizona leads a $5.1 million NSF consortium to recover water and minerals for mines, fabs and data centers",
+      "figs": [
+        {
+          "v": "$5.1M",
+          "l": "NSF funding for the first year"
+        },
+        {
+          "v": "30+",
+          "l": "Members from industry, utilities and universities"
+        }
+      ],
+      "body": "The University of Arizona leads ARROWS, short for Autonomous Resource Recovery Systems for Water Resilience and Critical Mineral Security in the Colorado River Basin, with $5.1 million from the National Science Foundation for one year. Principal investigator Andrea Achilli and co principal investigator Kerri Hickenbottom, both in chemical and environmental engineering, aim to combine advanced treatment, resource recovery and autonomous operation into one set of technologies that produces high quality water and extracts critical minerals with low energy use. The target users are mining, semiconductor and data center operators in the Southwest. Members include Google, Bechtel, Intel, EPRI, Resolution Copper, Florence Copper and Nevada Lithium; utilities such as Salt River Project, Phoenix Water Services and Tucson Water; and suppliers including Hydranautics, ZwitterCo and In-Situ. The award was one of six southwestern projects sharing $31 million from NSF. The first year goes to workshops that set industry priorities; no pilot plant or performance data has been published yet.",
+      "sources": [
+        {
+          "name": "Arizona Technology Council, Dec 16, 2026",
+          "url": "https://www.aztechcouncil.org/u-of-a-led-consortium-to-develop-sustainable-water-tech-for-industrial-success-in-the-southwest/"
+        },
+        {
+          "name": "ByteWire News, Dec 22, 2026",
+          "url": "https://bytewire.news/university-arizona-researcher-leads-5-federal-consortium-water-treatment/"
+        }
+      ]
+    },
+    "investor": {
+      "week_of": "Week of December 21",
+      "name": "Norfund",
+      "headline": "Norway's development investor joins a $100 million plus equity platform for India's municipal water plants",
+      "figs": [
+        {
+          "v": "NOK 45.5B",
+          "l": "Portfolio at the start of 2026"
+        },
+        {
+          "v": "800 MLD",
+          "l": "Capacity target of the India water platform"
+        }
+      ],
+      "body": "Norfund is Norway's state owned investor in developing countries, with a portfolio of NOK 45.5 billion at the start of 2026, about 70% of it in Africa, 15% in Latin America, 10% in Asia and 5% in Ukraine. It invests under three mandates: development, a Climate Investment Fund and a Ukraine fund. On December 9, at the UN Water Conference in Abu Dhabi, it joined WaterEquity, the IFC and Indian treatment company VA Tech WABAG in launching a platform that will put more than $100 million of equity into municipal water public private partnerships in India. The platform targets up to 800 million liters a day of capacity over five years and expects to enable projects worth more than $700 million, with WABAG as builder and operator. Individual commitments were not disclosed.",
+      "sources": [
+        {
+          "name": "Norfund, Jan 26, 2026",
+          "url": "https://www.norfund.no/norfund-against-the-tide-with-record-investments-in-2025/"
+        },
+        {
+          "name": "WaterEquity, WABAG, IFC and Norfund release, Dec 9, 2026",
+          "url": "https://www.newswire.com/newsroom/en/banking-and-financial-services/waterequity-wabag-ifc-and-norfund-formally-launch-a-100m-water-platform-to-1551110"
+        }
+      ]
+    }
+  },
+  "capital": {
+    "intro": "Watermark closed its $224 million Nexus purchase and may absorb Nevada's failing small systems, and Jordan's $6.66 billion Red Sea water line, 75% owned by firm in focus Meridiam, faces IMF projections of a widening sector deficit. Veolia signed a three year operating deal with Saudi WSM.",
+    "intro_source": {
+      "name": "The Nevada Independent, Dec 28, 2026",
+      "url": "https://thenevadaindependent.com/article/small-water-systems-are-the-norm-in-nevada-a-new-sale-could-shift-who-owns-them"
+    },
+    "deals": [
+      {
+        "date": "Dec 28, 2026",
+        "deal": "Grant for scheduled releases of up to 5,000 acre-feet a year from Lake O' the Pines through 2035; the district says it is not a water sale",
+        "who": "Amazon Data Services; Northeast Texas Municipal Water District",
+        "value": "$2M; $1.1M at signing",
+        "source": {
+          "name": "KLTV",
+          "url": "https://www.kltv.com/2026/12/29/amazon-data-services-agreement-calls-lake-o-pines-water-releases-through-2035/"
+        }
+      },
+      {
+        "date": "Dec 27, 2026",
+        "deal": "Three year memorandum to run and maintain groundwater and dam water treatment plants, including emergency portable supply",
+        "who": "Veolia; Water Solutions Company (WSM), Saudi Arabia",
+        "value": "Not disclosed",
+        "source": {
+          "name": "Utilities Middle East",
+          "url": "https://www.utilities-me.com/news/veolia-wsm-saudi-water-agreement"
+        }
+      },
+      {
+        "date": "Dec 24, 2026",
+        "deal": "Casablanca listing of Watec, desalination and water treatment builder; first day close up 10.2% after orders of 44.8 times the offer",
+        "who": "Watec; AM Invest Morocco and founder selling part",
+        "value": "782.7M dirhams (about $76M); 288.7M new money",
+        "source": {
+          "name": "TelQuel",
+          "url": "https://telquel.ma/instant-t/2026/12/24/bourse-watec-gagne-plus-de-10-pour-son-premier-jour-de-cotation_2024618"
+        }
+      },
+      {
+        "date": "Dec 24, 2026",
+        "deal": "Five year contract to operate and maintain Dammam's water and wastewater networks (awarded, not yet signed)",
+        "who": "Alkhorayef Water and Power Technologies; National Water Company",
+        "value": "SAR 300M (about $80M)",
+        "source": {
+          "name": "Argaam",
+          "url": "https://www.argaam.com/en/article/articledetail/id/1963530"
+        }
+      },
+      {
+        "date": "Dec 23, 2026",
+        "deal": "Seven loan packages sent to parliament: EIB, AFD and IsDB top ups to finish Greater Tunis, north to Sahel and dam projects, plus a new AfDB loan for the Greater Tunis network",
+        "who": "Tunisia and SONEDE; EIB, AFD, AfDB, IsDB",
+        "value": "€213.5M",
+        "source": {
+          "name": "Nessma",
+          "url": "https://www.nessma.tv/en/tunisia/actu/water-project-financing-eur-2135-million-mobilized/612508"
+        }
+      },
+      {
+        "date": "Dec 22, 2026",
+        "deal": "Sale of 90% of AySA, the Buenos Aires water and sewer utility, under a 30 year concession with a mandatory 2027 to 2031 works plan of 2.89 trillion pesos",
+        "who": "Rowing, Arcos (Grupo Equipav), PHX Aqua, Transclor; Argentina's government",
+        "value": "$340.2M for 90%; plan over $2B",
+        "source": {
+          "name": "BNamericas",
+          "url": "https://www.bnamericas.com/en/news/argentinas-aysa-water-utility-enters-private-hands-with-us2bn-plan"
+        }
+      },
+      {
+        "date": "Dec 22, 2026",
+        "deal": "Condensate polishing units for seven upcoming power projects at six locations, over 30 to 32 months",
+        "who": "Ion Exchange (India); Adani Power",
+        "value": "₹199.2 crore",
+        "source": {
+          "name": "Business News Today",
+          "url": "https://business-news-today.com/ion-exchanges-rs-199cr-adani-power-order-tests-recovery-after-an-rs-83cr-quarterly-loss"
+        }
+      },
+      {
+        "date": "Dec 21, 2026",
+        "deal": "Reprogramming of Corps water project funds to the Everglades Agricultural Area Reservoir, cutting flood and river work in Colorado, California, New Mexico and New Jersey",
+        "who": "US Army Corps of Engineers",
+        "value": "$762M",
+        "source": {
+          "name": "Politico via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-diverting-dollars-everglades-florida-012400699.html"
+        }
+      }
+    ],
+    "firm": {
+      "name": "Meridiam",
+      "type": "Long term infrastructure investor and asset manager",
+      "base": "Paris, with 10 offices including Amman and Washington",
+      "headline": "Meridiam co-owns Suez and leads the equity behind Jordan's $6 billion Red Sea water carrier",
+      "figs": [
+        {
+          "v": "c. €24B",
+          "l": "Assets under management, Dec 2025"
+        },
+        {
+          "v": "46M",
+          "l": "People served with drinking water"
+        }
+      ],
+      "body": "Meridiam manages about €24 billion, has invested about €100 billion since it began and counts more than 130 projects in 58 countries, from 10 offices including Paris, Amman and Washington. Its largest water move came on January 31, 2022, when it closed the purchase of the new Suez from Veolia with GIP, each holding 40%, and Caisse des Dépôts and CNP Assurances holding 20%; the business had nearly €7 billion of revenue and about 35,000 staff. Meridiam now leads the owners of the National Carrier Project Company with Suez International and Jordan's Social Security Investment Fund. On November 26 the company secured more than $6 billion of financing, including a $375 million IFC loan and $295 million from the Green Climate Fund, to desalinate Red Sea water at Aqaba and pump about 300 million cubic meters a year up a 438 km pipeline to Amman under a 30 year concession.",
+      "sources": [
+        {
+          "name": "Meridiam, Meridiam in numbers",
+          "url": "https://www.meridiam.com/our-impact/meridiam-in-numbers/?lang=ar"
+        },
+        {
+          "name": "Veolia, Feb 1, 2022",
+          "url": "https://www.veolia.com/fr/nos-medias/newsroom/communiques-presse/veolia-annonce-finalisation-cession-du-nouveau-suez-au.md"
+        },
+        {
+          "name": "IFC, Nov 26, 2026",
+          "url": "https://www.ifc.org/en/pressroom/2026/global-financing-coalition-finances-a-water-project-worth-over-6-billion-to-transf"
+        },
+        {
+          "name": "MEED, Nov 11, 2025",
+          "url": "https://www.meed.com/jordans-6bn-water-project-nears-financial-close"
+        }
+      ]
+    }
+  },
+  "watchlist": [
+    {
+      "ticker": "XYL",
+      "name": "Xylem",
+      "seg": "Pumps, treatment, metering",
+      "note": "Signs MoU with Abu Dhabi's energy regulator, Dec 21"
+    },
+    {
+      "ticker": "ECL",
+      "name": "Ecolab",
+      "seg": "Treatment chemistry",
+      "note": "High-Tech water for fabs and data centers"
+    },
+    {
+      "ticker": "VIE (Paris)",
+      "name": "Veolia",
+      "seg": "Utilities and water technology",
+      "note": "Three year Saudi WSM operating deal, Dec 27"
+    },
+    {
+      "ticker": "VLTO",
+      "name": "Veralto",
+      "seg": "Water quality and testing",
+      "note": "Dividend up 15% to $0.15 a quarter"
+    },
+    {
+      "ticker": "AWK",
+      "name": "American Water Works",
+      "seg": "Regulated utility",
+      "note": "Cal Am +$24M, Kentucky +$8.1M rate orders"
+    },
+    {
+      "ticker": "WTRG",
+      "name": "Essential Utilities",
+      "seg": "Regulated utility",
+      "note": "Merger: PA, NC, TX, CA and IN still pending"
+    },
+    {
+      "ticker": "HTO",
+      "name": "H2O America",
+      "seg": "Regulated utility",
+      "note": "Texas expansion through Quadvest"
+    },
+    {
+      "ticker": "CWT",
+      "name": "Watermark Utilities",
+      "seg": "Regulated utility",
+      "note": "Nevada unit becomes Nevada Water Service in Jan"
+    },
+    {
+      "ticker": "PNR",
+      "name": "Pentair",
+      "seg": "Residential and commercial",
+      "note": "Pool and water treatment"
+    },
+    {
+      "ticker": "WTS",
+      "name": "Watts Water",
+      "seg": "Building water systems",
+      "note": "Flow control inside buildings"
+    },
+    {
+      "ticker": "BMI",
+      "name": "Badger Meter",
+      "seg": "Smart metering",
+      "note": "Utility metering and software"
+    },
+    {
+      "ticker": "MWA",
+      "name": "Mueller Water Products",
+      "seg": "Valves, hydrants, pipe",
+      "note": "Aging network replacement"
+    },
+    {
+      "ticker": "ERII",
+      "name": "Energy Recovery",
+      "seg": "Desalination energy recovery",
+      "note": "Saudi plant due 2027; backlog over $60M"
+    },
+    {
+      "ticker": "6370 (Tokyo)",
+      "name": "Kurita Water",
+      "seg": "Chemistry and services",
+      "note": "H1 orders up 82%; US chip project losses"
+    },
+    {
+      "ticker": "PHO, CGW, FIW",
+      "name": "Water ETFs",
+      "seg": "Funds",
+      "note": "PHO up 4.8% in November as the S&P 500 fell 3%"
+    }
+  ],
+  "atlas": {
+    "stress": {
+      "title": "A quarter of humanity lives in extremely water stressed countries",
+      "intro": "Twenty five countries, home to one quarter of the world's population, use more than 80% of their renewable water supply every year. Even a short drought puts them at risk of running out.",
+      "regions": [
+        {
+          "name": "Middle East and North Africa",
+          "pct": 83,
+          "note": "Rises to 100% by 2050"
+        },
+        {
+          "name": "South Asia",
+          "pct": 74,
+          "note": "India carries most of the exposure"
+        }
+      ],
+      "regions_label": "Share of population exposed to extremely high water stress",
+      "facts": [
+        {
+          "v": "4 billion",
+          "l": "People facing high water stress at least one month a year"
+        },
+        {
+          "v": "$70T",
+          "l": "GDP exposed to high water stress by 2050, 31% of the world total"
+        },
+        {
+          "v": "60%",
+          "l": "Irrigated agriculture facing extremely high water stress"
+        }
+      ],
+      "hotspots": "Most stressed: Bahrain, Cyprus, Kuwait, Lebanon, Oman and Qatar. India, Mexico, Egypt and Turkey hold over half of the GDP exposed by 2050.",
+      "sources": [
+        {
+          "name": "WRI Aqueduct",
+          "url": "https://www.wri.org/insights/highest-water-stressed-countries"
+        },
+        {
+          "name": "WRI",
+          "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+        },
+        {
+          "name": "Smart Water Magazine",
+          "url": "https://smartwatermagazine.com/news/world-resources-institute-wri/25-countries-housing-one-quarter-population-face-extremely-high"
+        }
+      ]
+    },
+    "demand": {
+      "title": "Demand keeps climbing as the world adds two billion people",
+      "intro": "Global water demand has more than doubled since 1960 and has grown by just under 1% a year since the 1980s. The UN expects the population to rise from 8.2 billion in 2024 to a peak of about 10.3 billion in the mid 2080s.",
+      "pop": [
+        {
+          "y": "2024",
+          "v": 8.2
+        },
+        {
+          "y": "Mid 2080s peak",
+          "v": 10.3
+        },
+        {
+          "y": "2100",
+          "v": 10.2
+        }
+      ],
+      "facts": [
+        {
+          "v": "+20 to 25%",
+          "l": "Global water demand growth by 2050"
+        },
+        {
+          "v": "+163%",
+          "l": "Sub-Saharan Africa demand growth by 2050"
+        },
+        {
+          "v": "40%",
+          "l": "Shortfall of freshwater supply against demand by 2030 under current trends"
+        }
+      ],
+      "sources": [
+        {
+          "name": "UN World Population Prospects 2024",
+          "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+        },
+        {
+          "name": "WRI",
+          "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+        },
+        {
+          "name": "World Economic Forum",
+          "url": "https://www.weforum.org/stories/2023/08/countries-extremely-high-water-stress/"
+        },
+        {
+          "name": "UN concept paper citing UN WWDR 2024",
+          "url": "https://sdgs.un.org/sites/default/files/2026-09/26-01371%20ATT%20Concept%20Paper%20UNWC_IDB.pdf"
+        },
+        {
+          "name": "Global Commission on the Economics of Water via WEF",
+          "url": "https://www.weforum.org/stories/2023/03/global-freshwater-demand-will-exceed-supply-40-by-2030-experts-warn/"
+        }
+      ]
+    },
+    "infra": {
+      "title": "The pipes are the biggest bill",
+      "items": [
+        {
+          "v": "$625B",
+          "l": "US drinking water needs over 20 years, EPA survey",
+          "s": {
+            "name": "Pew, on EPA's 7th DWINSA",
+            "url": "https://www.pew.org/en/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+          }
+        },
+        {
+          "v": "$630.1B",
+          "l": "US wastewater and stormwater needs over 20 years, EPA survey",
+          "s": {
+            "name": "Pew, on EPA's Clean Watersheds Needs Survey",
+            "url": "https://www.pew.org/pl/research-and-analysis/articles/2024/09/05/water-system-upgrades-could-require-more-than-$1-trillion-over-next-20-years"
+          }
+        },
+        {
+          "v": "9.2M",
+          "l": "Lead service lines still in US systems",
+          "s": {
+            "name": "Pew",
+            "url": "https://www.pew.org/ru/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+          }
+        },
+        {
+          "v": "324B m³",
+          "l": "Freshwater the world loses every year, enough for 280 million people",
+          "s": {
+            "name": "World Bank",
+            "url": "https://www.worldbank.org/en/news/press-release/2025/11/04/world-annual-fresh-water-losses-could-supply-280-million-people"
+          }
+        }
+      ],
+      "note": "Distribution and transmission pipe is the largest single piece of the US drinking water need."
+    },
+    "sectors": [
+      {
+        "name": "Data centers",
+        "fig": "Up to 12%",
+        "l": "Share of US electricity data centers could use by 2028",
+        "line": "Direct cooling water was about 17 billion gallons in 2023; the water behind their power is about 12 times larger.",
+        "s": {
+          "name": "Lawrence Berkeley National Laboratory via Latitude Media",
+          "url": "https://www.latitudemedia.com/news/data-centers-hidden-water-footprint-is-linked-to-the-grid/"
+        }
+      },
+      {
+        "name": "Semiconductors",
+        "fig": "+63%",
+        "l": "Ecolab High-Tech organic growth, Q3",
+        "line": "Ultrapure water and water circularity are now strategic inputs for every new fab.",
+        "s": {
+          "name": "Quartr",
+          "url": "https://quartr.com/events/ecolab-ecl-q3-2026_3eHQ1294"
+        }
+      },
+      {
+        "name": "PFAS destruction",
+        "fig": "$2.65B",
+        "l": "Projected PFAS treatment market by 2030",
+        "line": "The market moves from capturing PFAS to destroying them, led by UV, plasma and supercritical oxidation.",
+        "s": {
+          "name": "Cleantech Group",
+          "url": "https://cleantech.com/release/pfas-destruction-technologies-see-surge-in-innovation-and-investment/"
+        }
+      },
+      {
+        "name": "Desalination and reuse",
+        "fig": "+40%",
+        "l": "Growth in global desalination capacity, 2020 to 2025",
+        "line": "Seawater and reuse now supply cities from the Gulf to Baja California.",
+        "s": {
+          "name": "Aquatech, citing IDRA",
+          "url": "https://www.aquatechtrade.com/news/desalination/energy-efficient-desalination-continues-to-drive-water-security-strategies"
+        }
+      }
+    ],
+    "security": [
+      {
+        "headline": "The UN says the world has entered water bankruptcy",
+        "text": "A UN University report in January argued that groundwater depletion, overallocation and pollution have pushed many basins past the point of recovery, and that \"crisis\" no longer describes it.",
+        "s": {
+          "name": "UN University",
+          "url": "https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy"
+        }
+      },
+      {
+        "headline": "The US and Mexico set Colorado River rules for 2027 and 2028",
+        "text": "The two countries signed a formal agreement in September on new operating guidelines for the river that supplies seven US states and northern Mexico.",
+        "s": {
+          "name": "Water Online",
+          "url": "https://www.wateronline.com/hub/bucket/HomeLatestHeadlines?page=10"
+        }
+      },
+      {
+        "headline": "The Gulf runs on desalination",
+        "text": "The Middle East and North Africa host over 40% of global desalination capacity, and the Gulf Cooperation Council countries alone hold 33%.",
+        "s": {
+          "name": "IEA",
+          "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination"
+        }
+      }
+    ]
+  },
+  "events": [
+    {
+      "when": "Feb 8 to 11",
+      "year": "2027",
+      "name": "Produced Water Society 37th Annual Conference",
+      "where": "Houston Marriott Sugar Land, Texas",
+      "url": "https://producedwatersociety.com/annual-events/",
+      "pws": true,
+      "start": "2027-02-08"
+    },
+    {
+      "when": "Mar 9 to 12",
+      "year": "2027",
+      "name": "Aquatech Amsterdam",
+      "where": "RAI Amsterdam, Netherlands",
+      "url": "https://www.aquatechtrade.com/amsterdam"
+    },
+    {
+      "when": "March",
+      "year": "2027",
+      "name": "11th World Water Forum",
+      "where": "Riyadh, Saudi Arabia",
+      "url": "https://worldwaterforum.org/about/"
+    },
+    {
+      "when": "Mar 22",
+      "year": "2027",
+      "name": "World Water Day",
+      "where": "Worldwide",
+      "url": "https://www.unwater.org/"
+    },
+    {
+      "when": "Apr 6 to 8",
+      "year": "2027",
+      "name": "IWA Global Utilities Summit",
+      "where": "Hong Kong",
+      "url": "https://www.iwa-network.org/events/iwa-global-utilities-summit"
+    },
+    {
+      "when": "Apr 11 to 15",
+      "year": "2027",
+      "name": "Produced Water Society, Middle East Edition",
+      "where": "Ad'darah, Dammam, Saudi Arabia",
+      "url": "https://producedwatersociety.com/calendar/",
+      "pws": true
+    },
+    {
+      "when": "Apr 19 to 21",
+      "year": "2027",
+      "name": "Produced Water Society 4th Annual African Conference",
+      "where": "Eko Hotel, Lagos, Nigeria",
+      "url": "https://producedwatersociety.com/4th-annual-african-conference/",
+      "pws": true
+    },
+    {
+      "when": "May 24 to 26",
+      "year": "2027",
+      "name": "Global Water Summit",
+      "where": "Prague Hilton Atrium, Czech Republic",
+      "url": "https://www.watermeetsmoney.com/venue"
+    },
+    {
+      "when": "Jun 1 to 2",
+      "year": "2027",
+      "name": "Produced Water Society, UK Edition",
+      "where": "Ardoe House Hotel and Spa, Aberdeen, Scotland",
+      "url": "https://producedwatersociety.com/calendar/",
+      "pws": true
+    },
+    {
+      "when": "Jun 13 to 16",
+      "year": "2027",
+      "name": "AWWA ACE27",
+      "where": "San Diego Convention Center, California",
+      "url": "https://ace.awwa.org/"
+    },
+    {
+      "when": "Aug 3 to 5",
+      "year": "2027",
+      "name": "Produced Water Society, Permian Basin",
+      "where": "Bush Convention Center, Midland, Texas",
+      "url": "https://producedwatersociety.com/calendar/",
+      "pws": true
+    },
+    {
+      "when": "Late August",
+      "year": "2027",
+      "name": "World Water Week",
+      "where": "Stockholm; theme: water for human and planetary health",
+      "url": "https://siwi.org/news/world-water-week-2026-what-five-days-in-stockholm-told-us-about-the-future-of-water"
+    },
+    {
+      "when": "Sep 16 to 17",
+      "year": "2027",
+      "name": "Produced Water Society, Argentina Edition",
+      "where": "Neuquén and Buenos Aires, Argentina",
+      "url": "https://producedwatersociety.com/calendar/",
+      "pws": true
+    },
+    {
+      "when": "Sep 25 to 29",
+      "year": "2027",
+      "name": "WEFTEC, WEF centennial",
+      "where": "McCormick Place, Chicago",
+      "url": "https://www.weftec.org"
+    },
+    {
+      "when": "Oct 4 to 8",
+      "year": "2027",
+      "name": "IWRA XX World Water Congress",
+      "where": "Istanbul, Türkiye",
+      "url": "https://www.iwra.org/iwra-xx-world-water-congress-2027"
+    },
+    {
+      "when": "November",
+      "year": "2027",
+      "name": "Produced Water Society, Asia Edition",
+      "where": "Host country and venue to be announced",
+      "url": "https://producedwatersociety.com/calendar/",
+      "pws": true
+    },
+    {
+      "when": "Late Nov or Dec",
+      "year": "2027",
+      "name": "Produced Water Society, UAE Edition",
+      "where": "City, venue and dates to be announced",
+      "url": "https://producedwatersociety.com/calendar/",
+      "pws": true
+    }
+  ],
+  "social": {
+    "kicker": "Morning: the wire",
+    "format": "question",
+    "headline": "Amazon's $2M deal for East Texas lake water",
+    "question": {
+      "ask": "How should data centers pay for water released from public lakes?",
+      "a": "A metered price per acre-foot",
+      "b": "Grants for local water projects",
+      "fact": "Amazon pays $2M; the district releases up to 5,000 acre-feet a year."
+    },
+    "points": [
+      "$2M grant, $1.1M at signing",
+      "Up to 5,000 acre-feet a year to 2035",
+      "45,000 acre-feet released in 2026"
+    ],
+    "watch": "Where Amazon's water goes after use.",
+    "caption": "Amazon will pay an East Texas water district $2 million for scheduled lake releases of up to 5,000 acre-feet a year through 2035. KLTV reported the terms on December 28.\n\nThe district calls it a grant, not a sale, and has not said where the water goes after use.\n\nHow should data centers pay for water released from public lakes? A: a metered price per acre-foot. B: grants for local water projects. A or B?\n\n#Water #DataCenters #Texas #Amazon #WaterSecurity"
+  },
+  "social_slots": {
+    "afternoon": {
+      "kicker": "Afternoon: the capital",
+      "format": "timeline",
+      "headline": "Pennsylvania may put water sales to a vote",
+      "timeline": [
+        {
+          "when": "2016",
+          "what": "Act 12 lets buyers pay fair market value"
+        },
+        {
+          "when": "Dec 16",
+          "what": "New Jersey approves American Water and Essential"
+        },
+        {
+          "when": "Dec 28",
+          "what": "Sen. Schwank plans a ratepayer referendum bill"
+        },
+        {
+          "when": "Jan 5",
+          "what": "Pennsylvania legislature returns"
+        }
+      ],
+      "points": [
+        "About 27 Act 12 applications so far",
+        "A similar bill died in committee",
+        "Session opens Jan 5, 2027"
+      ],
+      "watch": "Whether a referendum bill clears committee.",
+      "caption": "Pennsylvania towns could need a ratepayer vote before selling water systems to private utilities under a bill Sen. Judy Schwank plans to file. The Center Square reported her plan on December 28.\n\nAbout 27 fair market value acquisitions have been filed under Act 12 since 2016. Lawmakers return January 5. General information, not investment advice.\n\n#Water #Utilities #Pennsylvania #Infrastructure #Capital"
+    },
+    "evening": {
+      "kicker": "Evening: the world",
+      "format": "number",
+      "headline": "India's Mahanadi split nears a deadline",
+      "stat": {
+        "value": "60.74%",
+        "label": "Odisha's proposed share of surplus monsoon water in the Mahanadi under a Central Water Commission formula; Chhattisgarh would get 39.26%."
+      },
+      "points": [
+        "Tribunal term ends Jan 13, 2027",
+        "Odisha wants 1.74 MAF in dry months",
+        "Dispute dates back to 1983"
+      ],
+      "watch": "The Dec 31 meeting of five basin states.",
+      "caption": "Odisha would get 60.74% of the Mahanadi's surplus monsoon water and Chhattisgarh 39.26% under a Central Water Commission formula. Home Minister Amit Shah chaired talks on December 28, The NewsMill reported.\n\nThe tribunal's term ends January 13, and Odisha's opposition wants dry season flows guaranteed.\n\n#Water #India #WaterSecurity #Rivers #Odisha"
+    }
+  },
+  "place": {
+    "week_of": "Week of December 28",
+    "name": "Kinderdijk",
+    "location": "Alblasserwaard polder, South Holland, Netherlands",
+    "art": "kinderdijk.svg",
+    "art_alt": "Illustration of the Kinderdijk windmills: rows of dark thatched and red brick drainage mills with white sails lining both banks of a straight blue canal that runs to a flat green horizon under a blue sky",
+    "headline": "Nineteen 18th century windmills that kept a Dutch polder dry",
+    "body": [
+      "The Mill Network at Kinderdijk-Elshout has 19 drainage mills: eight round brick mills built for the Nederwaard in 1738, ten thatched octagonal smock mills, most built for the Overwaard in 1740, and one hollow post mill. They lifted water from the low polders into two holding reservoirs, which date to 1365 and 1369, and sluices released it to the river Lek when the river was low.",
+      "As the land sank, steam pumping stations took over in the 19th century; the Wisboom station switched from steam to electricity in 1924 and reopened as a visitor centre in 2011. The mills left regular service in 1950 but all still work as backups, and they were restored from 2008 to 2011. UNESCO lists the site as World Heritage."
+    ],
+    "facts": [
+      {
+        "v": "19",
+        "l": "Drainage mills on the site"
+      },
+      {
+        "v": "1738",
+        "l": "Nederwaard brick mills built"
+      },
+      {
+        "v": "1365",
+        "l": "Oldest holding reservoir"
+      }
+    ],
+    "visit": "Open 10:30 a.m. to 4 p.m. until the end of December; closed January 4 to 21, then open Friday to Sunday only until March 7. Adults €21, children 4 to 12 €9. On Windmill Day, the first Saturday of each month, the mills turn from 1 p.m. to 5 p.m.",
+    "why": "Pump low land into a holding reservoir, release to the river when it is low: the sequence these mills ran by wind is what electric pumping stations do here today.",
+    "sources": [
+      {
+        "name": "UNESCO World Heritage Centre, Mill Network at Kinderdijk-Elshout",
+        "url": "https://whc.unesco.org/en/list/818/"
+      },
+      {
+        "name": "Kinderdijk, Opening hours",
+        "url": "https://kinderdijk.nl/en/opening-hours/"
+      },
+      {
+        "name": "Kinderdijk, Tickets",
+        "url": "https://kinderdijk.nl/en/ticket-information/"
+      },
+      {
+        "name": "Kinderdijk, Windmill Day",
+        "url": "https://kinderdijk.nl/en/agenda/windmill-day/"
+      }
+    ]
+  }
+}
