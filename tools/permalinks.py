@@ -74,6 +74,9 @@ def write(data, stories, *, site, name, me, org, published, shell, desk_url, ima
     """Write every story page. Returns sitemap rows [(url, date)] and the news sitemap text."""
     rows = []
     by_date = {d["date"]: d for d in data}
+    # A headline used in more than one edition gets the edition date in its page title, so no two pages share a title.
+    heads = [s["headline"] for items in stories.values() for s in items]
+    repeated = {h for h in heads if heads.count(h) > 1}
     for date, items in stories.items():
         d = by_date[date]
         os.makedirs(f"news/{date}", exist_ok=True)
@@ -141,7 +144,8 @@ def write(data, stories, *, site, name, me, org, published, shell, desk_url, ima
                 body.append('<section class="sp-sister"><h2>Related coverage from our sister publications</h2><ul>'
                             + "".join(f'<li><a href="{u}">{_e(n)}</a>: {_e(f)}.</li>' for n, u, f in rel) + "</ul></section>")
             body.append("</article>")
-            page = shell(s["headline"], desc, url, "\n".join(body), "../../", head)
+            page_title = f'{s["headline"]}, {d["date_long"]}' if s["headline"] in repeated else s["headline"]
+            page = shell(page_title, desc, url, "\n".join(body), "../../", head)
             open(s["rel"], "w").write(page)
             rows.append((url, date, s["headline"], pub))
     # Google News sitemap: stories from the last two days only, as Google asks.
