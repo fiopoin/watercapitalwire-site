@@ -1,0 +1,1104 @@
+{
+ "date": "2026-12-31",
+ "date_long": "Thursday, December 31, 2026",
+ "edition": 42,
+ "lead": {
+  "kicker": "Water rights",
+  "stages": [
+   "source",
+   "use"
+  ],
+  "headline": "California's top court lets judges enforce Kern River fish flows before weighing farm and city water demand",
+  "dek": "A unanimous December 24 opinion revives the fight to keep water in the river through Bakersfield, where six weirs divert most of it to the city and to farm districts. No flow is set yet, and trial is due in October 2027.",
+  "body": [
+   "The California Supreme Court ruled 7 to 0 on December 24 in Bring Back the Kern v. City of Bakersfield that a judge may order compliance with Fish and Game Code section 5937, which requires dam owners to let enough water pass to keep fish below them in good condition, without first deciding whether that water is a reasonable use. Justice Goodwin Liu wrote the opinion. It reverses a 2025 Fifth District Court of Appeal decision and sends the case back to that court, Western Water and KVPR reported. The court held that section 5937 covers every dam in the state, including Bakersfield's weirs, and that contracts for water do not outrank the public trust.",
+   "The stakes come from who takes the water. Bakersfield operates six weirs that divert much of the river, and in most years the channel is dry through the city and along most of the 30 mile Kern River Parkway. Conservation and civic groups sued in November 2022. Kern County Superior Court Judge Gregory Pulskamp issued a preliminary injunction in 2023, a wet year; the appeals court stayed it in April 2024, the river dried again and fish died, and in 2025 the same court overturned it, SJV Water reported. Farm districts, including North Kern Water Storage District, are parties alongside the city and the Kern County Water Agency.",
+   "The opinion does not set a flow. Water users can still argue that a required flow is \"manifestly unreasonable\" given supply, competing uses and the season, and a trial court may have the parties negotiate a number before setting one itself. Parties have 30 days to seek reconsideration, and trial in the underlying case is set for October 4, 2027. Bakersfield said the court recognized that every use, drinking water included, has to be weighed. Advocates say the reasoning could reach other rivers, among them the San Joaquin, Putah Creek and the Mono Lake tributaries."
+  ],
+  "pipe": {
+   "source": "The Kern River, whose flow swings sharply between wet and dry years.",
+   "treat": "Not at issue in the case.",
+   "use": "Six city weirs divert water to Bakersfield and to farm districts including North Kern Water Storage District.",
+   "reuse": "Not at issue in the case.",
+   "discharge": "Water left in the channel would run through the city along the 30 mile Kern River Parkway."
+  },
+  "use": [
+   {
+    "who": "Farm water districts",
+    "text": "Diversions can be capped to keep fish alive before a court weighs farm demand. The defense left is showing a specific flow is unreasonable."
+   },
+   {
+    "who": "Dam and diversion owners",
+    "text": "Section 5937 applies to every California dam, not only those under fish passage orders. Expect similar suits on other rivers."
+   },
+   {
+    "who": "City utilities",
+    "text": "KVPR reported the ruling does not touch Bakersfield's municipal supply. The fight is over the share that goes to farms."
+   },
+   {
+    "who": "Investors and lenders",
+    "text": "Kern basin water rights behind farmland and water banking now carry a fish flow duty whose size stays open until the 2027 trial."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Western Water, Dec 30, 2026",
+    "url": "https://www.western-water.com/2026/12/30/california-high-court-rules-on-kern-river-water-flows/"
+   },
+   {
+    "name": "KVPR, Dec 28, 2026",
+    "url": "https://www.kvpr.org/environment/2026-12-28/kern-river-could-flow-through-bakersfield-following-latest-court-ruling"
+   },
+   {
+    "name": "SJV Water, Dec 24, 2026",
+    "url": "https://sjvwater.org/state-supreme-court-issues-historic-opinion-in-favor-of-kern-river-flows/"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "The river's water has been fought over for decades. A 2007 court decision in the North Kern case found that Kern Delta Water District had partly forfeited its Kern River rights, and by August 2021 the State Water Board's Administrative Hearings Office had set hearings on six applications to claim the water that might have freed up. Bring Back the Kern, the Kern River Parkway Foundation, the Sierra Club's Kern Kaweah Chapter, the Center for Biological Diversity and Water Audit California sued Bakersfield in November 2022 over how it runs its weirs. The 2023 injunction put water back in the channel; the April 2024 stay and the 2025 reversal took it out again. The Supreme Court ruled on December 24, 2026."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "The applications before the State Water Board in 2021 show how many claims sit on one river: North Kern with the City of Shafter asked for 500,000 acre-feet a year, Bakersfield for 104,541, the Kern County Water Agency for 940,000 to 1,339,000 and Rosedale-Rio Bravo for 65,750. The applicants' own analyses agreed that unclaimed water may exist only in extremely wet conditions. Against that, the river had not flowed into Bakersfield on a sustained basis for nearly half a century before 2023, KVPR reported. An interim plan would have kept 40% of measured daily flow below the last weir, subject to the city's municipal needs, but the trial court put it on hold, Western Water reported."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "Bakersfield runs the weirs, but the agricultural districts that take Kern water downstream carry most of the risk, since the city says its drinking water use is protected. North Kern Water Storage District said it was reviewing the opinion. The Kern County Water Agency and J.G. Boswell Company are also parties. Beyond Kern County, the court's holding that section 5937 applies to every dam, whatever its fish passage orders, gives conservation groups a tool on other regulated rivers."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "Parties have 30 days from the ruling to ask the Supreme Court to reconsider. The case then returns to the Fifth District, and it is not yet clear whether that court or Judge Pulskamp would reinstate the injunction, SJV Water reported. Depositions are under way in the main lawsuit, with trial set for October 4, 2027, where the actual flow could be fixed."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "State Water Board Administrative Hearings Office, Kern River hearing notice, Aug 30, 2021",
+     "url": "https://www.waterboards.ca.gov/water_issues/programs/administrative_hearings_office/docs/2021/2021-08-30_kern_river.pdf"
+    },
+    {
+     "name": "Center for Biological Diversity, Dec 24, 2026",
+     "url": "https://biologicaldiversity.org/w/news/press-releases/california-supreme-court-unanimously-sides-with-kern-river-advocates-2026-12-24/"
+    },
+    {
+     "name": "California Courts Newsroom, Apr 3, 2025",
+     "url": "https://newsroom.courts.ca.gov/news/californias-kern-river-flow-order-reversed-appeals-panel"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "sector": "Capital",
+   "region": "Netherlands and Saudi Arabia",
+   "headline": "NESR takes majority control of Dutch brine desalination firm Salttech to treat Gulf produced water",
+   "text": "Houston based National Energy Services Reunited, an oilfield services company that works mainly in the Middle East and North Africa, said on December 30 that it had acquired a majority stake in Salttech Holding of the Netherlands, Investing.com reported. Terms were not disclosed. Salttech's DyVaR process treats water too salty for conventional desalination, recovers fresh water and concentrates the leftover brine for mineral extraction, including lithium. The business joins NESR's environment and decarbonization segment, NEDA.",
+   "why": "NESR bought a minority stake for cash in October 2024 with an option to take control later, and says it spent several years adapting DyVaR to commercial scale. It names high salinity produced water and industrial brines in Saudi Arabia, plus mining, as the targets.",
+   "sources": [
+    {
+     "name": "Investing.com, Dec 30, 2026",
+     "url": "https://www.investing.com/news/company-news/nesr-acquires-majority-stake-in-salttech-desalination-firm-93CH-5107294"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "NESR announced a minority stake in Salttech on October 29, 2024, paid in cash, with the sole option to buy more and become majority owner in later years. At the time DyVaR, short for Dynamic Vapor Recovery, had run in pilot projects in the Middle East and North Africa, including a circular water project with NESR's largest customer, and Salttech's founder said it was proven in mining and dairy. NESR said then that it planned manufacturing, research and training in Saudi Arabia. On December 30, 2026 it said it had taken a majority stake."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "No price, stake size or Salttech revenue was disclosed, so the deal cannot be sized. The buyer is growing fast: NESR's third quarter 2026 revenue rose 70.9% from a year earlier to $504.7 million, and net income rose 93.5% to $34.3 million, Grafa reported on November 9. NESR paid a $0.10 a share dividend on December 10. Neither release cited here gives NEDA's revenue, and the 2024 release gave no salinity or recovery figures for DyVaR."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Gulf oil producers that handle brine too salty for reverse osmosis are the first market, and NESR has tested the process with its largest customer, which it does not name. Mining and industrial brine operators are the second. Saudi Arabia, where NESR says it wants to build manufacturing and train national staff, is the focus."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "NESR has given no date for a commercial scale plant or for the first contract under majority ownership. Its next quarterly report is the first chance to see whether the segment reports DyVaR revenue on its own. The other markers to watch are the Saudi manufacturing and training base NESR described in 2024 and any contract that names a produced water volume, since none of the releases so far gives one."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "NESR via ACCESSWIRE, Oct 29, 2024",
+      "url": "https://www.accessnewswire.com/newsroom/en/oil-gas-and-energy/nesr-acquires-stake-in-salttech-bv-to-scale-up-circular-water-technology-936540"
+     },
+     {
+      "name": "Grafa, Nov 9, 2026",
+      "url": "https://grafa.com/en/news/united-states/nesr-q3-2026-revenue-rises-70-percent-to-504-million"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "sector": "Utilities",
+   "region": "Pune, India",
+   "headline": "Pune moves to alternate day water supply with a 13 TMC allocation against about 21 TMC of demand",
+   "text": "The Pune Municipal Corporation began supplying most of the city on alternate days on December 30, splitting areas by even and odd dates, the Free Press Journal reported. The Khadakwasla, Panshet, Varasgaon and Temghar dams held 18.77 TMC of live storage on December 29, and Khadakwasla itself was 32.19% full against 52.17% a year earlier. The state allocated the city about 13 TMC for 2026 to 2027 against roughly 21 TMC of estimated demand, and the water has to last until August 31, 2027.",
+   "why": "The city will not send tankers to areas on their off days. A conservation plan is due on January 5, and the even and odd schedule flips in January, April and June so no area carries the cut alone.",
+   "sources": [
+    {
+     "name": "Free Press Journal, Dec 29, 2026",
+     "url": "https://www.freepressjournal.in/pune/punes-water-security-faces-a-major-test-in-2027-alternate-day-supply-begins-amid-allocation-gap"
+    },
+    {
+     "name": "NYOOOZ, Dec 31, 2026",
+     "url": "https://www.nyoooz.com/pune/shifts-to-alternate-day-water-supply-with-no-tankers-on-off-2026-12-30"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Pune went through alternate day supply once already this year. On June 15, with about 5 TMC in the four dams and a late monsoon, the city cut supply, closed car washes and pools and barred city water for construction. The state then ordered local bodies to cut use by at least 20% from October 16. On December 9 the state irrigation department warned the city that alternate day supply would follow if use stayed high, and on December 13 Water Resources Minister Radhakrishna Vikhe Patil asked for a plan to stretch the stock to the next monsoon."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "On December 13 the four dams held 19.81 TMC, against 25.71 TMC on the same date in 2025. By then the city had used 6.35 TMC of its 13 TMC allocation, which compares with the 16 TMC it was supplied the year before. In early December it drew about 1,721 million litres a day, nearly 1,533 of them from Khadakwasla. Across the Pune revenue region, 728 irrigation projects were 61.75% full on December 29 against 84.03% a year earlier."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Households and businesses on city supply get water every other day, while eight merged villages keep their current arrangement. Mayor Manjusha Nagpure has said the city needs at least 13.06 TMC until August 31, 2027 even with a 10% cut, which is more than the allocation. Areas fed directly from Bhama Askhed dam were left out of the June cut and draw less on Khadakwasla."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The conservation plan is due January 5, 2027. The allocation year runs to June 30, 2027, and the city plans to August 31, 2027. Relaxations for festivals such as Holi are to be reviewed case by case. Water expert Vivek Velankar has argued a weekly cut could have been enough for the next eight months, so the plan and the dam readings in January will show whether the city keeps the alternate day schedule or eases it."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Free Press Journal, Dec 13, 2026",
+      "url": "https://www.freepressjournal.in/pune/pune-four-dams-hold-1981-tmc-nearly-6-tmc-less-than-last-year-minister-seeks-conservation-plan"
+     },
+     {
+      "name": "Free Press Journal, Dec 9, 2026",
+      "url": "https://www.freepressjournal.in/pune/irrigation-department-warns-pmc-of-summer-water-shortage-seeks-curbs-on-daily-supply"
+     },
+     {
+      "name": "Free Press Journal, Jun 15, 2026",
+      "url": "https://www.freepressjournal.in/pune/pune-to-get-water-on-alternate-days-pmc-shuts-pools-car-wash-centres-and-restricts-construction-use"
+     }
+    ]
+   }
+  },
+  {
+   "id": "texas-data-centers",
+   "sector": "Technology",
+   "region": "Texas, US",
+   "headline": "Texas lawmakers file data center bills on water reporting and tougher fines before the January 12 session",
+   "text": "House Bill 529 from Rep. Salman Bhojani would make data centers that need at least 75 megawatts, or use 300,000 gallons of water in 30 days, register with the Texas Commission on Environmental Quality, file conservation plans and share water use reports with local governments and utilities, the Fort Worth Report reported on December 29. House Bill 364 from Rep. Mary González would raise the fine for ignoring state water use surveys from $500 to between $5,000 and $15,000. About 30 data center bills have been filed in all, The Dallas Morning News reported.",
+   "why": "A Texas Water Development Board audit projects Dallas Fort Worth data centers could use about 2.5 billion gallons a year at full build out. Only about 30% of more than 300 surveyed data centers answered last year, and the attorney general is investigating non response in 18 counties.",
+   "sources": [
+    {
+     "name": "Fort Worth Report, Dec 29, 2026",
+     "url": "https://fortworthreport.org/2026/12/29/lawmakers-file-slew-of-data-center-bills-two-could-drive-fines-increase-water-usage-transparency/"
+    },
+    {
+     "name": "The Dallas Morning News via Longview News-Journal, Dec 29, 2026",
+     "url": "https://news-journal.com/2026/12/29/texas-lawmakers-take-aim-at-data-center-boom-testing-states-business-friendly-ways/"
+    },
+    {
+     "name": "WBAP, Dec 30, 2026",
+     "url": "https://www.wbap.com/2026/12/30/north-texas-data-centers-could-draw-2-5-billion-gallons-a-year/"
+    }
+   ]
+  },
+  {
+   "id": "ca-turf",
+   "sector": "Regulation",
+   "region": "California, US",
+   "headline": "California bars public agencies from watering decorative grass with drinking water from January 1",
+   "text": "From January 1, 2027, state Department of General Services properties, local governments, regional public agencies and public water systems may no longer irrigate nonfunctional turf with potable water, except on properties in disadvantaged communities, the State Water Resources Control Board says. Public water systems must also update their rules and tell customers by that date. Nonfunctional turf is mowed grass outside recreation or community areas, and recycled or other nonpotable water can still be used.",
+   "why": "The 2023 law, AB 1572, reaches businesses in 2028 and homeowner association common areas in 2029, while homeowners are exempt, the San Francisco Chronicle reported. Commercial and industrial property owners have a year to replace lawns or switch to recycled water.",
+   "sources": [
+    {
+     "name": "State Water Resources Control Board, nonfunctional turf",
+     "url": "https://waterboards.ca.gov/conservation/nonfunctional-turf.html"
+    },
+    {
+     "name": "San Francisco Chronicle, Dec 2026",
+     "url": "https://www.sfchronicle.com/climate/article/california-grass-ban-law-22515400.php"
+    }
+   ]
+  },
+  {
+   "id": "manila-rates",
+   "sector": "Utilities",
+   "region": "Philippines",
+   "headline": "Metro Manila water charges rise January 1, with Maynilad's average basic charge up 6.33%",
+   "text": "Maynilad's average basic charge rises 6.33% to PHP 56.21 a cubic metre on January 1 and Manila Water's moves to PHP 54.24, under a December 4 resolution of the Metropolitan Waterworks and Sewerage System board, Smart Water Magazine reported. It is the last step of the 2023 to 2027 rate rebasing. For Maynilad, inflation adds 4.65% and rebasing 1.68%, and low income lifeline households see about 4.65%.",
+   "why": "Bills also carry an environmental charge equal to 25% of the water charge. Maynilad's non revenue water program runs PHP 16.5 billion over 2023 to 2027, and Manila Water's 2022 approval already includes a further 2.12% for 2028 to recover Wawa bulk water costs, subject to the next rebasing.",
+   "sources": [
+    {
+     "name": "Smart Water Magazine, Dec 15, 2026",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/metro-manilas-waterworks-agency-board-approves-2027-tariffs-with-maynilads-average-basic-charge-rising-6-33"
+    },
+    {
+     "name": "DZRH",
+     "url": "https://www.dzrh.com.ph/post/mwss-approves-new-water-rates-for-2027-bills-to-increase-starting-january-1"
+    }
+   ]
+  }
+ ],
+ "spotlight": {
+  "company": {
+   "week_of": "Week of December 28",
+   "name": "Veolia",
+   "headline": "Veolia grew nine month revenue 2.6% to €33.3 billion while Water Technologies slipped 2.5%",
+   "figs": [
+    {
+     "v": "€33.31B",
+     "l": "Nine month revenue, +2.6%"
+    },
+    {
+     "v": "€5.40B",
+     "l": "Nine month EBITDA, +5.1%"
+    }
+   ],
+   "body": "Paris listed Veolia runs water, waste and energy services and sells treatment technology; it supplied 110 million people with drinking water and 97 million with sanitation in 2025. In the nine months to September 30, revenue rose 2.6% at constant scope and exchange rates to €33.31 billion, EBITDA rose 5.1% to €5.40 billion and the margin widened 50 basis points to 16.2%. Water Technologies revenue fell 2.5% to €3.40 billion but grew 2.6% excluding projects, and the group confirmed its 2026 guidance. It plans more than €2 billion of disposals, €570 million already signed at an average 10.4 times EBITDA. In the last week it signed Egypt desalination memorandums alongside Scatec on December 21 and a three year deal with Saudi Arabia's WSM on December 27.",
+   "sources": [
+    {
+     "name": "Veolia nine month key figures, Nov 5, 2026",
+     "url": "https://www.veolia.com/en/our-media/press-releases/nine-months-2026-key-figures.md"
+    },
+    {
+     "name": "Ahram Online, Dec 21, 2026",
+     "url": "https://english.ahram.org.eg/NewsContentP/1/586433/Egypt/Egypt-signs-deals-worth--bln-for-renewablepowered-.aspx"
+    },
+    {
+     "name": "Utilities Middle East, Dec 27, 2026",
+     "url": "https://www.utilities-me.com/news/veolia-wsm-saudi-water-agreement"
+    }
+   ]
+  },
+  "leader": {
+   "week_of": "Week of December 28",
+   "name": "Paul McAndrew",
+   "role": "President and chief executive, Mueller Water Products",
+   "figs": [
+    {
+     "v": "25.2%",
+     "l": "FY2026 adjusted EBITDA margin, up 240 basis points"
+    },
+    {
+     "v": "$1.475B",
+     "l": "FY2026 net sales, up 3.2%"
+    }
+   ],
+   "body": "McAndrew became president and chief executive of Mueller Water Products on February 9, 2026, succeeding Martie Edmunds Zakas, who retired after 19 years and stays a senior advisor through December 31. He joined in 2022 from Emerson, where he ran the Professional Tools business, and led global operations and supply chain before becoming president and chief operating officer in May 2024. His first fiscal year, ended September 30, brought record adjusted EBITDA of $372.2 million on net sales of $1.475 billion and free cash flow of $207.3 million, and the quarterly dividend rose 14.3% to $0.08. His biggest call was to leave metering: Mueller agreed to move the business, about $40 million of sales, to ZENNER USA, arguing that metering needs scale and technology spending a more specialized company can supply. Guidance for fiscal 2027 excludes metering at $1.44 to $1.47 billion of sales, with capital spending of $60 to $70 million aimed at the iron foundries while the legacy brass foundry in Decatur, Illinois closes.",
+   "sources": [
+    {
+     "name": "Investing.com, Nov 6, 2025",
+     "url": "https://ng.investing.com/news/company-news/mueller-water-products-names-paul-mcandrew-as-next-ceo-93CH-2193091"
+    },
+    {
+     "name": "Mueller Water Products fiscal 2026 results, Nov 4, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001350593/000135059326000043/exhibit991releasefy26q4.htm"
+    },
+    {
+     "name": "Mueller Water Products Q4 2026 earnings call, The Motley Fool, Nov 5, 2026",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/mueller-water-mwa-q4-2026-earnings-call-transcript/"
+    }
+   ]
+  },
+  "supplier": {
+   "week_of": "Week of December 28",
+   "name": "Solenis",
+   "kicker": "Water treatment chemistry and cooling fluid services",
+   "headline": "Solenis is betting that liquid cooled AI data centers need a water chemist from commissioning onward",
+   "figs": [
+    {
+     "v": "500+",
+     "l": "Data centers Solenis says it serves"
+    },
+    {
+     "v": "78",
+     "l": "Manufacturing plants after the NCH deal"
+    }
+   ],
+   "body": [
+    "Solenis, based in Wilmington, Delaware, makes specialty chemicals and services for water treatment and industrial processes and traces its roots to 1907. Platinum Equity bought it from Clayton, Dubilier & Rice and BASF in November 2021 and merged in Sigura Water. Seven add on deals followed, including Diversey for $4.6 billion in July 2023. In November 2025 it completed the purchase of NCH, a middle market water treatment company, with Bain Capital and the Levy family keeping minority stakes. John Panichella is chief executive.",
+    "The combined company has about 23,000 employees, 78 plants and operations in more than 160 countries. On November 19, 2026 it partnered with Vertiv: Vertiv brings cooling hardware, Next Predict maintenance and field service, and Solenis the fluid chemistry, cooling water management and OnGuard water and glycol monitoring, from commissioning through operation. Solenis credits its combination with Chem-Aqua for the scale to serve more than 500 data centers.",
+    "Solenis is private and does not publish revenue or margins, so the size of its data center business is not public. On December 3 it said CDP rated it A minus for water security."
+   ],
+   "why": "Liquid cooling moves the water problem inside the rack: corrosion, contamination and glycol health decide uptime. Closed loop campuses such as Google's planned Utah site use little water but still run on fluid chemistry, which is the service Solenis sells.",
+   "sources": [
+    {
+     "name": "Solenis and Vertiv release via Water Online, Nov 19, 2026",
+     "url": "https://www.wateronline.com/doc/solenis-and-vertiv-partner-to-advance-liquid-cooling-management-for-ai-data-centers-0001"
+    },
+    {
+     "name": "Solenis, NCH acquisition completed, Nov 3, 2025",
+     "url": "https://www.solenis.com/en/resources/news-releases/2025/solenis-completes-acquisition-of-nch-corporation/"
+    },
+    {
+     "name": "Platinum Equity, Solenis portfolio page",
+     "url": "https://www.platinumequity.com/our-company/solenis/"
+    },
+    {
+     "name": "Solenis news releases",
+     "url": "https://www.solenis.com/en/resources/news-releases/"
+    }
+   ]
+  },
+  "innovation": {
+   "week_of": "Week of December 28",
+   "name": "University of Queensland",
+   "headline": "Queensland licenses two reusable PFAS sorbents to Onterris for scale up in wastewater and biosolids",
+   "figs": [
+    {
+     "v": ">95%",
+     "l": "Capture of some ultra short chain PFAS in lab columns"
+    },
+    {
+     "v": "A$7M",
+     "l": "Project to trial the magnetic resin at treatment plants"
+    }
+   ],
+   "body": "The University of Queensland's commercialisation company, UniQuest, has licensed two PFAS capture sorbents developed by polymer chemist Associate Professor Cheng Zhang at the Australian Institute for Bioengineering and Nanotechnology to Onterris, a New York Stock Exchange listed environmental company, the National Tribune reported on December 10. One sorbent is built for wastewater and industrial water; the other uses magnetic resins for harder streams such as biosolids. Both can be regenerated and reused. In laboratory and small column tests they captured more than 95% of some ultra short chain PFAS. Onterris will work with the UQ team on scale up and validation, aiming at biosolids, pharmaceutical and semiconductor uses; terms were not disclosed. The magnetic resin is also the subject of an A$7 million Cooperative Research Centres Project led by ViridAU, with A$2 million from the federal government, announced in September 2025 to trial it at Australian treatment plants over three years. No full scale performance data has been published.",
+   "sources": [
+    {
+     "name": "National Tribune, Dec 10, 2026",
+     "url": "https://www.nationaltribune.com.au/uq-technologies-target-stubborn-forever-chemicals-in-water-and-waste"
+    },
+    {
+     "name": "Dealroom, Dec 16, 2026",
+     "url": "https://dealroom.co/news/182360-onterris-licenses-uq-s-forever-chemical-capture-tech-for-scale-up/"
+    },
+    {
+     "name": "UQ News, Sep 23, 2025",
+     "url": "https://news.uq.edu.au/2025-09-magnetic-uq-tech-promising-pfas-solution-wastewater-plants"
+    }
+   ]
+  },
+  "investor": {
+   "week_of": "Week of December 21",
+   "name": "Norfund",
+   "headline": "Norway's development investor joins a $100 million plus equity platform for India's municipal water plants",
+   "figs": [
+    {
+     "v": "NOK 45.5B",
+     "l": "Portfolio at the start of 2026"
+    },
+    {
+     "v": "800 MLD",
+     "l": "Capacity target of the India water platform"
+    }
+   ],
+   "body": "Norfund is Norway's state owned investor in developing countries, with a portfolio of NOK 45.5 billion at the start of 2026, about 70% of it in Africa, 15% in Latin America, 10% in Asia and 5% in Ukraine. It invests under three mandates: development, a Climate Investment Fund and a Ukraine fund. On December 9, at the UN Water Conference in Abu Dhabi, it joined WaterEquity, the IFC and Indian treatment company VA Tech WABAG in launching a platform that will put more than $100 million of equity into municipal water public private partnerships in India. The platform targets up to 800 million liters a day of capacity over five years and expects to enable projects worth more than $700 million, with WABAG as builder and operator. Individual commitments were not disclosed.",
+   "sources": [
+    {
+     "name": "Norfund, Jan 26, 2026",
+     "url": "https://www.norfund.no/norfund-against-the-tide-with-record-investments-in-2025/"
+    },
+    {
+     "name": "WaterEquity, WABAG, IFC and Norfund release, Dec 9, 2026",
+     "url": "https://www.newswire.com/newsroom/en/banking-and-financial-services/waterequity-wabag-ifc-and-norfund-formally-launch-a-100m-water-platform-to-1551110"
+    }
+   ]
+  }
+ },
+ "capital": {
+  "intro": "Wisconsin committed $638 million in clean water loans and forgiveness to 70 towns, West Virginia approved $95 million of American Water pipe work for 2027, and Utah's port authority gave Google up to $6.1 billion in equipment tax rebates for a campus pledging under 360 acre-feet of water a year. Egypt signed a Rosatom desalination study at El Dabaa.",
+  "intro_source": {
+   "name": "Office of Gov. Tony Evers and Wisconsin DNR, Dec 28, 2026",
+   "url": "https://content.govdelivery.com/accounts/WIGOV/bulletins/43757d3"
+  },
+  "deals": [
+   {
+    "date": "Dec 30, 2026",
+    "deal": "Majority stake in Salttech, developer of the DyVaR process for desalting high salinity produced water and brines",
+    "who": "National Energy Services Reunited (NESR); Salttech Holding",
+    "value": "Not disclosed",
+    "source": {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/company-news/nesr-acquires-majority-stake-in-salttech-desalination-firm-93CH-5107294"
+    }
+   },
+   {
+    "date": "Dec 29, 2026",
+    "deal": "Memorandum to study a large seawater desalination complex at the El Dabaa nuclear plant on Egypt's northwest coast",
+    "who": "Egypt Nuclear Power Plants Authority; Rosatom Infrastructure Solutions",
+    "value": "Not disclosed",
+    "source": {
+     "name": "Ahram Online",
+     "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586998"
+    }
+   },
+   {
+    "date": "Dec 29, 2026",
+    "deal": "Approval of 2027 water and wastewater line programs, with water rates up 4.87% from January 1",
+    "who": "West Virginia American Water (American Water); West Virginia PSC",
+    "value": "$68.3M water; $26.7M wastewater",
+    "source": {
+     "name": "WV MetroNews",
+     "url": "https://wvmetronews.com/2026/12/29/psc-approves-rate-hike-for-west-virginia-water-to-cover-work-planned-for-2027/"
+    }
+   },
+   {
+    "date": "Dec 28, 2026",
+    "deal": "Clean Water Fund awards to 70 municipalities for wastewater and stormwater projects, including PFAS work in Marinette",
+    "who": "Wisconsin DNR",
+    "value": "$638M: $578M loans, $60M forgiveness",
+    "source": {
+     "name": "Office of Gov. Evers",
+     "url": "https://content.govdelivery.com/accounts/WIGOV/bulletins/43757d3"
+    }
+   },
+   {
+    "date": "Dec 28, 2026",
+    "deal": "Post performance equipment tax rebate for a 3,950 acre closed loop cooled data center campus near Milford",
+    "who": "Google (Prism Performance); Utah Inland Port Authority; Beaver County",
+    "value": "Up to $6.1B over 73 years",
+    "source": {
+     "name": "The Salt Lake Tribune",
+     "url": "https://sltrib.com/news/environment/2026/12/29/utah-inland-port-authority"
+    }
+   },
+   {
+    "date": "Dec 28, 2026",
+    "deal": "Grant for scheduled releases of up to 5,000 acre-feet a year from Lake O' the Pines through 2035; the district says it is not a water sale",
+    "who": "Amazon Data Services; Northeast Texas Municipal Water District",
+    "value": "$2M; $1.1M at signing",
+    "source": {
+     "name": "KLTV",
+     "url": "https://www.kltv.com/2026/12/29/amazon-data-services-agreement-calls-lake-o-pines-water-releases-through-2035/"
+    }
+   },
+   {
+    "date": "Dec 27, 2026",
+    "deal": "Three year memorandum to run and maintain groundwater and dam water treatment plants, including emergency portable supply",
+    "who": "Veolia; Water Solutions Company (WSM), Saudi Arabia",
+    "value": "Not disclosed",
+    "source": {
+     "name": "Utilities Middle East",
+     "url": "https://www.utilities-me.com/news/veolia-wsm-saudi-water-agreement"
+    }
+   },
+   {
+    "date": "Dec 24, 2026",
+    "deal": "Casablanca listing of Watec, desalination and water treatment builder; first day close up 10.2% after orders of 44.8 times the offer",
+    "who": "Watec; AM Invest Morocco and founder selling part",
+    "value": "782.7M dirhams (about $76M); 288.7M new money",
+    "source": {
+     "name": "TelQuel",
+     "url": "https://telquel.ma/instant-t/2026/12/24/bourse-watec-gagne-plus-de-10-pour-son-premier-jour-de-cotation_2024618"
+    }
+   }
+  ],
+  "firm": {
+   "name": "Meridiam",
+   "type": "Long term infrastructure investor and asset manager",
+   "base": "Paris, with 10 offices including Amman and Washington",
+   "headline": "Meridiam co-owns Suez and leads the equity behind Jordan's $6 billion Red Sea water carrier",
+   "figs": [
+    {
+     "v": "c. €24B",
+     "l": "Assets under management, Dec 2025"
+    },
+    {
+     "v": "46M",
+     "l": "People served with drinking water"
+    }
+   ],
+   "body": "Meridiam manages about €24 billion, has invested about €100 billion since it began and counts more than 130 projects in 58 countries, from 10 offices including Paris, Amman and Washington. Its largest water move came on January 31, 2022, when it closed the purchase of the new Suez from Veolia with GIP, each holding 40%, and Caisse des Dépôts and CNP Assurances holding 20%; the business had nearly €7 billion of revenue and about 35,000 staff. Meridiam now leads the owners of the National Carrier Project Company with Suez International and Jordan's Social Security Investment Fund. On November 26 the company secured more than $6 billion of financing, including a $375 million IFC loan and $295 million from the Green Climate Fund, to desalinate Red Sea water at Aqaba and pump about 300 million cubic meters a year up a 438 km pipeline to Amman under a 30 year concession.",
+   "sources": [
+    {
+     "name": "Meridiam, Meridiam in numbers",
+     "url": "https://www.meridiam.com/our-impact/meridiam-in-numbers/?lang=ar"
+    },
+    {
+     "name": "Veolia, Feb 1, 2022",
+     "url": "https://www.veolia.com/fr/nos-medias/newsroom/communiques-presse/veolia-annonce-finalisation-cession-du-nouveau-suez-au.md"
+    },
+    {
+     "name": "IFC, Nov 26, 2026",
+     "url": "https://www.ifc.org/en/pressroom/2026/global-financing-coalition-finances-a-water-project-worth-over-6-billion-to-transf"
+    },
+    {
+     "name": "MEED, Nov 11, 2025",
+     "url": "https://www.meed.com/jordans-6bn-water-project-nears-financial-close"
+    }
+   ]
+  }
+ },
+ "watchlist": [
+  {
+   "ticker": "XYL",
+   "name": "Xylem",
+   "seg": "Pumps, treatment, metering",
+   "note": "Signs MoU with Abu Dhabi's energy regulator, Dec 21"
+  },
+  {
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "seg": "Treatment chemistry",
+   "note": "High-Tech water for fabs and data centers"
+  },
+  {
+   "ticker": "VIE (Paris)",
+   "name": "Veolia",
+   "seg": "Utilities and water technology",
+   "note": "Three year Saudi WSM operating deal, Dec 27"
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto",
+   "seg": "Water quality and testing",
+   "note": "Dividend up 15% to $0.15 a quarter"
+  },
+  {
+   "ticker": "AWK",
+   "name": "American Water Works",
+   "seg": "Regulated utility",
+   "note": "West Virginia unit: water rates up 4.87% on Jan 1"
+  },
+  {
+   "ticker": "WTRG",
+   "name": "Essential Utilities",
+   "seg": "Regulated utility",
+   "note": "Merger: PA, NC, TX, CA and IN still pending"
+  },
+  {
+   "ticker": "HTO",
+   "name": "H2O America",
+   "seg": "Regulated utility",
+   "note": "Texas expansion through Quadvest"
+  },
+  {
+   "ticker": "CWT",
+   "name": "Watermark Utilities",
+   "seg": "Regulated utility",
+   "note": "Nevada unit becomes Nevada Water Service in Jan"
+  },
+  {
+   "ticker": "PNR",
+   "name": "Pentair",
+   "seg": "Residential and commercial",
+   "note": "Pool and water treatment"
+  },
+  {
+   "ticker": "WTS",
+   "name": "Watts Water",
+   "seg": "Building water systems",
+   "note": "Flow control inside buildings"
+  },
+  {
+   "ticker": "BMI",
+   "name": "Badger Meter",
+   "seg": "Smart metering",
+   "note": "Utility metering and software"
+  },
+  {
+   "ticker": "MWA",
+   "name": "Mueller Water Products",
+   "seg": "Valves, hydrants, pipe",
+   "note": "Exiting metering to ZENNER; record FY26 EBITDA"
+  },
+  {
+   "ticker": "ERII",
+   "name": "Energy Recovery",
+   "seg": "Desalination energy recovery",
+   "note": "Saudi plant due 2027; backlog over $60M"
+  },
+  {
+   "ticker": "6370 (Tokyo)",
+   "name": "Kurita Water",
+   "seg": "Chemistry and services",
+   "note": "H1 orders up 82%; US chip project losses"
+  },
+  {
+   "ticker": "PHO, CGW, FIW",
+   "name": "Water ETFs",
+   "seg": "Funds",
+   "note": "PHO up 4.8% in November as the S&P 500 fell 3%"
+  }
+ ],
+ "atlas": {
+  "stress": {
+   "title": "A quarter of humanity lives in extremely water stressed countries",
+   "intro": "Twenty five countries, home to one quarter of the world's population, use more than 80% of their renewable water supply every year. Even a short drought puts them at risk of running out.",
+   "regions": [
+    {
+     "name": "Middle East and North Africa",
+     "pct": 83,
+     "note": "Rises to 100% by 2050"
+    },
+    {
+     "name": "South Asia",
+     "pct": 74,
+     "note": "India carries most of the exposure"
+    }
+   ],
+   "regions_label": "Share of population exposed to extremely high water stress",
+   "facts": [
+    {
+     "v": "4 billion",
+     "l": "People facing high water stress at least one month a year"
+    },
+    {
+     "v": "$70T",
+     "l": "GDP exposed to high water stress by 2050, 31% of the world total"
+    },
+    {
+     "v": "60%",
+     "l": "Irrigated agriculture facing extremely high water stress"
+    }
+   ],
+   "hotspots": "Most stressed: Bahrain, Cyprus, Kuwait, Lebanon, Oman and Qatar. India, Mexico, Egypt and Turkey hold over half of the GDP exposed by 2050.",
+   "sources": [
+    {
+     "name": "WRI Aqueduct",
+     "url": "https://www.wri.org/insights/highest-water-stressed-countries"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/world-resources-institute-wri/25-countries-housing-one-quarter-population-face-extremely-high"
+    }
+   ]
+  },
+  "demand": {
+   "title": "Demand keeps climbing as the world adds two billion people",
+   "intro": "Global water demand has more than doubled since 1960 and has grown by just under 1% a year since the 1980s. The UN expects the population to rise from 8.2 billion in 2024 to a peak of about 10.3 billion in the mid 2080s.",
+   "pop": [
+    {
+     "y": "2024",
+     "v": 8.2
+    },
+    {
+     "y": "Mid 2080s peak",
+     "v": 10.3
+    },
+    {
+     "y": "2100",
+     "v": 10.2
+    }
+   ],
+   "facts": [
+    {
+     "v": "+20 to 25%",
+     "l": "Global water demand growth by 2050"
+    },
+    {
+     "v": "+163%",
+     "l": "Sub-Saharan Africa demand growth by 2050"
+    },
+    {
+     "v": "40%",
+     "l": "Shortfall of freshwater supply against demand by 2030 under current trends"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UN World Population Prospects 2024",
+     "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "World Economic Forum",
+     "url": "https://www.weforum.org/stories/2023/08/countries-extremely-high-water-stress/"
+    },
+    {
+     "name": "UN concept paper citing UN WWDR 2024",
+     "url": "https://sdgs.un.org/sites/default/files/2026-09/26-01371%20ATT%20Concept%20Paper%20UNWC_IDB.pdf"
+    },
+    {
+     "name": "Global Commission on the Economics of Water via WEF",
+     "url": "https://www.weforum.org/stories/2023/03/global-freshwater-demand-will-exceed-supply-40-by-2030-experts-warn/"
+    }
+   ]
+  },
+  "infra": {
+   "title": "The pipes are the biggest bill",
+   "items": [
+    {
+     "v": "$625B",
+     "l": "US drinking water needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's 7th DWINSA",
+      "url": "https://www.pew.org/en/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "$630.1B",
+     "l": "US wastewater and stormwater needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's Clean Watersheds Needs Survey",
+      "url": "https://www.pew.org/pl/research-and-analysis/articles/2024/09/05/water-system-upgrades-could-require-more-than-$1-trillion-over-next-20-years"
+     }
+    },
+    {
+     "v": "9.2M",
+     "l": "Lead service lines still in US systems",
+     "s": {
+      "name": "Pew",
+      "url": "https://www.pew.org/ru/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "324B m³",
+     "l": "Freshwater the world loses every year, enough for 280 million people",
+     "s": {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/11/04/world-annual-fresh-water-losses-could-supply-280-million-people"
+     }
+    }
+   ],
+   "note": "Distribution and transmission pipe is the largest single piece of the US drinking water need."
+  },
+  "sectors": [
+   {
+    "name": "Data centers",
+    "fig": "Up to 12%",
+    "l": "Share of US electricity data centers could use by 2028",
+    "line": "Direct cooling water was about 17 billion gallons in 2023; the water behind their power is about 12 times larger.",
+    "s": {
+     "name": "Lawrence Berkeley National Laboratory via Latitude Media",
+     "url": "https://www.latitudemedia.com/news/data-centers-hidden-water-footprint-is-linked-to-the-grid/"
+    }
+   },
+   {
+    "name": "Semiconductors",
+    "fig": "+63%",
+    "l": "Ecolab High-Tech organic growth, Q3",
+    "line": "Ultrapure water and water circularity are now strategic inputs for every new fab.",
+    "s": {
+     "name": "Quartr",
+     "url": "https://quartr.com/events/ecolab-ecl-q3-2026_3eHQ1294"
+    }
+   },
+   {
+    "name": "PFAS destruction",
+    "fig": "$2.65B",
+    "l": "Projected PFAS treatment market by 2030",
+    "line": "The market moves from capturing PFAS to destroying them, led by UV, plasma and supercritical oxidation.",
+    "s": {
+     "name": "Cleantech Group",
+     "url": "https://cleantech.com/release/pfas-destruction-technologies-see-surge-in-innovation-and-investment/"
+    }
+   },
+   {
+    "name": "Desalination and reuse",
+    "fig": "+40%",
+    "l": "Growth in global desalination capacity, 2020 to 2025",
+    "line": "Seawater and reuse now supply cities from the Gulf to Baja California.",
+    "s": {
+     "name": "Aquatech, citing IDRA",
+     "url": "https://www.aquatechtrade.com/news/desalination/energy-efficient-desalination-continues-to-drive-water-security-strategies"
+    }
+   }
+  ],
+  "security": [
+   {
+    "headline": "The UN says the world has entered water bankruptcy",
+    "text": "A UN University report in January argued that groundwater depletion, overallocation and pollution have pushed many basins past the point of recovery, and that \"crisis\" no longer describes it.",
+    "s": {
+     "name": "UN University",
+     "url": "https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy"
+    }
+   },
+   {
+    "headline": "The US and Mexico set Colorado River rules for 2027 and 2028",
+    "text": "The two countries signed a formal agreement in September on new operating guidelines for the river that supplies seven US states and northern Mexico.",
+    "s": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/hub/bucket/HomeLatestHeadlines?page=10"
+    }
+   },
+   {
+    "headline": "The Gulf runs on desalination",
+    "text": "The Middle East and North Africa host over 40% of global desalination capacity, and the Gulf Cooperation Council countries alone hold 33%.",
+    "s": {
+     "name": "IEA",
+     "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination"
+    }
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 8 to 11",
+   "year": "2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Houston Marriott Sugar Land, Texas",
+   "url": "https://producedwatersociety.com/annual-events/",
+   "pws": true,
+   "start": "2027-02-08"
+  },
+  {
+   "when": "Mar 9 to 12",
+   "year": "2027",
+   "name": "Aquatech Amsterdam",
+   "where": "RAI Amsterdam, Netherlands",
+   "url": "https://www.aquatechtrade.com/amsterdam"
+  },
+  {
+   "when": "March",
+   "year": "2027",
+   "name": "11th World Water Forum",
+   "where": "Riyadh, Saudi Arabia",
+   "url": "https://worldwaterforum.org/about/"
+  },
+  {
+   "when": "Mar 22",
+   "year": "2027",
+   "name": "World Water Day",
+   "where": "Worldwide",
+   "url": "https://www.unwater.org/"
+  },
+  {
+   "when": "Apr 6 to 8",
+   "year": "2027",
+   "name": "IWA Global Utilities Summit",
+   "where": "Hong Kong",
+   "url": "https://www.iwa-network.org/events/iwa-global-utilities-summit"
+  },
+  {
+   "when": "Apr 11 to 15",
+   "year": "2027",
+   "name": "Produced Water Society, Middle East Edition",
+   "where": "Ad'darah, Dammam, Saudi Arabia",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Apr 19 to 21",
+   "year": "2027",
+   "name": "Produced Water Society 4th Annual African Conference",
+   "where": "Eko Hotel, Lagos, Nigeria",
+   "url": "https://producedwatersociety.com/4th-annual-african-conference/",
+   "pws": true
+  },
+  {
+   "when": "May 24 to 26",
+   "year": "2027",
+   "name": "Global Water Summit",
+   "where": "Prague Hilton Atrium, Czech Republic",
+   "url": "https://www.watermeetsmoney.com/venue"
+  },
+  {
+   "when": "Jun 1 to 2",
+   "year": "2027",
+   "name": "Produced Water Society, UK Edition",
+   "where": "Ardoe House Hotel and Spa, Aberdeen, Scotland",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Jun 13 to 16",
+   "year": "2027",
+   "name": "AWWA ACE27",
+   "where": "San Diego Convention Center, California",
+   "url": "https://ace.awwa.org/"
+  },
+  {
+   "when": "Aug 3 to 5",
+   "year": "2027",
+   "name": "Produced Water Society, Permian Basin",
+   "where": "Bush Convention Center, Midland, Texas",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late August",
+   "year": "2027",
+   "name": "World Water Week",
+   "where": "Stockholm; theme: water for human and planetary health",
+   "url": "https://siwi.org/news/world-water-week-2026-what-five-days-in-stockholm-told-us-about-the-future-of-water"
+  },
+  {
+   "when": "Sep 16 to 17",
+   "year": "2027",
+   "name": "Produced Water Society, Argentina Edition",
+   "where": "Neuquén and Buenos Aires, Argentina",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Sep 25 to 29",
+   "year": "2027",
+   "name": "WEFTEC, WEF centennial",
+   "where": "McCormick Place, Chicago",
+   "url": "https://www.weftec.org"
+  },
+  {
+   "when": "Oct 4 to 8",
+   "year": "2027",
+   "name": "IWRA XX World Water Congress",
+   "where": "Istanbul, Türkiye",
+   "url": "https://www.iwra.org/iwra-xx-world-water-congress-2027"
+  },
+  {
+   "when": "November",
+   "year": "2027",
+   "name": "Produced Water Society, Asia Edition",
+   "where": "Host country and venue to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late Nov or Dec",
+   "year": "2027",
+   "name": "Produced Water Society, UAE Edition",
+   "where": "City, venue and dates to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the wire",
+  "format": "timeline",
+  "headline": "California's top court revives Kern River flows",
+  "timeline": [
+   {
+    "when": "Nov 2022",
+    "what": "Groups sue Bakersfield over its Kern River weirs"
+   },
+   {
+    "when": "Apr 2024",
+    "what": "Appeals court stays a flow order; the river dries"
+   },
+   {
+    "when": "Dec 24",
+    "what": "Supreme Court rules 7 to 0 for fish flows"
+   },
+   {
+    "when": "Oct 2027",
+    "what": "Trial on how much water stays in the river"
+   }
+  ],
+  "points": [
+   "Unanimous ruling on December 24",
+   "Applies to every California dam",
+   "No flow rate set yet"
+  ],
+  "watch": "Reconsideration requests within 30 days.",
+  "caption": "Bakersfield and Kern County farm districts can be ordered to leave river water for fish before a court weighs their own demand. Western Water and KVPR reported the December 24 California Supreme Court ruling.\n\nThe unanimous opinion applies Fish and Game Code section 5937 to every dam in the state. No flow is set yet, and trial is due in October 2027.\n\n#Water #California #WaterRights #Agriculture #KernRiver"
+ },
+ "social_slots": {
+  "afternoon": {
+   "kicker": "Afternoon: the capital",
+   "format": "number",
+   "headline": "Texas wants data center water use on the record",
+   "stat": {
+    "value": "2.5B",
+    "label": "Gallons of water a year Dallas Fort Worth data centers could use at full build out, a state audit projects."
+   },
+   "points": [
+    "HB 529: register, plan, report water use",
+    "HB 364: survey fines up to $15,000",
+    "About 30 data center bills filed"
+   ],
+   "watch": "The session opens January 12.",
+   "caption": "Dallas Fort Worth data centers could use about 2.5 billion gallons of water a year at full build out, and Texas lawmakers want operators to report it. The Fort Worth Report covered the bills on December 29.\n\nHB 529 would make large data centers register, file conservation plans and share water use with utilities. HB 364 would lift fines for skipping state water surveys from $500 to as much as $15,000.\n\n#Water #DataCenters #Texas #Utilities #Infrastructure"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "versus",
+   "headline": "Pune rations water against a supply gap",
+   "versus": {
+    "title": "TMC of water for 2026 to 2027",
+    "a": {
+     "label": "City demand estimate",
+     "value": "21",
+     "n": 21
+    },
+    "b": {
+     "label": "State allocation",
+     "value": "13",
+     "n": 13
+    },
+    "note": "Pune began alternate day supply on December 30. Its four dams held 18.77 TMC on December 29."
+   },
+   "points": [
+    "Alternate day supply from Dec 30",
+    "Khadakwasla 32% full vs 52% a year ago",
+    "Supply must last to Aug 31, 2027"
+   ],
+   "watch": "The conservation plan due January 5.",
+   "caption": "Pune's state water allocation is about 13 TMC for 2026 to 2027 against roughly 21 TMC of demand, so most taps now run every other day. The Free Press Journal reported the December 30 switch.\n\nKhadakwasla dam was 32.19% full on December 29, against 52.17% a year earlier, and the water has to last until August 31, 2027.\n\n#Water #India #Pune #Drought #WaterSecurity"
+  }
+ },
+ "place": {
+  "week_of": "Week of December 28",
+  "name": "Kinderdijk",
+  "location": "Alblasserwaard polder, South Holland, Netherlands",
+  "art": "kinderdijk.svg",
+  "art_alt": "Illustration of the Kinderdijk windmills: rows of dark thatched and red brick drainage mills with white sails lining both banks of a straight blue canal that runs to a flat green horizon under a blue sky",
+  "headline": "Nineteen 18th century windmills that kept a Dutch polder dry",
+  "body": [
+   "The Mill Network at Kinderdijk-Elshout has 19 drainage mills: eight round brick mills built for the Nederwaard in 1738, ten thatched octagonal smock mills, most built for the Overwaard in 1740, and one hollow post mill. They lifted water from the low polders into two holding reservoirs, which date to 1365 and 1369, and sluices released it to the river Lek when the river was low.",
+   "As the land sank, steam pumping stations took over in the 19th century; the Wisboom station switched from steam to electricity in 1924 and reopened as a visitor centre in 2011. The mills left regular service in 1950 but all still work as backups, and they were restored from 2008 to 2011. UNESCO lists the site as World Heritage."
+  ],
+  "facts": [
+   {
+    "v": "19",
+    "l": "Drainage mills on the site"
+   },
+   {
+    "v": "1738",
+    "l": "Nederwaard brick mills built"
+   },
+   {
+    "v": "1365",
+    "l": "Oldest holding reservoir"
+   }
+  ],
+  "visit": "Open 10:30 a.m. to 4 p.m. until the end of December; closed January 4 to 21, then open Friday to Sunday only until March 7. Adults €21, children 4 to 12 €9. On Windmill Day, the first Saturday of each month, the mills turn from 1 p.m. to 5 p.m.",
+  "why": "Pump low land into a holding reservoir, release to the river when it is low: the sequence these mills ran by wind is what electric pumping stations do here today.",
+  "sources": [
+   {
+    "name": "UNESCO World Heritage Centre, Mill Network at Kinderdijk-Elshout",
+    "url": "https://whc.unesco.org/en/list/818/"
+   },
+   {
+    "name": "Kinderdijk, Opening hours",
+    "url": "https://kinderdijk.nl/en/opening-hours/"
+   },
+   {
+    "name": "Kinderdijk, Tickets",
+    "url": "https://kinderdijk.nl/en/ticket-information/"
+   },
+   {
+    "name": "Kinderdijk, Windmill Day",
+    "url": "https://kinderdijk.nl/en/agenda/windmill-day/"
+   }
+  ]
+ }
+}

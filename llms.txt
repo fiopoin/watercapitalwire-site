@@ -3,11 +3,12 @@
 > A free daily read on the business of water for managers, investors and operators: capital, companies, technology, infrastructure and water security, with every fact sourced and dated. Each edition has a lead story traced through the water cycle (source, treatment, use, reuse, discharge), briefs across the water economy, weekly spotlights on a company, a leader, a supplier, an innovation and an investor, a capital desk of deals and firms, a water atlas on stress, demand, infrastructure, emerging sectors and security, a watchlist of water equities, a project calculator and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Google's Utah data center wins a $6.1 billion tax rebate cap and plans under 360 acre-feet of water a year](https://watercapitalwire.com/): Wednesday, December 30, 2026. Google's Utah data center campus won up to $6.1 billion in equipment tax rebates and pledges under 360 acre-feet of water a year. The Salt Lake Tribune reported the December 28 vote.
-- [Capital: Wisconsin commits $638 million in loans and forgiveness to wastewater and stormwater work in 70 communities](https://watercapitalwire.com/news/2026-12-30/wisconsin-commits-638-million-in-loans-and-forgiveness-to-wastewater.html)
-- [Desalination: Egypt and a Rosatom unit agree to study a large desalination complex at the El Dabaa nuclear plant](https://watercapitalwire.com/news/2026-12-30/egypt-and-a-rosatom-unit-agree-to-study-a-large-desalination-complex-at.html)
-- [Utilities: West Virginia approves a 4.87% water rate rise from January 1 to fund $95 million of American Water pipe work](https://watercapitalwire.com/news/2026-12-30/west-virginia-approves-a-4-87-percent-water-rate-rise-from-january-1-to.html)
-- [Utilities: Fresno approves its first water rate rise in eight years with 45 miles of mains in critical condition](https://watercapitalwire.com/news/2026-12-30/fresno-approves-its-first-water-rate-rise-in-eight-years-with-45-miles.html)
+- [California's top court lets judges enforce Kern River fish flows before weighing farm and city water demand](https://watercapitalwire.com/): Thursday, December 31, 2026. Bakersfield and Kern County farm districts can be ordered to leave river water for fish before a court weighs their own demand. Western Water and KVPR reported the December 24 California Supreme Court ruling.
+- [Capital: NESR takes majority control of Dutch brine desalination firm Salttech to treat Gulf produced water](https://watercapitalwire.com/news/2026-12-31/nesr-takes-majority-control-of-dutch-brine-desalination-firm-salttech.html)
+- [Utilities: Pune moves to alternate day water supply with a 13 TMC allocation against about 21 TMC of demand](https://watercapitalwire.com/news/2026-12-31/pune-moves-to-alternate-day-water-supply-with-a-13-tmc-allocation.html)
+- [Technology: Texas lawmakers file data center bills on water reporting and tougher fines before the January 12 session](https://watercapitalwire.com/news/2026-12-31/texas-lawmakers-file-data-center-bills-on-water-reporting-and-tougher.html)
+- [Regulation: California bars public agencies from watering decorative grass with drinking water from January 1](https://watercapitalwire.com/news/2026-12-31/california-bars-public-agencies-from-watering-decorative-grass-with.html)
+- [Utilities: Metro Manila water charges rise January 1, with Maynilad's average basic charge up 6.33%](https://watercapitalwire.com/news/2026-12-31/metro-manila-water-charges-rise-january-1-with-maynilad-s-average-basic.html)
 
 ## About
 - [How we work](https://watercapitalwire.com/method.html)
@@ -16,6 +17,7 @@
 - [Sitemap](https://watercapitalwire.com/sitemap.xml)
 
 ## Recent editions
+- [Thursday, December 31, 2026: California's top court lets judges enforce Kern River fish flows before weighing farm and city water demand](https://watercapitalwire.com/archive/2026-12-31.html)
 - [Wednesday, December 30, 2026: Google's Utah data center wins a $6.1 billion tax rebate cap and plans under 360 acre-feet of water a year](https://watercapitalwire.com/archive/2026-12-30.html)
 - [Tuesday, December 29, 2026: Amazon pays an East Texas water district $2 million to keep releasing Lake O' the Pines water through 2035](https://watercapitalwire.com/archive/2026-12-29.html)
 - [Monday, December 28, 2026: Penang commits RM24.6 billion over 40 years to Perak water so its chip plants do not run dry](https://watercapitalwire.com/archive/2026-12-28.html)
@@ -45,4 +47,3 @@
 - [December 4, 2026: EPA issues voluntary PFAS guidance for sewage sludge on farms instead of limits](https://watercapitalwire.com/archive/2026-12-04.html)
 - [December 3, 2026: Indiana report warns data centers could use up to eight times the water state planners assume](https://watercapitalwire.com/archive/2026-12-03.html)
 - [December 2, 2026: Congress sends a Clean Water Act permitting rewrite to the president after a 249 to 176 House vote](https://watercapitalwire.com/archive/2026-12-02.html)
-- [December 1, 2026: House takes up a permitting bill that would rewrite Clean Water Act reviews for pipelines and discharges](https://watercapitalwire.com/archive/2026-12-01.html)
