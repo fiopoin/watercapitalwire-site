@@ -1,0 +1,1082 @@
+{
+ "date": "2027-01-01",
+ "date_long": "Friday, January 1, 2027",
+ "edition": 43,
+ "lead": {
+  "kicker": "Colorado River",
+  "stages": [
+   "source",
+   "use"
+  ],
+  "headline": "Colorado River cuts begin as Southern California's largest water wholesaler asks to join Nevada's lawsuit",
+  "dek": "Federal rules for 2027 and 2028 take 1.25 million acre-feet a year out of Lower Basin use from January 1. The Metropolitan Water District says its river supply could lose 440,000 acre-feet a year within two years.",
+  "body": [
+   "Interior's operating guidelines for 2027 and 2028 set a Lower Basin shortage reduction of 1.25 million acre-feet in each year, Reclamation's fact sheet shows, and the cuts apply from January 1. Arizona gets about 30% less Colorado River water starting that day, AZFamily reported on December 29. The plan came from Washington after the seven basin states reached an impasse in June 2026. Interior issued its Record of Decision on August 21, and it runs only through 2028, KUNC reported.",
+   "Nevada sued Interior in federal district court on August 24, arguing the department never analyzed what the cuts would do to southern Nevada's economy. The state says up to 213,556 acre-feet of its 300,000 acre-foot allocation could be cut, leaving Las Vegas and nearby cities under 86,500 acre-feet a year; they used just under 212,500 in 2024. Arizona is also a plaintiff, and on December 9 Interior asked the court to dismiss the core water allocation claims, the Lake Powell Chronicle reported.",
+   "On December 28 the Metropolitan Water District of Southern California, which serves about 19 million people, moved to intervene. It says neither Reclamation's plan nor Nevada's proposed remedies protect its water or hydropower interests, and calls the case \"the most severe threat to Metropolitan's water supply since its formation in 1928.\" Metropolitan holds 1.212 million acre-feet a year and is first in line for cuts when California gets less than its 4.4 million acre-feet; its filing warns it could lose 440,000 acre-feet a year over two years and its entire river supply within ten, the Havasu News reported."
+  ],
+  "pipe": {
+   "source": "Lake Mead and Lake Powell, both at record lows in August 2026.",
+   "treat": "Not at issue in the case.",
+   "use": "Cities, farms and tribes in Arizona, California and Nevada share 1.25 million acre-feet a year of cuts.",
+   "reuse": "A Los Angeles area wastewater recycling plant is among the projects users are pursuing.",
+   "discharge": "Not at issue in the case."
+  },
+  "use": [
+   {
+    "who": "Lower Basin utilities",
+    "text": "The cuts apply from January 1 while the lawsuits run. Plan 2027 supply on the federal numbers now in force."
+   },
+   {
+    "who": "Farms and irrigation districts",
+    "text": "Arizona users get about 30% less river water this year. Cave Creek, about 95% reliant on the river, is among the first hit."
+   },
+   {
+    "who": "Industrial and data center sites",
+    "text": "Sites served by Phoenix, Tucson, Las Vegas or Metropolitan members share their utility's cut. Check contract curtailment terms."
+   },
+   {
+    "who": "Investors and bondholders",
+    "text": "Metropolitan says it can carry most of California's cut for about two years. Its member agencies hold the risk if that fails."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Reclamation, Future Colorado River Operations fact sheet",
+    "url": "https://www.usbr.gov/ColoradoRiverBasin/post2026/decision-doc/FutureColoradoOperations_Factsheet.pdf"
+   },
+   {
+    "name": "Today's News-Herald (Havasu), Dec 29, 2026",
+    "url": "https://www.havasunews.com/news/socal-water-giant-enters-federal-colorado-river-lawsuit/article_7586883e-2e9b-4a59-b8c6-136a6cbef81e.html"
+   },
+   {
+    "name": "AZFamily, Dec 29, 2026",
+    "url": "https://azfamily.com/2026/12/30/arizona-faces-deeper-water-cuts-heres-how-snowpack-could-help"
+   },
+   {
+    "name": "KUNC, Dec 26, 2026",
+    "url": "https://www.kunc.org/regional-news/2026-12-26/colorado-river-talks-are-stuck-water-users-on-the-ground-are-staying-busy"
+   },
+   {
+    "name": "Office of the Governor of Nevada, Aug 24, 2026",
+    "url": "https://www.gov.nv.gov/press-releases/nevada-files-lawsuit-against-department-of-the-interior-over-colorado-river-operations-record-of-decision/"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "The seven Colorado River states could not agree on new rules and reached what Nevada's negotiator called a fundamental impasse in June 2026, KUNC reported. Arizona, California and Nevada then struck a side deal to spread Lower Basin cuts, which stalled in California until Metropolitan agreed to make most of the state's share. Interior issued its own Record of Decision on August 21. Nevada sued three days later, Arizona joined the challenge, and on December 9 Interior filed a partial motion to dismiss the allocation claims. Metropolitan asked to intervene on December 28, four days before the cuts took effect."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "The 1.25 million acre-feet cut applies in both 2027 and 2028, and the same guidelines call for at least 700,000 acre-feet of system conservation through 2028 and consultation if Lake Mead is projected to fall below 1,010 feet, Reclamation's fact sheet says. Against Nevada's 300,000 acre-foot allocation, the state says up to 213,556 acre-feet could be cut, more than 70% of its share. Metropolitan's possible loss of 440,000 acre-feet a year is about 36% of its 1.212 million acre-foot entitlement."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "Metropolitan's 19 million customers across Los Angeles, San Diego, Long Beach and other cities carry the largest single exposure, since the district says it is first in line when California's supply drops. Southern Nevada depends on a small allocation it says it was already using almost in full. In Arizona, towns such as Cave Creek that get about 95% of their water from the river are among the first hit, KUNC reported. Metropolitan's filing also cites hydropower interests, so power buyers on the river have a stake."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "The court has to rule on Interior's motion to dismiss and on Metropolitan's request to intervene; no hearing dates have been published. Snowpack is the other clock: it was above normal in the Sierra Nevada but near or below normal across the central Rockies at the end of December, Western Water reported, and about 85% of the river's water comes from snow in Wyoming, northern Colorado and Utah, AZFamily reported. The current federal plan expires in 2028, and new negotiations are expected to start soon."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lake Powell Chronicle via NewsBreak, Dec 30, 2026",
+     "url": "https://www.newsbreak.com/news/5099386132222-federal-government-moves-to-trim-arizona-nevada-river-lawsuit-urges-supreme-court-venue"
+    },
+    {
+     "name": "Maven's Notebook, Dec 31, 2026",
+     "url": "https://mavensnotebook.com/2026/12/31/daily-digest-12-30-31-ninth-circuit-puts-off-feds-challenge-to-delta-salinity-requirements-major-atmospheric-river-storm-is-set-to-soak-new-years-eve-gavin-newsom-had-big-califor/"
+    },
+    {
+     "name": "Western Water, Dec 31, 2026",
+     "url": "https://www.western-water.com/2026/12/31/winter-storms-ease-western-drought/"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "sector": "Capital",
+   "region": "United States",
+   "headline": "North Carolina approves the American Water and Essential Utilities merger, the sixth state to sign off",
+   "text": "The North Carolina Utilities Commission approved the all stock merger of American Water Works and Essential Utilities, the companies said on December 31. It is the sixth favorable regulatory action, after Kentucky, Ohio, Virginia, Illinois and New Jersey. Settlements have been reached in Pennsylvania and Texas but still need commission approval. The combined company keeps the American Water name and its Camden, New Jersey headquarters, with more than 4.7 million water and wastewater connections and more than 740,000 gas connections.",
+   "why": "Pennsylvania is the largest decision left. Two administrative law judges recommended approval on December 14 with an $82 million shareholder funded bill credit fund, and the full commission has no statutory deadline. The companies still expect to close by the end of the first quarter of 2027.",
+   "sources": [
+    {
+     "name": "American Water and Essential Utilities, Dec 31, 2026",
+     "url": "https://newsroom.amwater.com/2026-12-31-American-Water-and-Essential-Utilities-Proposed-Merger-Progresses-with-Approval-from-the-North-Carolina-Utilities-Commission"
+    },
+    {
+     "name": "Smart Water Magazine, Dec 15, 2026",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/judges-at-pennsylvanias-utility-regulator-back-american-water-essential-merger-with-an-82-million-customer-fund"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The two companies announced the deal on October 27, 2025: Essential shareholders receive 0.305 American Water shares for each Essential share, about a 10% premium on the 60 day average price before the announcement. Approvals followed in Kentucky on April 21, 2026, Ohio on May 13, Virginia on June 22, Illinois on November 5 and New Jersey on December 16. North Carolina's order was announced on December 31, the same day Essential filed the release with the SEC."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "At announcement the combined company had an enterprise value of about $63 billion and a market value of about $40 billion, with about $29.3 billion of water and wastewater rate base at the end of 2024, plus $4.2 billion of gas rate base. It serves about 4.7 million connections in 17 states and 18 military installations. American Water holders will own about 69% and Essential holders about 31%. The Pennsylvania settlement's $82 million fund pays a one time $40 credit to each Aqua Pennsylvania, Pennsylvania American Water and Peoples customer within a year of closing; the commission's enforcement bureau had sought $60."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Pennsylvania is where both companies overlap most, and opposition is concentrated there. Montgomery County, Delaware County and East Whiteland Township argued the merger removes competition to buy municipal water systems, and the Chester Water Authority said a one time credit gives no lasting affordability protection. Customers get rate stay outs: Aqua until June 1, 2027 and Pennsylvania American Water until April 1, 2028. Cities weighing a sale of their water system will face one fewer large bidder."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Exceptions to the Pennsylvania recommendation were due December 21 and replies December 28, so the full commission can now vote, on a date it has not set. Texas also has a settlement awaiting approval. The companies keep their target of closing by the end of the first quarter of 2027, with John Griffith as chief executive of the combined company and Christopher Franklin as executive vice chair."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "American Water and Essential Utilities, Oct 27, 2025",
+      "url": "https://www.nasdaq.com/press-release/american-water-and-essential-utilities-merge-leading-regulated-us-water-and"
+     },
+     {
+      "name": "Essential Utilities Form 425, SEC, Dec 31, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000078128/000119312526516418/d78903d425.htm"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "sector": "Utilities",
+   "region": "Ghana",
+   "headline": "Ghana raises water tariffs 2.35% from January 1 as a weaker cedi and higher inflation feed the formula",
+   "text": "Ghana's Public Utilities Regulatory Commission raised water tariffs by 2.35% and electricity tariffs by 3.80% from January 1, 2027, in its quarterly review announced December 22. The residential rate above 5 cubic meters rises from 1,058.94 to 1,083.87 pesewas per cubic meter, the lifeline band from 598.54 to 612.63 and the commercial rate from 3,205.14 to 3,280.59. The commission cited a 3.56% fall in the cedi to GH¢11.9760 per dollar and average inflation of 5.37%, up from 4.97%.",
+   "why": "Ghana Water Limited lost 49.2% of the water it produced in the first quarter of 2026 against the regulator's 43% benchmark, so tariffs are rising on a system that bills about half of what it pumps.",
+   "sources": [
+    {
+     "name": "Public Agenda, PURC statement, Dec 22, 2026",
+     "url": "https://www.publicagenda.news/purc-increases-electricity-tariffs-by-3-8-water-tariffs-by-2-35-for-first-quarter-of-2027/"
+    },
+    {
+     "name": "MyJoyOnline, Sep 10, 2026",
+     "url": "https://www.myjoyonline.com/ghana-water-limited-records-49-2-non-revenue-water-in-q1-2026/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The commission reviews tariffs every quarter against the exchange rate, inflation, the cost of natural gas and the power generation mix, with the stated aim of keeping tariffs' real value so utilities stay viable. Water rose 0.85% on July 1, 2026. For the fourth quarter the commission held tariffs flat, announcing on September 24 that the cedi had fallen 3.04% and inflation had risen to 4.97%, but that lower gas costs and more hydro power offset them. On December 22 it announced the January increase."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The 2.35% rise is the largest water step of the last three quarters, after 0.85% in July and 0% in October. In the first quarter of 2026 Ghana Water produced 87.88 million cubic meters, up 1% from a year earlier, and sold 44.68 million, up 3.7%, a PURC report showed. National losses of 49.2% sat 6.2 points above the 43% benchmark. The Western region lost 66.1%, Accra West 57.2% and Tema 56.8%, while Central, at 25.4%, was the best performer."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Commercial users pay the highest rate, now 3,280.59 pesewas per cubic meter, more than five times the residential lifeline rate. Households in the Accra and Tema area, which accounted for 55.48 million of the 87.88 million cubic meters produced in the first quarter, sit in the districts with some of the highest losses. Ghana Water itself depends on these adjustments, since the commission sets them to keep the utility financially viable."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The decision still has to be gazetted. Electricity rises 3.80% in the same order, so businesses that pay both bills feel the two increases together from January. The next quarterly review, for April to June 2027, will again turn on the cedi, inflation and gas prices. The measure to watch alongside it is non-revenue water: if losses move toward the 43% benchmark, more of each tariff increase reaches the utility's books rather than covering leaks and theft."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Graphic Online, Sep 24, 2026",
+      "url": "https://www.graphic.com.gh/news/general-news/no-change-in-utility-tariffs-for-the-rest-of-2026.html"
+     },
+     {
+      "name": "AllAfrica, Jun 24, 2026",
+      "url": "https://allafrica.com/stories/202606240257.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ny-pfas",
+   "sector": "Regulation",
+   "region": "New York, US",
+   "headline": "New York proposes a 4 parts per trillion limit for some PFAS and a tighter lead action level",
+   "text": "New York opened public comment on December 30 on proposals that would lower the state drinking water limit for some PFAS from 10 to 4 parts per trillion and add standards for GenX chemicals and certain PFAS mixtures, WSKG reported. A companion lead rule would cut the action level from 15 to 10 parts per billion and add corrosion control, tap sampling, service line and public notice requirements, with lead and some galvanized service lines replaced by 2037. Comments close March 1.",
+   "why": "EPA proposed in May 2026 to rescind federal limits for GenX and PFAS mixtures while keeping 4 parts per trillion for PFOA and PFOS, and had not finalized that by December 1, Smart Water Magazine reported. New York would keep those chemicals regulated whatever Washington decides.",
+   "sources": [
+    {
+     "name": "WSKG, Dec 31, 2026",
+     "url": "https://www.wskg.org/regional-news/2026-12-31/new-drinking-water-safeguards-proposed-in-new-york-to-protect-against-pfas-lead"
+    },
+    {
+     "name": "Smart Water Magazine, Dec 2026",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/us-epa-has-yet-to-finalise-its-rollback-of-forever-chemical-water-limits"
+    }
+   ]
+  },
+  {
+   "id": "calam-rates",
+   "sector": "Utilities",
+   "region": "California, US",
+   "headline": "California American Water's new rates take effect January 1 to fund about $660 million of upgrades",
+   "text": "The California Public Utilities Commission approved new rates for California American Water on December 17, effective January 1, 2027, the American Water unit said. They fund about $660 million of water and wastewater work in pipeline renewal, treatment, storage and pumping, and automation. Customer Assistance Program discounts in Monterey rise from 35% to 50% of a typical bill, and a 25% essential use discount continues in other service areas.",
+   "why": "The company did not give a total revenue figure, and bill changes vary by district. For investors, the order adds California rate base as American Water heads into its Essential merger with an 8% to 9% rate base growth target.",
+   "sources": [
+    {
+     "name": "California American Water via StockTitan, Dec 2026",
+     "url": "https://www.stocktitan.net/news/AWK/california-american-water-encourages-customers-to-learn-about-new-h8zdt6ogaaql.html"
+    },
+    {
+     "name": "American Water and Essential Utilities, Oct 27, 2025",
+     "url": "https://www.nasdaq.com/press-release/american-water-and-essential-utilities-merge-leading-regulated-us-water-and"
+    }
+   ]
+  }
+ ],
+ "spotlight": {
+  "company": {
+   "week_of": "Week of December 28",
+   "name": "Veolia",
+   "headline": "Veolia grew nine month revenue 2.6% to €33.3 billion while Water Technologies slipped 2.5%",
+   "figs": [
+    {
+     "v": "€33.31B",
+     "l": "Nine month revenue, +2.6%"
+    },
+    {
+     "v": "€5.40B",
+     "l": "Nine month EBITDA, +5.1%"
+    }
+   ],
+   "body": "Paris listed Veolia runs water, waste and energy services and sells treatment technology; it supplied 110 million people with drinking water and 97 million with sanitation in 2025. In the nine months to September 30, revenue rose 2.6% at constant scope and exchange rates to €33.31 billion, EBITDA rose 5.1% to €5.40 billion and the margin widened 50 basis points to 16.2%. Water Technologies revenue fell 2.5% to €3.40 billion but grew 2.6% excluding projects, and the group confirmed its 2026 guidance. It plans more than €2 billion of disposals, €570 million already signed at an average 10.4 times EBITDA. In the last week it signed Egypt desalination memorandums alongside Scatec on December 21 and a three year deal with Saudi Arabia's WSM on December 27.",
+   "sources": [
+    {
+     "name": "Veolia nine month key figures, Nov 5, 2026",
+     "url": "https://www.veolia.com/en/our-media/press-releases/nine-months-2026-key-figures.md"
+    },
+    {
+     "name": "Ahram Online, Dec 21, 2026",
+     "url": "https://english.ahram.org.eg/NewsContentP/1/586433/Egypt/Egypt-signs-deals-worth--bln-for-renewablepowered-.aspx"
+    },
+    {
+     "name": "Utilities Middle East, Dec 27, 2026",
+     "url": "https://www.utilities-me.com/news/veolia-wsm-saudi-water-agreement"
+    }
+   ]
+  },
+  "leader": {
+   "week_of": "Week of December 28",
+   "name": "Paul McAndrew",
+   "role": "President and chief executive, Mueller Water Products",
+   "figs": [
+    {
+     "v": "25.2%",
+     "l": "FY2026 adjusted EBITDA margin, up 240 basis points"
+    },
+    {
+     "v": "$1.475B",
+     "l": "FY2026 net sales, up 3.2%"
+    }
+   ],
+   "body": "McAndrew became president and chief executive of Mueller Water Products on February 9, 2026, succeeding Martie Edmunds Zakas, who retired after 19 years and stays a senior advisor through December 31. He joined in 2022 from Emerson, where he ran the Professional Tools business, and led global operations and supply chain before becoming president and chief operating officer in May 2024. His first fiscal year, ended September 30, brought record adjusted EBITDA of $372.2 million on net sales of $1.475 billion and free cash flow of $207.3 million, and the quarterly dividend rose 14.3% to $0.08. His biggest call was to leave metering: Mueller agreed to move the business, about $40 million of sales, to ZENNER USA, arguing that metering needs scale and technology spending a more specialized company can supply. Guidance for fiscal 2027 excludes metering at $1.44 to $1.47 billion of sales, with capital spending of $60 to $70 million aimed at the iron foundries while the legacy brass foundry in Decatur, Illinois closes.",
+   "sources": [
+    {
+     "name": "Investing.com, Nov 6, 2025",
+     "url": "https://ng.investing.com/news/company-news/mueller-water-products-names-paul-mcandrew-as-next-ceo-93CH-2193091"
+    },
+    {
+     "name": "Mueller Water Products fiscal 2026 results, Nov 4, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001350593/000135059326000043/exhibit991releasefy26q4.htm"
+    },
+    {
+     "name": "Mueller Water Products Q4 2026 earnings call, The Motley Fool, Nov 5, 2026",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/mueller-water-mwa-q4-2026-earnings-call-transcript/"
+    }
+   ]
+  },
+  "supplier": {
+   "week_of": "Week of December 28",
+   "name": "Solenis",
+   "kicker": "Water treatment chemistry and cooling fluid services",
+   "headline": "Solenis is betting that liquid cooled AI data centers need a water chemist from commissioning onward",
+   "figs": [
+    {
+     "v": "500+",
+     "l": "Data centers Solenis says it serves"
+    },
+    {
+     "v": "78",
+     "l": "Manufacturing plants after the NCH deal"
+    }
+   ],
+   "body": [
+    "Solenis, based in Wilmington, Delaware, makes specialty chemicals and services for water treatment and industrial processes and traces its roots to 1907. Platinum Equity bought it from Clayton, Dubilier & Rice and BASF in November 2021 and merged in Sigura Water. Seven add on deals followed, including Diversey for $4.6 billion in July 2023. In November 2025 it completed the purchase of NCH, a middle market water treatment company, with Bain Capital and the Levy family keeping minority stakes. John Panichella is chief executive.",
+    "The combined company has about 23,000 employees, 78 plants and operations in more than 160 countries. On November 19, 2026 it partnered with Vertiv: Vertiv brings cooling hardware, Next Predict maintenance and field service, and Solenis the fluid chemistry, cooling water management and OnGuard water and glycol monitoring, from commissioning through operation. Solenis credits its combination with Chem-Aqua for the scale to serve more than 500 data centers.",
+    "Solenis is private and does not publish revenue or margins, so the size of its data center business is not public. On December 3 it said CDP rated it A minus for water security."
+   ],
+   "why": "Liquid cooling moves the water problem inside the rack: corrosion, contamination and glycol health decide uptime. Closed loop campuses such as Google's planned Utah site use little water but still run on fluid chemistry, which is the service Solenis sells.",
+   "sources": [
+    {
+     "name": "Solenis and Vertiv release via Water Online, Nov 19, 2026",
+     "url": "https://www.wateronline.com/doc/solenis-and-vertiv-partner-to-advance-liquid-cooling-management-for-ai-data-centers-0001"
+    },
+    {
+     "name": "Solenis, NCH acquisition completed, Nov 3, 2025",
+     "url": "https://www.solenis.com/en/resources/news-releases/2025/solenis-completes-acquisition-of-nch-corporation/"
+    },
+    {
+     "name": "Platinum Equity, Solenis portfolio page",
+     "url": "https://www.platinumequity.com/our-company/solenis/"
+    },
+    {
+     "name": "Solenis news releases",
+     "url": "https://www.solenis.com/en/resources/news-releases/"
+    }
+   ]
+  },
+  "innovation": {
+   "week_of": "Week of December 28",
+   "name": "University of Queensland",
+   "headline": "Queensland licenses two reusable PFAS sorbents to Onterris for scale up in wastewater and biosolids",
+   "figs": [
+    {
+     "v": ">95%",
+     "l": "Capture of some ultra short chain PFAS in lab columns"
+    },
+    {
+     "v": "A$7M",
+     "l": "Project to trial the magnetic resin at treatment plants"
+    }
+   ],
+   "body": "The University of Queensland's commercialisation company, UniQuest, has licensed two PFAS capture sorbents developed by polymer chemist Associate Professor Cheng Zhang at the Australian Institute for Bioengineering and Nanotechnology to Onterris, a New York Stock Exchange listed environmental company, the National Tribune reported on December 10. One sorbent is built for wastewater and industrial water; the other uses magnetic resins for harder streams such as biosolids. Both can be regenerated and reused. In laboratory and small column tests they captured more than 95% of some ultra short chain PFAS. Onterris will work with the UQ team on scale up and validation, aiming at biosolids, pharmaceutical and semiconductor uses; terms were not disclosed. The magnetic resin is also the subject of an A$7 million Cooperative Research Centres Project led by ViridAU, with A$2 million from the federal government, announced in September 2025 to trial it at Australian treatment plants over three years. No full scale performance data has been published.",
+   "sources": [
+    {
+     "name": "National Tribune, Dec 10, 2026",
+     "url": "https://www.nationaltribune.com.au/uq-technologies-target-stubborn-forever-chemicals-in-water-and-waste"
+    },
+    {
+     "name": "Dealroom, Dec 16, 2026",
+     "url": "https://dealroom.co/news/182360-onterris-licenses-uq-s-forever-chemical-capture-tech-for-scale-up/"
+    },
+    {
+     "name": "UQ News, Sep 23, 2025",
+     "url": "https://news.uq.edu.au/2025-09-magnetic-uq-tech-promising-pfas-solution-wastewater-plants"
+    }
+   ]
+  },
+  "investor": {
+   "week_of": "Week of December 28",
+   "name": "Iron Path Capital",
+   "headline": "Iron Path Capital is building Aetherion by buying owner led industrial water treatment firms in Texas",
+   "figs": [
+    {
+     "v": "2",
+     "l": "Texas treatment firms bought since July 2025"
+    },
+    {
+     "v": "c. 400",
+     "l": "Facilities served by Worth Hydrochem"
+    }
+   ],
+   "body": "Iron Path Capital is an operationally focused private equity firm with offices in Nashville and Charlottesville that backs lower middle market businesses in specialty chemicals and materials, engineered products and technical services sold into regulated markets. It formed Aetherion to buy independent, owner led water treatment companies serving mid sized sites such as hospitals, universities, data centers and light manufacturing. The first deal was Worth Hydrochem of Houston, founded in 1975, in July 2025; it has since more than doubled its workforce and serves about 400 facilities. The second, Watertech Services of Humble, Texas, which builds and services pure water systems for pharmaceutical, power, semiconductor and utility customers, closed in June 2026 and was announced on December 3. Aetherion launched publicly on September 17, 2026 under chief executive LaMarr Barnes, who previously led U.S. Water Services and Kurita America. No prices or fund size have been disclosed.",
+   "sources": [
+    {
+     "name": "Aetherion via EIN Presswire, Sep 17, 2026",
+     "url": "https://www.einpresswire.com/article/943036883?promo=4400"
+    },
+    {
+     "name": "Environment+Energy Leader",
+     "url": "https://environmentenergyleader.com/stories/aetherion-expands-houston-industrial-water-treatment-business,144202"
+    },
+    {
+     "name": "H2O Global News, Dec 4, 2026",
+     "url": "https://h2oglobalnews.com/aetherion-watertech-services-acquisition-texas/"
+    }
+   ]
+  }
+ },
+ "capital": {
+  "intro": "North Carolina became the sixth state to approve the American Water and Essential Utilities merger on December 31, Beijing Enterprises Water agreed to buy the rest of Qingdao Yangan for CN¥400 million, and NESR took majority control of Salttech's brine desalination technology.",
+  "intro_source": {
+   "name": "American Water and Essential Utilities, Dec 31, 2026",
+   "url": "https://newsroom.amwater.com/2026-12-31-American-Water-and-Essential-Utilities-Proposed-Merger-Progresses-with-Approval-from-the-North-Carolina-Utilities-Commission"
+  },
+  "deals": [
+   {
+    "date": "Dec 31, 2026",
+    "deal": "North Carolina Utilities Commission approval of the all stock merger, the sixth state approval; Pennsylvania and Texas settlements pending",
+    "who": "American Water Works; Essential Utilities",
+    "value": "About $63B combined enterprise value at announcement",
+    "source": {
+     "name": "American Water",
+     "url": "https://newsroom.amwater.com/2026-12-31-American-Water-and-Essential-Utilities-Proposed-Merger-Progresses-with-Approval-from-the-North-Carolina-Utilities-Commission"
+    }
+   },
+   {
+    "date": "Dec 30, 2026",
+    "deal": "Purchase of a 41.86% stake in Qingdao Yangan, making it an indirect wholly owned subsidiary; seller is a connected party",
+    "who": "Beijing Enterprises Water Group; ABC Financial Asset",
+    "value": "CN¥400 million",
+    "source": {
+     "name": "TipRanks",
+     "url": "https://tipranks.com/news/company-announcements/beijing-enterprises-water-group-agrees-to-acquire-41-86-qingdao-yangan-stake-for-cn400-million"
+    }
+   },
+   {
+    "date": "Dec 30, 2026",
+    "deal": "Majority stake in Salttech, developer of the DyVaR process for desalting high salinity produced water and brines",
+    "who": "National Energy Services Reunited (NESR); Salttech Holding",
+    "value": "Not disclosed",
+    "source": {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/company-news/nesr-acquires-majority-stake-in-salttech-desalination-firm-93CH-5107294"
+    }
+   },
+   {
+    "date": "Dec 29, 2026",
+    "deal": "Memorandum to study a large seawater desalination complex at the El Dabaa nuclear plant on Egypt's northwest coast",
+    "who": "Egypt Nuclear Power Plants Authority; Rosatom Infrastructure Solutions",
+    "value": "Not disclosed",
+    "source": {
+     "name": "Ahram Online",
+     "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586998"
+    }
+   },
+   {
+    "date": "Dec 29, 2026",
+    "deal": "Approval of 2027 water and wastewater line programs, with water rates up 4.87% from January 1",
+    "who": "West Virginia American Water (American Water); West Virginia PSC",
+    "value": "$68.3M water; $26.7M wastewater",
+    "source": {
+     "name": "WV MetroNews",
+     "url": "https://wvmetronews.com/2026/12/29/psc-approves-rate-hike-for-west-virginia-water-to-cover-work-planned-for-2027/"
+    }
+   },
+   {
+    "date": "Dec 28, 2026",
+    "deal": "Clean Water Fund awards to 70 municipalities for wastewater and stormwater projects, including PFAS work in Marinette",
+    "who": "Wisconsin DNR",
+    "value": "$638M: $578M loans, $60M forgiveness",
+    "source": {
+     "name": "Office of Gov. Evers",
+     "url": "https://content.govdelivery.com/accounts/WIGOV/bulletins/43757d3"
+    }
+   },
+   {
+    "date": "Dec 28, 2026",
+    "deal": "Post performance equipment tax rebate for a 3,950 acre closed loop cooled data center campus near Milford",
+    "who": "Google (Prism Performance); Utah Inland Port Authority; Beaver County",
+    "value": "Up to $6.1B over 73 years",
+    "source": {
+     "name": "The Salt Lake Tribune",
+     "url": "https://sltrib.com/news/environment/2026/12/29/utah-inland-port-authority"
+    }
+   },
+   {
+    "date": "Dec 28, 2026",
+    "deal": "Grant for scheduled releases of up to 5,000 acre-feet a year from Lake O' the Pines through 2035; the district says it is not a water sale",
+    "who": "Amazon Data Services; Northeast Texas Municipal Water District",
+    "value": "$2M; $1.1M at signing",
+    "source": {
+     "name": "KLTV",
+     "url": "https://www.kltv.com/2026/12/29/amazon-data-services-agreement-calls-lake-o-pines-water-releases-through-2035/"
+    }
+   }
+  ],
+  "firm": {
+   "name": "XPV Water Partners",
+   "type": "Growth equity firm focused on water",
+   "base": "Toronto, Canada",
+   "headline": "XPV Water Partners passed $1 billion under management and backs a Texas well services platform",
+   "figs": [
+    {
+     "v": "$1B+",
+     "l": "Assets under management, May 2025"
+    },
+    {
+     "v": "$625M+",
+     "l": "New capital raised across two funds"
+    }
+   ],
+   "body": "XPV Water Partners was founded in 2006 in Toronto and invests only in water, backing growth stage companies in water and wastewater management. Its first two funds closed in February 2011 and February 2014; the XPV Water Extended Value Fund opened in September 2022 and XPV Water Fund III in October 2023. In May 2025 the firm said it had raised more than $625 million of new capital across two funds and passed $1 billion under management, with recent investments in water infrastructure, ocean health and climate resilience. On February 26, 2026 it made a growth investment in Weisinger Incorporated, a Texas company of about five decades that drills, installs, services and rehabilitates water wells and repairs and sells pumps and motors, and installed Tom Vossman as chief executive. Terms were not disclosed. Managing partner David Henderson leads the firm.",
+   "sources": [
+    {
+     "name": "Private Equity International, XPV Water Partners profile",
+     "url": "https://www.privateequityinternational.com/institution-profiles/xpv-water-partners.html"
+    },
+    {
+     "name": "Smart Water Magazine, May 12, 2025",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/xpv-water-partners-raises-over-625-million-expand-investments-water"
+    },
+    {
+     "name": "Infor Capital, Feb 27, 2026",
+     "url": "https://inforcapital.com/news/xpv-water-partners-invests-in-weisinger-incorporated-to-build-leading-water-well-services-platform/"
+    }
+   ]
+  }
+ },
+ "watchlist": [
+  {
+   "ticker": "XYL",
+   "name": "Xylem",
+   "seg": "Pumps, treatment, metering",
+   "note": "Signs MoU with Abu Dhabi's energy regulator, Dec 21"
+  },
+  {
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "seg": "Treatment chemistry",
+   "note": "High-Tech water for fabs and data centers"
+  },
+  {
+   "ticker": "VIE (Paris)",
+   "name": "Veolia",
+   "seg": "Utilities and water technology",
+   "note": "Three year Saudi WSM operating deal, Dec 27"
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto",
+   "seg": "Water quality and testing",
+   "note": "Dividend up 15% to $0.15 a quarter"
+  },
+  {
+   "ticker": "AWK",
+   "name": "American Water Works",
+   "seg": "Regulated utility",
+   "note": "North Carolina approves Essential merger, Dec 31"
+  },
+  {
+   "ticker": "WTRG",
+   "name": "Essential Utilities",
+   "seg": "Regulated utility",
+   "note": "Merger: PA, TX, CA and IN still pending"
+  },
+  {
+   "ticker": "HTO",
+   "name": "H2O America",
+   "seg": "Regulated utility",
+   "note": "Texas expansion through Quadvest"
+  },
+  {
+   "ticker": "CWT",
+   "name": "Watermark Utilities",
+   "seg": "Regulated utility",
+   "note": "Nevada unit becomes Nevada Water Service in Jan"
+  },
+  {
+   "ticker": "PNR",
+   "name": "Pentair",
+   "seg": "Residential and commercial",
+   "note": "Pool and water treatment"
+  },
+  {
+   "ticker": "WTS",
+   "name": "Watts Water",
+   "seg": "Building water systems",
+   "note": "Flow control inside buildings"
+  },
+  {
+   "ticker": "BMI",
+   "name": "Badger Meter",
+   "seg": "Smart metering",
+   "note": "Utility metering and software"
+  },
+  {
+   "ticker": "MWA",
+   "name": "Mueller Water Products",
+   "seg": "Valves, hydrants, pipe",
+   "note": "Exiting metering to ZENNER; record FY26 EBITDA"
+  },
+  {
+   "ticker": "ERII",
+   "name": "Energy Recovery",
+   "seg": "Desalination energy recovery",
+   "note": "Saudi plant due 2027; backlog over $60M"
+  },
+  {
+   "ticker": "6370 (Tokyo)",
+   "name": "Kurita Water",
+   "seg": "Chemistry and services",
+   "note": "H1 orders up 82%; US chip project losses"
+  },
+  {
+   "ticker": "PHO, CGW, FIW",
+   "name": "Water ETFs",
+   "seg": "Funds",
+   "note": "PHO up 4.8% in November as the S&P 500 fell 3%"
+  }
+ ],
+ "atlas": {
+  "stress": {
+   "title": "A quarter of humanity lives in extremely water stressed countries",
+   "intro": "Twenty five countries, home to one quarter of the world's population, use more than 80% of their renewable water supply every year. Even a short drought puts them at risk of running out.",
+   "regions": [
+    {
+     "name": "Middle East and North Africa",
+     "pct": 83,
+     "note": "Rises to 100% by 2050"
+    },
+    {
+     "name": "South Asia",
+     "pct": 74,
+     "note": "India carries most of the exposure"
+    }
+   ],
+   "regions_label": "Share of population exposed to extremely high water stress",
+   "facts": [
+    {
+     "v": "4 billion",
+     "l": "People facing high water stress at least one month a year"
+    },
+    {
+     "v": "$70T",
+     "l": "GDP exposed to high water stress by 2050, 31% of the world total"
+    },
+    {
+     "v": "60%",
+     "l": "Irrigated agriculture facing extremely high water stress"
+    }
+   ],
+   "hotspots": "Most stressed: Bahrain, Cyprus, Kuwait, Lebanon, Oman and Qatar. India, Mexico, Egypt and Turkey hold over half of the GDP exposed by 2050.",
+   "sources": [
+    {
+     "name": "WRI Aqueduct",
+     "url": "https://www.wri.org/insights/highest-water-stressed-countries"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/world-resources-institute-wri/25-countries-housing-one-quarter-population-face-extremely-high"
+    }
+   ]
+  },
+  "demand": {
+   "title": "Demand keeps climbing as the world adds two billion people",
+   "intro": "Global water demand has more than doubled since 1960 and has grown by just under 1% a year since the 1980s. The UN expects the population to rise from 8.2 billion in 2024 to a peak of about 10.3 billion in the mid 2080s.",
+   "pop": [
+    {
+     "y": "2024",
+     "v": 8.2
+    },
+    {
+     "y": "Mid 2080s peak",
+     "v": 10.3
+    },
+    {
+     "y": "2100",
+     "v": 10.2
+    }
+   ],
+   "facts": [
+    {
+     "v": "+20 to 25%",
+     "l": "Global water demand growth by 2050"
+    },
+    {
+     "v": "+163%",
+     "l": "Sub-Saharan Africa demand growth by 2050"
+    },
+    {
+     "v": "40%",
+     "l": "Shortfall of freshwater supply against demand by 2030 under current trends"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UN World Population Prospects 2024",
+     "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "World Economic Forum",
+     "url": "https://www.weforum.org/stories/2023/08/countries-extremely-high-water-stress/"
+    },
+    {
+     "name": "UN concept paper citing UN WWDR 2024",
+     "url": "https://sdgs.un.org/sites/default/files/2026-09/26-01371%20ATT%20Concept%20Paper%20UNWC_IDB.pdf"
+    },
+    {
+     "name": "Global Commission on the Economics of Water via WEF",
+     "url": "https://www.weforum.org/stories/2023/03/global-freshwater-demand-will-exceed-supply-40-by-2030-experts-warn/"
+    }
+   ]
+  },
+  "infra": {
+   "title": "The pipes are the biggest bill",
+   "items": [
+    {
+     "v": "$625B",
+     "l": "US drinking water needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's 7th DWINSA",
+      "url": "https://www.pew.org/en/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "$630.1B",
+     "l": "US wastewater and stormwater needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's Clean Watersheds Needs Survey",
+      "url": "https://www.pew.org/pl/research-and-analysis/articles/2024/09/05/water-system-upgrades-could-require-more-than-$1-trillion-over-next-20-years"
+     }
+    },
+    {
+     "v": "9.2M",
+     "l": "Lead service lines still in US systems",
+     "s": {
+      "name": "Pew",
+      "url": "https://www.pew.org/ru/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "324B m³",
+     "l": "Freshwater the world loses every year, enough for 280 million people",
+     "s": {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/11/04/world-annual-fresh-water-losses-could-supply-280-million-people"
+     }
+    }
+   ],
+   "note": "Distribution and transmission pipe is the largest single piece of the US drinking water need."
+  },
+  "sectors": [
+   {
+    "name": "Data centers",
+    "fig": "Up to 12%",
+    "l": "Share of US electricity data centers could use by 2028",
+    "line": "Direct cooling water was about 17 billion gallons in 2023; the water behind their power is about 12 times larger.",
+    "s": {
+     "name": "Lawrence Berkeley National Laboratory via Latitude Media",
+     "url": "https://www.latitudemedia.com/news/data-centers-hidden-water-footprint-is-linked-to-the-grid/"
+    }
+   },
+   {
+    "name": "Semiconductors",
+    "fig": "+63%",
+    "l": "Ecolab High-Tech organic growth, Q3",
+    "line": "Ultrapure water and water circularity are now strategic inputs for every new fab.",
+    "s": {
+     "name": "Quartr",
+     "url": "https://quartr.com/events/ecolab-ecl-q3-2026_3eHQ1294"
+    }
+   },
+   {
+    "name": "PFAS destruction",
+    "fig": "$2.65B",
+    "l": "Projected PFAS treatment market by 2030",
+    "line": "The market moves from capturing PFAS to destroying them, led by UV, plasma and supercritical oxidation.",
+    "s": {
+     "name": "Cleantech Group",
+     "url": "https://cleantech.com/release/pfas-destruction-technologies-see-surge-in-innovation-and-investment/"
+    }
+   },
+   {
+    "name": "Desalination and reuse",
+    "fig": "+40%",
+    "l": "Growth in global desalination capacity, 2020 to 2025",
+    "line": "Seawater and reuse now supply cities from the Gulf to Baja California.",
+    "s": {
+     "name": "Aquatech, citing IDRA",
+     "url": "https://www.aquatechtrade.com/news/desalination/energy-efficient-desalination-continues-to-drive-water-security-strategies"
+    }
+   }
+  ],
+  "security": [
+   {
+    "headline": "The UN says the world has entered water bankruptcy",
+    "text": "A UN University report in January argued that groundwater depletion, overallocation and pollution have pushed many basins past the point of recovery, and that \"crisis\" no longer describes it.",
+    "s": {
+     "name": "UN University",
+     "url": "https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy"
+    }
+   },
+   {
+    "headline": "The US and Mexico set Colorado River rules for 2027 and 2028",
+    "text": "The two countries signed a formal agreement in September on new operating guidelines for the river that supplies seven US states and northern Mexico.",
+    "s": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/hub/bucket/HomeLatestHeadlines?page=10"
+    }
+   },
+   {
+    "headline": "The Gulf runs on desalination",
+    "text": "The Middle East and North Africa host over 40% of global desalination capacity, and the Gulf Cooperation Council countries alone hold 33%.",
+    "s": {
+     "name": "IEA",
+     "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination"
+    }
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 8 to 11",
+   "year": "2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Houston Marriott Sugar Land, Texas",
+   "url": "https://producedwatersociety.com/annual-events/",
+   "pws": true,
+   "start": "2027-02-08"
+  },
+  {
+   "when": "Mar 9 to 12",
+   "year": "2027",
+   "name": "Aquatech Amsterdam",
+   "where": "RAI Amsterdam, Netherlands",
+   "url": "https://www.aquatechtrade.com/amsterdam"
+  },
+  {
+   "when": "March",
+   "year": "2027",
+   "name": "11th World Water Forum",
+   "where": "Riyadh, Saudi Arabia",
+   "url": "https://worldwaterforum.org/about/"
+  },
+  {
+   "when": "Mar 22",
+   "year": "2027",
+   "name": "World Water Day",
+   "where": "Worldwide",
+   "url": "https://www.unwater.org/"
+  },
+  {
+   "when": "Apr 6 to 8",
+   "year": "2027",
+   "name": "IWA Global Utilities Summit",
+   "where": "Hong Kong",
+   "url": "https://www.iwa-network.org/events/iwa-global-utilities-summit"
+  },
+  {
+   "when": "Apr 11 to 15",
+   "year": "2027",
+   "name": "Produced Water Society, Middle East Edition",
+   "where": "Ad'darah, Dammam, Saudi Arabia",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Apr 19 to 21",
+   "year": "2027",
+   "name": "Produced Water Society 4th Annual African Conference",
+   "where": "Eko Hotel, Lagos, Nigeria",
+   "url": "https://producedwatersociety.com/4th-annual-african-conference/",
+   "pws": true
+  },
+  {
+   "when": "May 24 to 26",
+   "year": "2027",
+   "name": "Global Water Summit",
+   "where": "Prague Hilton Atrium, Czech Republic",
+   "url": "https://www.watermeetsmoney.com/venue"
+  },
+  {
+   "when": "Jun 1 to 2",
+   "year": "2027",
+   "name": "Produced Water Society, UK Edition",
+   "where": "Ardoe House Hotel and Spa, Aberdeen, Scotland",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Jun 13 to 16",
+   "year": "2027",
+   "name": "AWWA ACE27",
+   "where": "San Diego Convention Center, California",
+   "url": "https://ace.awwa.org/"
+  },
+  {
+   "when": "Aug 3 to 5",
+   "year": "2027",
+   "name": "Produced Water Society, Permian Basin",
+   "where": "Bush Convention Center, Midland, Texas",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late August",
+   "year": "2027",
+   "name": "World Water Week",
+   "where": "Stockholm; theme: water for human and planetary health",
+   "url": "https://siwi.org/news/world-water-week-2026-what-five-days-in-stockholm-told-us-about-the-future-of-water"
+  },
+  {
+   "when": "Sep 16 to 17",
+   "year": "2027",
+   "name": "Produced Water Society, Argentina Edition",
+   "where": "Neuquén and Buenos Aires, Argentina",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Sep 25 to 29",
+   "year": "2027",
+   "name": "WEFTEC, WEF centennial",
+   "where": "McCormick Place, Chicago",
+   "url": "https://www.weftec.org"
+  },
+  {
+   "when": "Oct 4 to 8",
+   "year": "2027",
+   "name": "IWRA XX World Water Congress",
+   "where": "Istanbul, Türkiye",
+   "url": "https://www.iwra.org/iwra-xx-world-water-congress-2027"
+  },
+  {
+   "when": "November",
+   "year": "2027",
+   "name": "Produced Water Society, Asia Edition",
+   "where": "Host country and venue to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late Nov or Dec",
+   "year": "2027",
+   "name": "Produced Water Society, UAE Edition",
+   "where": "City, venue and dates to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the wire",
+  "format": "number",
+  "headline": "Colorado River cuts begin; Metropolitan seeks to join suit",
+  "stat": {
+   "value": "1.25M",
+   "label": "Acre-feet a year cut from Lower Basin Colorado River use in 2027 and 2028 under federal rules."
+  },
+  "points": [
+   "Arizona gets about 30% less from Jan 1",
+   "Nevada sued Interior on August 24",
+   "Metropolitan: 440,000 AF a year at risk"
+  ],
+  "watch": "Rulings on Interior's motion and Metropolitan's bid.",
+  "caption": "Arizona, California and Nevada lose 1.25 million acre-feet a year of Colorado River water from January 1, and the fight has moved to court. Reclamation's guidelines set the cut; the Havasu News reported Metropolitan's December 28 motion to join Nevada's lawsuit.\n\nMetropolitan, serving about 19 million people, warns it could lose 440,000 acre-feet a year within two years.\n\n#Water #ColoradoRiver #Drought #Utilities #Arizona"
+ },
+ "social_slots": {
+  "afternoon": {
+   "kicker": "Afternoon: the capital",
+   "format": "question",
+   "headline": "American Water merger wins its sixth state approval",
+   "question": {
+    "ask": "When big water utilities merge, do customer bills end up lower or higher?",
+    "a": "Lower: scale spreads the costs",
+    "b": "Higher: fewer bidders for systems",
+    "fact": "Pennsylvania judges backed an $82M bill credit fund for this merger."
+   },
+   "points": [
+    "North Carolina approves, Dec 31",
+    "PA and TX settlements await votes",
+    "Close targeted by end of Q1 2027"
+   ],
+   "watch": "The Pennsylvania commission vote.",
+   "caption": "American Water and Essential Utilities, about 4.7 million water connections combined, won a sixth state approval on December 31. The companies said North Carolina signed off; Pennsylvania and Texas still have to vote.\n\nPennsylvania judges backed an $82 million bill credit fund, while two counties argued the deal cuts competition to buy town water systems. When big water utilities merge, do customer bills end up lower or higher? A or B?\n\n#Water #Utilities #MergersAndAcquisitions #Infrastructure #Pennsylvania"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "timeline",
+   "headline": "Ghana water tariffs rise 2.35% from January 1",
+   "timeline": [
+    {
+     "when": "Q1 2026",
+     "what": "Ghana Water loses 49.2% of the water it makes"
+    },
+    {
+     "when": "Jul 1, 2026",
+     "what": "Water tariffs rise 0.85%"
+    },
+    {
+     "when": "Oct 1, 2026",
+     "what": "Tariffs held flat for the fourth quarter"
+    },
+    {
+     "when": "Jan 1, 2027",
+     "what": "Water up 2.35%, electricity up 3.80%"
+    }
+   ],
+   "points": [
+    "Cedi down 3.56% against the dollar",
+    "Inflation input 5.37%, from 4.97%",
+    "Losses 49.2% vs a 43% benchmark"
+   ],
+   "watch": "The April quarterly review.",
+   "caption": "Ghana's water customers pay 2.35% more from January 1 after the cedi fell 3.56% against the dollar. The Public Utilities Regulatory Commission set the rise in its December 22 quarterly review, with electricity up 3.80%.\n\nGhana Water lost 49.2% of the water it produced in early 2026, above the regulator's 43% benchmark.\n\n#Water #Ghana #Africa #Utilities #WaterSecurity"
+  }
+ },
+ "place": {
+  "week_of": "Week of December 28",
+  "name": "Kinderdijk",
+  "location": "Alblasserwaard polder, South Holland, Netherlands",
+  "art": "kinderdijk.svg",
+  "art_alt": "Illustration of the Kinderdijk windmills: rows of dark thatched and red brick drainage mills with white sails lining both banks of a straight blue canal that runs to a flat green horizon under a blue sky",
+  "headline": "Nineteen 18th century windmills that kept a Dutch polder dry",
+  "body": [
+   "The Mill Network at Kinderdijk-Elshout has 19 drainage mills: eight round brick mills built for the Nederwaard in 1738, ten thatched octagonal smock mills, most built for the Overwaard in 1740, and one hollow post mill. They lifted water from the low polders into two holding reservoirs, which date to 1365 and 1369, and sluices released it to the river Lek when the river was low.",
+   "As the land sank, steam pumping stations took over in the 19th century; the Wisboom station switched from steam to electricity in 1924 and reopened as a visitor centre in 2011. The mills left regular service in 1950 but all still work as backups, and they were restored from 2008 to 2011. UNESCO lists the site as World Heritage."
+  ],
+  "facts": [
+   {
+    "v": "19",
+    "l": "Drainage mills on the site"
+   },
+   {
+    "v": "1738",
+    "l": "Nederwaard brick mills built"
+   },
+   {
+    "v": "1365",
+    "l": "Oldest holding reservoir"
+   }
+  ],
+  "visit": "Open 10:30 a.m. to 4 p.m. until the end of December; closed January 4 to 21, then open Friday to Sunday only until March 7. Adults €21, children 4 to 12 €9. On Windmill Day, the first Saturday of each month, the mills turn from 1 p.m. to 5 p.m.",
+  "why": "Pump low land into a holding reservoir, release to the river when it is low: the sequence these mills ran by wind is what electric pumping stations do here today.",
+  "sources": [
+   {
+    "name": "UNESCO World Heritage Centre, Mill Network at Kinderdijk-Elshout",
+    "url": "https://whc.unesco.org/en/list/818/"
+   },
+   {
+    "name": "Kinderdijk, Opening hours",
+    "url": "https://kinderdijk.nl/en/opening-hours/"
+   },
+   {
+    "name": "Kinderdijk, Tickets",
+    "url": "https://kinderdijk.nl/en/ticket-information/"
+   },
+   {
+    "name": "Kinderdijk, Windmill Day",
+    "url": "https://kinderdijk.nl/en/agenda/windmill-day/"
+   }
+  ]
+ }
+}
