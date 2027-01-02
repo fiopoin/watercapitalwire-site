@@ -1,0 +1,1120 @@
+{
+ "date": "2027-01-02",
+ "date_long": "Saturday, January 2, 2027",
+ "edition": 44,
+ "lead": {
+  "kicker": "Water infrastructure law",
+  "stages": [
+   "source",
+   "treat",
+   "discharge"
+  ],
+  "headline": "The water bill is law: $30.5 billion of state loan fund authority renewed through 2030",
+  "dek": "President Trump signed H.R. 11424, the Sam Graves Water Resources Development Act of 2026, ending a lapse in loan fund authority that began September 30. The cash still depends on appropriations, and government funding runs through March 19.",
+  "body": [
+   "The House Transportation and Infrastructure Committee announced on December 31 that the president had signed the Sam Graves Water Resources Development Act of 2026. The House passed it 416 to 4 on December 16 and the Senate cleared it by unanimous consent on December 19, after the defense bill that first carried the text failed. Chairman Sam Graves said the law closes out his chairmanship and his time in Congress.",
+   "For utilities the core is the two state revolving funds. The Clean Water fund is authorized at $3.5 billion a year for fiscal 2027 through 2030, and the Drinking Water fund at $3.75 billion in 2027, rising to $4.5 billion in 2030, or $16.5 billion over four years, Senator Kevin Cramer's office said. Together that is $30.5 billion of authority. Construction Dive reported $65 million a year for the WIFIA loan program, $25 million a year for alternative water sources and $45 million a year of resilience grants for midsize and large drinking water systems. An authorization is a ceiling; appropriators set the cash.",
+   "For the Army Corps the law authorizes more than 170 new feasibility studies and more than 20 projects ready for construction. It raises the cost ceiling for the Kentucky Lock addition to $2.8 billion and for the Chickamauga Lock replacement to $1.5 billion, WorkBoat reported. Section 1206(b) gives the Corps one year to report to Congress on how new commercial and industrial water users affect federal water supply projects; the text does not name data centers, The Nevada Globe found."
+  ],
+  "pipe": {
+   "source": "The Corps must report within a year on how new industrial users affect federal water supply projects.",
+   "treat": "Drinking Water fund authorized at $16.5 billion over fiscal 2027 to 2030.",
+   "use": "Small systems get $32 million a year of technical help, Cramer's office said.",
+   "reuse": "$25 million a year authorized for alternative water source projects.",
+   "discharge": "Clean Water fund authorized at $3.5 billion a year for sewer and stormwater work."
+  },
+  "use": [
+   {
+    "who": "State loan programs",
+    "text": "Authority is back through fiscal 2030. The amounts each state can lend still wait on fiscal 2027 appropriations."
+   },
+   {
+    "who": "Utilities planning to borrow",
+    "text": "Watch the earmark share: in fiscal 2026 it took about 55% of the clean water fund and 65% of drinking water."
+   },
+   {
+    "who": "Industrial and data center operators",
+    "text": "The Corps report on how new industrial water users affect federal supply projects is due within a year. It does not name data centers."
+   },
+   {
+    "who": "Investors and contractors",
+    "text": "Lock ceilings now stand at $2.8 billion for Kentucky and $1.5 billion for Chickamauga. Authorization is not funding."
+   }
+  ],
+  "sources": [
+   {
+    "name": "House Transportation and Infrastructure Committee, Dec 31, 2026",
+    "url": "https://transportation.house.gov/news/documentsingle.aspx?DocumentID=410389"
+   },
+   {
+    "name": "Office of Sen. Kevin Cramer, Dec 19, 2026",
+    "url": "https://www.cramer.senate.gov/news/press-releases/senate-passes-the-water-resources-development-act"
+   },
+   {
+    "name": "Construction Dive, Dec 11, 2026",
+    "url": "https://www.constructiondive.com/news/congress-authorizes-billions-water-infrastructure-bill/877059/"
+   },
+   {
+    "name": "WorkBoat, Dec 22, 2026",
+    "url": "https://www.workboat.com/wrda-bill-passes-both-house-and-senate-by-wide-margins"
+   },
+   {
+    "name": "The Nevada Globe, Jan 1, 2027",
+    "url": "https://thenevadaglobe.com/articles/titus-touts-data-center-water-study-the-law-trump-just-signed-doesnt-mention-data-centers-once/"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "Authority for both loan funds, last set by the 2021 infrastructure law, expired on September 30, 2026. The Senate Environment and Public Works text renewed the funds; the House version, passed 415 to 9 in September, did not, NACo reported. Negotiators put a combined text into the fiscal 2027 defense bill on December 8. When that bill stalled in the House, the water text moved on its own, passed 416 to 4 on December 16 and cleared the Senate by unanimous consent on December 19. The signing was announced on December 31."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "The 2021 infrastructure law provided $43.4 billion for the two funds, NACo reported; the new law authorizes $30.5 billion over four years, and the 2021 money was cash while the new figure is a ceiling. How much reaches state lending programs depends on how appropriations are carved up: in fiscal 2026 congressionally directed earmarks took about 55% of the clean water appropriation and 65% of the drinking water appropriation, the Environmental Policy Innovation Center found. AWWA puts drinking water investment needs above $2 trillion by 2050. On the navigation side, the Kentucky Lock ceiling has gone from $393 million in 1996 to about $1.5 billion four years ago and $2.8 billion now, and Chickamauga from $267 million in 2003 to $757 million in 2018 and $1.5 billion now, WorkBoat reported."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "Cities and districts that borrow from the state funds get a defined path after three months without one. Small systems gain $32 million a year of technical assistance, and 11 EPA grant programs fold into the two funds, Cramer's office said. A new Corps office for technical assistance and community outreach is meant to help communities find federal water money, Representative Val Hoyle's office said, and projects with fire suppression benefits in high risk areas become eligible for federal water infrastructure funding. Large new water users are the subject of the Section 1206(b) study. One Henderson, Nevada utility account tied to a Google data center was billed for about 1,241 acre-feet in 2025, more than the Bellagio, The Nevada Independent reported; that figure may include irrigation."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "The money is the next fight. The government is funded through March 19, 2027, The Waterways Journal noted, so fiscal 2027 loan fund amounts and the earmark share inside them will be set in the bills that follow. The Corps has six months to report on locks and dams on the Tennessee Tombigbee Waterway, the Black Warrior River and the Tennessee River, and one year for the industrial water user report. AWWA has said it will press Congress to fund the programs."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "NACo, Sep 17, 2026",
+     "url": "https://www.naco.org/news/us-house-passes-2026-water-resources-development-act"
+    },
+    {
+     "name": "Environmental Policy Innovation Center, Oct 2026",
+     "url": "https://www.policyinnovation.org/insights/fy2027-decisions-earmarks-and-the-state-revolving-funds"
+    },
+    {
+     "name": "Underground Infrastructure, Dec 22, 2026",
+     "url": "https://undergroundinfrastructure.com/news/2026/december/congress-passes-wrda-reauthorizing-305-billion-for-water-and-wastewater-srfs"
+    },
+    {
+     "name": "Office of Rep. Val Hoyle, Jan 1, 2027",
+     "url": "https://hoyle.house.gov/media/press-releases/huge-win-wrda-becomes-law"
+    },
+    {
+     "name": "The Waterways Journal, Dec 18, 2026",
+     "url": "https://www.waterwaysjournal.net/2026/12/18/house-passes-standalone-wrda/"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "sector": "Capital",
+   "region": "Pakistan",
+   "headline": "Pakistan signs $468 million of ADB loans for flood control and irrigation in Punjab and Khyber Pakhtunkhwa",
+   "text": "Pakistan and the Asian Development Bank signed two concessional loans worth $468 million on Wednesday, Dawn reported on December 31. The $260 million Integrated Hill Torrent Management Project in Dera Ghazi Khan and Rajanpur will divert and store flash floodwater for irrigation and improve drainage. The $208 million Khyber Pakhtunkhwa project rehabilitates the Pehur Main Canal and its network and builds the Mulkhow irrigation distribution system.",
+   "why": "ADB approved the package on November 27 and says about 728,000 people will benefit. Interest rates, total project costs and completion dates were not published. Economic Affairs Secretary Muhammad Humair Karim Kidwai pressed for timely delivery and coordination between Islamabad and the provinces.",
+   "sources": [
+    {
+     "name": "Dawn, Dec 31, 2026",
+     "url": "https://www.dawn.com/news/2054938/loan-pacts-signed-with-adb-for-468m"
+    },
+    {
+     "name": "Asian Development Bank, Nov 27, 2026",
+     "url": "https://www.adb.org/news/adb-approves-468-million-financing-package-boost-resilient-agriculture-pakistan-provinces"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "ADB's board approved both loans on November 27, 2026, describing them as a package for resilient agriculture in two provinces. The agreements were signed this week by Kidwai for the government and Emma Fan, ADB's country director for Pakistan. The Khyber Pakhtunkhwa project covers Nowshera, Swabi and Upper Chitral districts, Arab News reported; the Punjab project targets flash flood risk and floodwater harvesting in the hill torrent areas of Dera Ghazi Khan and Rajanpur."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The $468 million compares with $3.672 billion of total ADB commitments to Pakistan in 2025, up 22% from $2.995 billion in 2024, according to ADB's annual report as covered by Dawn in April. Most of that 2025 money went to fiscal and policy loans and guarantees rather than water works. ADB's cumulative Pakistan portfolio stands at 789 public sector loans, grants, guarantees and technical assistance operations worth $45.8 billion, Arab News reported."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Farmers are the intended beneficiaries: agriculture employs nearly half of Pakistan's workforce, and the floods of 2022 and 2025 destroyed large areas of farmland, especially in Punjab, Arab News reported. The Punjab and Khyber Pakhtunkhwa governments prepared the projects and carry delivery, which is why Kidwai singled out federal and provincial coordination. Engineering, canal rehabilitation and flood works contractors are the next link once procurement starts."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The loans move to implementation. Watch for the provinces' first procurement notices and for ADB project documents with costs and schedules, which the signing announcements did not include."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Arab News Pakistan, Dec 31, 2026",
+      "url": "https://www.arabnews.pk/pakistan/pakistan-adb-sign-468-million-loan-agreements-to-improve-flood-protection-irrigation-3011555"
+     },
+     {
+      "name": "Dawn, Apr 24, 2026",
+      "url": "https://www.dawn.com/news/1994524/adb-boosts-pakistan-commitments-to-37bn"
+     },
+     {
+      "name": "The Nation, Dec 31, 2026",
+      "url": "https://nation.com.pk/31-Dec-2026/govt-adb-ink-dollar-468m-loan-agreements-flood-protection-irrigation-projects"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "sector": "Utilities",
+   "region": "Saudi Arabia",
+   "headline": "Saudi water tariffs rise from January 1, with the first 15 cubic meters at SAR 1 each, up from SAR 0.10",
+   "text": "The National Water Company's revised tariffs took effect on January 1. Households pay SAR 1 per cubic meter for the first 15 cubic meters a month, SAR 2 up to 30, SAR 4 up to 45 and SAR 6 above that, with wastewater billed at half the water rate, Ajel reported. Smart Water Magazine put the old first tier at SAR 0.10, and the top rate now starts at 45 cubic meters instead of 60. A fixed monthly charge replaces the meter fee.",
+   "why": "King Salman paired the change with SAR 500 a month of support for eligible employees, retirees and social security families. Non residential users pay a flat SAR 8 plus SAR 4 for wastewater and government users SAR 10 plus SAR 5, with industrial and agricultural uses reportedly excluded. Electricity tariffs changed the same day.",
+   "sources": [
+    {
+     "name": "Ajel, Oct 25, 2026",
+     "url": "https://english.ajel.sa/saudi-arabia/sbjch69j3"
+    },
+    {
+     "name": "Smart Water Magazine, Nov 12, 2026",
+     "url": "https://smartwatermagazine.com/news/newsroom/saudi-arabia-to-raise-household-water-rates-from-january-2027"
+    },
+    {
+     "name": "Saudi Gazette, Oct 26, 2026",
+     "url": "https://saudigazette.com.sa/article/665754/saudi-arabia/saudi-arabia-announces-revised-electricity-water-and-wastewater-tariffs-effective-january-1-2027"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The National Water Company and the Saudi Electricity Company announced the revised tariffs on October 25 and 26, 2026, under the procedures that govern energy and water price changes. King Salman's directives, on the Crown Prince's recommendation, came the same weekend, the Saudi Press Agency reported via Gulf News, adding SAR 500 a month for civilian and military employees and retirees and SAR 500 for families on social security."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The first tier rises tenfold, from SAR 0.10 to SAR 1, and the 46 to 60 cubic meter band from SAR 4 to SAR 6, the largest step, Smart Water Magazine reported; it noted that sources disagree on the old price of the 16 to 30 band. Fixed charges now run from SAR 20 plus SAR 10 a month for a meter up to 20 millimeters to SAR 100 plus SAR 50 above 100 millimeters, Ajel reported. Neighbors also moved on January 1: Israel raised water and sewage rates about 5.8%, taking its quota rate to NIS 9.00 per cubic meter, and Ghana raised water tariffs 2.35%."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Large households feel the most, since the top SAR 6 rate now applies from 45 cubic meters a month. Shops, offices and other non residential accounts face a flat SAR 12 per cubic meter including wastewater, plus fixed charges of up to SAR 150 and SAR 75. Government accounts pay SAR 15 per cubic meter and fixed charges of SAR 1,000 and SAR 500 a month. Industrial and agricultural users are reportedly outside the non residential tariff."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The Saudi Water Authority hosts the Water Regulation Forum on January 24, with workshops on January 23, bringing together more than 25 regulators, with IDRA and the World Bank Group among its partners, Arab News reported. Financial sustainability and consumer protection are on the agenda. Riyadh also hosts the 11th World Water Forum later in 2027."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Gulf News, Oct 26, 2026",
+      "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-to-raise-electricity-water-and-sewage-tariffs-from-january-2027-1.500723516"
+     },
+     {
+      "name": "JFeed, Dec 13, 2026",
+      "url": "https://www.jfeed.com/business-and-economy/israel-water-rates-rise-january-2027"
+     },
+     {
+      "name": "Public Agenda, PURC statement, Dec 22, 2026",
+      "url": "https://www.publicagenda.news/purc-increases-electricity-tariffs-by-3-8-water-tariffs-by-2-35-for-first-quarter-of-2027/"
+     },
+     {
+      "name": "Arab News, Nov 1, 2026",
+      "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-to-host-water-regulation-forum-in-january-3009263"
+     }
+    ]
+   }
+  },
+  {
+   "id": "devon-verdict",
+   "sector": "Energy",
+   "region": "Texas, US",
+   "headline": "A Reeves County jury orders Devon to pay $50 million after its disposal water reached a neighbor's oil zone",
+   "text": "A West Texas jury found Devon Energy liable for trespass and negligence and awarded Stateline Operating $50 million on December 22, about 28% of the roughly $180 million it sought, Bloomberg reported via Insurance Journal. Stateline said wastewater from Devon's disposal wells in Loving County migrated into oil bearing rock under its lease across the state line in Eddy County, New Mexico. Devon said it disagrees with the verdict and plans to appeal.",
+   "why": "The Permian makes more than 20 million barrels of produced water a day, and a National Petroleum Council report says the basin is nearing its disposal limits. Until an appeal is decided, the case gives disposal operators near other leases a damages figure to weigh.",
+   "sources": [
+    {
+     "name": "Insurance Journal (Bloomberg), Dec 28, 2026",
+     "url": "https://www.insurancejournal.com/news/southcentral/2026/12/28/897104.htm"
+    },
+    {
+     "name": "FBFK Law via PR Newswire, Dec 29, 2026",
+     "url": "https://prnewswire.com/news-releases/fbfk-law-wins-50-million-verdict-against-devon-energy-in-permian-basin-wastewater-case-302975846.html"
+    }
+   ]
+  },
+  {
+   "id": "ph-water-bill",
+   "sector": "Regulation",
+   "region": "Philippines",
+   "headline": "A Philippine Senate bill would fold three water agencies into a new department and an independent regulator",
+   "text": "Senate Bill 2659, the National Water Resources Management Act filed by four committees on December 14, would abolish the National Water Resources Board, the Local Water Utilities Administration and the environment department's water office, The Philippine Star reported on January 2. A Department of Water Resources would absorb them, with MWSS and the irrigation agency attached. A five member Water Regulatory Commission would license providers and regulate tariffs.",
+   "why": "The commission would absorb the regulatory units of NWRB, LWUA and MWSS, which oversees Metro Manila's water rates, with exceptions for existing commercial, PPP and joint venture agreements. Fines for violators would run from PHP 5,000 to PHP 2 million a day. Senators take it up when session resumes later in January; agencies would get two years to transition.",
+   "sources": [
+    {
+     "name": "The Philippine Star, Jan 2, 2027",
+     "url": "https://philstar.com/headlines/2027/01/02/2580410/3-water-agencies-face-abolition-if-senate-bill-becomes-law"
+    }
+   ]
+  },
+  {
+   "id": "kc-lead",
+   "sector": "Utilities",
+   "region": "Missouri, US",
+   "headline": "Kansas City's pipe inventory finds one lead line, but 21,684 unknown and 17,253 galvanized",
+   "text": "KC Water has classified 139,982 service lines as non lead, 17,253 as galvanized steel and 21,684 as unknown after reviewing about 180,000 property records and inspecting three pilot neighborhoods, The Beacon reported via KCUR on January 2. It has found one lead line, in Lykins, and testing found no lead in the water flowing through it. The utility serves about 478,000 people.",
+   "why": "Federal rules require lead lines to be found and replaced by the end of 2037, and by November 2027 the utility must tell regulators how it will identify unknown lines and replace lead and certain galvanized ones. A KC Water official estimated last year that replacing the galvanized lines could cost more than $450 million. St. Louis has found almost 10,000 lead lines.",
+   "sources": [
+    {
+     "name": "KCUR and The Beacon, Jan 2, 2027",
+     "url": "https://www.kcur.org/health/2027-01-02/kansas-city-has-found-just-1-lead-water-line-so-far-heres-how-to-check-yours"
+    }
+   ]
+  }
+ ],
+ "spotlight": {
+  "company": {
+   "week_of": "Week of December 28",
+   "name": "Veolia",
+   "headline": "Veolia grew nine month revenue 2.6% to €33.3 billion while Water Technologies slipped 2.5%",
+   "figs": [
+    {
+     "v": "€33.31B",
+     "l": "Nine month revenue, +2.6%"
+    },
+    {
+     "v": "€5.40B",
+     "l": "Nine month EBITDA, +5.1%"
+    }
+   ],
+   "body": "Paris listed Veolia runs water, waste and energy services and sells treatment technology; it supplied 110 million people with drinking water and 97 million with sanitation in 2025. In the nine months to September 30, revenue rose 2.6% at constant scope and exchange rates to €33.31 billion, EBITDA rose 5.1% to €5.40 billion and the margin widened 50 basis points to 16.2%. Water Technologies revenue fell 2.5% to €3.40 billion but grew 2.6% excluding projects, and the group confirmed its 2026 guidance. It plans more than €2 billion of disposals, €570 million already signed at an average 10.4 times EBITDA. In the last week it signed Egypt desalination memorandums alongside Scatec on December 21 and a three year deal with Saudi Arabia's WSM on December 27.",
+   "sources": [
+    {
+     "name": "Veolia nine month key figures, Nov 5, 2026",
+     "url": "https://www.veolia.com/en/our-media/press-releases/nine-months-2026-key-figures.md"
+    },
+    {
+     "name": "Ahram Online, Dec 21, 2026",
+     "url": "https://english.ahram.org.eg/NewsContentP/1/586433/Egypt/Egypt-signs-deals-worth--bln-for-renewablepowered-.aspx"
+    },
+    {
+     "name": "Utilities Middle East, Dec 27, 2026",
+     "url": "https://www.utilities-me.com/news/veolia-wsm-saudi-water-agreement"
+    }
+   ]
+  },
+  "leader": {
+   "week_of": "Week of December 28",
+   "name": "Paul McAndrew",
+   "role": "President and chief executive, Mueller Water Products",
+   "figs": [
+    {
+     "v": "25.2%",
+     "l": "FY2026 adjusted EBITDA margin, up 240 basis points"
+    },
+    {
+     "v": "$1.475B",
+     "l": "FY2026 net sales, up 3.2%"
+    }
+   ],
+   "body": "McAndrew became president and chief executive of Mueller Water Products on February 9, 2026, succeeding Martie Edmunds Zakas, who retired after 19 years and stays a senior advisor through December 31. He joined in 2022 from Emerson, where he ran the Professional Tools business, and led global operations and supply chain before becoming president and chief operating officer in May 2024. His first fiscal year, ended September 30, brought record adjusted EBITDA of $372.2 million on net sales of $1.475 billion and free cash flow of $207.3 million, and the quarterly dividend rose 14.3% to $0.08. His biggest call was to leave metering: Mueller agreed to move the business, about $40 million of sales, to ZENNER USA, arguing that metering needs scale and technology spending a more specialized company can supply. Guidance for fiscal 2027 excludes metering at $1.44 to $1.47 billion of sales, with capital spending of $60 to $70 million aimed at the iron foundries while the legacy brass foundry in Decatur, Illinois closes.",
+   "sources": [
+    {
+     "name": "Investing.com, Nov 6, 2025",
+     "url": "https://ng.investing.com/news/company-news/mueller-water-products-names-paul-mcandrew-as-next-ceo-93CH-2193091"
+    },
+    {
+     "name": "Mueller Water Products fiscal 2026 results, Nov 4, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001350593/000135059326000043/exhibit991releasefy26q4.htm"
+    },
+    {
+     "name": "Mueller Water Products Q4 2026 earnings call, The Motley Fool, Nov 5, 2026",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/mueller-water-mwa-q4-2026-earnings-call-transcript/"
+    }
+   ]
+  },
+  "supplier": {
+   "week_of": "Week of December 28",
+   "name": "Solenis",
+   "kicker": "Water treatment chemistry and cooling fluid services",
+   "headline": "Solenis is betting that liquid cooled AI data centers need a water chemist from commissioning onward",
+   "figs": [
+    {
+     "v": "500+",
+     "l": "Data centers Solenis says it serves"
+    },
+    {
+     "v": "78",
+     "l": "Manufacturing plants after the NCH deal"
+    }
+   ],
+   "body": [
+    "Solenis, based in Wilmington, Delaware, makes specialty chemicals and services for water treatment and industrial processes and traces its roots to 1907. Platinum Equity bought it from Clayton, Dubilier & Rice and BASF in November 2021 and merged in Sigura Water. Seven add on deals followed, including Diversey for $4.6 billion in July 2023. In November 2025 it completed the purchase of NCH, a middle market water treatment company, with Bain Capital and the Levy family keeping minority stakes. John Panichella is chief executive.",
+    "The combined company has about 23,000 employees, 78 plants and operations in more than 160 countries. On November 19, 2026 it partnered with Vertiv: Vertiv brings cooling hardware, Next Predict maintenance and field service, and Solenis the fluid chemistry, cooling water management and OnGuard water and glycol monitoring, from commissioning through operation. Solenis credits its combination with Chem-Aqua for the scale to serve more than 500 data centers.",
+    "Solenis is private and does not publish revenue or margins, so the size of its data center business is not public. On December 3 it said CDP rated it A minus for water security."
+   ],
+   "why": "Liquid cooling moves the water problem inside the rack: corrosion, contamination and glycol health decide uptime. Closed loop campuses such as Google's planned Utah site use little water but still run on fluid chemistry, which is the service Solenis sells.",
+   "sources": [
+    {
+     "name": "Solenis and Vertiv release via Water Online, Nov 19, 2026",
+     "url": "https://www.wateronline.com/doc/solenis-and-vertiv-partner-to-advance-liquid-cooling-management-for-ai-data-centers-0001"
+    },
+    {
+     "name": "Solenis, NCH acquisition completed, Nov 3, 2025",
+     "url": "https://www.solenis.com/en/resources/news-releases/2025/solenis-completes-acquisition-of-nch-corporation/"
+    },
+    {
+     "name": "Platinum Equity, Solenis portfolio page",
+     "url": "https://www.platinumequity.com/our-company/solenis/"
+    },
+    {
+     "name": "Solenis news releases",
+     "url": "https://www.solenis.com/en/resources/news-releases/"
+    }
+   ]
+  },
+  "innovation": {
+   "week_of": "Week of December 28",
+   "name": "University of Queensland",
+   "headline": "Queensland licenses two reusable PFAS sorbents to Onterris for scale up in wastewater and biosolids",
+   "figs": [
+    {
+     "v": ">95%",
+     "l": "Capture of some ultra short chain PFAS in lab columns"
+    },
+    {
+     "v": "A$7M",
+     "l": "Project to trial the magnetic resin at treatment plants"
+    }
+   ],
+   "body": "The University of Queensland's commercialisation company, UniQuest, has licensed two PFAS capture sorbents developed by polymer chemist Associate Professor Cheng Zhang at the Australian Institute for Bioengineering and Nanotechnology to Onterris, a New York Stock Exchange listed environmental company, the National Tribune reported on December 10. One sorbent is built for wastewater and industrial water; the other uses magnetic resins for harder streams such as biosolids. Both can be regenerated and reused. In laboratory and small column tests they captured more than 95% of some ultra short chain PFAS. Onterris will work with the UQ team on scale up and validation, aiming at biosolids, pharmaceutical and semiconductor uses; terms were not disclosed. The magnetic resin is also the subject of an A$7 million Cooperative Research Centres Project led by ViridAU, with A$2 million from the federal government, announced in September 2025 to trial it at Australian treatment plants over three years. No full scale performance data has been published.",
+   "sources": [
+    {
+     "name": "National Tribune, Dec 10, 2026",
+     "url": "https://www.nationaltribune.com.au/uq-technologies-target-stubborn-forever-chemicals-in-water-and-waste"
+    },
+    {
+     "name": "Dealroom, Dec 16, 2026",
+     "url": "https://dealroom.co/news/182360-onterris-licenses-uq-s-forever-chemical-capture-tech-for-scale-up/"
+    },
+    {
+     "name": "UQ News, Sep 23, 2025",
+     "url": "https://news.uq.edu.au/2025-09-magnetic-uq-tech-promising-pfas-solution-wastewater-plants"
+    }
+   ]
+  },
+  "investor": {
+   "week_of": "Week of December 28",
+   "name": "Iron Path Capital",
+   "headline": "Iron Path Capital is building Aetherion by buying owner led industrial water treatment firms in Texas",
+   "figs": [
+    {
+     "v": "2",
+     "l": "Texas treatment firms bought since July 2025"
+    },
+    {
+     "v": "c. 400",
+     "l": "Facilities served by Worth Hydrochem"
+    }
+   ],
+   "body": "Iron Path Capital is an operationally focused private equity firm with offices in Nashville and Charlottesville that backs lower middle market businesses in specialty chemicals and materials, engineered products and technical services sold into regulated markets. It formed Aetherion to buy independent, owner led water treatment companies serving mid sized sites such as hospitals, universities, data centers and light manufacturing. The first deal was Worth Hydrochem of Houston, founded in 1975, in July 2025; it has since more than doubled its workforce and serves about 400 facilities. The second, Watertech Services of Humble, Texas, which builds and services pure water systems for pharmaceutical, power, semiconductor and utility customers, closed in June 2026 and was announced on December 3. Aetherion launched publicly on September 17, 2026 under chief executive LaMarr Barnes, who previously led U.S. Water Services and Kurita America. No prices or fund size have been disclosed.",
+   "sources": [
+    {
+     "name": "Aetherion via EIN Presswire, Sep 17, 2026",
+     "url": "https://www.einpresswire.com/article/943036883?promo=4400"
+    },
+    {
+     "name": "Environment+Energy Leader",
+     "url": "https://environmentenergyleader.com/stories/aetherion-expands-houston-industrial-water-treatment-business,144202"
+    },
+    {
+     "name": "H2O Global News, Dec 4, 2026",
+     "url": "https://h2oglobalnews.com/aetherion-watertech-services-acquisition-texas/"
+    }
+   ]
+  }
+ },
+ "capital": {
+  "intro": "Pakistan signed $468 million of ADB water loans for flood control and irrigation this week, North Carolina became the sixth state to approve the American Water and Essential Utilities merger on December 31, and Beijing Enterprises Water agreed to buy the rest of Qingdao Yangan for CN¥400 million.",
+  "intro_source": {
+   "name": "Dawn, Dec 31, 2026",
+   "url": "https://www.dawn.com/news/2054938/loan-pacts-signed-with-adb-for-468m"
+  },
+  "deals": [
+   {
+    "date": "Dec 31, 2026",
+    "deal": "North Carolina Utilities Commission approval of the all stock merger, the sixth state approval; Pennsylvania and Texas settlements pending",
+    "who": "American Water Works; Essential Utilities",
+    "value": "About $63B combined enterprise value at announcement",
+    "source": {
+     "name": "American Water",
+     "url": "https://newsroom.amwater.com/2026-12-31-American-Water-and-Essential-Utilities-Proposed-Merger-Progresses-with-Approval-from-the-North-Carolina-Utilities-Commission"
+    }
+   },
+   {
+    "date": "Dec 30, 2026",
+    "deal": "Two concessional loan agreements: $260M for Punjab hill torrent flood management and $208M for Khyber Pakhtunkhwa irrigation",
+    "who": "Government of Pakistan; Asian Development Bank",
+    "value": "$468M",
+    "source": {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2054938/loan-pacts-signed-with-adb-for-468m"
+    }
+   },
+   {
+    "date": "Dec 30, 2026",
+    "deal": "Purchase of a 41.86% stake in Qingdao Yangan, making it an indirect wholly owned subsidiary; seller is a connected party",
+    "who": "Beijing Enterprises Water Group; ABC Financial Asset",
+    "value": "CN¥400 million",
+    "source": {
+     "name": "TipRanks",
+     "url": "https://tipranks.com/news/company-announcements/beijing-enterprises-water-group-agrees-to-acquire-41-86-qingdao-yangan-stake-for-cn400-million"
+    }
+   },
+   {
+    "date": "Dec 30, 2026",
+    "deal": "Majority stake in Salttech, developer of the DyVaR process for desalting high salinity produced water and brines",
+    "who": "National Energy Services Reunited (NESR); Salttech Holding",
+    "value": "Not disclosed",
+    "source": {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/company-news/nesr-acquires-majority-stake-in-salttech-desalination-firm-93CH-5107294"
+    }
+   },
+   {
+    "date": "Dec 29, 2026",
+    "deal": "Memorandum to study a large seawater desalination complex at the El Dabaa nuclear plant on Egypt's northwest coast",
+    "who": "Egypt Nuclear Power Plants Authority; Rosatom Infrastructure Solutions",
+    "value": "Not disclosed",
+    "source": {
+     "name": "Ahram Online",
+     "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586998"
+    }
+   },
+   {
+    "date": "Dec 29, 2026",
+    "deal": "Approval of 2027 water and wastewater line programs, with water rates up 4.87% from January 1",
+    "who": "West Virginia American Water (American Water); West Virginia PSC",
+    "value": "$68.3M water; $26.7M wastewater",
+    "source": {
+     "name": "WV MetroNews",
+     "url": "https://wvmetronews.com/2026/12/29/psc-approves-rate-hike-for-west-virginia-water-to-cover-work-planned-for-2027/"
+    }
+   },
+   {
+    "date": "Dec 28, 2026",
+    "deal": "Clean Water Fund awards to 70 municipalities for wastewater and stormwater projects, including PFAS work in Marinette",
+    "who": "Wisconsin DNR",
+    "value": "$638M: $578M loans, $60M forgiveness",
+    "source": {
+     "name": "Office of Gov. Evers",
+     "url": "https://content.govdelivery.com/accounts/WIGOV/bulletins/43757d3"
+    }
+   },
+   {
+    "date": "Dec 28, 2026",
+    "deal": "Post performance equipment tax rebate for a 3,950 acre closed loop cooled data center campus near Milford",
+    "who": "Google (Prism Performance); Utah Inland Port Authority; Beaver County",
+    "value": "Up to $6.1B over 73 years",
+    "source": {
+     "name": "The Salt Lake Tribune",
+     "url": "https://sltrib.com/news/environment/2026/12/29/utah-inland-port-authority"
+    }
+   }
+  ],
+  "firm": {
+   "name": "XPV Water Partners",
+   "type": "Growth equity firm focused on water",
+   "base": "Toronto, Canada",
+   "headline": "XPV Water Partners passed $1 billion under management and backs a Texas well services platform",
+   "figs": [
+    {
+     "v": "$1B+",
+     "l": "Assets under management, May 2025"
+    },
+    {
+     "v": "$625M+",
+     "l": "New capital raised across two funds"
+    }
+   ],
+   "body": "XPV Water Partners was founded in 2006 in Toronto and invests only in water, backing growth stage companies in water and wastewater management. Its first two funds closed in February 2011 and February 2014; the XPV Water Extended Value Fund opened in September 2022 and XPV Water Fund III in October 2023. In May 2025 the firm said it had raised more than $625 million of new capital across two funds and passed $1 billion under management, with recent investments in water infrastructure, ocean health and climate resilience. On February 26, 2026 it made a growth investment in Weisinger Incorporated, a Texas company of about five decades that drills, installs, services and rehabilitates water wells and repairs and sells pumps and motors, and installed Tom Vossman as chief executive. Terms were not disclosed. Managing partner David Henderson leads the firm.",
+   "sources": [
+    {
+     "name": "Private Equity International, XPV Water Partners profile",
+     "url": "https://www.privateequityinternational.com/institution-profiles/xpv-water-partners.html"
+    },
+    {
+     "name": "Smart Water Magazine, May 12, 2025",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/xpv-water-partners-raises-over-625-million-expand-investments-water"
+    },
+    {
+     "name": "Infor Capital, Feb 27, 2026",
+     "url": "https://inforcapital.com/news/xpv-water-partners-invests-in-weisinger-incorporated-to-build-leading-water-well-services-platform/"
+    }
+   ]
+  }
+ },
+ "watchlist": [
+  {
+   "ticker": "XYL",
+   "name": "Xylem",
+   "seg": "Pumps, treatment, metering",
+   "note": "Signs MoU with Abu Dhabi's energy regulator, Dec 21"
+  },
+  {
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "seg": "Treatment chemistry",
+   "note": "High-Tech water for fabs and data centers"
+  },
+  {
+   "ticker": "VIE (Paris)",
+   "name": "Veolia",
+   "seg": "Utilities and water technology",
+   "note": "Three year Saudi WSM operating deal, Dec 27"
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto",
+   "seg": "Water quality and testing",
+   "note": "Dividend up 15% to $0.15 a quarter"
+  },
+  {
+   "ticker": "AWK",
+   "name": "American Water Works",
+   "seg": "Regulated utility",
+   "note": "North Carolina approves Essential merger, Dec 31"
+  },
+  {
+   "ticker": "WTRG",
+   "name": "Essential Utilities",
+   "seg": "Regulated utility",
+   "note": "Merger: PA, TX, CA and IN still pending"
+  },
+  {
+   "ticker": "HTO",
+   "name": "H2O America",
+   "seg": "Regulated utility",
+   "note": "Texas expansion through Quadvest"
+  },
+  {
+   "ticker": "CWT",
+   "name": "Watermark Utilities",
+   "seg": "Regulated utility",
+   "note": "Nevada unit becomes Nevada Water Service in Jan"
+  },
+  {
+   "ticker": "PNR",
+   "name": "Pentair",
+   "seg": "Residential and commercial",
+   "note": "Pool and water treatment"
+  },
+  {
+   "ticker": "WTS",
+   "name": "Watts Water",
+   "seg": "Building water systems",
+   "note": "Flow control inside buildings"
+  },
+  {
+   "ticker": "BMI",
+   "name": "Badger Meter",
+   "seg": "Smart metering",
+   "note": "Utility metering and software"
+  },
+  {
+   "ticker": "MWA",
+   "name": "Mueller Water Products",
+   "seg": "Valves, hydrants, pipe",
+   "note": "Exiting metering to ZENNER; record FY26 EBITDA"
+  },
+  {
+   "ticker": "ERII",
+   "name": "Energy Recovery",
+   "seg": "Desalination energy recovery",
+   "note": "Saudi plant due 2027; backlog over $60M"
+  },
+  {
+   "ticker": "6370 (Tokyo)",
+   "name": "Kurita Water",
+   "seg": "Chemistry and services",
+   "note": "H1 orders up 82%; US chip project losses"
+  },
+  {
+   "ticker": "PHO, CGW, FIW",
+   "name": "Water ETFs",
+   "seg": "Funds",
+   "note": "PHO up 4.8% in November as the S&P 500 fell 3%"
+  }
+ ],
+ "atlas": {
+  "stress": {
+   "title": "A quarter of humanity lives in extremely water stressed countries",
+   "intro": "Twenty five countries, home to one quarter of the world's population, use more than 80% of their renewable water supply every year. Even a short drought puts them at risk of running out.",
+   "regions": [
+    {
+     "name": "Middle East and North Africa",
+     "pct": 83,
+     "note": "Rises to 100% by 2050"
+    },
+    {
+     "name": "South Asia",
+     "pct": 74,
+     "note": "India carries most of the exposure"
+    }
+   ],
+   "regions_label": "Share of population exposed to extremely high water stress",
+   "facts": [
+    {
+     "v": "4 billion",
+     "l": "People facing high water stress at least one month a year"
+    },
+    {
+     "v": "$70T",
+     "l": "GDP exposed to high water stress by 2050, 31% of the world total"
+    },
+    {
+     "v": "60%",
+     "l": "Irrigated agriculture facing extremely high water stress"
+    }
+   ],
+   "hotspots": "Most stressed: Bahrain, Cyprus, Kuwait, Lebanon, Oman and Qatar. India, Mexico, Egypt and Turkey hold over half of the GDP exposed by 2050.",
+   "sources": [
+    {
+     "name": "WRI Aqueduct",
+     "url": "https://www.wri.org/insights/highest-water-stressed-countries"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "Smart Water Magazine",
+     "url": "https://smartwatermagazine.com/news/world-resources-institute-wri/25-countries-housing-one-quarter-population-face-extremely-high"
+    }
+   ]
+  },
+  "demand": {
+   "title": "Demand keeps climbing as the world adds two billion people",
+   "intro": "Global water demand has more than doubled since 1960 and has grown by just under 1% a year since the 1980s. The UN expects the population to rise from 8.2 billion in 2024 to a peak of about 10.3 billion in the mid 2080s.",
+   "pop": [
+    {
+     "y": "2024",
+     "v": 8.2
+    },
+    {
+     "y": "Mid 2080s peak",
+     "v": 10.3
+    },
+    {
+     "y": "2100",
+     "v": 10.2
+    }
+   ],
+   "facts": [
+    {
+     "v": "+20 to 25%",
+     "l": "Global water demand growth by 2050"
+    },
+    {
+     "v": "+163%",
+     "l": "Sub-Saharan Africa demand growth by 2050"
+    },
+    {
+     "v": "40%",
+     "l": "Shortfall of freshwater supply against demand by 2030 under current trends"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UN World Population Prospects 2024",
+     "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/insights/17-countries-home-one-quarter-worlds-population-face-extremely-high-water-stress"
+    },
+    {
+     "name": "World Economic Forum",
+     "url": "https://www.weforum.org/stories/2023/08/countries-extremely-high-water-stress/"
+    },
+    {
+     "name": "UN concept paper citing UN WWDR 2024",
+     "url": "https://sdgs.un.org/sites/default/files/2026-09/26-01371%20ATT%20Concept%20Paper%20UNWC_IDB.pdf"
+    },
+    {
+     "name": "Global Commission on the Economics of Water via WEF",
+     "url": "https://www.weforum.org/stories/2023/03/global-freshwater-demand-will-exceed-supply-40-by-2030-experts-warn/"
+    }
+   ]
+  },
+  "infra": {
+   "title": "The pipes are the biggest bill",
+   "items": [
+    {
+     "v": "$625B",
+     "l": "US drinking water needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's 7th DWINSA",
+      "url": "https://www.pew.org/en/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "$630.1B",
+     "l": "US wastewater and stormwater needs over 20 years, EPA survey",
+     "s": {
+      "name": "Pew, on EPA's Clean Watersheds Needs Survey",
+      "url": "https://www.pew.org/pl/research-and-analysis/articles/2024/09/05/water-system-upgrades-could-require-more-than-$1-trillion-over-next-20-years"
+     }
+    },
+    {
+     "v": "9.2M",
+     "l": "Lead service lines still in US systems",
+     "s": {
+      "name": "Pew",
+      "url": "https://www.pew.org/ru/research-and-analysis/articles/2023/09/25/more-federal-funding-needed-to-improve-drinking-water-epa-study-finds"
+     }
+    },
+    {
+     "v": "324B m³",
+     "l": "Freshwater the world loses every year, enough for 280 million people",
+     "s": {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/11/04/world-annual-fresh-water-losses-could-supply-280-million-people"
+     }
+    }
+   ],
+   "note": "Distribution and transmission pipe is the largest single piece of the US drinking water need."
+  },
+  "sectors": [
+   {
+    "name": "Data centers",
+    "fig": "Up to 12%",
+    "l": "Share of US electricity data centers could use by 2028",
+    "line": "Direct cooling water was about 17 billion gallons in 2023; the water behind their power is about 12 times larger.",
+    "s": {
+     "name": "Lawrence Berkeley National Laboratory via Latitude Media",
+     "url": "https://www.latitudemedia.com/news/data-centers-hidden-water-footprint-is-linked-to-the-grid/"
+    }
+   },
+   {
+    "name": "Semiconductors",
+    "fig": "+63%",
+    "l": "Ecolab High-Tech organic growth, Q3",
+    "line": "Ultrapure water and water circularity are now strategic inputs for every new fab.",
+    "s": {
+     "name": "Quartr",
+     "url": "https://quartr.com/events/ecolab-ecl-q3-2026_3eHQ1294"
+    }
+   },
+   {
+    "name": "PFAS destruction",
+    "fig": "$2.65B",
+    "l": "Projected PFAS treatment market by 2030",
+    "line": "The market moves from capturing PFAS to destroying them, led by UV, plasma and supercritical oxidation.",
+    "s": {
+     "name": "Cleantech Group",
+     "url": "https://cleantech.com/release/pfas-destruction-technologies-see-surge-in-innovation-and-investment/"
+    }
+   },
+   {
+    "name": "Desalination and reuse",
+    "fig": "+40%",
+    "l": "Growth in global desalination capacity, 2020 to 2025",
+    "line": "Seawater and reuse now supply cities from the Gulf to Baja California.",
+    "s": {
+     "name": "Aquatech, citing IDRA",
+     "url": "https://www.aquatechtrade.com/news/desalination/energy-efficient-desalination-continues-to-drive-water-security-strategies"
+    }
+   }
+  ],
+  "security": [
+   {
+    "headline": "The UN says the world has entered water bankruptcy",
+    "text": "A UN University report in January argued that groundwater depletion, overallocation and pollution have pushed many basins past the point of recovery, and that \"crisis\" no longer describes it.",
+    "s": {
+     "name": "UN University",
+     "url": "https://unu.edu/inweh/news/world-enters-era-of-global-water-bankruptcy"
+    }
+   },
+   {
+    "headline": "The US and Mexico set Colorado River rules for 2027 and 2028",
+    "text": "The two countries signed a formal agreement in September on new operating guidelines for the river that supplies seven US states and northern Mexico.",
+    "s": {
+     "name": "Water Online",
+     "url": "https://www.wateronline.com/hub/bucket/HomeLatestHeadlines?page=10"
+    }
+   },
+   {
+    "headline": "The Gulf runs on desalination",
+    "text": "The Middle East and North Africa host over 40% of global desalination capacity, and the Gulf Cooperation Council countries alone hold 33%.",
+    "s": {
+     "name": "IEA",
+     "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination"
+    }
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Jan 23 to 24",
+   "year": "2027",
+   "name": "Water Regulation Forum (WREX 2027)",
+   "where": "Saudi Water Authority, Saudi Arabia",
+   "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-to-host-water-regulation-forum-in-january-3009263",
+   "start": "2027-01-23"
+  },
+  {
+   "when": "Feb 8 to 11",
+   "year": "2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Houston Marriott Sugar Land, Texas",
+   "url": "https://producedwatersociety.com/annual-events/",
+   "pws": true
+  },
+  {
+   "when": "Mar 9 to 12",
+   "year": "2027",
+   "name": "Aquatech Amsterdam",
+   "where": "RAI Amsterdam, Netherlands",
+   "url": "https://www.aquatechtrade.com/amsterdam"
+  },
+  {
+   "when": "March",
+   "year": "2027",
+   "name": "11th World Water Forum",
+   "where": "Riyadh, Saudi Arabia",
+   "url": "https://worldwaterforum.org/about/"
+  },
+  {
+   "when": "Mar 22",
+   "year": "2027",
+   "name": "World Water Day",
+   "where": "Worldwide",
+   "url": "https://www.unwater.org/"
+  },
+  {
+   "when": "Apr 6 to 8",
+   "year": "2027",
+   "name": "IWA Global Utilities Summit",
+   "where": "Hong Kong",
+   "url": "https://www.iwa-network.org/events/iwa-global-utilities-summit"
+  },
+  {
+   "when": "Apr 11 to 15",
+   "year": "2027",
+   "name": "Produced Water Society, Middle East Edition",
+   "where": "Ad'darah, Dammam, Saudi Arabia",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Apr 19 to 21",
+   "year": "2027",
+   "name": "Produced Water Society 4th Annual African Conference",
+   "where": "Eko Hotel, Lagos, Nigeria",
+   "url": "https://producedwatersociety.com/4th-annual-african-conference/",
+   "pws": true
+  },
+  {
+   "when": "May 24 to 26",
+   "year": "2027",
+   "name": "Global Water Summit",
+   "where": "Prague Hilton Atrium, Czech Republic",
+   "url": "https://www.watermeetsmoney.com/venue"
+  },
+  {
+   "when": "Jun 1 to 2",
+   "year": "2027",
+   "name": "Produced Water Society, UK Edition",
+   "where": "Ardoe House Hotel and Spa, Aberdeen, Scotland",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Jun 13 to 16",
+   "year": "2027",
+   "name": "AWWA ACE27",
+   "where": "San Diego Convention Center, California",
+   "url": "https://ace.awwa.org/"
+  },
+  {
+   "when": "Aug 3 to 5",
+   "year": "2027",
+   "name": "Produced Water Society, Permian Basin",
+   "where": "Bush Convention Center, Midland, Texas",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late August",
+   "year": "2027",
+   "name": "World Water Week",
+   "where": "Stockholm; theme: water for human and planetary health",
+   "url": "https://siwi.org/news/world-water-week-2026-what-five-days-in-stockholm-told-us-about-the-future-of-water"
+  },
+  {
+   "when": "Sep 16 to 17",
+   "year": "2027",
+   "name": "Produced Water Society, Argentina Edition",
+   "where": "Neuquén and Buenos Aires, Argentina",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Sep 25 to 29",
+   "year": "2027",
+   "name": "WEFTEC, WEF centennial",
+   "where": "McCormick Place, Chicago",
+   "url": "https://www.weftec.org"
+  },
+  {
+   "when": "Oct 4 to 8",
+   "year": "2027",
+   "name": "IWRA XX World Water Congress",
+   "where": "Istanbul, Türkiye",
+   "url": "https://www.iwra.org/iwra-xx-world-water-congress-2027"
+  },
+  {
+   "when": "November",
+   "year": "2027",
+   "name": "Produced Water Society, Asia Edition",
+   "where": "Host country and venue to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  },
+  {
+   "when": "Late Nov or Dec",
+   "year": "2027",
+   "name": "Produced Water Society, UAE Edition",
+   "where": "City, venue and dates to be announced",
+   "url": "https://producedwatersociety.com/calendar/",
+   "pws": true
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the wire",
+  "format": "versus",
+  "headline": "The water bill is law: $30.5B of loan fund authority",
+  "versus": {
+   "title": "State revolving fund money for water",
+   "a": {
+    "label": "2021 infrastructure law",
+    "value": "$43.4B",
+    "n": 43.4
+   },
+   "b": {
+    "label": "WRDA 2026, fiscal 2027 to 2030",
+    "value": "$30.5B",
+    "n": 30.5
+   },
+   "note": "The 2021 law provided cash. The new law sets a ceiling that appropriators still have to fill after March 19."
+  },
+  "points": [
+   "Signing announced December 31",
+   "Clean water fund: $3.5B a year",
+   "Corps to study new industrial users"
+  ],
+  "watch": "Fiscal 2027 appropriations after March 19.",
+  "caption": "Cities and water districts get $30.5 billion of state loan fund authority through 2030 now that the water bill is law. The House Transportation and Infrastructure Committee announced the signing on December 31.\n\nThe 2021 infrastructure law provided $43.4 billion for the same funds, NACo reported, and that was cash; the new figure is a ceiling that appropriators still have to fill.\n\n#Water #WaterInfrastructure #WRDA #Utilities #Congress"
+ },
+ "social_slots": {
+  "afternoon": {
+   "kicker": "Afternoon: the capital",
+   "format": "number",
+   "headline": "Jury orders Devon to pay $50M over disposal water",
+   "stat": {
+    "value": "$50M",
+    "label": "Damages a Reeves County jury awarded Stateline Operating against Devon Energy on December 22."
+   },
+   "points": [
+    "Stateline sought about $180 million",
+    "Liable for trespass and negligence",
+    "Devon says it will appeal"
+   ],
+   "watch": "Post trial rulings and Devon's appeal.",
+   "caption": "Permian operators that inject produced water now face a $50 million precedent: a Texas jury found Devon Energy liable after its disposal water reached a neighbor's oil. Bloomberg reported the December 22 verdict for Stateline Operating, which sought about $180 million.\n\nDevon disagrees and plans to appeal. The basin makes more than 20 million barrels of produced water a day.\n\n#ProducedWater #Permian #OilAndGas #Water #Energy"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "question",
+   "headline": "Saudi water tariffs rise from January 1",
+   "question": {
+    "ask": "Should households pay closer to the full cost of their water?",
+    "a": "Yes: real prices cut waste",
+    "b": "No: keep basic water cheap",
+    "fact": "Saudi Arabia now charges 1 riyal a cubic meter for the first 15 each month, up from 0.10."
+   },
+   "points": [
+    "Top rate SAR 6 from 45 cubic meters",
+    "Wastewater billed at half the rate",
+    "SAR 500 monthly support for eligible"
+   ],
+   "watch": "Water Regulation Forum, January 24.",
+   "caption": "Saudi households now pay SAR 1 a cubic meter for their first 15 cubic meters of water a month, up from SAR 0.10. The National Water Company's new tariffs took effect January 1, Ajel and Smart Water Magazine reported.\n\nEligible families get SAR 500 a month of support, and wastewater is billed at half the water rate. Should households pay closer to the full cost of their water? A or B?\n\n#Water #SaudiArabia #Utilities #WaterSecurity #MiddleEast"
+  }
+ },
+ "place": {
+  "week_of": "Week of December 28",
+  "name": "Kinderdijk",
+  "location": "Alblasserwaard polder, South Holland, Netherlands",
+  "art": "kinderdijk.svg",
+  "art_alt": "Illustration of the Kinderdijk windmills: rows of dark thatched and red brick drainage mills with white sails lining both banks of a straight blue canal that runs to a flat green horizon under a blue sky",
+  "headline": "Nineteen 18th century windmills that kept a Dutch polder dry",
+  "body": [
+   "The Mill Network at Kinderdijk-Elshout has 19 drainage mills: eight round brick mills built for the Nederwaard in 1738, ten thatched octagonal smock mills, most built for the Overwaard in 1740, and one hollow post mill. They lifted water from the low polders into two holding reservoirs, which date to 1365 and 1369, and sluices released it to the river Lek when the river was low.",
+   "As the land sank, steam pumping stations took over in the 19th century; the Wisboom station switched from steam to electricity in 1924 and reopened as a visitor centre in 2011. The mills left regular service in 1950 but all still work as backups, and they were restored from 2008 to 2011. UNESCO lists the site as World Heritage."
+  ],
+  "facts": [
+   {
+    "v": "19",
+    "l": "Drainage mills on the site"
+   },
+   {
+    "v": "1738",
+    "l": "Nederwaard brick mills built"
+   },
+   {
+    "v": "1365",
+    "l": "Oldest holding reservoir"
+   }
+  ],
+  "visit": "Open 10:30 a.m. to 4 p.m. until the end of December; closed January 4 to 21, then open Friday to Sunday only until March 7. Adults €21, children 4 to 12 €9. On Windmill Day, the first Saturday of each month, the mills turn from 1 p.m. to 5 p.m.",
+  "why": "Pump low land into a holding reservoir, release to the river when it is low: the sequence these mills ran by wind is what electric pumping stations do here today.",
+  "sources": [
+   {
+    "name": "UNESCO World Heritage Centre, Mill Network at Kinderdijk-Elshout",
+    "url": "https://whc.unesco.org/en/list/818/"
+   },
+   {
+    "name": "Kinderdijk, Opening hours",
+    "url": "https://kinderdijk.nl/en/opening-hours/"
+   },
+   {
+    "name": "Kinderdijk, Tickets",
+    "url": "https://kinderdijk.nl/en/ticket-information/"
+   },
+   {
+    "name": "Kinderdijk, Windmill Day",
+    "url": "https://kinderdijk.nl/en/agenda/windmill-day/"
+   }
+  ]
+ }
+}

@@ -3,11 +3,12 @@
 > A free daily read on the business of water for managers, investors and operators: capital, companies, technology, infrastructure and water security, with every fact sourced and dated. Each edition has a lead story traced through the water cycle (source, treatment, use, reuse, discharge), briefs across the water economy, weekly spotlights on a company, a leader, a supplier, an innovation and an investor, a capital desk of deals and firms, a water atlas on stress, demand, infrastructure, emerging sectors and security, a watchlist of water equities, a project calculator and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Colorado River cuts begin as Southern California's largest water wholesaler asks to join Nevada's lawsuit](https://watercapitalwire.com/): Friday, January 1, 2027. Arizona, California and Nevada lose 1.25 million acre-feet a year of Colorado River water from January 1, and the fight has moved to court. Reclamation's guidelines set the cut; the Havasu News reported Metropolitan's December 28 motion to join Nevada's lawsuit.
-- [Capital: North Carolina approves the American Water and Essential Utilities merger, the sixth state to sign off](https://watercapitalwire.com/news/2027-01-01/north-carolina-approves-the-american-water-and-essential-utilities.html)
-- [Utilities: Ghana raises water tariffs 2.35% from January 1 as a weaker cedi and higher inflation feed the formula](https://watercapitalwire.com/news/2027-01-01/ghana-raises-water-tariffs-2-35-percent-from-january-1-as-a-weaker-cedi.html)
-- [Regulation: New York proposes a 4 parts per trillion limit for some PFAS and a tighter lead action level](https://watercapitalwire.com/news/2027-01-01/new-york-proposes-a-4-parts-per-trillion-limit-for-some-pfas-and-a.html)
-- [Utilities: California American Water's new rates take effect January 1 to fund about $660 million of upgrades](https://watercapitalwire.com/news/2027-01-01/california-american-water-s-new-rates-take-effect-january-1-to-fund.html)
+- [The water bill is law: $30.5 billion of state loan fund authority renewed through 2030](https://watercapitalwire.com/): Saturday, January 2, 2027. Cities and water districts get $30.5 billion of state loan fund authority through 2030 now that the water bill is law. The House Transportation and Infrastructure Committee announced the signing on December 31.
+- [Capital: Pakistan signs $468 million of ADB loans for flood control and irrigation in Punjab and Khyber Pakhtunkhwa](https://watercapitalwire.com/news/2027-01-02/pakistan-signs-468-million-of-adb-loans-for-flood-control-and.html)
+- [Utilities: Saudi water tariffs rise from January 1, with the first 15 cubic meters at SAR 1 each, up from SAR 0.10](https://watercapitalwire.com/news/2027-01-02/saudi-water-tariffs-rise-from-january-1-with-the-first-15-cubic-meters.html)
+- [Energy: A Reeves County jury orders Devon to pay $50 million after its disposal water reached a neighbor's oil zone](https://watercapitalwire.com/news/2027-01-02/a-reeves-county-jury-orders-devon-to-pay-50-million-after-its-disposal.html)
+- [Regulation: A Philippine Senate bill would fold three water agencies into a new department and an independent regulator](https://watercapitalwire.com/news/2027-01-02/a-philippine-senate-bill-would-fold-three-water-agencies-into-a-new.html)
+- [Utilities: Kansas City's pipe inventory finds one lead line, but 21,684 unknown and 17,253 galvanized](https://watercapitalwire.com/news/2027-01-02/kansas-city-s-pipe-inventory-finds-one-lead-line-but-21-684-unknown-and.html)
 
 ## About
 - [How we work](https://watercapitalwire.com/method.html)
@@ -16,6 +17,7 @@
 - [Sitemap](https://watercapitalwire.com/sitemap.xml)
 
 ## Recent editions
+- [Saturday, January 2, 2027: The water bill is law: $30.5 billion of state loan fund authority renewed through 2030](https://watercapitalwire.com/archive/2027-01-02.html)
 - [Friday, January 1, 2027: Colorado River cuts begin as Southern California's largest water wholesaler asks to join Nevada's lawsuit](https://watercapitalwire.com/archive/2027-01-01.html)
 - [Thursday, December 31, 2026: California's top court lets judges enforce Kern River fish flows before weighing farm and city water demand](https://watercapitalwire.com/archive/2026-12-31.html)
 - [Wednesday, December 30, 2026: Google's Utah data center wins a $6.1 billion tax rebate cap and plans under 360 acre-feet of water a year](https://watercapitalwire.com/archive/2026-12-30.html)
@@ -45,4 +47,3 @@
 - [December 6, 2026: UN Water Conference opens Tuesday in Abu Dhabi with finance on the agenda and no negotiated deal](https://watercapitalwire.com/archive/2026-12-06.html)
 - [December 5, 2026: EPA narrows state and tribal Clean Water Act reviews of pipelines, dams and other federal permits](https://watercapitalwire.com/archive/2026-12-05.html)
 - [December 4, 2026: EPA issues voluntary PFAS guidance for sewage sludge on farms instead of limits](https://watercapitalwire.com/archive/2026-12-04.html)
-- [December 3, 2026: Indiana report warns data centers could use up to eight times the water state planners assume](https://watercapitalwire.com/archive/2026-12-03.html)
